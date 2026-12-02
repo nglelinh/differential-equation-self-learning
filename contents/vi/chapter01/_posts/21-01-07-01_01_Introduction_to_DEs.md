@@ -53,6 +53,12 @@ Giả sử một tách cà phê $90^\circ\text{C}$ đặt trong phòng $20^\circ
 Hãy hình dung bạn đang lái xe trên một mặt phẳng nhưng không có sẵn bản đồ toàn tuyến, mà chỉ biết tại mỗi vị trí cần đánh lái theo hướng nào. Nếu biết hướng đi tại mọi điểm và biết điểm xuất phát, về nguyên tắc ta có thể dựng lại toàn bộ quỹ đạo. Phương trình vi phân cấp một cung cấp đúng thông tin về "hướng di chuyển cục bộ" đó của nghiệm.
 
 ### Cách nhìn hình ảnh
+
+#### Video ngắn: Trường Hướng & Định Luật Làm Nguội Newton T'(t) = -0.2(T - 25)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0101-intro-slope-field.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dựng trường hướng T'(t) = -0.2(T - 25), thả 3 điều kiện đầu tiến về 25°C và ghim nghiệm duy nhất.
 Một công cụ trực quan quan trọng là trường hướng (slope field). Với phương trình
 
 $$

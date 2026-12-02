@@ -42,6 +42,12 @@ Phương trình tự trị là điểm khởi đầu lý tưởng cho tư duy n�
 
 ### Giải thích: Vẽ đường pha và tìm ngưỡng sụp đổ cho mô hình đánh bắt $y' = y(4 - y) - h$
 
+#### Video ngắn: Đường Pha & Ngưỡng Sụp Đổ Trong Mô Hình Đánh Bắt
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0109-autonomous-bifurcation.mp4"></video>
+
+Video dài khoảng 18 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần mức đánh bắt h để thấy hai điểm cân bằng tiến lại gần, chạm nhau tại h = 4 và biến mất.
+
 Xét hai kịch bản khai thác $h = 3$ và $h = 4$:
 1. **Khi $h = 3$**: $f(y) = -y^2 + 4y - 3 = -(y - 1)(y - 3) = 0$ có 2 điểm cân bằng $y_1 = 1$ và $y_2 = 3$.
    - Tính $f'(y) = -2y + 4$:

@@ -39,6 +39,12 @@ Nhiều mô hình cơ bản trong khoa học có tốc độ biến thiên bằn
 
 ### Giải thích: Giải trọn vẹn IVP $\frac{dy}{dx} = -2xy^2,\; y(0) = \frac{1}{2}$ và phát hiện khoảng bùng nổ
 
+#### Video ngắn: Phương Trình Tách Biến — Nghiệm Toàn Cục vs Bùng Nổ Hữu Hạn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0102-separable-blowup.mp4"></video>
+
+Video dài khoảng 21 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu nghiệm mượt trên ℝ (y(0)=1/2) với nghiệm bùng nổ tại x = ±1 (y(0)=-1) và nghiệm cân bằng y ≡ 0.
+
 1. **Kiểm tra nghiệm cân bằng**: $h(y) = y^2 = 0 \implies y \equiv 0$ là nghiệm hằng (nhưng không thỏa $y(0) = 1/2$).
 2. **Tách biến và tích phân** (với $y \ne 0$):
    $$\frac{dy}{y^2} = -2x\,dx \implies \int y^{-2}\,dy = \int -2x\,dx \implies -\frac{1}{y} = -x^2 + C \implies \frac{1}{y} = x^2 - C.$$

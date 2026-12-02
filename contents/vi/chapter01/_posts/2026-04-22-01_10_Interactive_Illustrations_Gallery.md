@@ -44,6 +44,12 @@ Bài học bổ sung này tập hợp toàn bộ các minh họa tương tác b�
 
 ### Giải thích: Đọc trường hướng bằng tay cho $y' = y - t$ dọc hai đường đẳng khuynh (isoclines)
 
+#### Video ngắn: Phương Pháp Đường Đẳng Khuynh (Isoclines) Cho y' = y - t
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0110-isoclines-gallery.mp4"></video>
+
+Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dựng khung tiếp tuyến song song dọc theo các đường y - t = c và vẽ họ nghiệm y = t + 1 + Ceᵗ.
+
 Thay vì vẽ ngẫu nhiên từng điểm, hãy tìm các đường mà độ dốc $y' = m$ không đổi:
 1. **Đường đẳng khuynh độ dốc $m = 0$**: $y - t = 0 \implies y = t$. Dọc đường chéo $y = t$, mọi gạch trường hướng đều **nằm ngang**.
 2. **Đường đẳng khuynh độ dốc $m = 1$**: $y - t = 1 \implies y = t + 1$. Dọc đường thẳng $y = t + 1$, mọi gạch đều có độ dốc đúng bằng $1$—tức là **trùng khít với chính đường thẳng $y = t + 1$**!

@@ -39,6 +39,12 @@ Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý ng
 
 ### Giải thích: Tính tay 3 vòng lặp Picard cho $y' = y,\; y(0) = 1$ và soi lỗi mất tính duy nhất ở $y' = 2\sqrt{y}$
 
+#### Video ngắn: Lặp Picard & Phản Ví Dụ Rẽ Nhánh Mất Tính Duy Nhất
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0106-picard-uniqueness.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi 4 vòng lặp Picard hội tụ về eˣ và đối chiếu phương trình y' = 3y²/³ bị rẽ nhánh tại y = 0.
+
 **Phần A — Phép lặp Picard cho $y' = y,\; y(0) = 1$** ($f(t, y) = y$, Lipschitz với $L = 1$):
 - $y_0(t) = 1$
 - $y_1(t) = 1 + \int_0^t 1\,ds = 1 + t$

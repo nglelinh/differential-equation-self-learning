@@ -51,6 +51,12 @@ Thay vì tìm cách giải trực tiếp $$ y(t) $$, ta đặt câu hỏi: biể
 
 ### Giải thích: Dựng hàm thế $F(x, y)$ bằng tay cho $(2xy + 3)\,dx + (x^2 - 1)\,dy = 0$
 
+#### Video ngắn: Phương Trình Toàn Phần & Họ Đường Mức F(x, y) = C
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0104-exact-level-curves.mp4"></video>
+
+Video dài khoảng 20 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quét họ đường mức F(x, y) = x²y + 3x - y = C trực giao với trường gradient ∇F.
+
 1. **Kiểm tra điều kiện toàn phần**:
    - $M(x, y) = 2xy + 3 \implies M_y = 2x$.
    - $N(x, y) = x^2 - 1 \implies N_x = 2x$.

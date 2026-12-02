@@ -48,6 +48,12 @@ Với người học ODE cấp một, điểm đáng chú ý là mọi kết qu�
 
 ### Giải thích: So sánh 1 bước ResNet (Euler) với nghiệm liên tục của Neural ODE tuyến tính $h'(t) = -\frac{1}{2}h(t),\; h(0) = 1$ trên $[0, 1]$
 
+#### Video ngắn: Từ ResNet Rời Rạc Đến Dòng Chảy Liên Tục Neural ODE
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0190-neural-ode-resnet.mp4"></video>
+
+Video dài khoảng 15 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần số bước Euler N để thấy lưới ResNet rời rạc hội tụ về quỹ đạo Neural ODE mượt mà.
+
 1. **Nghiệm liên tục chính xác tại $t = 1$**:
    $$h(1) = e^{-0{,}5} \approx \mathbf{0{,}60653}.$$
 2. **Xấp xỉ kiểu ResNet 2 lớp ($\Delta t = 0{,}5$, phương pháp Euler)**:

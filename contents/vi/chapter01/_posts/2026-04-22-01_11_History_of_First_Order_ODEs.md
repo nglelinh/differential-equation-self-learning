@@ -36,6 +36,12 @@ Verhulst giải quyết vấn đề bằng một chỉnh sửa gọn gàng ở p
 
 ### Giải thích: Giải lại bài toán lịch sử của Jakob Bernoulli (1695): $y' + y = y^2$
 
+#### Video ngắn: Bài Toán Jakob Bernoulli (1695) & Phép Thế Tuyến Tính Hóa
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0111-bernoulli-history.mp4"></video>
+
+Video dài khoảng 15 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): biến phương trình phi tuyến y' + y = y² thành tuyến tính u' - u = -1 qua phép thế u = y⁻¹.
+
 Đây là ví dụ kinh điển khiến anh em nhà Bernoulli tranh luận sôi nổi trên tạp chí *Acta Eruditorum*:
 1. **Nhận dạng**: Phương trình Bernoulli với $n = 2$. Phép thế thiên tài của Leibniz là đặt $u = y^{1-2} = y^{-1}$, suy ra $u' = -y^{-2}y'$.
 2. **Chia hai vế cho $y^2$** (xét riêng nghiệm tầm thường $y \equiv 0$):

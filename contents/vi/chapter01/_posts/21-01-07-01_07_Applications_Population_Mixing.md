@@ -120,6 +120,12 @@ $$
 Giải bằng tách biến ta được $$ P(t)=1000e^{0.04t} $$. Mô hình dự đoán tăng trưởng không giới hạn, chỉ phù hợp trong giai đoạn đầu khi tài nguyên còn dồi dào.
 
 ### Ví dụ 2: Mô hình logistic
+
+#### Video ngắn: Mô Hình Quần Thể Logistic & Sức Chứa K
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0107-logistic-mixing.mp4"></video>
+
+Video dài khoảng 17 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thả 3 mức quần thể ban đầu đều hội tụ về sức chứa K, tốc độ tăng cực đại tại P = K/2.
 Xét bài toán
 
 $$
