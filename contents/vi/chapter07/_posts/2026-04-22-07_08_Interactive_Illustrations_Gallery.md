@@ -25,6 +25,12 @@ Khác với bài toán giá trị ban đầu (IVP) luôn có đúng một nghi�
 
 ## Tổng quan
 
+### Video ngắn: So Sánh Biên Dirichlet (sin) vs Biên Neumann (cos)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0708-bvp-gallery.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): điều kiện biên cố định hay cách nhiệt quyết định họ hàm riêng cơ sở.
+
 Bài học bổ sung này tập hợp toàn bộ các minh họa JavaScript của Chương 07 tại một nơi, đóng vai trò tài liệu trực quan đồng hành cho các khái niệm về bài toán giá trị biên và lý thuyết phổ trong chương.
 
 ## Nội dung có trong bộ minh họa

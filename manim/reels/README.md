@@ -75,3 +75,13 @@
 | `de_0609_radius_convergence_gallery.py` | — | `de-0609-radius-convergence-gallery.mp4` | `chapter06` |
 | `de_0610_legendre_generating_history.py` | — | `de-0610-legendre-generating-history.mp4` | `chapter06` |
 | `de_0690_pinn_special_functions.py` | — | `de-0690-pinn-special-functions.mp4` | `chapter06` |
+| `de_0701_two_point_bvps.py` | — | `de-0701-two-point-bvps.mp4` | `chapter07` |
+| `de_0702_eigenvalue_modes.py` | — | `de-0702-eigenvalue-modes.mp4` | `chapter07` |
+| `de_0703_sturm_liouville.py` | — | `de-0703-sturm-liouville.mp4` | `chapter07` |
+| `de_0704_eigenfunction_expansions.py` | — | `de-0704-eigenfunction-expansions.mp4` | `chapter07` |
+| `de_0705_greens_function_bvp.py` | — | `de-0705-greens-function-bvp.mp4` | `chapter07` |
+| `de_0706_vibrating_strings.py` | — | `de-0706-vibrating-strings.mp4` | `chapter07` |
+| `de_0707_heat_conduction_bvp.py` | — | `de-0707-heat-conduction-bvp.mp4` | `chapter07` |
+| `de_0708_bvp_gallery.py` | — | `de-0708-bvp-gallery.mp4` | `chapter07` |
+| `de_0709_sturm_liouville_history.py` | — | `de-0709-sturm-liouville-history.mp4` | `chapter07` |
+| `de_0790_neural_green_operators.py` | — | `de-0790-neural-green-operators.mp4` | `chapter07` |

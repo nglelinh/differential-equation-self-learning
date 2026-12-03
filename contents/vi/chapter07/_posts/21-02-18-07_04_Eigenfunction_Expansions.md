@@ -34,6 +34,12 @@ Sinh viên nên nắm vững tính trực giao, hàm trọng số và khái ni�
 
 ## Dẫn nhập
 
+### Video ngắn: Khai Triển Theo Hàm Riêng Trong Không Gian Hàm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0704-eigenfunction-expansions.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cộng dần các hàm riêng sin(nx) để dựng lại hàm mục tiêu f(x).
+
 ![Khai triển theo hàm riêng như Fourier tổng quát]({{ site.imgurl }}/chapter_img/chapter07/04_eigenfunction_expansions.svg)
 
 Chuỗi Fourier cho thấy một hàm phức tạp có thể được phân tích thành tổng các sóng sin và cos cơ bản. Khai triển theo hàm riêng mở rộng trực tiếp ý tưởng đó: thay vì luôn cố định cơ sở lượng giác, ta sử dụng chính họ hàm riêng do toán tử vi phân và điều kiện biên của bài toán sinh ra.

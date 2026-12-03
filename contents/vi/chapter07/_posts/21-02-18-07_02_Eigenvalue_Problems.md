@@ -33,6 +33,12 @@ Sinh viên cần nắm vững BVP hai điểm, phương trình vi phân tuyến 
 
 ## Dẫn nhập
 
+### Video ngắn: Bài Toán Trị Riêng & Các Họa Âm Rời Rạc sin(nx)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0702-eigenvalue-modes.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chỉ những tần số rời rạc λₙ = n² mới khép vừa vào hai đầu dây cố định.
+
 ![Bài toán trị riêng Sturm-Liouville]({{ site.imgurl }}/chapter_img/chapter07/02_eigenvalue_problems.svg)
 
 Trong một BVP thông thường, phương trình và điều kiện biên được cho trước để tìm nghiệm. Khi phương trình thuần nhất chứa một tham số chưa biết $$ \lambda $$, bài toán chuyển thành câu hỏi mới: với những giá trị nào của $$ \lambda $$ thì bài toán tồn tại nghiệm không tầm thường thỏa mãn điều kiện biên? Đó là **bài toán trị riêng**.

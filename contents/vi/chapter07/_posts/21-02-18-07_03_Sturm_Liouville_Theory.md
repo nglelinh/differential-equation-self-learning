@@ -33,6 +33,12 @@ Sinh viên nên nắm vững bài toán trị riêng cơ bản, kỹ thuật tí
 
 ## Dẫn nhập
 
+### Video ngắn: Lý Thuyết Sturm–Liouville & Tính Trực Giao Hàm Riêng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0703-sturm-liouville.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tích của hai hàm riêng khác trị riêng có phần dương triệt tiêu đúng phần âm.
+
 ![Cấu trúc tự liên hợp của bài toán Sturm-Liouville]({{ site.imgurl }}/chapter_img/chapter07/03_sturm_liouville_theory.svg)
 
 Đằng sau nhiều bài toán trị riêng có tham số trong vật lý toán tồn tại một cấu trúc chung rất chặt chẽ: một toán tử vi phân tự liên hợp, một hàm trọng số dương, một phổ trị riêng thực và một hệ hàm riêng trực giao. Lý thuyết mô tả cấu trúc tổng quát đó gọi là **lý thuyết Sturm–Liouville**.

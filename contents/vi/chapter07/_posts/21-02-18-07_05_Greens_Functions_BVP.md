@@ -36,6 +36,12 @@ Sinh viên nên nắm vững BVP tuyến tính, nguyên lý chồng chất và t
 
 ## Dẫn nhập
 
+### Video ngắn: Hàm Green G(x, ξ) Như Đáp Ứng Điểm Của Sợi Dây Căng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0705-greens-function-bvp.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa hàm Green dạng lều trượt theo điểm lực ξ.
+
 ![Hàm Green như đáp ứng xung của bài toán biên]({{ site.imgurl }}/chapter_img/chapter07/05_greens_functions_bvp.svg)
 
 Nếu biết một hệ tuyến tính phản ứng ra sao trước một nguồn tập trung tại một điểm duy nhất, ta có thể chồng chất các đáp ứng điểm đó để tìm nghiệm cho bất kỳ nguồn phân bố nào. Đó chính là tư tưởng cốt lõi của **hàm Green**, chuyển việc phải giải lại bài toán cho từng hàm nguồn riêng biệt sang việc xác định một đáp ứng cơ bản duy nhất rồi tích phân.

@@ -34,6 +34,12 @@ Sinh viên nên nắm vững BVP hai điểm, các điều kiện biên Dirichle
 
 ## Dẫn nhập
 
+### Video ngắn: Truyền Nhiệt 1D & Sự Làm Phẳng Gai Nhọn Nhiệt Độ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0707-heat-conduction-bvp.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mode tần số cao nguội nhanh theo e^(-λₙt), làm thanh kim loại mịn dần.
+
 ![Dẫn nhiệt trạng thái dừng trong một thanh]({{ site.imgurl }}/chapter_img/chapter07/07_heat_conduction.svg)
 
 Khi nhắc đến dẫn nhiệt, ta thường nghĩ ngay đến một quá trình phụ thuộc thời gian trong đó nhiệt lan truyền từ vùng nóng sang vùng lạnh. Tuy nhiên, khi hệ đạt đến trạng thái cân bằng ổn định sau thời gian đủ dài, biến thời gian biến mất và bài toán trở thành việc tìm phân bố nhiệt độ cố định theo không gian — tức là một bài toán giá trị biên.

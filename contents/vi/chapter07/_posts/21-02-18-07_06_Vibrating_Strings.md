@@ -33,6 +33,12 @@ Sinh viên nên nắm vững BVP hai điểm, bài toán trị riêng, tính tr�
 
 ## Dẫn nhập
 
+### Video ngắn: Dao Động Sợi Dây Đàn & Chồng Chất Sóng Đứng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0706-vibrating-strings.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): kết hợp mode cơ bản ω₁ và họa âm bậc hai 2ω₁ tạo nên sóng đứng trên dây.
+
 ![Các mode đứng của dây rung]({{ site.imgurl }}/chapter_img/chapter07/06_vibrating_strings.svg)
 
 Dây rung là ví dụ vật lý tiêu biểu nhất minh họa trọn vẹn lý thuyết bài toán giá trị biên, trị riêng và khai triển theo hàm riêng. Một sợi dây cố định hai đầu chỉ duy trì được một họ rời rạc các hình dạng dao động tự nhiên, mỗi hình dạng gắn với một tần số riêng xác định.

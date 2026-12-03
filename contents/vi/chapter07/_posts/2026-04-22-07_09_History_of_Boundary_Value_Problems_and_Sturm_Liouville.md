@@ -35,6 +35,12 @@ Xét ví dụ $$y'' + \lambda y = 0$$ với điều kiện biên $$y(0)=0$$ và 
 
 ### Giải thích: Đưa một phương trình bất kỳ về dạng tự liên hợp Sturm–Liouville bằng nhân tử tích phân
 
+#### Video ngắn: Định Lý Dao Động Sturm & Dạng Tự Liên Hợp (1836)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0709-sturm-liouville-history.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hàm riêng thứ n luôn có đúng n - 1 không điểm trong khoảng (a, b).
+
 Xét phương trình Legendre $(1 - x^2)y'' - 2x y' + \lambda y = 0$.
 - Kiểm tra ngay: đạo hàm của $(1 - x^2)$ chính là $-2x$! Do đó phương trình đã ở sẵn dạng tự liên hợp:
   $$-\frac{d}{dx}\Big[(1 - x^2) y'\Big] = \lambda \cdot 1 \cdot y \qquad \big(p(x) = 1 - x^2,\; q(x) = 0,\; w(x) = 1\big).$$

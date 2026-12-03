@@ -35,6 +35,12 @@ Sinh viên cần nắm điều kiện biên hai điểm, dạng tự liên hợp
 
 ## Dẫn nhập
 
+### Video ngắn: Toán Tử Tích Phân Thần Kinh & Hàm Green Học Được (GNO)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0790-neural-green-operators.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mạng AI học trực tiếp nhân tích phân G_θ(x, ξ) để giải BVP tức thì.
+
 Bài toán giá trị biên đòi hỏi nghiệm phải đồng thời thỏa phương trình vi phân bên trong miền và các điều kiện ràng buộc tại hơn một điểm biên. Tính toàn cục này làm BVP khác căn bản so với bài toán giá trị đầu (IVP) và giải thích vì sao bộ giải nơ-ron đơn giản dễ thất bại: mạng có thể thỏa tốt phương trình vi phân bên trong miền nhưng sai lệch ở biên thứ hai, hoặc thỏa cả hai biên nhưng rơi vào nhầm không gian riêng.
 
 Raissi, Perdikaris và Karniadakis (2019) đã đặt nền móng cho khuôn khổ PINN hiện đại. Sau đó, Krishnapriyan, Gholami, Zhe, Kirby và Mahoney (*Characterizing possible failure modes in physics-informed neural networks*, NeurIPS 2021) chỉ ra rằng ngay cả các BVP đối lưu, phản ứng và tần số cao đơn giản cũng có thể khiến PINN thất bại. Wang, Yu và Perdikaris phân tích hiện tượng bất ổn gradient và tính cứng (stiffness) trong hàm mất mát của PINN. Cuomo và cộng sự (*J. Sci. Comput.*, 2022) khảo sát sự phát triển của phương pháp, còn Hao và cộng sự (*PINNacle*, NeurIPS 2024) hệ thống hóa các quan sát này thành một bộ kiểm chuẩn công khai.
