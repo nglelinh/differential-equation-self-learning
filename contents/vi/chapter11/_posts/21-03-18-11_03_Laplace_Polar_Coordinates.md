@@ -39,6 +39,12 @@ Sinh viên cần nắm phương trình Laplace trong tọa độ Descartes, phư
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Trình Laplace Trên Đĩa Tròn & Tích Phân Poisson
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1103-laplace-polar-disk.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tính giá trị bên trong đĩa tròn từ phân bố nhiệt độ trên đường biên.
+
 Nếu giải bài toán trên đĩa tròn bằng tọa độ Descartes, công thức và hình học của miền sẽ không khớp nhau, khiến việc áp đặt điều kiện biên trở nên cồng kềnh. Ngược lại, tọa độ cực khớp tự nhiên với miền tròn và làm lộ rõ cấu trúc nghiệm: chuỗi Fourier theo góc kết hợp với lũy thừa theo bán kính.
 
 Về mặt khái niệm, bài học này cho thấy việc chọn đúng hệ tọa độ không chỉ rút gọn phép tính mà còn làm nổi bật tính đối xứng của bài toán. Hình học tròn khiến nghiệm biểu diễn tự nhiên nhất theo góc và bán kính.

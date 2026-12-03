@@ -37,6 +37,12 @@ Sinh viên cần nắm phương trình Poisson, khái niệm hàm Green trong OD
 
 ## Dẫn nhập
 
+### Video ngắn: Hàm Green & Phương Pháp Ảnh Gương Tĩnh Điện
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1106-laplace-greens-mirror.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đặt điện tích ảo đối xứng qua mặt phẳng nối đất để triệt tiêu thế năng biên.
+
 Từ nghiệm cơ bản của toán tử Laplace trong toàn không gian, ta biết một nguồn điểm tạo ra trường thế như thế nào. Tuy nhiên, trong một miền có biên, ảnh hưởng của nguồn điểm bị biến dạng bởi điều kiện biên. Hàm Green chính là công cụ mô tả đầy đủ đáp ứng đó.
 
 Hàm Green không chỉ là một công thức giải bài toán, mà còn thể hiện cách nhìn toàn bộ miền như một hệ phản ứng trước xung điểm: biên không còn là điều kiện phụ tách rời mà được mã hóa trực tiếp vào nhân đáp ứng.

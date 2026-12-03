@@ -38,6 +38,12 @@ Nên xem bộ minh họa theo đúng thứ tự các bài học. Sau mỗi hình
 
 ### Giải thích: Tự kiểm chứng Nguyên lý Trung bình rời rạc bằng phép tính 4 điểm lân cận
 
+#### Video ngắn: Lặp Trung Bình Rời Rạc 4 Điểm Lân Cận Trên Lưới
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1109-discrete-mean-gallery.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng thuật toán thư giãn lưới hội tụ về nghiệm Laplace.
+
 Khi rời rạc hóa $\Delta u = 0$ trên lưới vuông bước $h$ bằng sai phân 5 điểm, ta có:
 $$\frac{u_{i+1,j} + u_{i-1,j} + u_{i,j+1} + u_{i,j-1} - 4u_{i,j}}{h^2} = 0 \iff u_{i,j} = \frac{u_{i+1,j} + u_{i-1,j} + u_{i,j+1} + u_{i,j-1}}{4}.$$
 Giả sử một nút lưới bên trong có 4 nút lân cận mang nhiệt độ lần lượt là $10^\circ\text{C}$, $20^\circ\text{C}$, $30^\circ\text{C}$ và $60^\circ\text{C}$:

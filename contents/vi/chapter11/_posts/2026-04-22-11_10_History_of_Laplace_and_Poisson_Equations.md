@@ -36,6 +36,12 @@ Trong vùng không có điện tích, điện thế thỏa mãn $$\Delta u = 0$$
 
 ### Giải thích: Kiểm tra trực tiếp vì sao thế hấp dẫn Newton $\Phi(r) = -GM/r$ thỏa mãn phương trình Laplace
 
+#### Video ngắn: Thế Hấp Dẫn Newton Φ(r) = -GM/r & Phát Hiện Của Laplace
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1110-laplace-newton-history.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): kiểm chứng tính điều hòa của thế năng 1/r trong không gian 3D.
+
 Trong không gian 3D với $r = \sqrt{x^2 + y^2 + z^2} > 0$, toán tử Laplace cho hàm chỉ phụ thuộc bán kính $r$ có dạng $\Delta \Phi = \frac{1}{r^2}\frac{d}{dr}\left(r^2 \frac{d\Phi}{dr}\right)$. Tính từng bước với $\Phi(r) = -\frac{GM}{r}$:
 1. **Đạo hàm bậc nhất**:
    $$\frac{d\Phi}{dr} = -GM \cdot \left(-\frac{1}{r^2}\right) = \frac{GM}{r^2}.$$

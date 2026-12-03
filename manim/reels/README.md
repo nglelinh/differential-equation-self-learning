@@ -119,3 +119,14 @@
 | `de_1009_wave_billiard_gallery.py` | — | `de-1009-wave-billiard-gallery.mp4` | `chapter10` |
 | `de_1010_wave_standing_vs_traveling.py` | — | `de-1010-wave-standing-vs-traveling.mp4` | `chapter10` |
 | `de_1090_pinn_wave_neural.py` | — | `de-1090-pinn-wave-neural.mp4` | `chapter10` |
+| `de_1101_laplace_harmonic.py` | — | `de-1101-laplace-harmonic.mp4` | `chapter11` |
+| `de_1102_laplace_rectangle.py` | — | `de-1102-laplace-rectangle.mp4` | `chapter11` |
+| `de_1103_laplace_polar_disk.py` | — | `de-1103-laplace-polar-disk.mp4` | `chapter11` |
+| `de_1104_poisson_source.py` | — | `de-1104-poisson-source.mp4` | `chapter11` |
+| `de_1105_mean_value_max.py` | — | `de-1105-mean-value-max.mp4` | `chapter11` |
+| `de_1106_laplace_greens_mirror.py` | — | `de-1106-laplace-greens-mirror.mp4` | `chapter11` |
+| `de_1107_electrostatics_apps.py` | — | `de-1107-electrostatics-apps.mp4` | `chapter11` |
+| `de_1108_potential_fluid_flow.py` | — | `de-1108-potential-fluid-flow.mp4` | `chapter11` |
+| `de_1109_discrete_mean_gallery.py` | — | `de-1109-discrete-mean-gallery.mp4` | `chapter11` |
+| `de_1110_laplace_newton_history.py` | — | `de-1110-laplace-newton-history.mp4` | `chapter11` |
+| `de_1190_pinn_harmonic_ml.py` | — | `de-1190-pinn-harmonic-ml.mp4` | `chapter11` |

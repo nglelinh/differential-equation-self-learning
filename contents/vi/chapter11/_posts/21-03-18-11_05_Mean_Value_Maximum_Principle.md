@@ -36,6 +36,12 @@ Sinh viên cần nắm phương trình Laplace, trực giác về trạng thái 
 
 ## Dẫn nhập
 
+### Video ngắn: Tính Chất Trung Bình & Nguyên Lý Cực Đại Elliptic
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1105-mean-value-max.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giá trị tại tâm bằng trung bình trên vòng tròn bảo đảm tính duy nhất nghiệm.
+
 Điều làm hàm điều hòa trở nên đặc biệt không chỉ là phương trình $$ \Delta u=0 $$, mà là những tính chất định tính chặt chẽ đi kèm. Một trong số đó là giá trị tại một điểm không tồn tại độc lập, mà bằng trung bình các giá trị xung quanh nó. Từ tính chất này suy ra ngay rằng nghiệm điều hòa khác hằng không thể tự tạo ra đỉnh cực đại hay đáy cực tiểu bên trong miền.
 
 Tại đây, trực giác về trạng thái cân bằng trở thành phát biểu toán học chính xác. Khi không có nguồn bên trong miền, không có cơ chế nào để đẩy giá trị nghiệm lên cực đại cục bộ hay kéo xuống cực tiểu cục bộ bên trong; mọi giá trị bên trong đều bị ràng buộc bởi lân cận và cuối cùng bởi dữ liệu trên biên.

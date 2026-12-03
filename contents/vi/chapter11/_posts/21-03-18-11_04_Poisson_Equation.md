@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình Laplace, khái niệm hàm điều hòa v
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Trình Poisson Δu = -f & Nguồn Phân Bố
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1104-poisson-source.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quan sát mặt thế vồng lên tại vùng có mật độ nguồn dương.
+
 Nếu phương trình Laplace mô tả trạng thái cân bằng thuần túy không có nguồn bên trong, thì phương trình Poisson là bước mở rộng tự nhiên khi trong miền xuất hiện cơ chế phát sinh hoặc tiêu hao nội tại. Phân bố điện tích trong tĩnh điện, nguồn nhiệt ổn định trong tấm kim loại hay nhiều mô hình trường thế khác đều dẫn đến phương trình Poisson.
 
 Cần lưu ý rằng phương trình Poisson vẫn nằm trọn trong khuôn khổ elliptic: phương trình Laplace là trường hợp riêng với vế phải bằng 0, còn số hạng nguồn $$ f $$ là tác nhân làm uốn cong trường thế bên trong miền.

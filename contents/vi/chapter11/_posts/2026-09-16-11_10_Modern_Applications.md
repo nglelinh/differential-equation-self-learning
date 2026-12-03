@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình Laplace, số hạng nguồn trong phươ
 
 ## Dẫn nhập
 
+### Video ngắn: Neural PDE & Hình Học Điều Hòa Trong Mô Phỏng 3D
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1190-pinn-harmonic-ml.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): ràng buộc tổn thất elliptic giúp mạng AI nội suy mượt mọi hình học phức tạp.
+
 Phương trình elliptic không mô tả sự tiến hóa theo thời gian mà mô tả trạng thái cân bằng. Nghiệm tại một điểm là giá trị trung bình của các điểm lân cận, hoặc là thế sinh bởi nguồn ở xa, và đạt cực trị trên biên trừ khi số hạng nguồn làm thay đổi điều đó. Chính sự phụ thuộc toàn cục này khiến ánh xạ nghiệm của bài toán elliptic trở thành bài thử ưa thích trong lĩnh vực học toán tử: ánh xạ từ hệ số hoặc nguồn sang thế có tính phi cục bộ, có tác dụng làm trơn và nhạy cảm với hình học của miền.
 
 Bài toán dòng Darcy — $$-\nabla\cdot(a\nabla u)=f$$ với độ thấm $$a$$ biến thiên mạnh — là ví dụ xuyên suốt trong công trình về Fourier neural operator của Li và cộng sự (ICLR 2021) và của Kovachki và cộng sự (*JMLR* 2023). Physics-informed DeepONet (Wang, Wang và Perdikaris, *Science Advances* 2021) cùng PINO (Li và cộng sự, [arXiv:2111.03794](https://arxiv.org/abs/2111.03794)) bổ sung thông tin phần dư của phương trình để ngay cả tập dữ liệu huấn luyện có độ phân giải thô vẫn cho ra trường thế độ phân giải cao. Bộ chuẩn PINNacle (Hao và cộng sự, NeurIPS 2024) cũng đưa các bài toán elliptic và gần elliptic vào khuôn khổ so sánh công khai.

@@ -35,6 +35,12 @@ Sinh viên cần nắm đạo hàm riêng, toán tử Laplace, khái niệm bài
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Trình Laplace Δu = 0 & Hàm Điều Hòa
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1101-laplace-harmonic.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng mặt yên ngựa điều hòa căng mịn không có cực trị nội bộ.
+
 Với phương trình nhiệt, ta khảo sát hệ tiến hóa theo thời gian như thế nào. Với phương trình sóng, ta quan tâm nhiễu loạn lan truyền ra sao. Tuy nhiên, trong nhiều bài toán vật lý, hệ đã đạt trạng thái ổn định: không còn biến thiên theo thời gian, không còn quán tính và cũng không còn quá trình khuếch tán tiếp diễn. Khi đó, ta cần tìm một cấu hình cân bằng hoàn toàn do điều kiện biên quyết định — đó là phạm vi của phương trình Laplace.
 
 Đáng chú ý là cùng một phương trình $$ \Delta u=0 $$ lại xuất hiện trong nhiều lĩnh vực khác nhau: điện thế trong vùng không có điện tích, nhiệt độ ổn định khi không có nguồn nhiệt và thế vận tốc của dòng chảy không nén được, không xoáy. Bài học này giúp sinh viên nhận thấy sự thống nhất đó ngay từ đầu.

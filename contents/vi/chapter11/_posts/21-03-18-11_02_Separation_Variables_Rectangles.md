@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình Laplace, bài toán trị riêng một ch
 
 ## Dẫn nhập
 
+### Video ngắn: Tách Biến Laplace Trên Hình Chữ Nhật
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1102-laplace-rectangle.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chồng chất các mode sin(nπx/a) sinh(nπy/a) khớp điều kiện biên bốn cạnh.
+
 Trên hình chữ nhật, phương pháp tách biến phát huy hiệu quả rõ rệt đối với phương trình Laplace. Dù dữ liệu biên có thể phức tạp, hình học đều đặn của miền cho phép phân tích bài toán thành các mode riêng một chiều. Mỗi mode theo phương này sẽ phát triển sang phương còn lại theo một hàm hyperbolic tương ứng.
 
 Về mặt sư phạm, bài học này đánh dấu lần đầu sinh viên thấy trực tiếp một nghiệm elliptic được xây dựng từ dữ liệu biên thay vì dữ liệu ban đầu, từ đó hình thành trực giác khác biệt so với phương trình nhiệt và phương trình sóng.
