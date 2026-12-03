@@ -38,6 +38,12 @@ Trong mạch RLC, điện cảm đóng vai trò quán tính, điện trở đón
 
 ### Giải thích: Tính tần số cộng hưởng và biên độ dòng xác lập cho mạch RLC ($L = 0{,}5\text{ H},\; R = 10\,\Omega,\; C = 2\times 10^{-3}\text{ F},\; E(t) = 20\cos(\omega t)$)
 
+#### Video ngắn: Cộng Hưởng Trong Mạch Điện RLC Nối Tiếp
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0209-rlc-resonance.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quét tần số ω đạt đỉnh dòng điện I_max tại ω₀ = 1/√(LC).
+
 1. **Tính tần số góc cộng hưởng $\omega_0$**:
    $$\omega_0 = \frac{1}{\sqrt{LC}} = \frac{1}{\sqrt{0{,}5 \times 2\times 10^{-3}}} = \frac{1}{\sqrt{10^{-3}}} \approx \mathbf{31{,}62\text{ rad/s}} \quad (f_0 \approx 5{,}03\text{ Hz}).$$
 2. **Tại đúng tần số cộng hưởng $\omega = \omega_0$**:

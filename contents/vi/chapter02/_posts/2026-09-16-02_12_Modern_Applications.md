@@ -44,6 +44,12 @@ Tất cả các hướng nghiên cứu trên đều cho thấy một cách nhìn
 
 ### Giải thích: So sánh độ trôi năng lượng của Euler cổ điển vs. Symplectic Euler cho dao động tử $q'' + q = 0$ ($H = \frac{1}{2}(q^2 + p^2)$)
 
+#### Video ngắn: Euler Cổ Điển vs Symplectic Euler Trong Dao Động Điều Hòa
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0290-symplectic-euler.mp4"></video>
+
+Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu quỹ đạo xoắn ốc phình năng lượng của Euler cổ điển với quỹ đạo đóng kín của Symplectic Euler.
+
 Xuất phát từ $(q_0, p_0) = (1, 0)$ (năng lượng ban đầu $H_0 = 0{,}5$) với bước thời gian $h = 0{,}5$:
 1. **Euler hiện (không bảo toàn năng lượng)**:
    - $q_1 = q_0 + h p_0 = 1 + 0 = 1$, $\;p_1 = p_0 - h q_0 = -0{,}5$.

@@ -44,6 +44,12 @@ Bài bổ sung này tập hợp toàn bộ các minh họa tương tác (JavaScr
 
 ### Giải thích: Tính nhanh ngưỡng tắt dần tới hạn $c_{\text{crit}}$ cho hệ lò xo $m = 1\text{ kg},\; k = 9\text{ N/m}$ trước khi kéo thanh trượt
 
+#### Video ngắn: Ba Chế Độ Tắt Dần (Dưới, Tới Hạn & Quá Tắt Dần)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0211-damping-regimes.mp4"></video>
+
+Video dài khoảng 19 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu c = 1 (dao động), c = 4 (tới hạn về 0 nhanh nhất) và c = 8 (lê chậm).
+
 Phương trình dao động tự do: $y'' + c\,y' + 9y = 0 \implies r^2 + c\,r + 9 = 0$.
 - **Biệt thức**: $\Delta = c^2 - 4(1)(9) = c^2 - 36$.
 - **Ngưỡng tới hạn**: $\Delta = 0 \iff c_{\text{crit}} = \mathbf{6\text{ N}\cdot\text{s/m}}$.

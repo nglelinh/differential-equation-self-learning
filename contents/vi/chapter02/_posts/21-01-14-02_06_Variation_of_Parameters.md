@@ -39,6 +39,12 @@ Cách làm này không dựa vào việc đoán dạng nghiệm từ bên ngoài
 
 ### Giải thích: Giải $y'' + y = \sec(t)$ trên $(-\frac{\pi}{2}, \frac{\pi}{2})$ bằng Biến thiên Hằng số
 
+#### Video ngắn: Biến Thiên Hằng Số Giải y'' + y = sec(t)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0206-variation-of-parameters.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cho c₁, c₂ biến thiên theo t qua hệ Wronskian để giải vế phải sec(t).
+
 1. **Hệ nghiệm cơ bản & Wronskian**:
    $y_1 = \cos t,\; y_2 = \sin t$, và $W = \cos t(\cos t) - (-\sin t)\sin t = \cos^2 t + \sin^2 t = \mathbf{1}$.
 2. **Tính $u_1'$ và $u_2'$** (với $g(t) = \sec t = \frac{1}{\cos t}$):

@@ -17,3 +17,15 @@
 | `de_0110_isoclines_gallery.py` | `DeIsoclinesGallery` | `de-0110-isoclines-gallery.mp4` | `2026-04-22-01_10_Interactive_Illustrations_Gallery` |
 | `de_0111_bernoulli_history.py` | `DeBernoulliHistory` | `de-0111-bernoulli-history.mp4` | `2026-04-22-01_11_History_of_First_Order_ODEs` |
 | `de_0190_neural_ode_resnet.py` | `DeNeuralOdeResnet` | `de-0190-neural-ode-resnet.mp4` | `2026-09-16-01_11_Modern_Applications` |
+| `de_0201_superposition_basis.py` | `DeSuperpositionBasis` | `de-0201-superposition-basis.mp4` | `21-01-14-02_01_Second_Order_Overview` |
+| `de_0202_real_repeated_roots.py` | `DeRealRepeatedRoots` | `de-0202-real-repeated-roots.mp4` | `21-01-14-02_02_Constant_Coeff_Real_Roots` |
+| `de_0204_reduction_of_order.py` | `DeReductionOfOrder` | `de-0204-reduction-of-order.mp4` | `21-01-14-02_04_Reduction_of_Order` |
+| `de_0205_undetermined_resonance.py` | `DeUndeterminedResonance` | `de-0205-undetermined-resonance.mp4` | `21-01-14-02_05_Undetermined_Coefficients` |
+| `de_0206_variation_of_parameters.py` | `DeVariationOfParameters` | `de-0206-variation-of-parameters.mp4` | `21-01-14-02_06_Variation_of_Parameters` |
+| `de_0207_higher_order_beam.py` | `DeHigherOrderBeam` | `de-0207-higher-order-beam.mp4` | `21-01-14-02_07_Higher_Order_Equations` |
+| `de_0208_mechanical_resonance.py` | `DeMechanicalResonance` | `de-0208-mechanical-resonance.mp4` | `21-01-14-02_08_Mechanical_Vibrations` |
+| `de_0209_rlc_resonance.py` | `DeRlcResonance` | `de-0209-rlc-resonance.mp4` | `21-01-14-02_09_RLC_Circuits` |
+| `de_0210_wronskian_abel.py` | `DeWronskianAbel` | `de-0210-wronskian-abel.mp4` | `21-01-14-02_10_Wronskian` |
+| `de_0211_damping_regimes.py` | `DeDampingRegimes` | `de-0211-damping-regimes.mp4` | `2026-04-22-02_11_Interactive_Illustrations_Gallery` |
+| `de_0212_dalembert_limit.py` | `DeDalembertLimit` | `de-0212-dalembert-limit.mp4` | `2026-04-22-02_12_History_of_Higher_Order_Linear_ODEs` |
+| `de_0290_symplectic_euler.py` | `DeSymplecticEuler` | `de-0290-symplectic-euler.mp4` | `2026-09-16-02_12_Modern_Applications` |

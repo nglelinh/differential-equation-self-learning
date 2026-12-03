@@ -39,6 +39,12 @@ Các tư tưởng nền tảng của chương vẫn giữ nguyên: thử hàm m�
 
 ### Giải thích: Giải phương trình dầm đàn hồi cấp bốn $y^{(4)} - 16y = 0$ để thấy sự kết hợp nghiệm thực và nghiệm phức
 
+#### Video ngắn: Dầm Đàn Hồi Cấp Bốn y⁽⁴⁾ - 16y = 0
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0207-higher-order-beam.mp4"></video>
+
+Video dài khoảng 14 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): biểu diễn 4 nghiệm đặc trưng r = ±2, ±2i trên mặt phẳng phức kết hợp mũ thực và dao động.
+
 1. **Phương trình đặc trưng bậc 4**:
    $$r^4 - 16 = 0 \implies (r^2 - 4)(r^2 + 4) = 0 \implies (r - 2)(r + 2)(r - 2i)(r + 2i) = 0.$$
 2. **Đọc 4 nghiệm đặc trưng**:

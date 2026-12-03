@@ -38,6 +38,12 @@ Khi vế phải của phương trình khác 0, ta cần tìm một nghiệm riê
 
 ### Giải thích: Giải $y'' - 3y' + 2y = 4e^{2t}$ để thấy rõ quy tắc nhân $t$ khi xảy ra trùng nghiệm
 
+#### Video ngắn: Hệ Số Bất Định & Quy Tắc Nhân t Khi Trùng Nghiệm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0205-undetermined-resonance.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giải thích vì sao thử A·e²ᵗ bị triệt tiêu về 0 và cần nâng lên A·t·e²ᵗ.
+
 1. **Giải phương trình thuần nhất trước** (BẮT BUỘC làm trước khi đoán $y_p$!):
    $r^2 - 3r + 2 = (r - 1)(r - 2) = 0 \implies y_h(t) = c_1 e^t + c_2 e^{2t}$.
 2. **Chọn dạng thử $y_p$**:

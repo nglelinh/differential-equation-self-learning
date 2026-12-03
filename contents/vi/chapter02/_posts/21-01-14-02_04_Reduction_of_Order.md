@@ -39,6 +39,12 @@ Phương pháp hạ bậc giải quyết trực tiếp câu hỏi này. Thay vì
 
 ### Giải thích: Dùng Hạ bậc tìm nghiệm thứ hai của $t^2 y'' - 3t y' + 4y = 0$ ($t > 0$) khi biết sẵn $y_1(t) = t^2$
 
+#### Video ngắn: Phương Pháp Hạ Bậc Tìm Nghiệm Thứ Hai y₂ = t² ln(t)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0204-reduction-of-order.mp4"></video>
+
+Video dài khoảng 14 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): từ nghiệm đã biết y₁ = t², đặt y₂ = v(t)y₁ hạ xuống cấp 1 để tìm ra v = ln(t).
+
 1. **Đưa về dạng chuẩn tắc**: Chia cho $t^2 > 0$:
    $$y'' - \frac{3}{t}y' + \frac{4}{t^2}y = 0 \implies p(t) = -\frac{3}{t}.$$
 2. **Tính thừa số Abel $e^{-\int p(t)\,dt}$**:

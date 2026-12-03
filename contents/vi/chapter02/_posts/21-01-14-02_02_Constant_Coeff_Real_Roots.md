@@ -40,6 +40,12 @@ Quan trọng hơn bản thân công thức là cách đọc ý nghĩa động h�
 
 ### Giải thích: Giải đối chiếu cả hai trường hợp $\Delta > 0$ và $\Delta = 0$ với cùng điều kiện đầu $y(0) = 1,\; y'(0) = 0$
 
+#### Video ngắn: Nghiệm Thực Phân Biệt (Δ > 0) vs Nghiệm Kép (Δ = 0)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0202-real-repeated-roots.mp4"></video>
+
+Video dài khoảng 15 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu nghiệm mũ thuần túy eʳ¹ᵗ, eʳ²ᵗ với nghiệm kép (c₁ + c₂t)eʳᵗ cần nhân tử t.
+
 **Trường hợp 1 ($\Delta > 0$)**: $y'' + 5y' + 6y = 0$.
 - Đặc trưng: $r^2 + 5r + 6 = (r + 2)(r + 3) = 0 \implies r_1 = -2,\; r_2 = -3$.
 - Nghiệm tổng quát: $y(t) = c_1 e^{-2t} + c_2 e^{-3t}$.

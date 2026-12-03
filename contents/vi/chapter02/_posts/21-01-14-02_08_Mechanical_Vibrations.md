@@ -38,6 +38,12 @@ Bài học cũng nhấn mạnh kỹ năng diễn giải nghiệm: mỗi dấu v�
 
 ### Giải thích: Tính biên độ xác lập và độ khuếch đại cộng hưởng cho hệ $x'' + 0{,}4 x' + 4 x = 2\cos(\omega t)$
 
+#### Video ngắn: Đường Cong Cộng Hưởng Cơ Học A(ω)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0208-mechanical-resonance.mp4"></video>
+
+Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quét tần số ngoại lực ω đi qua tần số riêng ω₀ = 2 để thấy đỉnh khuếch đại cộng hưởng.
+
 Hệ có $m = 1,\; c = 0{,}4,\; k = 4,\; F_0 = 2 \implies$ tần số riêng $\omega_0 = \sqrt{4/1} = \mathbf{2\text{ rad/s}}$, tỷ số cản $\zeta = \frac{0{,}4}{2\cdot 2} = \mathbf{0{,}1}$.
 1. **Khi kích thích ở tần số thấp $\omega = 0$ (tải tĩnh $F = 2$)**:
    $A(0) = \frac{2}{4} = \mathbf{0{,}5\text{ m}}$.

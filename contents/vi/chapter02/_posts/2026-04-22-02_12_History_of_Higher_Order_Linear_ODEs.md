@@ -36,6 +36,12 @@ Khi tuyến tính hóa các dao động nhỏ, Lagrange gặp những phương t
 
 ### Giải thích: Tái hiện phép lấy giới hạn tuyệt đẹp của d'Alembert để thấy nhân tử $t e^{rt}$ từ đâu chui ra!
 
+#### Video ngắn: Phép Lấy Giới Hạn d'Alembert Sinh Ra t·eʳᵗ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0212-dalembert-limit.mp4"></video>
+
+Video dài khoảng 14 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cho r₂ → r₁ trong thương số (eʳ²ᵗ - eʳ¹ᵗ)/(r₂ - r₁) để thấy nó hội tụ mượt mà về t·eʳᵗ.
+
 Xét phương trình $y'' - 2r y' + r^2 y = 0$ có nghiệm kép $r$. Hãy xét phiên bản nhiễu nhẹ với hai nghiệm phân biệt $r$ và $r + \varepsilon$:
 1. Hai nghiệm độc lập là $e^{rt}$ và $e^{(r+\varepsilon)t}$.
 2. Do tính tuyến tính, tổ hợp sau cũng là nghiệm với mọi $\varepsilon \ne 0$:

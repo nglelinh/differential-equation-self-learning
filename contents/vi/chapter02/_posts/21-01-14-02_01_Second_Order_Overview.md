@@ -38,6 +38,12 @@ Phương trình cấp một thường mô tả các hệ mà tốc độ thay đ
 
 ### Giải thích: Ghim duy nhất nghiệm cho IVP $y'' - y = 0$ biết hai nghiệm cơ sở $y_1 = e^t,\; y_2 = e^{-t}$ và $y(0) = 3,\; y'(0) = -1$
 
+#### Video ngắn: Nguyên Lý Chồng Chất y = c₁eᵗ + c₂e⁻ᵗ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0201-superposition-basis.mp4"></video>
+
+Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trượt hai hệ số c₁, c₂ để ghép hai nghiệm cơ sở thành nghiệm duy nhất khớp (y(0), y'(0)).
+
 1. **Kiểm tra độc lập tuyến tính bằng Wronskian tại $t = 0$**:
    $$W(e^t, e^{-t})(0) = \begin{vmatrix} 1 & 1 \\ 1 & -1 \end{vmatrix} = -1 - 1 = \mathbf{-2} \ne 0.$$
    Vậy $\{e^t, e^{-t}\}$ là một hệ nghiệm cơ bản; mọi nghiệm đều có dạng $y(t) = c_1 e^t + c_2 e^{-t}$.
