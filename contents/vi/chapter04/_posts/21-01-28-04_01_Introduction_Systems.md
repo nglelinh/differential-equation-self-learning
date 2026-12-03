@@ -42,6 +42,12 @@ Hệ phương trình không chỉ là cách viết dài hơn của ODE một ẩ
 
 ### Giải thích: Chuyển PTVP bậc ba không thuần nhất $y''' - 2y'' + 5y' - y = \sin t$ thành hệ bậc một dạng ma trận
 
+#### Video ngắn: Chuyển PTVP Bậc 3 Thành Hệ Bậc 1 Trong Không Gian Pha ℝ³
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0401-higher-to-system.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): biểu diễn quỹ đạo 3D (y, y', y'') của PTVP bậc ba quy về hệ bậc nhất.
+
 1. **Đặt 3 biến trạng thái**:
    $x_1 = y$, $\;x_2 = y'$, $\;x_3 = y''$.
 2. **Viết đạo hàm từng biến** (chỉ dùng $x_1, x_2, x_3$ và $t$):

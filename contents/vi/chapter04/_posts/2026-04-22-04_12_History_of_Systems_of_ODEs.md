@@ -36,6 +36,12 @@ Bước ngoặt đến khi nhiều biến được gom thành một vector trạ
 
 ### Giải thích: Tái hiện bước chuyển lịch sử—biến PTVP cấp hai $y'' + 3y' + 2y = 0$ thành hệ ma trận đồng hành (Companion Matrix)
 
+#### Video ngắn: Từ PTVP Cấp 2 Sang Mặt Phẳng Pha (Cauchy–Poincaré)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0412-systems-history.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chuyển y'' + 3y' + 2y = 0 thành quỹ đạo pha (y, y') mở đường cho Lý thuyết Định tính.
+
 1. **Đặt vectơ trạng thái** $\mathbf{x} = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \begin{pmatrix} y \\ y' \end{pmatrix}$:
    - $x_1' = y' = x_2$
    - $x_2' = y'' = -2y - 3y' = -2x_1 - 3x_2$

@@ -44,6 +44,12 @@ Khi ma trận có đủ các trị riêng thực phân biệt, toàn bộ hệ t
 
 ### Giải thích: Giải trọn vẹn IVP $\mathbf{x}' = \begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}\mathbf{x},\; \mathbf{x}(0) = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$
 
+#### Video ngắn: Trị Riêng Thực Phân Biệt & Điểm Yên Ngựa (Saddle)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0403-eigen-real-saddle.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai phương vectơ riêng (λ₁=+3 đẩy, λ₂=-1 hút) định hình các quỹ đạo hyperbol quanh gốc.
+
 1. **Tìm trị riêng**:
    $\det(A - \lambda I) = (1 - \lambda)^2 - 4 = \lambda^2 - 2\lambda - 3 = (\lambda - 3)(\lambda + 1) = 0 \implies \lambda_1 = \mathbf{3},\; \lambda_2 = \mathbf{-1}$ (dấu trái ngược $\implies$ điểm yên ngựa!).
 2. **Tìm vectơ riêng**:

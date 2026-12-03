@@ -45,6 +45,12 @@ Chỉ từ cặp trị riêng $$ \alpha\pm i\beta $$, ta xác định được n
 
 ### Giải thích: Giải hệ $\mathbf{x}' = \begin{pmatrix} -1 & -2 \\ 2 & -1 \end{pmatrix}\mathbf{x}$ bằng cách tách phần thực và phần ảo
 
+#### Video ngắn: Trị Riêng Phức λ = -1 ± 2i & Quỹ Đạo Xoắn Ốc Hút
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0404-eigen-complex-spiral.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): phần thực âm kéo bán kính suy giảm e⁻ᵗ trong khi phần ảo làm quỹ đạo xoay tròn.
+
 1. **Tìm trị riêng**:
    $\det(A - \lambda I) = (-1 - \lambda)^2 + 4 = 0 \implies \lambda = \mathbf{-1 \pm 2i}$ ($\alpha = -1,\; \beta = 2$).
 2. **Tìm 1 vectơ riêng phức cho $\lambda = -1 + 2i$**:

@@ -39,3 +39,15 @@
 | `de_0309_pole_map_gallery.py` | — | `de-0309-pole-map-gallery.mp4` | `chapter03` |
 | `de_0310_heaviside_history.py` | — | `de-0310-heaviside-history.mp4` | `chapter03` |
 | `de_0390_laplace_ai_poles.py` | — | `de-0390-laplace-ai-poles.mp4` | `chapter03` |
+| `de_0401_higher_to_system.py` | — | `de-0401-higher-to-system.mp4` | `chapter04` |
+| `de_0402_liouville_fundamental.py` | — | `de-0402-liouville-fundamental.mp4` | `chapter04` |
+| `de_0403_eigen_real_saddle.py` | — | `de-0403-eigen-real-saddle.mp4` | `chapter04` |
+| `de_0404_eigen_complex_spiral.py` | — | `de-0404-eigen-complex-spiral.mp4` | `chapter04` |
+| `de_0405_eigen_repeated_shear.py` | — | `de-0405-eigen-repeated-shear.mp4` | `chapter04` |
+| `de_0406_matrix_exponential.py` | — | `de-0406-matrix-exponential.mp4` | `chapter04` |
+| `de_0408_duhamel_nonhomogeneous.py` | — | `de-0408-duhamel-nonhomogeneous.mp4` | `chapter04` |
+| `de_0409_coupled_oscillators.py` | — | `de-0409-coupled-oscillators.mp4` | `chapter04` |
+| `de_0410_compartment_models.py` | — | `de-0410-compartment-models.mp4` | `chapter04` |
+| `de_0411_trace_det_plane.py` | — | `de-0411-trace-det-plane.mp4` | `chapter04` |
+| `de_0412_systems_history.py` | — | `de-0412-systems-history.mp4` | `chapter04` |
+| `de_0490_latent_ode_skew.py` | — | `de-0490-latent-ode-skew.mp4` | `chapter04` |

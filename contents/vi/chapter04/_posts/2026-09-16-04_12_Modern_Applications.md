@@ -42,6 +42,12 @@ Khảo sát năm 2022 của Kidger ([arXiv:2202.02435](https://arxiv.org/abs/220
 
 ### Giải thích: Thấy tận mắt cách tham số hóa phản đối xứng $A = \begin{pmatrix} -d_1 & -\omega \\ \omega & -d_2 \end{pmatrix}$ đảm bảo hệ tuyến tính học được luôn ổn định!
 
+#### Video ngắn: Latent ODE Ổn Định Nhờ Ma Trận Phản Đối Xứng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0490-latent-ode-skew.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tham số hóa ma trận có phần chéo âm và khối phản đối xứng giúp quỹ đạo AI luôn hội tụ.
+
 Trong nhiều mạng Neural State-Space, thay vì học ma trận $A$ tự do dễ bị mất ổn định, người ta chọn $d_1, d_2 > 0$:
 1. **Thử với $d_1 = 0{,}2,\; d_2 = 0{,}2,\; \omega = 2$**:
    $A = \begin{pmatrix} -0{,}2 & -2 \\ 2 & -0{,}2 \end{pmatrix}$ có $\tau = -0{,}4 < 0$ và $\Delta = 0{,}04 + 4 = 4{,}04 > 0$, trị riêng $\lambda = \mathbf{-0{,}2 \pm 2i}$.

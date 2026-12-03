@@ -44,6 +44,12 @@ Bài bổ sung này tập hợp toàn bộ các minh họa tương tác (JavaScr
 
 ### Giải thích: Phân loại tức thì 3 ma trận trên mặt phẳng $(\tau, \Delta)$ mà KHÔNG cần giải phương trình bậc hai!
 
+#### Video ngắn: Bản Đồ Vết – Định Thức (τ, Δ) Phân Loại Mặt Phẳng Pha
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0411-trace-det-plane.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dùng vết τ và định thức Δ phân biệt ngay Nút, Xoắn ốc và Yên ngựa.
+
 Nhớ $\lambda^2 - \tau\lambda + \Delta = 0$ và biệt thức $D = \tau^2 - 4\Delta$:
 1. $A_1 = \begin{pmatrix} 1 & 2 \\ 3 & 0 \end{pmatrix}$: $\tau = 1$, $\Delta = 0 - 6 = \mathbf{-6} < 0 \implies$ **Điểm yên ngựa (Saddle)**, luôn không ổn định!
 2. $A_2 = \begin{pmatrix} -1 & -2 \\ 2 & -1 \end{pmatrix}$: $\tau = -2 < 0$, $\Delta = 1 + 4 = 5 > 0$, $D = 4 - 20 = -16 < 0 \implies$ **Xoáy ốc hút (Stable Spiral)**; tại $(1, 0)$ có $\mathbf{x}' = (-1, +2)$ hướng lên trên nên quay **ngược chiều kim đồng hồ**!

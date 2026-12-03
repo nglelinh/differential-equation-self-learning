@@ -43,6 +43,12 @@ Mô hình ngăn không chỉ theo dõi "mỗi khoang chứa bao nhiêu" mà còn
 
 ### Giải thích: Giải mô hình dược động học 2 ngăn (Dạ dày $x_1$ $\xrightarrow{k_1 = 2}$ Máu $x_2$ $\xrightarrow{k_2 = 1}$ Thải trừ) với liều uống $x_1(0) = 100\text{ mg},\; x_2(0) = 0$
 
+#### Video ngắn: Mô Hình Dược Động Học 2 Ngăn (Dạ Dày → Máu)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0410-compartment-models.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi lượng thuốc giảm e⁻²ᵗ ở dạ dày và đạt đỉnh C_max trong máu.
+
 1. **Hệ phương trình tam giác**:
    $$\begin{pmatrix} x_1 \\ x_2 \end{pmatrix}' = \begin{pmatrix} -2 & 0 \\ 2 & -1 \end{pmatrix}\begin{pmatrix} x_1 \\ x_2 \end{pmatrix}.$$
    Đọc ngay trị riêng trên đường chéo: $\lambda_1 = -2 < 0,\; \lambda_2 = -1 < 0$ (hệ mở, ổn định tuyệt đối!).

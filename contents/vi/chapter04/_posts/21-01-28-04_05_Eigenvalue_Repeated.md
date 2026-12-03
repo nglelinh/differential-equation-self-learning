@@ -44,6 +44,12 @@ Trường hợp này cho thấy đại số tuyến tính không chỉ hỗ tr�
 
 ### Giải thích: Giải hệ thiếu hụt $\mathbf{x}' = \begin{pmatrix} 3 & 1 \\ -1 & 1 \end{pmatrix}\mathbf{x}$ bằng mẹo vectơ suy rộng cực gọn
 
+#### Video ngắn: Trị Riêng Trùng Thiếu Vectơ Riêng & Nút Suy Biến
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0405-eigen-repeated-shear.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thừa số t tạo quỹ đạo chữ S trượt tiếp xúc dọc theo đường thẳng riêng duy nhất.
+
 1. **Tìm trị riêng**:
    $\tau = 3 + 1 = 4$, $\Delta = 3 - (-1) = 4 \implies \lambda^2 - 4\lambda + 4 = (\lambda - 2)^2 = 0 \implies \lambda = \mathbf{2}$ (bội 2).
 2. **Tính ma trận $N = A - 2I$**:

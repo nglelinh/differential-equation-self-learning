@@ -45,6 +45,12 @@ Giá trị lớn nhất của ma trận mũ là tính thống nhất: trị riê
 
 ### Giải thích: Tính $e^{At}$ cho ma trận Jordan $A = \begin{pmatrix} 2 & 3 \\ 0 & 2 \end{pmatrix}$ bằng hai cách độc lập để kiểm chứng!
 
+#### Video ngắn: Ma Trận Mũ e^(At) & Phép Trượt Khối Jordan
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0406-matrix-exponential.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa toán tử tiến hóa e^(At) làm biến dạng trượt ngang miền trạng thái.
+
 **Cách 1 — Tách giao hoán $A = 2I + N$** với $N = \begin{pmatrix} 0 & 3 \\ 0 & 0 \end{pmatrix}$:
 - Kiểm tra tính lũy linh: $N^2 = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = 0$, nên mọi $N^k = 0$ ($k \ge 2$)!
 - Do $2I$ giao hoán với $N$:

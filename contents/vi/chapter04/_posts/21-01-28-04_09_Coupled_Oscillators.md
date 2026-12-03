@@ -42,6 +42,12 @@ Trong ứng dụng này, mọi khái niệm đại số tuyến tính đều man
 
 ### Giải thích: Tìm 2 tần số chuẩn và chế độ chuẩn của hệ hai vật $m_1 = m_2 = 1$ nối 3 lò xo đều có $k = 1$
 
+#### Video ngắn: Dao Động Liên Kết, Chế Độ Chuẩn & Hiện Tượng Phách
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0409-coupled-oscillators.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai vật nối lò xo trao đổi năng lượng tuần hoàn tạo nên sóng phách.
+
 Cân bằng lực Hooke cho hai độ lệch $x_1, x_2$:
 - $x_1'' = -x_1 + (x_2 - x_1) = -2x_1 + x_2$
 - $x_2'' = -x_2 + (x_1 - x_2) = x_1 - 2x_2$

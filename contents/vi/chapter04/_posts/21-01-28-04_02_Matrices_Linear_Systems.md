@@ -42,6 +42,12 @@ Từ đây, thay vì nhìn hệ như một danh sách phương trình rời rạ
 
 ### Giải thích: Kiểm chứng Ma trận cơ bản, định lý Liouville và giải nhanh IVP bằng $\Phi(t)\Phi(0)^{-1}\mathbf{x}_0$
 
+#### Video ngắn: Ma Trận Nghiệm Cơ Bản & Định Lý Thể Tích Pha Liouville
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0402-liouville-fundamental.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa thể tích không gian pha det Φ(t) co giãn theo vết tr(A).
+
 Cho hệ $\mathbf{x}' = \begin{pmatrix} 1 & 0 \\ 0 & -2 \end{pmatrix}\mathbf{x}$ với hai nghiệm cột $\mathbf{x}^{(1)} = \begin{pmatrix} e^t \\ 0 \end{pmatrix}$, $\mathbf{x}^{(2)} = \begin{pmatrix} 0 \\ e^{-2t} \end{pmatrix}$:
 1. **Lập ma trận cơ bản $\Phi(t)$**:
    $$\Phi(t) = \begin{pmatrix} e^t & 0 \\ 0 & e^{-2t} \end{pmatrix} \implies W(t) = \det\Phi(t) = \mathbf{e^{-t}} \ne 0.$$

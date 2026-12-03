@@ -46,6 +46,12 @@ Cấu trúc của hệ thuần nhất vẫn đóng vai trò nền tảng: ta m�
 
 ### Giải thích: Giải hệ không thuần nhất $\mathbf{x}' = \begin{pmatrix} 1 & 0 \\ 0 & -2 \end{pmatrix}\mathbf{x} + \begin{pmatrix} e^t \\ 4 \end{pmatrix}$ với $\mathbf{x}(0) = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$ bằng Công thức Duhamel
 
+#### Video ngắn: Hệ Không Thuần Nhất & Công Thức Duhamel
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0408-duhamel-nonhomogeneous.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách nghiệm thành phần quá độ tắt dần và phần cưỡng bức bám theo nguồn ngoài.
+
 1. **Ma trận mũ**: $e^{At} = \begin{pmatrix} e^t & 0 \\ 0 & e^{-2t} \end{pmatrix} \implies e^{A(t-s)} = \begin{pmatrix} e^{t-s} & 0 \\ 0 & e^{-2(t-s)} \end{pmatrix}$.
 2. **Tính tích phân Duhamel $\int_0^t e^{A(t-s)}\mathbf{g}(s)\,ds$**:
    - Thành phần 1: $\int_0^t e^{t-s}\cdot e^s\,ds = \int_0^t e^t\,ds = \mathbf{t e^t}$ (cộng hưởng vì $\lambda_1 = 1$ trùng số mũ $e^t$!).
