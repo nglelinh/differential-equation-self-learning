@@ -44,6 +44,12 @@ Sinh viên cần nắm bài toán giá trị ban đầu cho ODE, khai triển Ta
 
 ### Giải thích: So sánh trực tiếp bằng số sai phân tiến $O(h)$ và sai phân trung tâm $O(h^2)$
 
+#### Video ngắn: Rời Rạc Hóa & Sai Phân Tiến O(h) vs Sai Phân Trung Tâm O(h²)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1300-discretization-fd.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu sai số giữa sai phân tiến và sai phân trung tâm khi giảm bước h.
+
 Ước lượng đạo hàm $f'(0) = 1$ của hàm $f(x) = e^x$ tại $x = 0$ với bước $h = 0{,}1$ (biết $e^{0{,}1} \approx 1{,}105171$ và $e^{-0{,}1} \approx 0{,}904837$):
 1. **Sai phân tiến (bậc 1)**:
    $$D_+ f(0) = \frac{e^{0{,}1} - 1}{0{,}1} = \frac{0{,}105171}{0{,}1} = \mathbf{1{,}05171} \quad (\text{sai số } = 0{,}05171 \approx \tfrac{h}{2}).$$

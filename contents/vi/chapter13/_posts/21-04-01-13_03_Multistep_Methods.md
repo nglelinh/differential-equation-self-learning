@@ -42,6 +42,12 @@ Từ biểu thức này, mỗi phương pháp số có thể xem là một cách
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Pháp Đa Bước Adams–Bashforth & Dự Báo–Hiệu Chỉnh
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1303-multistep-adams.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tận dụng lịch sử các điểm trước để tăng bậc hội tụ mà ít tốn tính toán.
+
 Trong khi Runge–Kutta lấy nhiều mẫu độ dốc bên trong một bước, phương pháp đa bước chọn hướng tiếp cận khác: tái sử dụng các giá trị đạo hàm đã tính ở những bước trước để dự đoán bước tiếp theo.
 
 Chiến lược này đặc biệt có lợi trong các mô phỏng dài hạn có hàm vế phải $$ f $$ tốn kém về mặt tính toán, vì số lần đánh giá $$ f $$ trên mỗi bước giảm đi đáng kể.

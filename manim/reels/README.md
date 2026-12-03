@@ -143,3 +143,15 @@
 | `de_1211_h1_energy_blowup.py` | — | `de-1211-h1-energy-blowup.mp4` | `chapter12` |
 | `de_1212_weierstrass_history.py` | — | `de-1212-weierstrass-history.mp4` | `chapter12` |
 | `de_1290_deepritz_weak_pinn.py` | — | `de-1290-deepritz-weak-pinn.mp4` | `chapter12` |
+| `de_1300_discretization_fd.py` | — | `de-1300-discretization-fd.mp4` | `chapter13` |
+| `de_1301_euler_step_error.py` | — | `de-1301-euler-step-error.mp4` | `chapter13` |
+| `de_1302_runge_kutta_rk4.py` | — | `de-1302-runge-kutta-rk4.mp4` | `chapter13` |
+| `de_1303_multistep_adams.py` | — | `de-1303-multistep-adams.mp4` | `chapter13` |
+| `de_1304_stiff_equations.py` | — | `de-1304-stiff-equations.mp4` | `chapter13` |
+| `de_1305_fd_pde_stencil.py` | — | `de-1305-fd-pde-stencil.mp4` | `chapter13` |
+| `de_1306_cfl_stability.py` | — | `de-1306-cfl-stability.mp4` | `chapter13` |
+| `de_1307_fem_hat_functions.py` | — | `de-1307-fem-hat-functions.mp4` | `chapter13` |
+| `de_1308_sde_euler_maruyama.py` | — | `de-1308-sde-euler-maruyama.mp4` | `chapter13` |
+| `de_1309_convergence_order_gallery.py` | — | `de-1309-convergence-order-gallery.mp4` | `chapter13` |
+| `de_1310_euler_rk4_history.py` | — | `de-1310-euler-rk4-history.mp4` | `chapter13` |
+| `de_1390_diff_solvers_ai.py` | — | `de-1390-diff-solvers-ai.mp4` | `chapter13` |

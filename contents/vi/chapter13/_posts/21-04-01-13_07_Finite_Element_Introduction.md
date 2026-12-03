@@ -35,6 +35,12 @@ Sinh viên cần nắm dạng yếu của PDE, không gian $$ H^1_0(\Omega) $$ v
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Pháp Phần Tử Hữu Hạn (FEM) & Hàm Mũ Lều
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1307-fem-hat-functions.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dựng nghiệm yếu bằng tổ hợp tuyến tính các hàm mũ lều địa phương.
+
 Nếu sai phân hữu hạn đặt câu hỏi "xấp xỉ đạo hàm tại nút lưới bằng hiệu như thế nào?", thì phần tử hữu hạn đặt câu hỏi "chọn không gian con hữu hạn chiều nào để tìm nghiệm xấp xỉ mà vẫn bảo toàn cấu trúc biến phân và năng lượng của bài toán?". Thay vì rời rạc hóa trực tiếp toán tử vi phân, FEM rời rạc hóa không gian hàm.
 
 Cách tiếp cận này đặc biệt hiệu quả khi miền có hình học phức tạp (biên cong, lỗ khoét) hoặc khi mô hình vật lý được phát biểu tự nhiên qua nguyên lý năng lượng như trong cơ học đàn hồi, truyền nhiệt và cơ học vật rắn.

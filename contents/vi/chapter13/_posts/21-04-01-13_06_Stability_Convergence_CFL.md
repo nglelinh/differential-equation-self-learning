@@ -35,6 +35,12 @@ Sinh viên cần nắm sai phân hữu hạn, phương pháp Euler và nhận th
 
 ## Dẫn nhập
 
+### Video ngắn: Định Lý Lax & Điều Kiện Ổn Định CFL
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1306-cfl-stability.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vi phạm điều kiện CFL khiến nhiễu số khuếch đại theo cấp số nhân.
+
 Xây dựng được một công thức sai phân mới chỉ là bước khởi đầu; câu hỏi then chốt là khi chạy trên máy tính, nghiệm số có thực sự bám sát nghiệm đúng hay không. Một lược đồ nhìn qua rất hợp lý vẫn có thể bùng nổ vì khuếch đại nhiễu quá nhanh. Do đó, thiết kế lược đồ và phân tích sai số–ổn định là hai phần gắn chặt với nhau.
 
 Ba tiêu chí nền tảng gồm:

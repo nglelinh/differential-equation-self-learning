@@ -36,6 +36,12 @@ Với phương trình $$y' = y$$ và bước lưới $$h=0.1$$, phương pháp E
 
 ### Giải thích: So sánh trực tiếp 1 bước Euler (1768) và 1 bước RK4 (1901) bằng phép tính tay
 
+#### Video ngắn: Từ Euler (1768) Đến Runge–Kutta (1901)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1310-euler-rk4-history.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): 133 năm tiến hóa từ sai số bậc 1 lên bậc 4 trong giải tích số.
+
 Giải $y' = y$, $y(0) = 1$ để ước lượng $y(0{,}5) = e^{0{,}5} \approx \mathbf{1{,}648721}$ chỉ với đúng **1 bước** $h = 0{,}5$:
 1. **Phương pháp Euler (bậc 1)**:
    $$y_1^{\text{Euler}} = 1 + 0{,}5(1) = \mathbf{1{,}500000} \quad (\text{sai số } \approx 0{,}1487 \text{ hay } 9{,}0\%).$$

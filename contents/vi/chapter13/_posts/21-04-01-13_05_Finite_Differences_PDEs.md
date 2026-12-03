@@ -37,6 +37,12 @@ Sinh viên cần nắm đạo hàm riêng, khai triển Taylor và khái niệm 
 
 ## Dẫn nhập
 
+### Video ngắn: Sai Phân Hữu Hạn Cho PDE & Chữ Thập 5 Điểm (5-Point Stencil)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1305-fd-pde-stencil.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): rời rạc hóa toán tử Laplace Δu trên lưới 2D thành hệ đại số thưa.
+
 Máy tính không xử lý trực tiếp miền liên tục vô hạn điểm mà chỉ tính toán trên hữu hạn nút lưới. Do đó, bước đầu tiên trong giải số PDE là thay miền liên tục bằng một lưới điểm và thay các đạo hàm bằng hiệu giữa giá trị tại các nút lân cận. Phương pháp sai phân hữu hạn cung cấp khung công thức trực tiếp cho bước chuyển đổi đó.
 
 Việc lựa chọn công thức sai phân không chỉ là thao tác hình thức: nó quyết định bậc chính xác, tính ổn định và khả năng bảo toàn tính chất vật lý của PDE gốc.

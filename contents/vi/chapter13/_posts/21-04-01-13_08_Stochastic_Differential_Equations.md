@@ -35,6 +35,12 @@ Sinh viên cần nắm ODE, phương pháp Euler, phân phối chuẩn và trự
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Trình Vi Phân Ngẫu Nhiên (SDE & Euler–Maruyama)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1308-sde-euler-maruyama.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng nhiều quỹ đạo ngẫu nhiên dưới tác động của nhiễu Brown dW_t.
+
 Nhiều hệ trong tự nhiên và tài chính không tiến hóa theo quy luật hoàn toàn xác định: giá tài sản dao động bất định, hạt phấn chịu va chạm liên tục từ các phân tử chất lỏng, kích thước quần thể chịu tác động của biến động môi trường. ODE chỉ mô tả xu hướng xác định; để đưa nhiễu nội tại vào phương trình, ta cần đến SDE.
 
 SDE giữ lại thành phần xu hướng (drift) tương tự ODE và bổ sung thành phần nhiễu (diffusion). Sự xuất hiện của thành phần ngẫu nhiên làm thay đổi căn bản cách hiểu về nghiệm, quy tắc vi phân và cách xây dựng lược đồ số.

@@ -35,6 +35,12 @@ Sinh viên cần nắm phương pháp Euler tiến và Euler lùi, RK4, miền �
 
 ## Dẫn nhập
 
+### Video ngắn: Bộ Giải Khả Vi (Differentiable Solvers) Trong AI Khoa Học
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1390-diff-solvers-ai.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): truyền ngược gradient xuyên qua bộ giải RK4 để tối ưu tham số vật lý.
+
 Một phương pháp số thực chất là ánh xạ từ trường vector và bước lưới sang quỹ đạo rời rạc. Nếu ánh xạ đó khả vi, ta có thể đặt nó trực tiếp bên trong vòng lặp huấn luyện để tối ưu hóa tham số của trường vector, bộ điều khiển hoặc số hạng đóng (closure) bằng hạ gradient. Chen và cộng sự (NeurIPS 2018) đã phổ biến phương pháp liên hợp (adjoint) cho neural ODE. Luận án năm 2022 của Kidger ([arXiv:2202.02435](https://arxiv.org/abs/2202.02435)) cùng thư viện Diffrax ([https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)) đã đưa toàn bộ hệ thống bộ giải của chương này — ODE hiện và ẩn, CDE, SDE, bước thích nghi — thành các thành phần tính toán gốc trong JAX; `torchdiffeq` ([https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq)) thực hiện mục tiêu tương tự trong PyTorch.
 
 Ở nhánh ngẫu nhiên, Kidger, Foster, Li và Lyons (*Neural SDEs as Infinite-Dimensional GANs*, ICML 2021; *Efficient and Accurate Gradients for Neural SDEs*, NeurIPS 2021) chỉ ra cách lan truyền ngược qua bộ giải SDE. Song và cộng sự (ICLR 2021) sử dụng SDE khuếch tán làm mô hình sinh dữ liệu. Các vấn đề giải tích số cốt lõi vẫn giữ nguyên như trong chương: sai số mạnh so với sai số yếu, độ cứng và tính ổn định của lược đồ Euler–Maruyama.

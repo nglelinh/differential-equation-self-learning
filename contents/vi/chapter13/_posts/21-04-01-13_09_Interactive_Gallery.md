@@ -38,6 +38,12 @@ Trang này cũng phù hợp để ôn tập khi chuyển từ giải số ODE sa
 
 ### Giải thích: Đọc nhanh bậc hội tụ $p$ bằng quy tắc "chia đôi bước $h$"
 
+#### Video ngắn: Đo Bậc Hội Tụ p Bằng Quy Tắc Chia Đôi Bước h
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1309-convergence-order-gallery.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): so sánh độ dốc sai số trên thang log-log giữa Euler O(h), RK2 O(h²) và RK4 O(h⁴).
+
 Nếu sai số toàn cục tuân theo $E(h) \approx C h^p$, thì khi ta **chia đôi bước thời gian** ($h \to h/2$), tỷ số giảm sai số là $\frac{E(h)}{E(h/2)} \approx 2^p$:
 - **Euler ($p = 1$)**: chia đôi $h \implies$ sai số giảm **$2\times$** (giảm $h$ đi $10\times$ thì sai số giảm $10\times$).
 - **RK2 / Crank–Nicolson ($p = 2$)**: chia đôi $h \implies$ sai số giảm **$4\times$** (giảm $h$ đi $10\times$ thì sai số giảm $100\times$).

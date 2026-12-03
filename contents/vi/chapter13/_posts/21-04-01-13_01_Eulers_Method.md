@@ -35,6 +35,12 @@ Sinh viên cần nắm khái niệm đạo hàm, khai triển Taylor, bài toán
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Pháp Euler Hiện & Sai Số Tích Lũy O(h)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1301-euler-step-error.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đường gấp khúc tiếp tuyến Euler tiến sát nghiệm thật khi bước nhảy h thu nhỏ.
+
 Nếu biết vị trí và vận tốc hiện tại của một vật, ta có thể ước lượng vị trí sau một khoảng thời gian rất ngắn bằng cách giữ nguyên vận tốc đó — tức đi dọc theo tiếp tuyến. Phương pháp Euler áp dụng đúng ý tưởng ấy cho nghiệm của ODE trên từng bước nhỏ.
 
 Dù có công thức rất đơn giản, phương pháp Euler giữ vai trò nền tảng vì hầu hết các phương pháp bậc cao hơn đều là sự cải tiến hoặc mở rộng từ trực giác này. Hiểu rõ phương pháp Euler giúp nắm vững ngôn ngữ cơ bản của mô phỏng phương trình vi phân.

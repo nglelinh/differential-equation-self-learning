@@ -35,6 +35,12 @@ Sinh viên cần nắm phương pháp Euler, khai triển Taylor, khái niệm b
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Pháp Runge–Kutta Bậc 4 (RK4) — Độ Chính Xác O(h⁴)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1302-runge-kutta-rk4.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): lấy trung bình 4 độ dốc k₁..k₄ giúp quỹ đạo ôm sát nghiệm thực.
+
 Nếu phương pháp Euler chỉ dựa vào hướng đi tại điểm xuất phát của mỗi đoạn đường, thì phương pháp Runge–Kutta quan sát thêm độ dốc ở giữa đoạn và cuối đoạn trước khi quyết định bước cập nhật. Thay vì chỉ dùng độ dốc đầu bước, ta tìm một độ dốc đại diện tốt hơn cho cả khoảng $$ [t_n, t_{n+1}] $$.
 
 Chỉ bằng cách lấy một vài mẫu độ dốc có chọn lọc trong mỗi bước, Runge–Kutta nâng cao bậc chính xác đáng kể mà không cần tính đạo hàm bậc cao của $$ f $$. Nhờ ưu điểm này, họ Runge–Kutta trở thành công cụ tiêu chuẩn cho nhiều bài toán ODE không cứng.

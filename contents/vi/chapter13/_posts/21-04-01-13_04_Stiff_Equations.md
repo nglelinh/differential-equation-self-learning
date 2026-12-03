@@ -36,6 +36,12 @@ Sinh viên cần nắm Euler tiến, Euler lùi, khái niệm miền ổn địn
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Trình Cứng (Stiff ODEs) & Bùng Nổ Euler Hiện
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1304-stiff-equations.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vì sao Euler hiện dao động nổ tung với bước h vừa phải còn Euler ẩn giữ ổn định.
+
 Một tình huống thường gây ngạc nhiên khi mới học phương pháp số là có những ODE mà nghiệm chính xác rất trơn và suy giảm nhanh về trạng thái cân bằng, nhưng máy tính lại buộc phải dùng bước thời gian cực nhỏ để sơ đồ tường minh không bị bùng nổ. Hiện tượng đó gọi là độ cứng (stiffness): kích thước bước bị khống chế bởi điều kiện ổn định thay vì yêu cầu độ chính xác.
 
 Bài toán cứng thường xuất hiện ở các hệ có nhiều thang thời gian chênh lệch nhau lớn: một thành phần suy giảm rất nhanh có thể không còn đáng kể sau thời gian ngắn, nhưng vẫn ép sơ đồ tường minh phải duy trì bước thời gian cực nhỏ trong suốt quá trình tính.
