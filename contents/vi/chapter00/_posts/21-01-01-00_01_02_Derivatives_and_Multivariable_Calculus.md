@@ -32,6 +32,10 @@ Bài học này giúp sinh viên hiểu đạo hàm theo nghĩa phép tuyến t�
 ## Kiến thức nền
 Sinh viên cần thành thạo đạo hàm và vi phân cơ bản của hàm một biến, hiểu khái niệm hàm số và đồ thị, cũng như biết áp dụng quy tắc dây chuyền một biến. Kiến thức cơ bản về ma trận và vector sẽ hỗ trợ tốt nhưng chưa bắt buộc ở mức sâu.
 
+### Video ngắn: Gradient, Ma Trận Jacobi & Định Lý Clairaut
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0003-gradient-jacobian.mp4"></video>
+
 ## Dẫn nhập
 Ở các bài trước, ta chủ yếu xét hàm một biến $$ y = f(t) $$. Tuy nhiên, các mô hình thực tế thường phụ thuộc vào nhiều biến cùng lúc: nhiệt độ thay đổi theo cả vị trí và thời gian $$ u(x,t) $$, hệ sinh thái gồm nhiều quần thể tương tác $$ P(t) $$, $$ Q(t) $$, hay mạch điện có nhiều dòng điện nhánh $$ I_1(t) $$, $$ I_2(t) $$. Vì vậy, ta cần mở rộng khái niệm đạo hàm sang không gian nhiều chiều.
 

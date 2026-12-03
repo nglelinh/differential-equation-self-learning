@@ -32,6 +32,10 @@ Bài học này giúp sinh viên nắm vững ba phép toán vi phân cơ bản 
 ## Kiến thức nền
 Sinh viên cần nắm vững đạo hàm riêng và gradient từ các bài trước, hiểu khái niệm tích phân đường, tích phân mặt, tích phân bội và có kiến thức cơ bản về hình học không gian (mặt phẳng, mặt cong).
 
+### Video ngắn: Giải Tích Vectơ & Định Lý Phân Kỳ Gauss
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0010-gauss-divergence-flux.mp4"></video>
+
 ## Dẫn nhập
 Trong nhiều bài toán thực tế, ta không chỉ xét hàm một biến mà làm việc với các trường—những đại lượng phân bố trong không gian—như trường nhiệt độ $$ T(x,y,z) $$, trường vận tốc chất lưu $$ v(x,y,z) $$ hay điện trường $$ E(x,y,z) $$. Để mô tả và phân tích những trường này, ta cần các phép toán vi phân và tích phân trong không gian nhiều chiều.
 

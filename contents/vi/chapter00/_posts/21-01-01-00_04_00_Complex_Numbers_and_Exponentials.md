@@ -34,6 +34,10 @@ Bài học này giúp sinh viên nắm vững số phức như một ngôn ngữ
 
 Sinh viên cần nắm vững căn bậc hai, hệ thức lượng trong tam giác, hàm mũ thực và các công thức lượng giác cơ bản. Kiến thức về vector trong mặt phẳng cũng rất hữu ích vì số phức có diễn giải hình học trực quan. Nếu còn chưa chắc về góc, đơn vị radian hoặc công thức lượng giác, sinh viên nên ôn lại trước khi học phần dạng cực và công thức Euler.
 
+### Video ngắn: Số Phức & Công Thức Euler e^{iθ}
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0005-complex-euler-exp.mp4"></video>
+
 ## Dẫn nhập
 
 Khi giải phương trình vi phân tuyến tính hệ số hằng, ta thường gặp những phương trình đặc trưng như $$ r^2+2r+5=0 $$. Phương trình này không có nghiệm thực mà có hai nghiệm phức liên hợp $$ r=-1\pm 2i $$. Dù bước trung gian dùng đến số phức, **lời giải cuối cùng của ODE lại là các hàm thực như $$ e^{-t}\cos 2t $$ và $$ e^{-t}\sin 2t $$**. Vì thế, số phức là cầu nối trực tiếp giữa đại số và dao động.

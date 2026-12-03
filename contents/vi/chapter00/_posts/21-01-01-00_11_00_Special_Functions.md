@@ -34,6 +34,10 @@ Bài học này giúp sinh viên nhận diện và nắm vững các hàm đặc
 
 Sinh viên cần nắm vững chuỗi lũy thừa và bán kính hội tụ, phương trình vi phân tuyến tính cấp hai cùng các phương pháp giải cơ bản, và khái niệm tích phân suy rộng từ bài trước. Kiến thức về phương trình đặc trưng và phương pháp Frobenius sẽ hỗ trợ thêm nhưng không bắt buộc ngay từ đầu.
 
+### Video ngắn: Hàm Đặc Biệt — Gamma Γ(x) & Bessel
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0011-gamma-bessel-special.mp4"></video>
+
 ## Dẫn nhập
 
 **Khi giải phương trình đạo hàm riêng bằng phương pháp tách biến trên các miền có tính đối xứng hình học (hình trụ, hình cầu), nghiệm thường không thể biểu diễn bằng các hàm sơ cấp quen thuộc như đa thức, hàm mũ hay hàm lượng giác. Thay vào đó, ta gặp các hàm đặc biệt mang tên những nhà toán học đã nghiên cứu chúng: Bessel, Legendre, Hermite.** Các hàm này có cấu trúc giải tích chặt chẽ và xuất hiện thường xuyên trong vật lý toán.

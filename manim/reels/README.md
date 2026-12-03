@@ -181,3 +181,17 @@
 | `de_1511_phase_space_gallery.py` | — | `de-1511-phase-space-gallery.mp4` | `chapter15` |
 | `de_1512_hormander_history.py` | — | `de-1512-hormander-history.mp4` | `chapter15` |
 | `de_1590_learned_inverse_microlocal.py` | — | `de-1590-learned-inverse-microlocal.mp4` | `chapter15` |
+| `de_0001_real_analysis_cauchy.py` | — | `de-0001-real-analysis-cauchy.mp4` | `chapter00` |
+| `de_0002_uniform_continuity.py` | — | `de-0002-uniform-continuity.mp4` | `chapter00` |
+| `de_0003_gradient_jacobian.py` | — | `de-0003-gradient-jacobian.mp4` | `chapter00` |
+| `de_0004_eigen_diagonalization.py` | — | `de-0004-eigen-diagonalization.mp4` | `chapter00` |
+| `de_0005_complex_euler_exp.py` | — | `de-0005-complex-euler-exp.mp4` | `chapter00` |
+| `de_0006_metric_spaces_l2_linf.py` | — | `de-0006-metric-spaces-l2-linf.mp4` | `chapter00` |
+| `de_0007_normed_banach_balls.py` | — | `de-0007-normed-banach-balls.mp4` | `chapter00` |
+| `de_0008_hilbert_gram_schmidt.py` | — | `de-0008-hilbert-gram-schmidt.mp4` | `chapter00` |
+| `de_0009_leibniz_duhamel_integral.py` | — | `de-0009-leibniz-duhamel-integral.mp4` | `chapter00` |
+| `de_0010_gauss_divergence_flux.py` | — | `de-0010-gauss-divergence-flux.mp4` | `chapter00` |
+| `de_0011_gamma_bessel_special.py` | — | `de-0011-gamma-bessel-special.mp4` | `chapter00` |
+| `de_0012_unit_balls_gallery.py` | — | `de-0012-unit-balls-gallery.mp4` | `chapter00` |
+| `de_0013_epsilon_delta_history.py` | — | `de-0013-epsilon-delta-history.mp4` | `chapter00` |
+| `de_0090_pinn_sciml_foundations.py` | — | `de-0090-pinn-sciml-foundations.mp4` | `chapter00` |

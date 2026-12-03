@@ -45,6 +45,10 @@ Cách tiếp cận này giúp Chương 00 trở thành khung kiến thức cốt
   height="980px"
 %}
 
+#### Video ngắn: Hình Học Quả Cầu Đơn Vị ℓ¹, ℓ² Và ℓ∞
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0012-unit-balls-gallery.mp4"></video>
+
 ### Giải thích: Tự kiểm chứng hình học quả cầu đơn vị $\ell^1, \ell^2, \ell^\infty$ tại cùng một điểm $(0{,}6,\; 0{,}8)$
 
 Hãy đặt điểm $P = (0{,}6,\; 0{,}8)$ lên cả ba "hình tròn đơn vị" $\{ (x,y) : \|(x,y)\|_p \le 1 \}$ trong bộ minh họa:

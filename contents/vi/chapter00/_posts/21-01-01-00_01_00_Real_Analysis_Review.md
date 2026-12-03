@@ -32,6 +32,10 @@ Bài học này giúp sinh viên củng cố nền tảng giải tích thực, n
 ## Kiến thức nền
 Sinh viên cần nắm vững giới hạn dãy số, đạo hàm, tích phân cơ bản và các tính chất của hàm số thực. Kiến thức về tập hợp (hợp, giao, phần bù) cùng ký hiệu khoảng đóng và khoảng mở cũng cần thiết trước khi bắt đầu bài học này.
 
+### Video ngắn: Giải Tích Thực — Dãy Cauchy & Tính Đầy Đủ ℝ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0001-real-analysis-cauchy.mp4"></video>
+
 ## Dẫn nhập
 Khi khảo sát một phương trình vi phân, câu hỏi đầu tiên không chỉ là "nghiệm có dạng gì?" mà còn là "nghiệm có tồn tại không?" và "nếu tồn tại thì có duy nhất không?". Để trả lời những câu hỏi đó, ta cần kiểm soát hành vi của hàm số trên miền xác định. Đây chính là vai trò của giải tích thực.
 

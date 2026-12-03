@@ -32,6 +32,10 @@ Bài học này giúp sinh viên phân biệt tính liên tục điểm (cục b
 ## Kiến thức nền
 Sinh viên cần nắm vững định nghĩa giới hạn và tính liên tục theo $$ \varepsilon $$–$$ \delta $$ từ bài trước, cùng các khái niệm cơ bản về tập mở, tập đóng và khoảng.
 
+### Video ngắn: Liên Tục vs Liên Tục Đều Trên Miền
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0002-uniform-continuity.mp4"></video>
+
 ## Dẫn nhập
 Ở bài trước, ta thấy tính liên tục trên một đoạn đóng đem lại nhiều kết quả thuận lợi. Tuy nhiên, trong nhiều bài toán ODE, ta phải làm việc trên các khoảng mở hoặc trên toàn bộ đường thẳng thực $$ \mathbb{R} $$. Khi đó, tính liên tục thông thường chưa đủ mà cần đến một điều kiện chặt hơn là tính liên tục đều.
 

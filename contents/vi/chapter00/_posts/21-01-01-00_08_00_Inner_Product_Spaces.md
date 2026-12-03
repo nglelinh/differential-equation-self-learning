@@ -38,6 +38,10 @@ $$
 \langle f,g\rangle=\int_a^b f(x)g(x)\,dx.
 $$
 
+### Video ngắn: Không Gian Tích Vô Hướng & Trực Giao Hóa Gram–Schmidt
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0008-hilbert-gram-schmidt.mp4"></video>
+
 ## Dẫn nhập
 
 Không gian định chuẩn cho phép đo độ lớn, nhưng chưa cung cấp khái niệm góc. Trong nhiều bài toán toán học và vật lý, ta không chỉ cần biết một vector hay một hàm lớn bao nhiêu mà còn cần biết hai đối tượng tương quan hay vuông góc với nhau ra sao. Tích vô hướng ra đời để đáp ứng đúng nhu cầu đó.

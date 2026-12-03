@@ -34,6 +34,10 @@ Paris, năm 1821, tại giảng đường của École Polytechnique, Augustin-L
 
 Vì thế, công việc của ông không chỉ là giảng lại kỹ thuật tính toán mà là đặt ra tiêu chuẩn chính xác cho giới hạn, tính liên tục và sự biến thiên. Khi khẳng định dãy $$1, \frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \dots$$ tiến về $$0$$, khẳng định đó cần một định nghĩa rõ ràng thay vì cảm nhận định tính. Khi xét thương sai phân $$\frac{(1+h)^2-1}{h} = 2 + h$$ và cho $$h \to 0$$ để thu được đạo hàm của $$x^2$$ tại $$x=1$$ bằng $$2$$, ông cho thấy lý do giới hạn, tính liên tục và phép xấp xỉ nghiêm ngặt phải được phát biểu minh bạch. Từ nhu cầu đó, toàn bộ ngôn ngữ hiện đại về chuẩn, không gian, ma trận và số phức từng bước trở thành phần không thể tách rời của giải tích.
 
+#### Video ngắn: Lịch Sử Nền Tảng — Cauchy, Weierstrass & Hilbert
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0013-epsilon-delta-history.mp4"></video>
+
 ### Giải thích: Thấy tận mắt vì sao ngôn ngữ $\varepsilon\text{--}\delta$ và hội tụ đều cứu vãn phép lấy đạo hàm dưới dấu giới hạn
 
 Xét dãy hàm trơn $f_n(x) = \frac{\sin(nx)}{n}$ trên $\mathbb{R}$ khi $n \to \infty$:

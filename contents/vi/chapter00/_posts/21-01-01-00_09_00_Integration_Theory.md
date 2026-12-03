@@ -32,6 +32,10 @@ Bài học này giúp sinh viên nắm vững mối liên hệ giữa đạo hà
 ## Kiến thức nền
 Sinh viên cần nắm vững tích phân Riemann cơ bản, các kỹ thuật tính tích phân (đổi biến, tích phân từng phần) cùng khái niệm hội tụ của chuỗi số, giới hạn và tính liên tục từ các bài trước.
 
+### Video ngắn: Lý Thuyết Tích Phân & Quy Tắc Leibniz
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0009-leibniz-duhamel-integral.mp4"></video>
+
 ## Dẫn nhập
 Trong phương trình vi phân, tích phân không chỉ là phép tính kỹ thuật mà còn thể hiện sự tích lũy theo thời gian của hệ. Chẳng hạn, với phương trình $$ y' = f(t) $$, công thức nghiệm $$ y(t) = y(t_0) + \int_{t_0}^{t} f(s)\,ds $$ cho thấy trạng thái tại thời điểm $$ t $$ được tích lũy từ toàn bộ tốc độ biến thiên trong khoảng từ $$ t_0 $$ đến $$ t $$.
 

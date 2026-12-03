@@ -32,6 +32,10 @@ Bài học này giúp sinh viên củng cố các kiến thức cốt lõi của
 ## Kiến thức nền
 Sinh viên cần nắm vững các phép toán ma trận cơ bản (cộng, nhân, tìm ma trận nghịch đảo), khái niệm không gian vector và cơ sở, cùng cách giải hệ phương trình tuyến tính bằng phép khử Gauss. Kiến thức về định thức và hạng ma trận cũng cần thiết.
 
+### Video ngắn: Trị Riêng & Chéo Hóa Ma Trận A
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0004-eigen-diagonalization.mp4"></video>
+
 ## Dẫn nhập
 Khi mở rộng từ một phương trình vi phân đơn lẻ sang hệ nhiều phương trình—chẳng hạn mô hình hệ sinh thái hai loài, mạch điện hai vòng hoặc hệ dao động ghép—ta cần đến đại số tuyến tính. Hệ $$ x' = Ax $$, trong đó $$ x $$ là vector trạng thái và $$ A $$ là ma trận hệ số, là đối tượng trung tâm khi nghiên cứu hệ phương trình vi phân tuyến tính.
 

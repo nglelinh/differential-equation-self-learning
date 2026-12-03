@@ -34,6 +34,10 @@ Bài học tùy chọn này kết nối ngôn ngữ giải tích, đại số tu
 
 Sinh viên cần nắm vững giới hạn, đạo hàm, giải tích nhiều biến, trị riêng và khái niệm chuẩn trên không gian định chuẩn hoặc không gian tích vô hướng. Bài học không yêu cầu kiến thức sâu về học sâu (deep learning); chỉ cần hiểu mạng nơ-ron là một họ hàm tham số hóa được huấn luyện bằng cách cực tiểu hóa hàm mất mát, trong đó gradient theo tham số được tính tự động.
 
+### Video ngắn: Nền Tảng Học Máy Khoa Học (PINN)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0090-pinn-sciml-foundations.mp4"></video>
+
 ## Dẫn nhập
 
 Các công cụ cổ điển trong Chương 00 ban đầu được xây dựng để đặt nền móng chặt chẽ cho phương trình vi phân: tính liên tục phục vụ phép lấy giới hạn, đạo hàm mô tả tốc độ biến thiên, đại số tuyến tính giúp chéo hóa hệ phương trình, còn không gian hàm cho phép đo độ lớn và sai số của nghiệm. Hiện nay, chính những công cụ này đang định hình lĩnh vực học máy khoa học (SciML). Thay vì chỉ khớp đường cong qua một tập điểm rời rạc, các mô hình SciML hướng tới việc học quy luật động lực, toán tử nghiệm hoặc mô hình thay thế tôn trọng các ràng buộc vi phân.
