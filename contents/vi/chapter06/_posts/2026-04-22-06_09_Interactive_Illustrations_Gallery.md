@@ -44,6 +44,12 @@ Bài học bổ sung này tập hợp toàn bộ các minh họa JavaScript củ
 
 ### Giải thích: Tự kiểm tra bán kính hội tụ $R = 1$ của chuỗi hình học $\frac{1}{1 - x} = \sum_{n=0}^{\infty} x^n$ ngay trên thanh trượt
 
+#### Video ngắn: Bí Ẩn Bán Kính Hội Tụ R = 1 Của 1/(1 + x²) Trong Mặt Phẳng Phức
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0609-radius-convergence-gallery.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai cực phức ẩn tại z = ±i chặn đĩa hội tụ ở bán kính R = 1.
+
 Hãy thử 2 giá trị $x$ đối lập nhau khi tăng số hạng $N = 2, 5, 10$:
 - **Tại $x = 0{,}5$ (nằm trong $\vert x \vert < 1$)**: Nghiệm thật là $\frac{1}{1 - 0{,}5} = 2{,}000$.
   - $N = 2$: $1 + 0{,}5 + 0{,}25 = 1{,}750$ (sai số $0{,}25$).

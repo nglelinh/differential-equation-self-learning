@@ -33,6 +33,12 @@ Sinh viên cần nắm vững phương pháp nghiệm chuỗi quanh điểm thư
 
 ## Dẫn nhập
 
+### Video ngắn: Phương Pháp Frobenius Quanh Điểm Kỳ Dị Chính Quy
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0604-frobenius-method.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): phương trình chỉ số xác định bậc r và khi r₁ - r₂ ∈ ℤ có thể xuất hiện ln(x).
+
 ![Phương pháp Frobenius gần điểm kỳ dị chính quy]({{ site.imgurl }}/chapter_img/chapter06/04_frobenius_method.svg)
 
 Khi các hệ số của phương trình vi phân không giải tích tại điểm xét, liệu phương pháp chuỗi có hoàn toàn bất lực? Câu trả lời là không. Trong nhiều trường hợp quan trọng, nghiệm vẫn giữ được cấu trúc chuỗi có quy luật, chỉ khác là nó không còn khởi đầu bằng một chuỗi lũy thừa nguyên thông thường.

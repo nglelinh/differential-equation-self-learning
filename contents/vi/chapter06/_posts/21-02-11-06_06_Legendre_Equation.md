@@ -33,6 +33,12 @@ Sinh viên nên nắm ý tưởng trị riêng, tính trực giao cơ bản và 
 
 ## Dẫn nhập
 
+### Video ngắn: Đa Thức Legendre Pₙ(x) Trực Giao Trên [-1, 1]
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0606-legendre-polynomials.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chỉ tại giá trị riêng λ = n(n+1), chuỗi mới cắt cụt thành đa thức hữu hạn P₁, P₂, P₃.
+
 ![Phương trình Legendre và đa thức Legendre]({{ site.imgurl }}/chapter_img/chapter06/06_legendre_equation.svg)
 
 Nếu hàm Bessel xuất hiện trong các bài toán có đối xứng trụ, thì đa thức Legendre xuất hiện khi bài toán có đối xứng cầu. Trong bài toán thế hấp dẫn, điện thế tĩnh, trường ngoài một vật thể đối xứng trục cùng nhiều bài toán vật lý toán cổ điển khác, thành phần phụ thuộc góc dẫn trực tiếp đến phương trình Legendre, biến các đa thức Legendre thành họ chế độ góc (angular modes) tự nhiên.

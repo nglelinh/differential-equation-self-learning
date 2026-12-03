@@ -35,6 +35,12 @@ Lối thoát là xây dựng nghiệm từng hệ số một. Với phương tr�
 
 ### Giải thích: Khai triển làm từng bước đa thức Legendre $P_0, P_1, P_2$ từ công thức sinh thế năng hấp dẫn
 
+#### Video ngắn: Lịch Sử Hàm Sinh Legendre Từ Thế Hấp Dẫn Hành Tinh (1782)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0610-legendre-generating-history.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khai triển thế hấp dẫn sinh ra họ đa thức P₀, P₁, P₂.
+
 Xét hàm sinh thế năng của hai điện tích đặt cách nhau góc $\theta$ ($x = \cos\theta$, tỷ số khoảng cách $t < 1$):
 $$\frac{1}{\sqrt{1 - 2xt + t^2}} = \sum_{n=0}^{\infty} P_n(x)\, t^n.$$
 Đặt $u = 2xt - t^2$ và dùng khai triển nhị thức $(1 - u)^{-1/2} = 1 + \frac{1}{2}u + \frac{3}{8}u^2 + \dots$:

@@ -64,3 +64,14 @@
 | `de_0511_hopf_bifurcation.py` | — | `de-0511-hopf-bifurcation.mp4` | `chapter05` |
 | `de_0512_pendulum_lyapunov.py` | — | `de-0512-pendulum-lyapunov.mp4` | `chapter05` |
 | `de_0590_koopman_sindy.py` | — | `de-0590-koopman-sindy.mp4` | `chapter05` |
+| `de_0601_power_series_taylor.py` | — | `de-0601-power-series-taylor.mp4` | `chapter06` |
+| `de_0602_ordinary_points_airy.py` | — | `de-0602-ordinary-points-airy.mp4` | `chapter06` |
+| `de_0603_euler_cauchy_eq.py` | — | `de-0603-euler-cauchy-eq.mp4` | `chapter06` |
+| `de_0604_frobenius_method.py` | — | `de-0604-frobenius-method.mp4` | `chapter06` |
+| `de_0605_bessel_drumhead.py` | — | `de-0605-bessel-drumhead.mp4` | `chapter06` |
+| `de_0606_legendre_polynomials.py` | — | `de-0606-legendre-polynomials.mp4` | `chapter06` |
+| `de_0607_special_functions_hermite.py` | — | `de-0607-special-functions-hermite.mp4` | `chapter06` |
+| `de_0608_quantum_physics_apps.py` | — | `de-0608-quantum-physics-apps.mp4` | `chapter06` |
+| `de_0609_radius_convergence_gallery.py` | — | `de-0609-radius-convergence-gallery.mp4` | `chapter06` |
+| `de_0610_legendre_generating_history.py` | — | `de-0610-legendre-generating-history.mp4` | `chapter06` |
+| `de_0690_pinn_special_functions.py` | — | `de-0690-pinn-special-functions.mp4` | `chapter06` |

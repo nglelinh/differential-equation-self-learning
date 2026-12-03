@@ -33,6 +33,12 @@ Sinh viên nên nắm vững giới hạn, chuỗi số, đạo hàm, tích phâ
 
 ## Dẫn nhập
 
+### Video ngắn: Chuỗi Lũy Thừa & Xấp Xỉ Đa Thức Taylor Cho sin(x)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0601-power-series-taylor.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần bậc đa thức Taylor để thấy đường cong ôm khít sin(x) trên miền hội tụ.
+
 ![Chuỗi lũy thừa và miền hội tụ]({{ site.imgurl }}/chapter_img/chapter06/01_power_series_review.svg)
 
 Khi khảo sát một hàm số quanh một điểm, ta thường muốn có một biểu diễn vừa gọn gàng vừa chính xác. Chuỗi lũy thừa đáp ứng yêu cầu đó bằng cách thay một hàm phức tạp bằng tổng vô hạn của các lũy thừa cơ bản. Đáng chú ý là trong nhiều trường hợp, đây không chỉ là phép xấp xỉ mà là biểu diễn chính xác của hàm trong cả một lân cận.

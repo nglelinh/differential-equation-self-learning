@@ -33,6 +33,12 @@ Sinh viên nên nắm phương pháp tách biến ở mức cơ bản, vai trò 
 
 ## Dẫn nhập
 
+### Video ngắn: Hàm Cầu Điều Hòa Y_l^m(θ, φ) Trong Vật Lý Lượng Tử
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0608-quantum-physics-apps.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): nghiệm Frobenius trên mặt cầu tạo nên hình dạng các orbital nguyên tử.
+
 ![Ứng dụng chuỗi nghiệm trong các bài toán vật lý]({{ site.imgurl }}/chapter_img/chapter06/08_physics_applications.svg)
 
 Các hàm đặc biệt không xuất hiện một cách ngẫu nhiên mà được quy định trực tiếp bởi hình học của bài toán vật lý: miền đoạn thẳng dẫn đến hàm lượng giác Fourier, miền đĩa tròn hoặc trụ dẫn đến hàm Bessel, còn miền cầu dẫn đến đa thức Legendre và hàm cầu điều hòa. Vì vậy, chương này thực chất cho thấy mối quan hệ chặt chẽ giữa tính đối xứng hình học và ngôn ngữ biểu diễn nghiệm.

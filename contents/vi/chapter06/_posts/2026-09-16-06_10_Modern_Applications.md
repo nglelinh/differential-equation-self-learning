@@ -35,6 +35,12 @@ Sinh viên cần nắm khái niệm điểm thường, điểm kỳ dị chính 
 
 ## Dẫn nhập
 
+### Video ngắn: Đa Thức Trực Giao Chebyshev & Legendre Trong AI Khoa Học
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0690-pinn-special-functions.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): ứng dụng đa thức Chebyshev Tₙ(x) vào mạng KAN và PINNs giải PTVP đa quy mô.
+
 Nghiệm chuỗi thực chất là phép khai triển hàm ẩn trong một cơ sở do chính phương trình vi phân gợi ý. Học máy khoa học (SciML) ngày nay tái khám phá chiến lược tương tự. Một mạng perceptron đa tầng thông thường có xu hướng ưu tiên học các thành phần tần số thấp và gặp khó khăn trước lớp biên mỏng hoặc các dao động nhanh kiểu hàm đặc biệt; ngược lại, kiến trúc phổ khai triển nghiệm (hoặc toán tử) theo các chế độ Chebyshev, Legendre hay Fourier rồi chỉ học các hệ số. Lu, Jin, Pang, Zhang và Karniadakis đã giới thiệu DeepONet trên *Nature Machine Intelligence* (2021) với cấu trúc tích nhánh–thân (branch–trunk), về tinh thần tương tự một khai triển Fourier tổng quát được học từ dữ liệu. Sau đó, Kovachki và cộng sự (*JMLR* 2023) đặt các kiến trúc toán tử nơ-ron Fourier, hạng thấp và đồ thị trên cùng một nền tảng không gian Banach.
 
 Ở nhánh PINN, Wang, Sankaran, Wang và Perdikaris tổng hợp các hướng dẫn thực hành về kiến trúc và phổ trong bài viết “An expert’s guide to training physics-informed neural networks” ([arXiv:2308.08468](https://arxiv.org/abs/2308.08468), 2023). Hao và cộng sự (*PINNacle*, NeurIPS 2024; [arXiv:2306.08827](https://arxiv.org/abs/2306.08827)) cũng cho thấy thiên kiến phổ, cấu trúc đa thang và hình học miền vẫn là những thách thức hàng đầu trên hơn hai mươi bài toán PDE chuẩn. Đây chính là lý do chương này dành nhiều thời lượng cho hàm đặc biệt: chúng là những hệ cơ sở chéo hóa sẵn các toán tử vi phân quan trọng.
