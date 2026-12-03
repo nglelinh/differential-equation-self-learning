@@ -39,6 +39,12 @@ Hàm bước Heaviside kết hợp với biến đổi Laplace giải quyết g�
 
 ### Giải thích: Giải IVP có công tắc bật trễ $y' + y = u_2(t),\; y(0) = 0$
 
+#### Video ngắn: Hàm Bậc Thang Heaviside & Công Tắc Bật Trễ u₂(t)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0305-heaviside-step.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng hệ y' + y = u₂(t) đứng yên trước t = 2 và bật tăng mượt sau công tắc.
+
 1. **Biến đổi Laplace hai vế** (vì $\mathcal{L}\{u_2(t)\} = \frac{e^{-2s}}{s}$):
    $$(s + 1)Y(s) = \frac{e^{-2s}}{s} \implies Y(s) = e^{-2s}\cdot\frac{1}{s(s + 1)}.$$
 2. **Tách phần không chứa $e^{-2s}$**:

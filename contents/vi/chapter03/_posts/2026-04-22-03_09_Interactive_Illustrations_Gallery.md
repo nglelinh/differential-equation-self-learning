@@ -44,6 +44,12 @@ Bài bổ sung này tập hợp toàn bộ các minh họa tương tác (JavaScr
 
 ### Giải thích: Đọc hành vi hệ trực tiếp từ vị trí 3 cặp cực $s$ trên bản đồ mặt phẳng phức
 
+#### Video ngắn: Bản Đồ Cực Mặt Phẳng Phức s = σ ± iω
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0309-pole-map-gallery.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu trực tiếp 3 vùng cực σ < 0 (tắt dần), σ = 0 (điều hòa) và σ > 0 (bùng nổ).
+
 Giả sử hàm truyền có mẫu số $s^2 + 2\zeta\omega_0 s + \omega_0^2$ với $\omega_0 = 2$:
 1. **Cặp cực $s = -1 \pm i\sqrt{3}$** ($\operatorname{Re}(s) = -1 < 0$, $\operatorname{Im}(s) = \pm\sqrt{3}$):
    Đáp ứng xung tắt dần theo đường bao $e^{-t}$ và dao động với tần số $\sqrt{3} \approx 1{,}732\text{ rad/s}$.

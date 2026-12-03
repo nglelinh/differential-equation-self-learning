@@ -38,6 +38,12 @@ Với điều kiện đầu bằng 0, một hệ LTI được mô tả hoàn to�
 
 ### Giải thích: Dùng bộ điều khiển phản hồi tỷ lệ $K$ để "cứu" một hệ bất ổn $H(s) = \frac{1}{s - 2}$ thành hệ ổn định!
 
+#### Video ngắn: Hàm Truyền & Điều Khiển Phản Hồi Kéo Cực Về Nửa Trái
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0308-transfer-feedback.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng hệ số phản hồi K > 2 để kéo cực bất ổn s = 2 - K sang nửa mặt phẳng trái.
+
 1. **Hệ vòng hở (Open-loop)**:
    $H(s) = \frac{1}{s - 2}$ ứng với PTVP $y' - 2y = u(t)$. Cực nằm tại $s = +2 > 0$ (nửa phải) $\implies$ **bất ổn** (đáp ứng xung $e^{2t} \to \infty$)!
 2. **Đóng vòng phản hồi âm với độ lợi $K > 0$**:

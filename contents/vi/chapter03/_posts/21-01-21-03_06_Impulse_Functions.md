@@ -38,6 +38,12 @@ Bài học đồng thời mở ra khái niệm đáp ứng xung: trong lý thuy�
 
 ### Giải thích: Giải hệ dao động bị búa gõ ở giây thứ $\pi$: $y'' + y = 3\delta(t - \pi),\; y(0) = 0,\; y'(0) = 0$
 
+#### Video ngắn: Hàm Xung Dirac δ(t - π) & Bước Nhảy Vận Tốc
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0306-dirac-impulse.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cú búa gõ tại t = π truyền xung lượng làm hệ y'' + y bắt đầu dao động -3 sin(t).
+
 1. **Biến đổi Laplace hai vế** ($\mathcal{L}\{3\delta(t - \pi)\} = 3e^{-\pi s}$):
    $$(s^2 + 1)Y(s) = 3e^{-\pi s} \implies Y(s) = 3e^{-\pi s}\cdot\frac{1}{s^2 + 1}.$$
 2. **Biến đổi ngược bằng định lý dịch thời gian** ($\mathcal{L}^{-1}\{\frac{1}{s^2+1}\} = \sin t$):

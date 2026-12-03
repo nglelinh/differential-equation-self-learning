@@ -44,6 +44,12 @@ Song song đó, Fourier neural operator (Li và cộng sự, ICLR 2021) cùng kh
 
 ### Giải thích: Thấy mối liên hệ trực tiếp giữa một cực học được $p = -0{,}5$ và nhân tích chập S4 $K(t) = r e^{pt}$
 
+#### Video ngắn: Cực Học Được p = -0.5 & Nhân Bộ Nhớ Trong AI Khoa Học
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0390-laplace-ai-poles.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): liên kết vị trí cực p trên mặt phẳng s với tốc độ suy giảm bộ nhớ e^(pt) của mô hình Neural Laplace / S4.
+
 Giả sử một lớp S4/LNO học được hàm truyền 1 cực $H(s) = \frac{2}{s + 0{,}5}$ (cực $p = -0{,}5 < 0$, thặng dư $r = 2$):
 1. **Nhân đáp ứng xung miền thời gian**: $K(t) = \mathcal{L}^{-1}\!\left\{\frac{2}{s+0{,}5}\right\} = \mathbf{2e^{-0{,}5 t}}$ ($t \ge 0$).
 2. **Dự đoán đầu ra cho tín hiệu bậc thang $u(t) = 1$ ($t \ge 0$)**:

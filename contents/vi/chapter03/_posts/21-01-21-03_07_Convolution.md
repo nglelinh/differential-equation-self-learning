@@ -38,6 +38,12 @@ Với tích chập, biến đổi Laplace vượt ra khỏi vai trò công cụ 
 
 ### Giải thích: Tính $\mathcal{L}^{-1}\!\left\{\frac{1}{s(s^2 + 1)}\right\}$ bằng Định lý Tích chập và đối chiếu với tách phân thức
 
+#### Video ngắn: Định Lý Tích Chập & Tích Lũy Theo Quá Khứ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0307-convolution-sliding.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa (1 * sin)(t) = 1 - cos(t) như tích lũy đáp ứng xung theo thời gian.
+
 Chọn $F(s) = \frac{1}{s} \leftrightarrow f(t) = 1$ và $G(s) = \frac{1}{s^2 + 1} \leftrightarrow g(t) = \sin t$:
 1. **Áp dụng Định lý Tích chập**:
    $$\mathcal{L}^{-1}\!\left\{\frac{1}{s}\cdot\frac{1}{s^2 + 1}\right\} = (1 * \sin)(t) = \int_0^t 1 \cdot \sin(t - \tau)\,d\tau.$$

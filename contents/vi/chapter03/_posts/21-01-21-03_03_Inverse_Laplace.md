@@ -42,6 +42,12 @@ Thay vì dùng trực tiếp công thức tích phân phức Bromwich, khóa h�
 
 ### Giải thích: Tìm $\mathcal{L}^{-1}\!\left\{\frac{3s + 5}{(s - 1)(s^2 + 2s + 5)}\right\}$ từng bước rõ ràng
 
+#### Video ngắn: Biến Đổi Laplace Ngược Bằng Phân Thức Đơn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0303-inverse-laplace-poles.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách cực thực eᵗ và hoàn thành bình phương (s+1)² + 4 cho dao động tắt dần e⁻ᵗ(cos 2t, sin 2t).
+
 1. **Phân tích mẫu và tách phân thức**:
    Lưu ý $s^2 + 2s + 5 = (s + 1)^2 + 2^2$ (vô nghiệm thực). Đặt:
    $$\frac{3s + 5}{(s - 1)(s^2 + 2s + 5)} = \frac{A}{s - 1} + \frac{Bs + C}{s^2 + 2s + 5}.$$

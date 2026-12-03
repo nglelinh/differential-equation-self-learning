@@ -40,6 +40,12 @@ Như vậy, biến đổi Laplace chuyển toàn bộ bài toán vi phân kèm �
 
 ### Giải thích: Giải trọn gói IVP $y'' + 4y = 8t,\; y(0) = 1,\; y'(0) = 2$ qua đường ống Laplace
 
+#### Video ngắn: Đường Ống Giải IVP y'' + 4y = 8t Bằng Laplace
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0304-laplace-ivp-pipeline.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đi thẳng từ miền thời gian sang đại số miền s và biến đổi ngược ra y(t) = 2t + cos(2t).
+
 1. **Biến đổi hai vế** ($\mathcal{L}\{8t\} = \frac{8}{s^2}$):
    $$\big[s^2 Y(s) - s(1) - 2\big] + 4Y(s) = \frac{8}{s^2} \implies (s^2 + 4)Y(s) = s + 2 + \frac{8}{s^2}.$$
 2. **Giải đại số cho $Y(s)$**:

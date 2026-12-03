@@ -36,6 +36,12 @@ Heaviside áp dụng một hướng tiếp cận khác: thay vì chỉ theo dõi
 
 ### Giải thích: Trải nghiệm "phép tính toán tử" kiểu Heaviside trên mạch RC $y' + 2y = u_0(t),\; y(0) = 0$
 
+#### Video ngắn: Phép Tính Toán Tử Oliver Heaviside Trên Mạch RC
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0310-heaviside-history.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giải nhanh mạch RC (p + 2)y = u₀(t) bằng đại số toán tử trước khi Bromwich chuẩn hóa.
+
 Hãy xem vì sao Heaviside mê mẩn việc thay $\frac{d}{dt}$ bằng biến đại số $s$:
 1. **Biến đạo hàm thành phép nhân $s$** (với $y(0) = 0$ và $\mathcal{L}\{u_0(t)\} = \frac{1}{s}$):
    $$(s + 2)Y(s) = \frac{1}{s} \implies Y(s) = \frac{1}{s(s + 2)}.$$

@@ -38,6 +38,12 @@ Vì vậy, bài học này hướng dẫn cách xây dựng bảng biến đổi
 
 ### Giải thích: Tính nhanh $\mathcal{L}\{t\,e^{-2t}\cos(3t)\}$ bằng hai quy tắc liên tiếp mà KHÔNG cần tích phân!
 
+#### Video ngắn: Bảng Biến Đổi Laplace & Quy Tắc Dịch Chuyển, Nhân t
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0302-laplace-table.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): áp dụng liên tiếp dịch chuyển tần số và đạo hàm theo s cho t·e⁻²ᵗ cos(3t).
+
 1. **Xuất phát từ hàm gốc**:
    $$\mathcal{L}\{\cos(3t)\} = \frac{s}{s^2 + 9}.$$
 2. **Áp dụng quy tắc nhân $t$** ($\mathcal{L}\{t f(t)\} = -F'(s)$):

@@ -29,3 +29,13 @@
 | `de_0211_damping_regimes.py` | `DeDampingRegimes` | `de-0211-damping-regimes.mp4` | `2026-04-22-02_11_Interactive_Illustrations_Gallery` |
 | `de_0212_dalembert_limit.py` | `DeDalembertLimit` | `de-0212-dalembert-limit.mp4` | `2026-04-22-02_12_History_of_Higher_Order_Linear_ODEs` |
 | `de_0290_symplectic_euler.py` | `DeSymplecticEuler` | `de-0290-symplectic-euler.mp4` | `2026-09-16-02_12_Modern_Applications` |
+| `de_0302_laplace_table.py` | — | `de-0302-laplace-table.mp4` | `chapter03` |
+| `de_0303_inverse_laplace_poles.py` | — | `de-0303-inverse-laplace-poles.mp4` | `chapter03` |
+| `de_0304_laplace_ivp_pipeline.py` | — | `de-0304-laplace-ivp-pipeline.mp4` | `chapter03` |
+| `de_0305_heaviside_step.py` | — | `de-0305-heaviside-step.mp4` | `chapter03` |
+| `de_0306_dirac_impulse.py` | — | `de-0306-dirac-impulse.mp4` | `chapter03` |
+| `de_0307_convolution_sliding.py` | — | `de-0307-convolution-sliding.mp4` | `chapter03` |
+| `de_0308_transfer_feedback.py` | — | `de-0308-transfer-feedback.mp4` | `chapter03` |
+| `de_0309_pole_map_gallery.py` | — | `de-0309-pole-map-gallery.mp4` | `chapter03` |
+| `de_0310_heaviside_history.py` | — | `de-0310-heaviside-history.mp4` | `chapter03` |
+| `de_0390_laplace_ai_poles.py` | — | `de-0390-laplace-ai-poles.mp4` | `chapter03` |
