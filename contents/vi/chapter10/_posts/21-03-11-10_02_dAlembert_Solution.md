@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình sóng một chiều, kỹ thuật đổi 
 
 ## Dẫn nhập
 
+### Video ngắn: Công Thức d'Alembert & Hai Sóng Chạy Ngược Chiều
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1002-dalembert-traveling.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): một xung ban đầu tách đôi thành sóng phải f(x-ct) và sóng trái f(x+ct).
+
 Nếu phương trình nhiệt mô tả quá trình làm mượt dữ liệu, thì nghiệm d'Alembert thể hiện một cơ chế hoàn toàn khác: dữ liệu ban đầu tách thành hai thành phần và truyền đi theo hai chiều ngược nhau với tốc độ hữu hạn. Nhờ đặc tính này, phương trình sóng là mô hình tự nhiên cho sự truyền tín hiệu, sóng âm và xung cơ học.
 
 Công thức d'Alembert cho thấy cấu trúc nghiệm một cách trực tiếp mà không cần chuỗi vô hạn hay phân tích phổ: chỉ cần chuyển sang hệ tọa độ đặc trưng thích hợp, bản chất hình học của nghiệm sẽ hiện ra rõ ràng.

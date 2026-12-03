@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình sóng, khái niệm mode riêng, hiện t
 
 ## Dẫn nhập
 
+### Video ngắn: Ứng Dụng Sóng Âm & Sóng Điện Từ Maxwell
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1008-acoustics-em-waves.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng dao động sóng âm và trường điện từ lan truyền.
+
 Nếu chỉ nhìn phương trình sóng qua mô hình dây đàn rung, ta dễ đánh giá thấp phạm vi ứng dụng của nó. Trên thực tế, cùng một cấu trúc toán học xuất hiện khi âm thanh truyền trong không khí, khi ánh sáng lan truyền trong không gian, khi sóng điện từ chạy trong ống dẫn sóng và khi phòng hòa nhạc hình thành các tần số cộng hưởng đặc trưng.
 
 Thông điệp xuyên suốt của bài học là tính thống nhất của toán học ứng dụng: dù đại lượng vật lý thay đổi, các khái niệm cốt lõi vẫn là sự lan truyền với tốc độ hữu hạn, hệ mode riêng, điều kiện biên và năng lượng.

@@ -36,6 +36,12 @@ Sinh viên cần nắm khái niệm sóng phẳng, phương trình sóng cơ b�
 
 ## Dẫn nhập
 
+### Video ngắn: Tán Sắc & Tiêu Hao Trong Phương Trình Sóng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1007-dispersion-dissipation.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): gói sóng bị trải rộng khi các tần số truyền với vận tốc pha khác nhau.
+
 Trong phương trình sóng lý tưởng, mọi thành phần tần số truyền đi với cùng một vận tốc nên gói sóng giữ nguyên hình dạng. Tuy nhiên, trong thực tế — như sóng trên nước sâu, sóng trong plasma, sợi quang hay vật liệu đàn hồi — các tần số khác nhau thường truyền với tốc độ khác nhau, khiến gói sóng trải rộng và biến dạng theo thời gian. Hiện tượng này gọi là tán sắc.
 
 Bên cạnh đó, môi trường thực luôn tồn tại tổn hao do ma sát, độ nhớt hoặc hấp thụ điện từ, làm biên độ và năng lượng sóng giảm dần. Kết hợp cả tán sắc và tiêu tán giúp mô tả sát thực tế hơn nhiều hệ sóng vật lý.

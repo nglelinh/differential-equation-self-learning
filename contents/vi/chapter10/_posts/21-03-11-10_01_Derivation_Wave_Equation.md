@@ -35,6 +35,12 @@ Sinh viên cần nắm đạo hàm riêng, định luật II Newton, khái niệ
 
 ## Dẫn nhập
 
+### Video ngắn: Thiết Lập Phương Trình Sóng 1D u_tt = c² u_xx
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1001-wave-derivation.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng lực căng đàn hồi kéo đoạn dây cong tạo sóng dao động liên tục.
+
 Ở chương trước, phương trình nhiệt xuất phát từ định luật bảo toàn năng lượng kết hợp với dòng khuếch tán. Sang chương này, ta xét một cơ chế vật lý hoàn toàn khác: sự lan truyền do tương tác giữa quán tính và lực phục hồi. Khi kéo một sợi dây căng lệch khỏi vị trí cân bằng rồi thả ra, dây không phẳng dần ngay như nhiệt độ mà dao động, truyền xung dọc theo dây và bảo toàn cơ năng.
 
 Đây là điểm phân biệt cơ bản về mặt mô hình: trong phương trình nhiệt, nhiễu loạn bị san phẳng; trong phương trình sóng, nhiễu loạn được truyền đi. Vì vậy, bài mở đầu chương cần làm rõ cơ sở cơ học phía sau từng số hạng của phương trình.

@@ -38,6 +38,12 @@ Nên xem bộ minh họa theo đúng thứ tự các bài học trong chương. 
 
 ### Giải thích: Theo dõi bằng tay đường đi của một xung sóng phản xạ trên dây cố định
 
+#### Video ngắn: Đường Đi Xung Sóng Phản Xạ & Phương Pháp Ảnh Gương
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1009-wave-billiard-gallery.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi xung sóng tách đôi và phản xạ liên tiếp giữa hai biên.
+
 Xét sợi dây $x \ge 0$ cố định tại $x = 0$ ($u(0, t) = 0$) với tốc độ sóng $c = 2\text{ m/s}$. Tại $t = 0$, ta thả từ trạng thái nghỉ ($u_t = 0$) một xung tam giác hẹp cao $h = 1$ có đỉnh tại $x_0 = 3\text{ m}$:
 1. **Tại $t = 1\text{ s}$**: Xung tách đôi thành hai xung cao $\mathbf{0{,}5}$, một đỉnh dịch sang phải tới $x = 3 + 2(1) = \mathbf{5\text{ m}}$, một đỉnh dịch sang trái tới $x = 3 - 2(1) = \mathbf{1\text{ m}}$.
 2. **Tại $t = 1{,}5\text{ s}$**: Đỉnh chạy sang trái chạm đúng tường $x = 0$; tại khoảnh khắc này xung thật và "xung ảnh âm" triệt tiêu nhau hoàn toàn tại $x = 0$.

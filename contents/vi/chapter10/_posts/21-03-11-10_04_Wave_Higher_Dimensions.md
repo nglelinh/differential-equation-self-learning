@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình sóng một chiều, phương pháp tách
 
 ## Dẫn nhập
 
+### Video ngắn: Sóng 2D vs 3D & Nguyên Lý Huygens
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1004-wave-huygens-2d3d.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giải thích vì sao sóng 3D truyền mặt đầu sắc nét còn sóng 2D để lại đuôi dư âm.
+
 Trong một chiều, sóng gắn với dao động của sợi dây. Sang hai và ba chiều, ta gặp mặt trống rung, sóng trên mặt nước, sóng âm trong phòng và sóng điện từ trong không gian. Khi đó, nhiễu loạn không còn truyền theo một đường thẳng mà lan theo các mặt sóng, và hình học của miền đóng vai trò quyết định.
 
 Bài học này nhấn mạnh rằng một bài toán PDE không chỉ gồm phương trình và điều kiện biên mà còn phụ thuộc chặt chẽ vào hình học miền: cùng một phương trình sóng, nhưng trên hình chữ nhật, đĩa tròn hay hình cầu, hệ mode riêng và phổ tần số sẽ khác hẳn nhau.

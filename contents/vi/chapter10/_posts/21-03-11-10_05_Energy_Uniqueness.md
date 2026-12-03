@@ -38,6 +38,12 @@ Sinh viên cần nắm phương trình sóng, kỹ thuật tích phân từng ph
 
 ## Dẫn nhập
 
+### Video ngắn: Bảo Toàn Năng Lượng Sóng & Tính Duy Nhất Nghiệm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1005-wave-energy-uniqueness.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): động năng và thế năng đàn hồi chuyển hóa qua lại với tổng năng lượng không đổi.
+
 Ở các bài trước, ta đã khảo sát cách sóng truyền đi và dao động. Tuy nhiên, làm thế nào để chắc chắn rằng nghiệm không tăng vọt bất thường, không mất ổn định và ứng với cùng một bộ dữ liệu ban đầu chỉ tồn tại duy nhất một nghiệm? Câu trả lời nằm ở phương pháp năng lượng.
 
 Khác với phương trình nhiệt vốn làm tiêu tán năng lượng theo thời gian, phương trình sóng thuần nhất chuyển hóa qua lại giữa động năng và thế năng đàn hồi mà không làm thất thoát tổng năng lượng. Chính định luật bảo toàn này mang lại phép chứng minh tính duy nhất ngắn gọn và chặt chẽ.

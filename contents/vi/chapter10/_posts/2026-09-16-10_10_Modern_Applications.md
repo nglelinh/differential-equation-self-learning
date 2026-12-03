@@ -35,6 +35,12 @@ Sinh viên cần nắm cách thiết lập phương trình sóng, nghiệm d’A
 
 ## Dẫn nhập
 
+### Video ngắn: Neural PDE Cho Lan Truyền Sóng & Địa Chấn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1090-pinn-wave-neural.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng mặt sóng lan truyền tuân thủ nhân quả trong mạng PINNs/DeepONet.
+
 Sóng truyền thông tin với tốc độ hữu hạn. Đặc tính này phân biệt phương trình $$u_{tt}=c^2 u_{xx}$$ với phương trình nhiệt và là cơ sở để các bài toán tạo ảnh địa chấn, âm học và điện từ có thể thực hiện được: các kỳ dị trong môi trường để lại dấu vết trên biên sau một khoảng thời gian trễ xác định. Một bộ giải học được nếu bỏ qua tốc độ lan truyền hữu hạn, bảo toàn năng lượng hoặc cấu trúc đường đặc trưng có thể trông chính xác trên các đoạn mô phỏng ngắn nhưng không đáng tin cậy trong bài toán tạo ảnh.
 
 Rasht-Behesht, de Hoop và cộng sự đã minh họa việc dùng PINN cho bài toán ngược địa chấn và nhận dạng vận tốc sóng vào đầu thập niên 2020, bao gồm công trình trên *Journal of Geophysical Research* năm 2022 về PINN theo hướng nghịch đảo toàn dạng sóng (full-waveform). Moseley, Markham và Nissen-Meyer (*Finite Basis Physics-Informed Neural Networks*, *Advances in Computational Mathematics* 2023; [arXiv:2109.09355](https://arxiv.org/abs/2109.09355)) đề xuất PINN phân rã miền, đạt hiệu quả cao hơn đáng kể trên sóng tần số cao so với một mạng toàn cục đơn lẻ. Ở hướng học toán tử, FNO và các biến thể được huấn luyện làm bộ lan truyền sóng tốc độ cao, trong khi các toán tử ngược nơ-ron và mô hình dựa trên score (Molinaro, Yang, Li, Azizzadenesheli, Stuart và Anandkumar, 2023; [arXiv:2201.12904](https://arxiv.org/abs/2201.12904)) giải quyết bài toán ngược khôi phục trường hệ số từ dữ liệu đo trên biên.

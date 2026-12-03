@@ -108,3 +108,14 @@
 | `de_0910_heat_peak_gallery.py` | — | `de-0910-heat-peak-gallery.mp4` | `chapter09` |
 | `de_0911_heat_brownian_history.py` | — | `de-0911-heat-brownian-history.mp4` | `chapter09` |
 | `de_0990_diffusion_ai.py` | — | `de-0990-diffusion-ai.mp4` | `chapter09` |
+| `de_1001_wave_derivation.py` | — | `de-1001-wave-derivation.mp4` | `chapter10` |
+| `de_1002_dalembert_traveling.py` | — | `de-1002-dalembert-traveling.mp4` | `chapter10` |
+| `de_1003_wave_standing_modes.py` | — | `de-1003-wave-standing-modes.mp4` | `chapter10` |
+| `de_1004_wave_huygens_2d3d.py` | — | `de-1004-wave-huygens-2d3d.mp4` | `chapter10` |
+| `de_1005_wave_energy_uniqueness.py` | — | `de-1005-wave-energy-uniqueness.mp4` | `chapter10` |
+| `de_1006_wave_reflection.py` | — | `de-1006-wave-reflection.mp4` | `chapter10` |
+| `de_1007_dispersion_dissipation.py` | — | `de-1007-dispersion-dissipation.mp4` | `chapter10` |
+| `de_1008_acoustics_em_waves.py` | — | `de-1008-acoustics-em-waves.mp4` | `chapter10` |
+| `de_1009_wave_billiard_gallery.py` | — | `de-1009-wave-billiard-gallery.mp4` | `chapter10` |
+| `de_1010_wave_standing_vs_traveling.py` | — | `de-1010-wave-standing-vs-traveling.mp4` | `chapter10` |
+| `de_1090_pinn_wave_neural.py` | — | `de-1090-pinn-wave-neural.mp4` | `chapter10` |

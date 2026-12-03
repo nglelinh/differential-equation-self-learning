@@ -35,6 +35,12 @@ Từ đó ra đời công thức nổi tiếng $$u(x,t)=F(x-ct)+G(x+ct)$$. Chỉ
 
 ### Giải thích: Cầu nối 1 dòng giữa Sóng đứng (Bernoulli) và Sóng chạy (d'Alembert)
 
+#### Video ngắn: Cuộc Tranh Luận Bernoulli vs d'Alembert (1747)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1010-wave-standing-vs-traveling.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thống nhất góc nhìn sóng đứng (tổng mode) và sóng chạy ngược chiều.
+
 Tại sao một sóng đứng $\sin(kx)\cos(kct)$ lại chính là tổng của hai sóng chạy ngược chiều? Chỉ cần dùng đúng công thức tích thành tổng lớp 10:
 $$\sin(kx)\cos(kct) = \mathbf{\frac{1}{2}\sin\big(k(x - ct)\big) + \frac{1}{2}\sin\big(k(x + ct)\big)}!$$
 - Số hạng thứ nhất $\frac{1}{2}\sin(k(x - ct))$ là sóng chạy sang **phải** tốc độ $c$.

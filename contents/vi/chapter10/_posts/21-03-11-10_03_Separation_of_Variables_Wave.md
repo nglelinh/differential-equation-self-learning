@@ -36,6 +36,12 @@ Sinh viên cần nắm bài toán trị riêng Sturm-Liouville, khai triển chu
 
 ## Dẫn nhập
 
+### Video ngắn: Tách Biến Sóng Đứng & Các Mode Họa Âm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1003-wave-standing-modes.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giao thoa hai sóng chạy ngược chiều tạo nên các điểm nút đứng yên.
+
 Trên toàn trục thực, nghiệm d'Alembert mô tả các sóng chạy tự do. Tuy nhiên, trên một đoạn hữu hạn có hai đầu cố định, sóng không thể truyền mãi mà liên tục phản xạ qua lại giữa hai biên. Sự giao thoa đó chọn lọc ra các dạng dao động đặc trưng tương thích với điều kiện biên: chúng không dịch chuyển tịnh tiến như sóng chạy đơn lẻ mà dao động tại chỗ, gọi là sóng dừng.
 
 Như vậy, hình học miền và điều kiện biên chuyển bài toán truyền sóng thành một bài toán phổ. Âm thanh phát ra từ một sợi dây đàn chính là sự chồng chất của các mode sóng dừng này.

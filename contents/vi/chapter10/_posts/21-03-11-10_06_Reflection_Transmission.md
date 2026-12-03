@@ -38,6 +38,12 @@ Sinh viên cần nắm sóng chạy một chiều, các điều kiện biên cơ
 
 ## Dẫn nhập
 
+### Video ngắn: Phản Xạ Sóng Đảo Dấu Tại Biên Cố Định
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1006-wave-reflection.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): xung sóng đập vào tường cứng u=0 lật ngược 180° quay trở lại.
+
 Trong thực tế, sóng hiếm khi truyền mãi trong một môi trường đồng nhất vô hạn. Sóng âm gặp tường, xung cơ học gặp mối nối giữa hai đoạn dây có mật độ khác nhau, ánh sáng gặp mặt phân cách giữa hai môi trường quang học. Tại ranh giới, một phần năng lượng dội ngược trở lại và phần còn lại truyền tiếp sang môi trường kế tiếp. Hiện tượng này tạo ra tiếng vang, sự giao thoa, phản hồi tín hiệu và nhiều ứng dụng kỹ thuật.
 
 Thay vì chỉ ghi nhớ công thức hệ số phản xạ, cần nắm rõ ý nghĩa vật lý: mặt phân cách là nơi điều kiện liên tục quyết định tỷ lệ năng lượng được giữ lại và năng lượng truyền sang môi trường mới.
