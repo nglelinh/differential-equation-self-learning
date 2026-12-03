@@ -35,6 +35,12 @@ Sinh viên cần nắm vững chuỗi Fourier trên miền đối xứng cùng v
 
 ## Dẫn nhập
 
+### Video ngắn: Khai Triển Nửa Khoảng [0, L] — Thác Triển Chẵn vs Lẻ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0805-half-range-extensions.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): lật f(x) = x trên [0, 1] thành thác triển chẵn (cos) hoặc lẻ (sin) tùy điều kiện biên.
+
 Nhiều bài toán vật lý không được phát biểu trên đoạn đối xứng $$ [-L,L] $$, mà chỉ trên miền có ý nghĩa thực tế là $$ [0,L] $$. Khi đó, nếu chỉ dùng chuỗi Fourier đầy đủ trên miền đối xứng, ta sẽ gặp vướng mắc. Khai triển nửa khoảng giải quyết bài toán này một cách tự nhiên bằng cách mở rộng dữ liệu sang miền đối xứng theo kiểu chẵn hoặc lẻ, rồi áp dụng các công thức Fourier quen thuộc.
 
 Cách làm này thể hiện rõ tính linh hoạt của phương pháp Fourier: dữ liệu gốc trên $$ [0,L] $$ không thay đổi, nhưng cách mở rộng phần ngoài miền gốc sẽ quyết định lớp mode xuất hiện trong khai triển. Đây chính là điểm giao nhau giữa điều kiện biên và phép mở rộng hàm.

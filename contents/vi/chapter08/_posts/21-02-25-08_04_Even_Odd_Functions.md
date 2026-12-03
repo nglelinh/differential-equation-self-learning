@@ -38,6 +38,12 @@ Sinh viên cần nắm định nghĩa chuỗi Fourier và công thức tính h�
 
 ## Dẫn nhập
 
+### Video ngắn: Tính Chẵn Lẻ & Rút Gọn Công Thức Fourier
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0804-even-odd-symmetry.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hàm chẵn chỉ giữ cos(nx), hàm lẻ chỉ giữ sin(nx), giảm nửa phép tính.
+
 Trong toán học và vật lý, tính đối xứng không chỉ mang ý nghĩa hình học mà còn giúp đơn giản hóa bài toán một cách đáng kể. Trong khai triển Fourier, tính chẵn lẻ có thể làm một nửa số hệ số bằng 0 ngay từ đầu. Điều này vừa tiết kiệm công sức tính tích phân vừa cho biết dữ liệu ban đầu tương thích với lớp mode nào.
 
 Trước khi tính bất kỳ tích phân hệ số nào, câu hỏi đầu tiên nên đặt ra là: hàm số đang xét là chẵn hay lẻ? Chỉ riêng nhận xét này thường đã giải quyết được một nửa khối lượng công việc.

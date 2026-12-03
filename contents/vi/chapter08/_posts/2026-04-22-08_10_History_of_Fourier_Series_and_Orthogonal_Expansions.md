@@ -35,6 +35,12 @@ Xét một ví dụ kinh điển: trên đoạn $$[0,\pi]$$, hàm $$f(x)=x$$ kh�
 
 ### Giải thích: Kiểm chứng cầm tay tổng 3 số hạng đầu của sóng vuông (hàm gián đoạn!)
 
+#### Video ngắn: Tranh Luận Sóng Vuông Năm 1807 Của Joseph Fourier
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0810-fourier-square-history.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tổng 3 sóng sin đầu tiên phác họa nên sóng vuông gián đoạn.
+
 Sóng vuông $f(x) = +1$ trên $(0, \pi)$ và $-1$ trên $(-\pi, 0)$ có chuỗi Fourier chỉ gồm các họa âm lẻ:
 $$f(x) \sim \frac{4}{\pi}\left(\sin x + \frac{\sin 3x}{3} + \frac{\sin 5x}{5} + \dots\right).$$
 Thử tính tay tại điểm giữa $x = \pi/2$ (nơi $f(\pi/2) = 1$):

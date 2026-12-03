@@ -35,6 +35,12 @@ Sinh viên cần nắm chuỗi Fourier lượng giác và phức, phép mở r�
 
 ## Dẫn nhập
 
+### Video ngắn: Fourier Neural Operator (FNO) & Tích Chập Phổ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0890-fno-spectral-conv.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quy trình FFT → lọc trọng số mode thấp → iFFT giúp giải PDE bất biến lưới.
+
 Chuỗi Fourier biểu diễn một hàm tuần hoàn qua một tập rời rạc các họa âm. Một nhân tử Fourier (Fourier multiplier) tác động lên các họa âm đó theo quy tắc $$c_n\mapsto m_n c_n$$. Lý thuyết PDE cổ điển sử dụng cơ chế này thường xuyên: phép đạo hàm trở thành phép nhân với $$in$$, còn toán tử vi phân hệ số hằng tương ứng với một biểu tượng phổ (symbol). Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya, Stuart và Anandkumar (*Fourier Neural Operator for Parametric Partial Differential Equations*, ICLR 2021; [arXiv:2010.08895](https://arxiv.org/abs/2010.08895)) đã biến nhân tử đó thành tham số có thể học được. Mỗi lớp FNO thực hiện biến đổi Fourier, nhân một tensor phức huấn luyện được trên một dải mode tần số thấp, biến đổi ngược về miền không gian rồi cộng thêm thành phần phi tuyến cục bộ.
 
 Công trình trên *JMLR* năm 2023 của Kovachki và cộng sự chứng minh rằng các mạng toán tử (neural operator) dạng này có thể xấp xỉ các ánh xạ liên tục giữa các không gian hàm, đồng thời dùng chung một bộ tham số trên nhiều độ phân giải lưới khác nhau. Pathak và cộng sự (*FourCastNet*, 2022; [arXiv:2202.11214](https://arxiv.org/abs/2202.11214)) sử dụng kiến trúc nền tảng kiểu FNO cho dự báo thời tiết toàn cầu. Li, Huang, Huang và Anandkumar (*Fourier Neural Operator with Learned Deformations*, *J. Comput. Phys.* 2023) mở rộng phương pháp cho các miền hình học không đều. Bonev, Kurth, Hundt, Kossaifi, Kashinath và Anandkumar (*Spherical Fourier Neural Operators*, ICML 2023) thay thế biến đổi FFT phẳng bằng hàm điều hòa cầu để giữ đúng cấu trúc giải tích Fourier trên mặt cầu.

@@ -36,6 +36,12 @@ Sinh viên cần nắm vững tích phân xác định, các tính chất cơ b�
 
 ## Dẫn nhập
 
+### Video ngắn: Hàm Tuần Hoàn & Phân Tích Sóng Răng Cưa Bằng Chuỗi Fourier
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0801-periodic-fourier.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp các sóng sin cơ bản dựng nên sóng răng cưa tuần hoàn.
+
 Một tín hiệu âm thanh, một dao động cơ học hay một nhiệt độ biên biến thiên tuần hoàn theo thời gian thường có dạng phức tạp nếu chỉ quan sát trực tiếp trong miền không gian hoặc thời gian. Tuy nhiên, nhiều tín hiệu như vậy có thể được phân tách thành tổng của những dao động điều hòa đơn giản hơn. Chuỗi Fourier là công cụ giúp thực hiện phép phân tách này một cách có hệ thống.
 
 Đây là một trong những ý tưởng trọng tâm của toàn bộ học phần. Chuỗi Fourier không chỉ giải thích cách phân tích tín hiệu theo tần số mà còn chuẩn bị trực tiếp cho phương pháp tách biến khi giải phương trình đạo hàm riêng (PDE). Nói ngắn gọn, khai triển Fourier chuyển một hàm có hình dạng phức tạp thành tổ hợp của các mode cơ bản dễ phân tích hơn.

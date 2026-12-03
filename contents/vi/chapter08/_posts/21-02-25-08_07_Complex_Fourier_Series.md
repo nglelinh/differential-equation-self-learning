@@ -35,6 +35,12 @@ Sinh viên cần nắm chuỗi Fourier dạng thực và công thức Euler $$ e
 
 ## Dẫn nhập
 
+### Video ngắn: Chuỗi Fourier Phức & Các Vòng Tròn Quay Epicycles
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0807-complex-fourier-epicycles.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mỗi số hạng cₙ e^(inx) là một tay quay phức ghép thành đường cong khép kín.
+
 Ở dạng thực, chuỗi Fourier tách thành hai họ mode là sin và cos. Cách viết này rõ ràng về mặt hình học nhưng đôi khi dài dòng khi thao tác đại số. Dạng phức hợp nhất toàn bộ cấu trúc đó vào một biểu thức duy nhất theo các hàm mũ phức $$ e^{inx} $$. Cách biểu diễn này vừa rút gọn công thức vừa làm nổi bật bản chất phổ của chuỗi Fourier: mỗi chỉ số nguyên $$ n $$ ứng với một tần số, còn hệ số $$ c_n $$ là biên độ phức của tần số đó.
 
 ### Giải thích: Tính tay Chuỗi Fourier Phức của $f(x) = e^{x}$ trên $(-\pi, \pi)$ chỉ bằng 1 tích phân

@@ -39,6 +39,12 @@ Sinh viên cần nắm chuỗi Fourier, cách tính hệ số Fourier và các k
 
 ## Dẫn nhập
 
+### Video ngắn: Hội Tụ Điểm & Hiện Tượng Tai Nhọn Gibbs (~9%)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0803-gibbs-convergence.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng số hài N để thấy tai Gibbs thu hẹp lại nhưng không biến mất tại điểm nhảy.
+
 Khi viết
 
 $$

@@ -33,6 +33,12 @@ Trang này cũng thuận tiện để ôn tập trước khi chuyển sang phư�
 
 ### Giải thích: Đọc nhanh chất lượng xấp xỉ Fourier chỉ bằng 2 con số trên đồ thị tương tác
 
+#### Video ngắn: Độ Trơn Của Hàm Quyết Định Tốc Độ Tắt Phổ Fourier
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0809-fourier-quality-gallery.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu tốc độ suy giảm hệ số ~1/n (hàm nhảy) với ~1/n² (hàm liên tục).
+
 Khi kéo thanh trượt số hạng $N$ trong bộ minh họa sóng vuông $f(x) = \pm 1$:
 - Tại $N = 1$: biên độ đỉnh là $\frac{4}{\pi} \approx 1{,}273$ (sai số cực đại $27{,}3\%$).
 - Tại $N = 9$: gần $x = 0^+$ xuất hiện tai Gibbs cao $\approx 1{,}18$ (vọt lố $\approx 9\%$ của bước nhảy độ cao $2$).

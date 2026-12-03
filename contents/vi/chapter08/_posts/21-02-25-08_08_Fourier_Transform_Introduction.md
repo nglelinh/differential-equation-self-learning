@@ -35,6 +35,12 @@ Sinh viên cần nắm chuỗi Fourier phức, trực giác về phổ tần s�
 
 ## Dẫn nhập
 
+### Video ngắn: Biến Đổi Fourier Liên Tục — Từ Xung Vuông Sang sinc(ω)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0808-fourier-transform-limit.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khi chu kỳ L → ∞, phổ rời rạc chuyển thành phổ liên tục sinc(ω).
+
 Chuỗi Fourier phù hợp với các tín hiệu tuần hoàn, khi tập hợp tần số tạo thành một dãy rời rạc. Tuy nhiên, nhiều hiện tượng vật lý và kỹ thuật không tuần hoàn trên một chu kỳ cố định. Khi miền xét mở rộng ra toàn trục thực, phổ tần số không còn rời rạc nữa mà trở thành liên tục. Biến đổi Fourier là công cụ tự nhiên cho tình huống này.
 
 Bài học này đóng vai trò chuẩn bị quan trọng cho các chương PDE tiếp theo. Trên miền vô hạn, thay vì phân rã nghiệm theo tập mode đếm được như ở chuỗi Fourier, ta phân rã theo một dải tần số liên tục và xử lý riêng từng tần số.

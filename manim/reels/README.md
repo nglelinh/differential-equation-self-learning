@@ -85,3 +85,14 @@
 | `de_0708_bvp_gallery.py` | — | `de-0708-bvp-gallery.mp4` | `chapter07` |
 | `de_0709_sturm_liouville_history.py` | — | `de-0709-sturm-liouville-history.mp4` | `chapter07` |
 | `de_0790_neural_green_operators.py` | — | `de-0790-neural-green-operators.mp4` | `chapter07` |
+| `de_0801_periodic_fourier.py` | — | `de-0801-periodic-fourier.mp4` | `chapter08` |
+| `de_0802_fourier_coefficients.py` | — | `de-0802-fourier-coefficients.mp4` | `chapter08` |
+| `de_0803_gibbs_convergence.py` | — | `de-0803-gibbs-convergence.mp4` | `chapter08` |
+| `de_0804_even_odd_symmetry.py` | — | `de-0804-even-odd-symmetry.mp4` | `chapter08` |
+| `de_0805_half_range_extensions.py` | — | `de-0805-half-range-extensions.mp4` | `chapter08` |
+| `de_0806_parsevals_energy.py` | — | `de-0806-parsevals-energy.mp4` | `chapter08` |
+| `de_0807_complex_fourier_epicycles.py` | — | `de-0807-complex-fourier-epicycles.mp4` | `chapter08` |
+| `de_0808_fourier_transform_limit.py` | — | `de-0808-fourier-transform-limit.mp4` | `chapter08` |
+| `de_0809_fourier_quality_gallery.py` | — | `de-0809-fourier-quality-gallery.mp4` | `chapter08` |
+| `de_0810_fourier_square_history.py` | — | `de-0810-fourier-square-history.mp4` | `chapter08` |
+| `de_0890_fno_spectral_conv.py` | — | `de-0890-fno-spectral-conv.mp4` | `chapter08` |
