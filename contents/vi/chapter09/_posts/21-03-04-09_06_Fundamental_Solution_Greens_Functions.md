@@ -39,6 +39,12 @@ Sinh viên cần nắm phương trình nhiệt trên miền vô hạn, phép tí
 
 ## Dẫn nhập
 
+### Video ngắn: Nghiệm Cơ Bản Nhiệt & Giới Hạn Xung Dirac Khi t → 0⁺
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0906-heat-greens.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa hạt nhân Φ(x, t) co lại thành xung Dirac khi t tiến về 0.
+
 Một cách tiếp cận tự nhiên để khảo sát hệ tuyến tính là đặt câu hỏi: nếu tác động lên hệ bằng một xung đơn giản nhất, hệ sẽ đáp ứng ra sao? Đối với phương trình nhiệt, xung cơ bản nhất là một lượng nhiệt đơn vị tập trung tại đúng một điểm ở thời điểm ban đầu. Nghiệm tương ứng với xung đó chính là nghiệm cơ bản.
 
 Từ nghiệm cơ bản, ta xây dựng nên hàm Green. Cách nhìn này tạo ra bước chuyển quan trọng trong giải PDE: thay vì giải lại bài toán từ đầu cho mỗi điều kiện ban đầu hoặc mỗi hàm nguồn mới, ta chỉ cần xác định đáp ứng với xung đơn vị rồi chồng chất các đáp ứng đó bằng phép tích phân.

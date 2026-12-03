@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình nhiệt, điều kiện cực trị của
 
 ## Dẫn nhập
 
+### Video ngắn: Nguyên Lý Cực Đại & Tính Duy Nhất Của Phương Trình Nhiệt
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0907-heat-max-principle.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đỉnh nóng nhất chỉ có thể nằm ở biên hoặc thời điểm ban đầu.
+
 Ở các bài trước, ta đã xây dựng nghiệm phương trình nhiệt thông qua chuỗi mode và hàm Green. Tuy nhiên, trong nhiều tình huống ta không cần công thức nghiệm chi tiết mà cần những đánh giá định tính chặt chẽ: nhiệt độ lớn nhất và nhỏ nhất có thể đạt bao nhiêu, và liệu có thể xuất hiện một đỉnh nhiệt mới bên trong miền hay không. Nguyên lý cực đại trả lời trực tiếp các câu hỏi đó.
 
 Kết quả này cho thấy quá trình khuếch tán chịu một ràng buộc chặt chẽ: giá trị nghiệm trên toàn miền được kiểm soát bởi dữ liệu trên biên parabolic chứ không thể tự tăng vọt bên trong. Đây là nền tảng để chứng minh tính duy nhất, tính ổn định và nhiều ước lượng sai số.

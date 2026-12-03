@@ -36,6 +36,12 @@ Sinh viên cần nắm phương trình nhiệt liên tục, công thức xấp x
 
 ## Dẫn nhập
 
+### Video ngắn: Sai Phân Hữu Hạn FTCS & Điều Kiện Ổn Định CFL r ≤ ½
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0908-heat-fd-cfl.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): so sánh nghiệm mượt khi r ≤ 0.5 với dao động răng cưa bùng nổ khi vượt ngưỡng CFL.
+
 Ngay cả khi đã nắm các phương pháp giải tích, nhiều bài toán thực tế vẫn đòi hỏi mô phỏng số do dữ liệu ban đầu phức tạp, miền hình học không chuẩn hoặc nhu cầu tính toán nhanh. Phương pháp sai phân hữu hạn là công cụ nhập môn trực tiếp nhất cho phương trình nhiệt.
 
 Bài học này không chỉ dừng ở việc thay đạo hàm bằng tỉ số sai phân, mà nhấn mạnh một nguyên tắc quan trọng: một sơ đồ số đáng tin cậy phải phản ánh đúng bản chất vật lý của phương trình gốc. Với phương trình nhiệt, điều đó đòi hỏi sơ đồ phải ổn định, có tính làm mượt và không sinh ra dao động phi vật lý khi bước lưới được chọn hợp lý.

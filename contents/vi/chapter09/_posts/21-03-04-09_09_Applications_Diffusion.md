@@ -35,6 +35,12 @@ Sinh viên cần nắm bản chất khuếch tán của phương trình nhiệt,
 
 ## Dẫn nhập
 
+### Video ngắn: Ứng Dụng Khuếch Tán Trong Tự Nhiên & Black–Scholes
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0909-diffusion-apps.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): từ khuếch tán phân tử đến mô hình định giá quyền chọn tài chính.
+
 Tên gọi "phương trình nhiệt" dễ tạo cảm giác rằng mô hình này chỉ gắn với nhiệt độ. Trên thực tế, yếu tố cốt lõi nằm ở cơ chế toán học chung: một đại lượng được bảo toàn cục bộ và dịch chuyển từ nơi có mật độ cao sang nơi có mật độ thấp. Bất cứ khi nào cơ chế này xuất hiện, một phương trình dạng phương trình nhiệt thường hình thành.
 
 Việc tiếp cận bài học qua các ví dụ liên ngành giúp sinh viên thấy rằng nghiên cứu PDE không chỉ là học kỹ thuật giải phương trình, mà còn là khả năng nhận diện cùng một mô hình trong nhiều lĩnh vực khác nhau.

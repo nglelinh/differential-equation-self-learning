@@ -35,6 +35,12 @@ Sinh viên cần nắm phương pháp tách biến, bài toán trị riêng Stur
 
 ## Dẫn nhập
 
+### Video ngắn: Biên Thuần Nhất Dirichlet (0°C) vs Neumann (Cách Nhiệt)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0903-heat-bcs.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): so sánh thanh giữ lạnh hai đầu với thanh cách nhiệt bảo toàn nhiệt lượng.
+
 Khi giải phương trình nhiệt, người học thường chú ý nhiều đến phương trình bên trong miền mà ít để ý rằng chính điều kiện biên mới quyết định tập mode nào được phép tồn tại. Trong phương pháp tách biến, điều kiện biên ràng buộc phần không gian $$ X(x) $$ thành một bài toán trị riêng, qua đó quy định toàn bộ phổ của hệ.
 
 Cùng một phương trình $$ u_t=\alpha^2u_{xx} $$, chỉ cần thay đổi điều kiện biên là không gian mode đã thay đổi theo. Nói cách khác, điều kiện biên là một bộ phận cấu thành của hệ vật lý chứ không phải dữ kiện phụ kèm theo đề bài.

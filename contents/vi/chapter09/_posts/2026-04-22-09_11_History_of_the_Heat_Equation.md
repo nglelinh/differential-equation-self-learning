@@ -35,6 +35,12 @@ Khi hai đầu thanh giữ ở nhiệt độ $$0$$ và phân bố ban đầu tr�
 
 ### Giải thích: Kiểm chứng quy luật căn bậc hai $x_{\text{rms}} = \sqrt{2\alpha t}$ của Einstein
 
+#### Video ngắn: Chuyển Động Brown & Quy Luật √(2Dt) Của Einstein (1905)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0911-heat-brownian-history.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): kết nối bước đi ngẫu nhiên vi mô với phương trình khuếch tán vĩ mô.
+
 Một giọt mực nhỏ thả vào nước yên tĩnh có hệ số khuếch tán $\alpha = 10^{-9}\text{ m}^2/\text{s}$:
 - Để mực tự khuếch tán qua khoảng cách $1\text{ mm} = 10^{-3}\text{ m}$: $t_1 = \frac{x^2}{2\alpha} = \frac{10^{-6}}{2 \cdot 10^{-9}} = \mathbf{500\text{ giây}}$ ($\approx 8{,}3\text{ phút}$).
 - Để mực tự khuếch tán qua khoảng cách gấp $10\times$ ($1\text{ cm} = 10^{-2}\text{ m}$): $t_2 = \frac{10^{-4}}{2 \cdot 10^{-9}} = \mathbf{50.000\text{ giây}}$ ($\approx \mathbf{13{,}9\text{ giờ}}$ — lâu gấp **$100\times$**!).

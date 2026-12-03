@@ -35,6 +35,12 @@ Sinh viên cần nắm phương trình nhiệt với điều kiện biên thuầ
 
 ## Dẫn nhập
 
+### Video ngắn: Truyền Nhiệt Có Nguồn Ngoài — Trạng Thái Dừng + Quá Độ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0904-heat-nonhomog.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách nghiệm thành phần cân bằng dừng v(x) và phần quá độ tắt dần.
+
 Trong thực tế, hai đầu thanh hiếm khi cùng giữ ở nhiệt độ 0 và nguồn nhiệt bên trong cũng thường khác 0. Tuy vậy, các công cụ của bài toán thuần nhất vẫn phát huy tác dụng: ta tách phần không thuần nhất vào một hàm phụ trợ đơn giản để phần còn lại quay về bài toán biên thuần nhất có thể giải bằng khai triển mode riêng.
 
 Cách tiếp cận này mang tính chiến lược rõ ràng: thay vì xử lý toàn bộ bài toán cùng lúc, ta phân tách nghiệm thành phần cân bằng và phần quá độ. Phần cân bằng mô tả trạng thái dài hạn, còn phần quá độ cho biết hệ tiến dần về trạng thái đó như thế nào.

@@ -96,3 +96,15 @@
 | `de_0809_fourier_quality_gallery.py` | — | `de-0809-fourier-quality-gallery.mp4` | `chapter08` |
 | `de_0810_fourier_square_history.py` | — | `de-0810-fourier-square-history.mp4` | `chapter08` |
 | `de_0890_fno_spectral_conv.py` | — | `de-0890-fno-spectral-conv.mp4` | `chapter08` |
+| `de_0901_heat_derivation.py` | — | `de-0901-heat-derivation.mp4` | `chapter09` |
+| `de_0902_heat_separation.py` | — | `de-0902-heat-separation.mp4` | `chapter09` |
+| `de_0903_heat_bcs.py` | — | `de-0903-heat-bcs.mp4` | `chapter09` |
+| `de_0904_heat_nonhomog.py` | — | `de-0904-heat-nonhomog.mp4` | `chapter09` |
+| `de_0905_heat_infinite.py` | — | `de-0905-heat-infinite.mp4` | `chapter09` |
+| `de_0906_heat_greens.py` | — | `de-0906-heat-greens.mp4` | `chapter09` |
+| `de_0907_heat_max_principle.py` | — | `de-0907-heat-max-principle.mp4` | `chapter09` |
+| `de_0908_heat_fd_cfl.py` | — | `de-0908-heat-fd-cfl.mp4` | `chapter09` |
+| `de_0909_diffusion_apps.py` | — | `de-0909-diffusion-apps.mp4` | `chapter09` |
+| `de_0910_heat_peak_gallery.py` | — | `de-0910-heat-peak-gallery.mp4` | `chapter09` |
+| `de_0911_heat_brownian_history.py` | — | `de-0911-heat-brownian-history.mp4` | `chapter09` |
+| `de_0990_diffusion_ai.py` | — | `de-0990-diffusion-ai.mp4` | `chapter09` |

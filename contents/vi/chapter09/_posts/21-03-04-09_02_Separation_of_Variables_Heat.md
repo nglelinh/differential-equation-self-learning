@@ -36,6 +36,12 @@ Sinh viên cần nắm phương trình nhiệt, chuỗi Fourier, bài toán tr�
 
 ## Dẫn nhập
 
+### Video ngắn: Tách Biến Phương Trình Truyền Nhiệt
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0902-heat-separation.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách PDE nhiệt thành bài toán không gian và suy giảm thời gian e^(-λt).
+
 Phương pháp tách biến là một kỹ thuật nền tảng của lý thuyết PDE cổ điển. Giả thiết mở đầu tưởng như rất hạn chế: tìm nghiệm có dạng tích của hai hàm một biến, một hàm chỉ phụ thuộc không gian và một hàm chỉ phụ thuộc thời gian. Tuy nhiên, trong các bài toán tuyến tính có miền và điều kiện biên phù hợp, giả thiết này sinh ra một họ mode riêng đủ để tổng hợp nghiệm tổng quát.
 
 Với phương trình nhiệt, kết quả thu được mang ý nghĩa vật lý rõ nét: mỗi mode không gian đại diện cho một dạng phân bố nhiệt cơ bản, còn thừa số thời gian quyết định tốc độ tắt dần của mode đó. Các mode tần số cao tắt nhanh hơn, còn các mode tần số thấp tồn tại lâu hơn — đây là cách diễn đạt định lượng cho hiệu ứng làm mượt của quá trình khuếch tán.

@@ -37,6 +37,12 @@ Sinh viên cần nắm phương trình nhiệt trên đoạn hữu hạn, chuỗ
 
 ## Dẫn nhập
 
+### Video ngắn: Truyền Nhiệt Trên Miền Vô Hạn & Hạt Nhân Gauss
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0905-heat-infinite.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): xung nhiệt ban đầu lan tỏa theo đường cong chuông Gauss.
+
 Trên đoạn hữu hạn, điều kiện biên tạo ra một dãy mode riêng đếm được và bài toán được giải bằng chuỗi Fourier. Khi không còn biên tại $$ x=0 $$ hay $$ x=L $$, phổ tần số không còn rời rạc mà trở thành liên tục trên toàn trục thực. Do đó, biến đổi Fourier thay thế chuỗi Fourier một cách tự nhiên.
 
 Ý tưởng cốt lõi vẫn không đổi: nghiệm vẫn được phân rã thành các mode điều hòa, chỉ khác là chỉ số tần số giờ đây biến thiên liên tục. Đây là bước chuyển quan trọng từ chuỗi Fourier sang biến đổi Fourier trong lý thuyết PDE.

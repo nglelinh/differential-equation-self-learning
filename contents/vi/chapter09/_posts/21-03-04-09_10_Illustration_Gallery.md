@@ -33,6 +33,12 @@ Trang này cũng thuận tiện để ôn tập trước khi chuyển sang Chư�
 
 ### Giải thích: Kiểm chứng nhanh trên đồ thị tương tác tỷ lệ giảm đỉnh nhiệt độ $u_{\max}(t)$
 
+#### Video ngắn: Quy Luật Giảm Đỉnh 1/√t Trong Khi Tổng Nhiệt Bảo Toàn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0910-heat-peak-gallery.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thời gian tăng 4 lần làm đỉnh nhiệt độ giảm một nửa nhưng diện tích giữ nguyên.
+
 Với nguồn điểm ở gốc ($\alpha = 1$), đỉnh nhân nhiệt là $\Phi(0, t) = \frac{1}{\sqrt{4\pi t}}$:
 - Tại $t = 1\text{ s}$: $\Phi(0, 1) \approx \mathbf{0{,}282}$.
 - Tại $t = 4\text{ s}$ (thời gian tăng $4\times$): đỉnh giảm đi đúng $\sqrt{4} = 2\times$ xuống $\mathbf{0{,}141}$, còn độ rộng $\sigma = \sqrt{2t}$ tăng đúng $2\times$ từ $1{,}41$ lên $2{,}83$!

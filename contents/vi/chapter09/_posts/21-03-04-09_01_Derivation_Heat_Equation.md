@@ -36,6 +36,12 @@ Sinh viên cần nắm vững đạo hàm riêng, đạo hàm bậc hai, tích p
 
 ## Dẫn nhập
 
+### Video ngắn: Thiết Lập Phương Trình Truyền Nhiệt Từ Định Luật Fourier
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0901-heat-derivation.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): liên hệ tốc độ biến thiên nhiệt độ u_t với độ cong không gian u_xx.
+
 Trong nhiều tài liệu, phương trình nhiệt thường được viết ngay dưới dạng $$ u_t=\alpha^2u_{xx} $$ hoặc $$ u_t=\alpha^2\Delta u $$ rồi chuyển thẳng sang phần tìm nghiệm. Nếu tiếp cận theo cách đó, người học dễ nhớ công thức mà không hiểu vì sao đạo hàm bậc nhất theo thời gian lại liên hệ với đạo hàm bậc hai theo không gian. Bài học này làm rõ mối liên hệ đó.
 
 Ý tưởng cốt lõi bắt nguồn từ cân bằng vật lý: nhiệt lượng trong một phần vật thể chỉ thay đổi khi có dòng nhiệt truyền qua biên hoặc có nguồn nhiệt sinh ra bên trong. Khi mật độ dòng nhiệt tỉ lệ với độ dốc nhiệt độ, phương trình cân bằng năng lượng tự động dẫn đến đạo hàm bậc hai theo không gian — dấu hiệu toán học đặc trưng của quá trình khuếch tán.

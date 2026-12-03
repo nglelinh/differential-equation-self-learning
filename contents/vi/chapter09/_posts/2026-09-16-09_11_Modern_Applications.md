@@ -35,6 +35,12 @@ Sinh viên cần nắm cách thiết lập phương trình nhiệt, phương ph�
 
 ## Dẫn nhập
 
+### Video ngắn: Mô Hình Khuếch Tán Tạo Sinh (Diffusion Models) Trong AI
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0990-diffusion-ai.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quá trình xuôi làm nhiễu dữ liệu và quá trình ngược tái tạo ảnh.
+
 Phương trình nhiệt $$u_t=\alpha^2 u_{xx}$$ là mô hình liên tục điển hình của quá trình làm mượt: nhân tích phân của nó là hàm Gaussian trải rộng theo thời gian, còn nguyên lý cực đại loại trừ khả năng tự xuất hiện điểm nóng mới bên trong miền ngoài biên parabolic. Hai tính chất nền tảng này hiện đang đóng vai trò trụ cột trong nhiều phương pháp học máy khoa học.
 
 Trong mảng học máy khoa học (SciML), PINN, DeepONet và Fourier neural operator được huấn luyện làm bộ giải khuếch tán và mô hình thay thế theo tham số cho bài toán dẫn nhiệt, dòng chảy trong môi trường xốp và các PDE parabolic liên quan. Hao và cộng sự (*PINNacle*, NeurIPS 2024) đưa các bài toán dẫn nhiệt vào bộ hơn hai mươi chuẩn đánh giá PDE. Li và cộng sự (PINO, [arXiv:2111.03794](https://arxiv.org/abs/2111.03794)) kết hợp học toán tử với phần dư phương trình vật lý để dữ liệu huấn luyện trên lưới thô vẫn được tinh chỉnh trực tiếp bởi toán tử nhiệt.
