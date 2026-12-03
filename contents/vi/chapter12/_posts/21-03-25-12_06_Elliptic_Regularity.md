@@ -35,6 +35,12 @@ Sinh viên cần nắm khái niệm nghiệm yếu, không gian Sobolev, bài to
 
 ## Dẫn nhập
 
+### Video ngắn: Tính Trơn Elliptic — Toán Tử -Δ Làm Phẳng Nghiệm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1206-elliptic-regularity.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): nghiệm yếu của phương trình elliptic tự động nâng bậc trơn lên H² và C^∞.
+
 Khi dữ liệu đầu vào đủ tốt, phương trình elliptic có xu hướng cải thiện độ trơn của nghiệm. Dù ban đầu ta chỉ chứng minh được nghiệm yếu thuộc $$ H^1 $$, các kết quả về tính chính quy cho phép suy ra nghiệm thực chất thuộc $$ H^2 $$, hoặc cao hơn nữa nếu nguồn và biên trơn hơn. Nói cách khác, toán tử elliptic không chỉ đảm bảo tồn tại nghiệm mà còn nâng bậc độ trơn của nghiệm so với dữ liệu nguồn.
 
 

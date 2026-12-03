@@ -35,6 +35,12 @@ Sinh viên cần nắm không gian $$ L^p $$, đạo hàm yếu, định nghĩa 
 
 ## Dẫn nhập
 
+### Video ngắn: Định Lý Nhúng Sobolev & Ngưỡng Số Chiều Tới Hạn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1210-sobolev-embedding.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khi k > n/p, hàm trong không gian Sobolev tự động liên tục.
+
 Định nghĩa không gian Sobolev mới chỉ cho biết đối tượng hàm đang xét, nhưng chưa cho biết những tính chất định tính mà các hàm đó sở hữu. Câu hỏi trọng tâm trong PDE là: khi một hàm thuộc $$ H^1 $$ hoặc $$ W^{1,p} $$, ta có thể suy ra thêm điều gì? Hàm có liên tục không? Giá trị trên biên có xác định không? Một dãy bị chặn trong chuẩn Sobolev có trích ra được dãy con hội tụ mạnh hay không?
 
 Tập hợp các câu trả lời đó tạo nên lý thuyết Sobolev — không phải một định lý đơn lẻ mà là một hệ thống kết quả cho thấy việc kiểm soát đạo hàm yếu đủ để đảm bảo tính khả tích cao hơn (hoặc tính liên tục), tính compact và sự tồn tại của vết biên. Nhờ vậy, không gian Sobolev không chỉ là nơi đặt nghiệm yếu mà còn là công cụ phân tích cấu trúc của nghiệm.

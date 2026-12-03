@@ -36,6 +36,12 @@ Sinh viên cần nắm đạo hàm yếu, các không gian $$ H^1 $$ và $$ H^1_
 
 ## Dẫn nhập
 
+### Video ngắn: Nghiệm Yếu Của PDE Qua Tích Phân Từng Phần
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1204-weak-solutions-pde.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chuyển đạo hàm bậc 2 sang hàm thử trơn để tìm nghiệm trong H¹.
+
 Một PDE cổ điển đòi hỏi nghiệm đủ trơn để mọi đạo hàm xuất hiện trong phương trình đều tồn tại tại từng điểm. Tuy nhiên, nghiệm tự nhiên của nhiều bài toán thực tế chỉ có đạo hàm yếu; nếu giữ nguyên yêu cầu cổ điển, các nghiệm quan trọng này sẽ bị loại bỏ.
 
 Cách tiếp cận nghiệm yếu khắc phục điều này bằng cách nhân PDE với một hàm thử rồi tích phân từng phần để giảm bậc đạo hàm đặt lên nghiệm. Phương trình thu được đòi hỏi ít độ trơn hơn nhưng vẫn bảo toàn nguyên lý cân bằng hoặc bảo toàn của mô hình vật lý.

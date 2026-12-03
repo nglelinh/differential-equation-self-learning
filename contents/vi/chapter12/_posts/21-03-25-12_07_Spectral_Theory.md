@@ -35,6 +35,12 @@ Sinh viên cần nắm không gian Hilbert, tích vô hướng, tính trực gia
 
 ## Dẫn nhập
 
+### Video ngắn: Lý Thuyết Phổ Toán Tử Compact & Hàm Riêng L²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1207-spectral-compact.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): phổ rời rạc của (-Δ)⁻¹ tạo cơ sở trực giao đầy đủ cho không gian nghiệm.
+
 Khi một hệ dao động hoặc khuếch tán được phân tách thành các mode cơ bản, mỗi mode tiến hóa theo quy luật đơn giản hơn rất nhiều. Lý thuyết phổ hệ thống hóa ý tưởng này: thay vì xem toán tử như một khối phức tạp, ta phân rã nó theo các phương riêng mà trên đó tác động của toán tử chỉ quy về phép nhân với một hằng số.
 
 

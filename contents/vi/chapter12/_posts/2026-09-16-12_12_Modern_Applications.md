@@ -35,6 +35,12 @@ Sinh viên cần nắm chuẩn $$L^p$$, đạo hàm yếu, các không gian $$H^
 
 ## Dẫn nhập
 
+### Video ngắn: DeepRitz & Weak PINNs Giải PDE Bằng Dạng Yếu
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1290-deepritz-weak-pinn.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thay tổn thất đạo hàm bậc 2 bằng tích phân năng lượng bậc 1.
+
 Mạng nơ-ron trên lưới chỉ là ánh xạ giữa các không gian hữu hạn chiều, còn neural operator được giới thiệu như ánh xạ giữa các không gian hàm. Tuy nhiên, khẳng định đó chỉ có ý nghĩa toán học khi ta chỉ rõ không gian đầu vào và không gian đầu ra. Kovachki và cộng sự (*JMLR* 24(89), 2023) đã thực hiện điều này bằng cách định nghĩa neural operator như hợp thành của các toán tử tích phân affine và phi tuyến tác động giữa các không gian Banach, chứng minh định lý xấp xỉ phổ quát, đồng thời yêu cầu cùng một bộ tham số áp dụng được ở nhiều mức rời rạc hóa khác nhau.
 
 Lanthaler, Mishra và Karniadakis (*Error estimates for DeepONets*, *Transactions of Mathematics and Its Applications*, 2022) đưa ra các ước lượng tốc độ sai số định lượng theo kích thước mạng trunk và branch trong chuẩn vô hạn chiều. De Hoop, Kovachki, Nelsen và Stuart (*Convergence rates for learning linear operators from noisy data*, *SIAM/ASA JUQ*, 2023; [arXiv:2108.12515](https://arxiv.org/abs/2108.12515)) khảo sát trường hợp tuyến tính như bài toán ngược thống kê trên không gian Hilbert. Tài liệu tổng quan năm 2023 của Boullé và Townsend hệ thống hóa các kết quả này theo ngôn ngữ giải tích.

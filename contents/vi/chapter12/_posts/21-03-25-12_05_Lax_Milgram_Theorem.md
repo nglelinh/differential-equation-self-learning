@@ -37,6 +37,12 @@ Sinh viên cần nắm không gian Hilbert, phiếm hàm tuyến tính liên t�
 
 ## Dẫn nhập
 
+### Video ngắn: Định Lý Lax–Milgram & Tính Coercive
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1205-lax-milgram.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tính coercive bảo đảm tồn tại và duy nhất nghiệm yếu trên đáy năng lượng.
+
 Sau khi chuyển PDE sang dạng yếu, ta không còn giải trực tiếp một phương trình vi phân từng điểm mà giải đẳng thức song tuyến tính $$ a(u,v)=F(v) $$. Ba câu hỏi đặt ra là: bài toán có nghiệm hay không, nghiệm có duy nhất hay không, và nghiệm có phụ thuộc liên tục vào dữ liệu hay không? Định lý Lax–Milgram trả lời đồng thời cả ba câu hỏi trong một khuôn khổ gọn gàng.
 
 

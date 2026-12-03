@@ -35,6 +35,12 @@ Sinh viên cần nắm không gian $$ L^p $$, đạo hàm yếu, chuẩn, tích 
 
 ## Dẫn nhập
 
+### Video ngắn: Không Gian Sobolev H¹ & Năng Lượng Toàn Phần
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1203-sobolev-spaces.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chuẩn H¹ kiểm soát đồng thời cả giá trị hàm và đạo hàm yếu.
+
 Khi nghiên cứu PDE, chỉ biết hàm có tích phân hữu hạn trong $$ L^p $$ thường chưa đủ; ta cần kiểm soát thêm độ dốc, độ cong hoặc các đạo hàm bậc cao hơn. Tuy nhiên, nếu đòi hỏi đạo hàm cổ điển thì lớp hàm lại quá hẹp và loại bỏ nhiều nghiệm có ý nghĩa vật lý. Không gian Sobolev giải quyết cân bằng này: đủ rộng để chứa nghiệm yếu nhưng vẫn đủ chặt để bảo toàn cấu trúc hình học và năng lượng.
 
 

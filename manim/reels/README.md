@@ -130,3 +130,16 @@
 | `de_1109_discrete_mean_gallery.py` | — | `de-1109-discrete-mean-gallery.mp4` | `chapter11` |
 | `de_1110_laplace_newton_history.py` | — | `de-1110-laplace-newton-history.mp4` | `chapter11` |
 | `de_1190_pinn_harmonic_ml.py` | — | `de-1190-pinn-harmonic-ml.mp4` | `chapter11` |
+| `de_1201_lp_spaces.py` | — | `de-1201-lp-spaces.mp4` | `chapter12` |
+| `de_1202_weak_derivatives.py` | — | `de-1202-weak-derivatives.mp4` | `chapter12` |
+| `de_1203_sobolev_spaces.py` | — | `de-1203-sobolev-spaces.mp4` | `chapter12` |
+| `de_1204_weak_solutions_pde.py` | — | `de-1204-weak-solutions-pde.mp4` | `chapter12` |
+| `de_1205_lax_milgram.py` | — | `de-1205-lax-milgram.mp4` | `chapter12` |
+| `de_1206_elliptic_regularity.py` | — | `de-1206-elliptic-regularity.mp4` | `chapter12` |
+| `de_1207_spectral_compact.py` | — | `de-1207-spectral-compact.mp4` | `chapter12` |
+| `de_1208_distributions_dirac.py` | — | `de-1208-distributions-dirac.mp4` | `chapter12` |
+| `de_1209_minkowski_holder.py` | — | `de-1209-minkowski-holder.mp4` | `chapter12` |
+| `de_1210_sobolev_embedding.py` | — | `de-1210-sobolev-embedding.mp4` | `chapter12` |
+| `de_1211_h1_energy_blowup.py` | — | `de-1211-h1-energy-blowup.mp4` | `chapter12` |
+| `de_1212_weierstrass_history.py` | — | `de-1212-weierstrass-history.mp4` | `chapter12` |
+| `de_1290_deepritz_weak_pinn.py` | — | `de-1290-deepritz-weak-pinn.mp4` | `chapter12` |

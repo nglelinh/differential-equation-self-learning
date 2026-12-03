@@ -37,6 +37,12 @@ Sinh viên cần nắm đạo hàm cổ điển, tích phân từng phần, hàm
 
 ## Dẫn nhập
 
+### Video ngắn: Đạo Hàm Yếu Của Hàm Gấp Khúc |x|
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1202-weak-derivatives.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): làm trơn góc gãy của |x| bằng tích phân từng phần với hàm thử.
+
 Trong nhiều bài toán thực tế, nghiệm không trơn mà có thể xuất hiện góc nhọn, điểm gãy hoặc thay đổi đột ngột. Nếu giữ chặt khái niệm đạo hàm cổ điển, ta sẽ phải loại bỏ các hàm này vì chúng không khả vi tại mọi điểm.
 
 Đạo hàm yếu khắc phục hạn chế đó bằng cách không tính trực tiếp độ dốc tại từng điểm mà khảo sát cách hàm tương tác với mọi hàm thử trơn. Thông qua tích phân từng phần, phép lấy đạo hàm được chuyển sang hàm thử; nếu đẳng thức tích phân vẫn đúng với mọi hàm thử, ta xác định được đạo hàm theo nghĩa rộng hơn.

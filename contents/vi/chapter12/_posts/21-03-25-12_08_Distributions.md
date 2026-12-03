@@ -35,6 +35,12 @@ Sinh viên cần nắm không gian hàm thử $$ C_c^\infty(\Omega) $$, đạo h
 
 ## Dẫn nhập
 
+### Video ngắn: Lý Thuyết Phân Bố & Dãy Xung Hội Tụ Về Dirac δ(x)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1208-distributions-dirac.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cho phép lấy đạo hàm vô hạn lần mọi hàm gián đoạn qua hàm thử.
+
 Nhiều đối tượng vật lý quen thuộc không thể biểu diễn bằng hàm thông thường: điện tích điểm, xung lực tức thời hay khối lượng tập trung tại một điểm. Lý thuyết phân phối giải quyết vấn đề này bằng cách không mô tả đối tượng thông qua giá trị tại từng điểm, mà thông qua tác động tuyến tính của nó lên các hàm thử trơn.
 
 

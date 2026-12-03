@@ -38,6 +38,12 @@ Trang này cũng hữu ích để ôn tập trước các chương tiếp theo v
 
 ### Giải thích: Tính tay tốc độ bùng nổ năng lượng $H^1$ khi xấp xỉ một bước nhảy
 
+#### Video ngắn: Bùng Nổ Năng Lượng H¹ Tại Bước Nhảy Gián Đoạn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1211-h1-energy-blowup.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dốc 1/ε làm chuẩn ||u_ε'||_{L²}² bùng nổ, chứng minh bước nhảy không thuộc H¹.
+
 Xét hàm dốc chuyển tiếp mượt từ $0$ lên $1$ trong khoảng rộng $\varepsilon > 0$:
 $$H_\varepsilon(x) = \begin{cases} 0, & x < 0, \\ x/\varepsilon, & 0 \le x \le \varepsilon, \\ 1, & x > \varepsilon. \end{cases}$$
 Trên đoạn $[-1, 1]$ với $\varepsilon = 0{,}01$:

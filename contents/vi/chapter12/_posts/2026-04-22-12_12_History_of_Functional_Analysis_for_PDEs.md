@@ -36,6 +36,12 @@ Sobolev đã đề xuất một cách tiếp cận mới: thay vì hỏi hàm c�
 
 ### Giải thích: Phản ví dụ kinh điển của Weierstrass phơi bày "lỗ hổng" của không gian $C^1$
 
+#### Video ngắn: Lỗ Hổng Weierstrass & Sự Ra Đời Của Không Gian Hilbert
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1212-weierstrass-history.mp4"></video>
+
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vì sao nguyên lý biến phân cần tính đầy đủ của không gian Sobolev H¹.
+
 Xét bài toán cực tiểu hóa phiếm hàm năng lượng sau trên các hàm khả vi liên tục $u \in C^1([-1, 1])$ thỏa mãn $u(-1) = -1$ và $u(1) = 1$:
 $$I(u) = \int_{-1}^{1} x^2 \big(u'(x)\big)^2\,dx \ge 0.$$
 1. **Dựng dãy hàm trơn tiến gần $0$**: Chọn $u_n(x) = \frac{\arctan(nx)}{\arctan(n)}$. Dễ thấy $u_n(-1) = -1$, $u_n(1) = 1$, và:
