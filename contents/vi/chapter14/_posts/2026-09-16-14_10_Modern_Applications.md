@@ -33,6 +33,10 @@ Bài học tùy chọn này trình bày cách nhìn nhận Fourier neural operat
 
 Sinh viên cần nắm vững bộ nhân Fourier, các lớp ký hiệu, phép hợp thành toán tử giả vi phân (ΨDO) và khái niệm parametrix elliptic. Bài ôn tập về bộ nhân Fourier ở đầu chương là phần chuẩn bị phù hợp.
 
+### Video ngắn: Toán Tử Neural (FNO / Neural PDO) Trong Học Máy Vật Lý
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1490-neural-pdo-operators.mp4"></video>
+
 ## Dẫn nhập
 
 Ở xấp xỉ bậc nhất, một toán tử giả vi phân cổ điển là một bộ nhân Fourier có ký hiệu $$a(x,\xi)$$ biến thiên chậm theo $$x$$ và có các đạo hàm theo $$\xi$$ được kiểm soát. Một lớp Fourier neural operator hoạt động như một bộ nhân Fourier với ký hiệu là mảng tham số huấn luyện $$R_\xi$$, theo sau bởi một phép biến đổi phi tuyến tác động từng điểm. Phép tương tự này không hoàn toàn đồng nhất — tính phi tuyến và dải tần hữu hạn đưa mô hình ra ngoài khuôn khổ phép tính ΨDO tuyến tính — nhưng đây là cách nhìn rất hữu ích. Nó giải thích vì sao FNO hoạt động hiệu quả trên các bài toán elliptic và parabolic bất biến tịnh tiến, vì sao mô hình gặp khó khăn với hệ số không trơn, và vì sao aliasing là một vấn đề mang bản chất vi cục bộ chứ không đơn thuần là lỗi số học.

@@ -35,6 +35,10 @@ Bài học này giải thích vì sao không phải ký hiệu (symbol) nào cũ
 
 Sinh viên nên nắm khái niệm ký hiệu tổng quát $$ a(x,\xi) $$, đạo hàm riêng nhiều biến, và trực giác rằng hành vi của toán tử ở tần số cao phụ thuộc vào tốc độ tăng hoặc giảm của ký hiệu khi $$ \lvert \xi\rvert $$ lớn.
 
+### Video ngắn: Lớp Ký Hiệu S^m(ℝⁿ × ℝⁿ) & Tốc Độ Tắt
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1403-symbol-classes-sm.mp4"></video>
+
 ## Dẫn nhập
 
 Một ký hiệu tùy ý có thể biến thiên quá thất thường: tăng trưởng quá nhanh, dao động quá mạnh, hoặc mất kiểm soát khi lấy đạo hàm. Khi đó, toán tử tương ứng sẽ khó hợp thành, khó xác định toán tử liên hợp và khó khảo sát tính chính quy. Vì vậy, ta cần phân loại các ký hiệu thành những lớp có điều kiện tăng trưởng và độ trơn rõ ràng.

@@ -35,6 +35,10 @@ Bài học tùy chọn này khép lại chương bằng cách nhìn lại tính 
 
 Sinh viên nên nắm vững không gian Sobolev, tính elliptic, khái niệm parametrix và nguyên tắc rằng toán tử bậc âm làm tăng độ chính quy. Đây là bài tổng hợp giúp kết nối toàn bộ nội dung của chương vào một kết quả thống nhất.
 
+### Video ngắn: Chính Quy Elliptic Qua Ký Hiệu Giả Vi Phân
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1408-elliptic-regularity-pdo.mp4"></video>
+
 ## Dẫn nhập
 
 Ở các chương trước, tính chính quy elliptic thường được chứng minh thông qua ước lượng năng lượng, tích phân từng phần và lập luận nâng bậc (bootstrap) khá dài. Phép tính giả vi phân mang lại một cách tiếp cận gọn gàng hơn: nếu một toán tử elliptic có parametrix, thì nghiệm của phương trình chỉ sai khác ảnh của vế phải qua một toán tử bậc âm đúng một thành phần làm trơn. Nhờ đó, tính chính quy hiện ra gần như trực tiếp.

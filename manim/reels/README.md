@@ -155,3 +155,15 @@
 | `de_1309_convergence_order_gallery.py` | — | `de-1309-convergence-order-gallery.mp4` | `chapter13` |
 | `de_1310_euler_rk4_history.py` | — | `de-1310-euler-rk4-history.mp4` | `chapter13` |
 | `de_1390_diff_solvers_ai.py` | — | `de-1390-diff-solvers-ai.mp4` | `chapter13` |
+| `de_1400_helmholtz_multiplier.py` | — | `de-1400-helmholtz-multiplier.mp4` | `chapter14` |
+| `de_1401_motivation_beyond_pde.py` | — | `de-1401-motivation-beyond-pde.mp4` | `chapter14` |
+| `de_1402_fourier_symbol_map.py` | — | `de-1402-fourier-symbol-map.mp4` | `chapter14` |
+| `de_1403_symbol_classes_sm.py` | — | `de-1403-symbol-classes-sm.mp4` | `chapter14` |
+| `de_1404_pdo_definition.py` | — | `de-1404-pdo-definition.mp4` | `chapter14` |
+| `de_1405_composition_adjoints.py` | — | `de-1405-composition-adjoints.mp4` | `chapter14` |
+| `de_1406_elliptic_parametrix.py` | — | `de-1406-elliptic-parametrix.mp4` | `chapter14` |
+| `de_1407_pdo_on_manifolds.py` | — | `de-1407-pdo-on-manifolds.mp4` | `chapter14` |
+| `de_1408_elliptic_regularity_pdo.py` | — | `de-1408-elliptic-regularity-pdo.mp4` | `chapter14` |
+| `de_1409_symbol_decay_gallery.py` | — | `de-1409-symbol-decay-gallery.mp4` | `chapter14` |
+| `de_1410_pdo_calderon_history.py` | — | `de-1410-pdo-calderon-history.mp4` | `chapter14` |
+| `de_1490_neural_pdo_operators.py` | — | `de-1490-neural-pdo-operators.mp4` | `chapter14` |

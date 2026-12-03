@@ -33,6 +33,10 @@ Bài học này trình bày định nghĩa chính thức của toán tử giả 
 
 Sinh viên nên nắm khái niệm ký hiệu $$ a(x,\xi) $$, biến đổi Fourier và trực giác xem toán tử qua cách xử lý từng thành phần tần số. Kiến thức cơ bản về không gian Schwartz $$ \mathcal{S}(\mathbb{R}^n) $$ gồm các hàm trơn suy giảm nhanh cũng rất hữu ích.
 
+### Video ngắn: Định Nghĩa Toán Tử Giả Vi Phân p(x, D)u
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1404-pdo-definition.mp4"></video>
+
 ## Dẫn nhập
 
 Sau khi có ngôn ngữ ký hiệu, câu hỏi trọng tâm đặt ra là: từ một ký hiệu cho trước $$ a(x,\xi) $$, làm thế nào để dựng lại toán tử tương ứng? Câu trả lời là một tích phân dao động kết hợp đồng thời biến vị trí và biến tần số.

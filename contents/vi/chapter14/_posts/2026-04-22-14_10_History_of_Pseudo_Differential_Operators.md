@@ -34,6 +34,10 @@ Tại New York vào đầu thập niên 1960, Louis Nirenberg và Joseph Kohn l�
 Xét toán tử $$1-\partial_x^2$$. Trong miền Fourier, phép lấy đạo hàm chuyển thành phép nhân với $$i\xi$$, nên toán tử này có ký hiệu là $$1+\xi^2$$. Khi muốn tìm một nghịch đảo gần đúng, ta tự nhiên dẫn tới ký hiệu $$\frac{1}{1+\xi^2}$$, nhưng đối tượng này không còn tương ứng với một toán tử vi phân cổ điển. Ví dụ đơn giản này giải thích lý do toán tử giả vi phân ra đời: nó cung cấp một khuôn khổ chặt chẽ cho các phép toán “gần nghịch đảo”, cho bài toán tính chính quy và cho việc phân tích hành vi đồng thời theo vị trí lẫn tần số mà PDE hiện đại đòi hỏi.
 
 
+#### Video ngắn: Lịch Sử Toán Tử Giả Vi Phân — Calderón, Zygmund & Hörmander
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1410-pdo-calderon-history.mp4"></video>
+
 ### Giải thích: Vì sao nghịch đảo của toán tử vi phân $1 - \Delta$ buộc ta phải phát minh $\Psi$DO?
 
 Xét phương trình $(1 - \Delta)u = f$ trên $\mathbb{R}^n$:

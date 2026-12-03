@@ -33,6 +33,10 @@ Bài học này mở đầu chương về toán tử giả vi phân bằng cách
 
 Sinh viên nên nắm vững biến đổi Fourier ở mức cơ bản, các toán tử vi phân tuyến tính quen thuộc như $$ \partial_x $$ và $$ -\Delta $$, cùng trực giác về tính chính quy và tính elliptic từ các chương trước (được ôn lại trong Bài 14.00). Ngoài ra, cần ghi nhớ rằng trong PDE, ta không chỉ quan tâm độ lớn của hàm mà còn quan tâm hàm dao động ở những thang tần số nào.
 
+### Video ngắn: Vượt Ra Ngoài PDE Cổ Điển — Toán Tử Giả Vi Phân
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1401-motivation-beyond-pde.mp4"></video>
+
 ## Dẫn nhập
 
 Các toán tử vi phân cổ điển đóng vai trò nền tảng trong phần lớn khóa học: chúng biểu diễn các quy luật vật lý qua đạo hàm, dẫn tới phương trình nhiệt, phương trình sóng, phương trình Laplace, phương trình Poisson và lý thuyết chính quy cơ bản. Tuy nhiên, khi đi sâu vào các bài toán về nghịch đảo xấp xỉ, tính chính quy tinh và phân tích điểm kỳ dị, ta sớm gặp một rào cản: nhiều toán tử quan trọng không còn nằm trong lớp toán tử vi phân.

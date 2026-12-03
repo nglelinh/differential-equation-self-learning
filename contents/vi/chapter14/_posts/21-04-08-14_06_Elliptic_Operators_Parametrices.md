@@ -34,6 +34,10 @@ Bài học này là trọng tâm của chương. Sau bài học, sinh viên cầ
 
 Sinh viên nên nắm vững ký hiệu chính, bậc của toán tử và phép tính hợp thành. Đồng thời, cần nhớ từ các chương trước rằng tính elliptic gắn liền với khả năng “khả nghịch ở tần số cao” và thường kéo theo tính chính quy của nghiệm.
 
+### Video ngắn: Toán Tử Elliptic & Tham Số Nghịch Đảo (Parametrix)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1406-elliptic-parametrix.mp4"></video>
+
 ## Dẫn nhập
 
 Trong lý thuyết PDE cổ điển, toán tử elliptic được nhận diện thông qua điều kiện không triệt tiêu của phần bậc cao nhất. Khi chuyển sang ngôn ngữ ký hiệu, ý tưởng này trở nên rất rõ ràng: nếu ký hiệu chính không triệt tiêu ở tần số cao, ta có thể dựng một ký hiệu nghịch đảo xấp xỉ, và từ đó thu được toán tử nghịch đảo gần đúng gọi là parametrix.

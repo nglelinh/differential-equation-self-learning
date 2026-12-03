@@ -37,6 +37,10 @@ Bài học này giải thích vì sao các toán tử giả vi phân tạo thàn
 
 Sinh viên nên nắm khái niệm ký hiệu, lớp $$ S^m_{1,0} $$ và định nghĩa cơ bản của $$ \operatorname{Op}(a) $$. Kiến thức về toán tử liên hợp trong không gian Hilbert cùng trực giác từ đại số tuyến tính cũng rất hữu ích.
 
+### Video ngắn: Tích Hợp Thành & Toán Tử Liên Hợp Trong PDO
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1405-composition-adjoints.mp4"></video>
+
 ## Dẫn nhập
 
 Một lý thuyết toán tử chỉ thực sự phát huy hiệu quả khi nó đóng dưới các phép toán tự nhiên: hợp thành hai toán tử, lấy toán tử liên hợp và so sánh với toán tử đồng nhất. Với toán tử vi phân, các tính chất này đã quen thuộc; điểm đáng chú ý là toán tử giả vi phân cũng sở hữu một phép tính tương tự với cấu trúc phong phú hơn.

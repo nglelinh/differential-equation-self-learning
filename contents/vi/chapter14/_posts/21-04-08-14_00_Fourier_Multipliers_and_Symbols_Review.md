@@ -38,6 +38,10 @@ Chương 14 thường gây khó khăn không phải vì toán tử giả vi phâ
 Sinh viên cần nắm vững biến đổi Fourier ở mức độ Chương 08, các toán tử vi phân cổ điển từ những chương PDE trước đó, cùng ý tưởng cơ bản về tính elliptic qua phương trình Laplace và Poisson. Bài học này không đòi hỏi người học phải biết trước phép tính ký hiệu đầy đủ; ngược lại, nó đóng vai trò chuẩn bị cho Bài 14.01 và 14.02.
 
 
+#### Video ngắn: Nhân Tử Fourier & Tác Động Của Toán Tử Helmholtz
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1400-helmholtz-multiplier.mp4"></video>
+
 ### Giải thích: Tính tay tác động của toán tử Helmholtz và bộ nhân nghịch đảo lên một sóng phẳng
 
 Xét toán tử vi phân $P = -\partial_x^2 + 4 = D_x^2 + 4$ trên $\mathbb{R}$ (với $D_x = -i\partial_x$):

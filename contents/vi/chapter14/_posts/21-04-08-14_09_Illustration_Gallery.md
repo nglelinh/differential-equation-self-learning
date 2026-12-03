@@ -36,6 +36,10 @@ Nên xem lần lượt các minh họa theo đúng thứ tự bài học. Sau m�
 Trang này cũng tạo cầu nối tự nhiên sang Chương 15, nơi góc nhìn ký hiệu được phát triển sâu hơn theo hướng hình học và vi địa phương.
 
 
+#### Video ngắn: Thư Viện Tốc Độ Suy Giảm Ký Hiệu Bậc m
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1409-symbol-decay-gallery.mp4"></video>
+
 ### Giải thích: So sánh bằng số tốc độ suy giảm của ký hiệu bậc $-2$ và ký hiệu làm trơn $S^{-\infty}$
 
 Hãy đánh giá hai ký hiệu tại hai mốc tần số $|\xi| = 10$ và $|\xi| = 100$:

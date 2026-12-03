@@ -34,6 +34,10 @@ Bài học này thiết lập cầu nối quan trọng nhất của chương: t�
 
 Sinh viên nên nắm vững biến đổi Fourier ở mức tính toán cơ bản, quy tắc lấy đạo hàm dưới dấu tích phân, và các toán tử vi phân quen thuộc như $$ \partial_x $$ và $$ -\Delta $$. Đồng thời, cần ghi nhớ rằng trong không gian tần số, các mode dao động khác nhau được tách biệt rõ ràng.
 
+### Video ngắn: Phép Biến Đổi Fourier & Ký Hiệu p(x, ξ)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1402-fourier-symbol-map.mp4"></video>
+
 ## Dẫn nhập
 
 Biến đổi Fourier mang lại một cách tiếp cận rất hiệu quả cho phương trình đạo hàm riêng (PDE): thay vì xử lý trực tiếp phép lấy đạo hàm, ta chuyển sang miền tần số nơi nhiều toán tử có dạng đại số đơn giản. Với phép lấy đạo hàm, biến đổi Fourier chuyển nó thành phép nhân theo biến tần số, và từ đó khái niệm ký hiệu xuất hiện một cách tự nhiên.
