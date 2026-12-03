@@ -34,6 +34,10 @@ Tại Lund vào cuối thập niên 1960, Lars Hörmander theo đuổi một câ
 Xét hàm bậc thang có một bước nhảy tại $$x=0$$. Theo nghĩa cổ điển, ta biết hàm có kỳ dị tại $$0$$. Giải tích vi địa phương đặt câu hỏi tinh hơn: kỳ dị đó biểu hiện theo những hướng tần số nào? Với phương trình sóng, cấu trúc còn rõ nét hơn: kỳ dị không đứng yên mà lan truyền dọc theo các đường song đặc trưng (bicharacteristics) trong không gian pha. Chính từ nhu cầu mô tả kỳ dị bằng cả vị trí lẫn hướng mà tập mặt sóng, toán tử tích phân Fourier và giải tích bán cổ điển ra đời. Chương 15 trình bày cách giải tích hiện đại mô tả sự chuyển động của tính không trơn.
 
 
+#### Video ngắn: Lịch Sử Vi Địa Phương — Sato, Hörmander & Duistermaat
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1512-hormander-history.mp4"></video>
+
 ### Giải thích: So sánh Giá kỳ dị cổ điển và Tập Mặt sóng $\operatorname{WF}$ của một cạnh nhảy 2D
 
 Xét ảnh đen–trắng 2D có một bờ cạnh thẳng đứng dọc trục $y$: $u(x_1, x_2) = H(x_1)$ (bằng $0$ bên trái $x_1 < 0$, bằng $1$ bên phải $x_1 > 0$):

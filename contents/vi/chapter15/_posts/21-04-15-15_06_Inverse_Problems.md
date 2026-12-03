@@ -35,6 +35,10 @@ Bài học tùy chọn này giới thiệu bài toán ngược như một hướ
 
 Sinh viên nên nắm định lý lan truyền kỳ dị, các phương trình sóng và elliptic cơ bản cùng trực giác về dữ liệu đo có nhiễu. Điểm khác biệt cốt lõi là trong bài toán thuận, mô hình và tham số đã biết trước; còn trong bài toán ngược, chính cấu trúc ẩn của hệ là đối tượng cần tìm.
 
+### Video ngắn: Bài Toán Ngược & Khuếch Đại Nhiễu
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1506-inverse-problems.mp4"></video>
+
 ## Dẫn nhập
 
 Trong bài toán thuận, ta biết phương trình, hệ số và nguồn, từ đó tính ra nghiệm hoặc dữ liệu quan sát. Trong bài toán ngược, chiều suy luận đảo lại: từ dữ liệu đo ở bên ngoài, ta tìm cách suy ra cấu trúc bên trong. Đây là bản chất của chụp cắt lớp vi tính, địa chấn phản xạ, siêu âm, radar và nhiều kỹ thuật đo đạc hiện đại.

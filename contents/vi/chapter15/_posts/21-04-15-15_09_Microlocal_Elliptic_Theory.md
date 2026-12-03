@@ -35,6 +35,10 @@ Bài học tùy chọn này trình bày lý thuyết elliptic ở cấp độ vi
 
 Sinh viên nên nắm vững ký hiệu chính của toán tử vi phân và toán tử giả vi phân, tập đặc trưng (characteristic set), tập mặt sóng và trực giác về tính chính quy vi địa phương từ Bài 15.01 và 15.02. Kiến thức về PDE elliptic cổ điển ở Chương 11 và Chương 14 sẽ giúp đối chiếu rõ bước mở rộng sang ngôn ngữ vi địa phương.
 
+### Video ngắn: Lý Thuyết Elliptic Vi Địa Phương
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1509-microlocal-elliptic.mp4"></video>
+
 ## Dẫn nhập
 
 Trong lý thuyết PDE cổ điển, toán tử elliptic có tính làm trơn rõ rệt: vế phải trơn kéo theo nghiệm trơn hơn. Khi chuyển sang giải tích vi địa phương, câu hỏi được tinh chỉnh từ “nghiệm có trơn gần điểm $$ x_0 $$ không?” thành “nghiệm có trơn tại điểm $$ x_0 $$ theo hướng tần số $$ \xi_0 $$ hay không?”. Tính elliptic lúc này trở thành một tính chất cục bộ của ký hiệu trên không gian pha.

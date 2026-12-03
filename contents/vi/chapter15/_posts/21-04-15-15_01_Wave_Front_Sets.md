@@ -33,6 +33,10 @@ Bài học này mở đầu chương giải tích vi địa phương bằng khá
 
 Sinh viên nên nắm vững phân phối, biến đổi Fourier, hàm cắt trơn, giá kỳ dị và trực giác rằng một hàm có thể trơn theo một số hướng nhưng không trơn theo các hướng khác (đã ôn tập ở Bài 15.00). Nếu các chương trước chủ yếu xét tính chính quy theo vị trí, thì ở đây ta xét tinh hơn: đồng thời theo vị trí và theo hướng trong không gian đối ngẫu.
 
+### Video ngắn: Tập Mặt Sóng WF(u) Trong Không Gian Pha
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1501-wave-front-set.mp4"></video>
+
 ## Dẫn nhập
 
 Giá kỳ dị chỉ cho biết một phân phối không trơn ở đâu, chứ chưa cho biết nó không trơn theo hướng nào. Thông tin hướng này lại giữ vai trò quyết định đối với cách kỳ dị lan truyền dưới tác động của PDE: một góc nhọn, một biên cạnh hay một nguồn điểm có thể nằm tại cùng một vị trí nhưng có cấu trúc tần số rất khác nhau.

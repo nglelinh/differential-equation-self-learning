@@ -167,3 +167,17 @@
 | `de_1409_symbol_decay_gallery.py` | — | `de-1409-symbol-decay-gallery.mp4` | `chapter14` |
 | `de_1410_pdo_calderon_history.py` | — | `de-1410-pdo-calderon-history.mp4` | `chapter14` |
 | `de_1490_neural_pdo_operators.py` | — | `de-1490-neural-pdo-operators.mp4` | `chapter14` |
+| `de_1500_microlocal_prereq.py` | — | `de-1500-microlocal-prereq.mp4` | `chapter15` |
+| `de_1501_wave_front_set.py` | — | `de-1501-wave-front-set.mp4` | `chapter15` |
+| `de_1502_propagation_singularities.py` | — | `de-1502-propagation-singularities.mp4` | `chapter15` |
+| `de_1503_fourier_integral_operators.py` | — | `de-1503-fourier-integral-operators.mp4` | `chapter15` |
+| `de_1504_semiclassical_analysis.py` | — | `de-1504-semiclassical-analysis.mp4` | `chapter15` |
+| `de_1505_spectral_asymptotics_weyl.py` | — | `de-1505-spectral-asymptotics-weyl.mp4` | `chapter15` |
+| `de_1506_inverse_problems.py` | — | `de-1506-inverse-problems.mp4` | `chapter15` |
+| `de_1507_quantum_mechanics_commutator.py` | — | `de-1507-quantum-mechanics-commutator.mp4` | `chapter15` |
+| `de_1508_research_super_resolution.py` | — | `de-1508-research-super-resolution.mp4` | `chapter15` |
+| `de_1509_microlocal_elliptic.py` | — | `de-1509-microlocal-elliptic.mp4` | `chapter15` |
+| `de_1510_dirac_operators.py` | — | `de-1510-dirac-operators.mp4` | `chapter15` |
+| `de_1511_phase_space_gallery.py` | — | `de-1511-phase-space-gallery.mp4` | `chapter15` |
+| `de_1512_hormander_history.py` | — | `de-1512-hormander-history.mp4` | `chapter15` |
+| `de_1590_learned_inverse_microlocal.py` | — | `de-1590-learned-inverse-microlocal.mp4` | `chapter15` |

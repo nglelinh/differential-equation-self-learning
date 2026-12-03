@@ -32,6 +32,10 @@ Bài học tùy chọn này giới thiệu toán tử Dirac trong Chương 15 nh
 
 Sinh viên nên nắm toán tử elliptic, ký hiệu chính, tính chính quy vi địa phương, biến đổi Fourier, không gian Hilbert và trực giác cơ bản về spinor hoặc tối thiểu là dạng vi phân (differential forms). Nếu chưa học sâu hình học spin, có thể dùng toán tử Hodge–Dirac $$d+d^*$$ làm mô hình dẫn nhập trước khi chuyển sang toán tử Dirac hình học trên đa tạp spin.
 
+### Video ngắn: Toán Tử Dirac D & Định Lý Chỉ Số
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1510-dirac-operators.mp4"></video>
+
 ## Dẫn nhập
 
 Các chương trước chủ yếu làm việc với những toán tử bậc hai như toán tử Laplace, toán tử sóng và toán tử Schrödinger. Khi toán học và vật lý đi sâu hơn, một câu hỏi tự nhiên được đặt ra: liệu có thể dựng một toán tử bậc nhất sao cho bình phương của nó là một toán tử kiểu Laplace hay không? Một toán tử như vậy sẽ tinh hơn, nhạy hơn với cấu trúc hình học và giàu đối xứng hơn.

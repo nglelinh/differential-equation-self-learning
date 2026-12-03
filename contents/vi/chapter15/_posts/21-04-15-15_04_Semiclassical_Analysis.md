@@ -35,6 +35,10 @@ Bài học tùy chọn này giới thiệu giải tích bán cổ điển (semic
 
 Sinh viên nên nắm biến đổi Fourier, toán tử giả vi phân, trực giác cơ học Hamilton và phương trình Schrödinger cơ bản. Kiến thức về lý thuyết phổ và tập mặt sóng cũng hỗ trợ tốt cho việc hiểu thang đo mới do tham số nhỏ tạo ra.
 
+### Video ngắn: Giải Tích Bán Cổ Điển (h → 0) & Phép Xấp Xỉ WKB
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1504-semiclassical-analysis.mp4"></video>
+
 ## Dẫn nhập
 
 Giải tích bán cổ điển nghiên cứu hành vi của nghiệm PDE khi một tham số nhỏ — thường ký hiệu $$ h $$ hoặc $$ \hbar $$ — tiến về 0. Trong vật lý, đây là giới hạn chuyển từ cơ học lượng tử sang cơ học cổ điển; trong giải tích, đây cũng là cách khảo sát chế độ tần số rất cao hay bước sóng rất ngắn. Nhờ đó, giải tích bán cổ điển trở thành giao điểm của PDE, lý thuyết phổ và động lực học Hamilton.

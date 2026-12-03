@@ -38,6 +38,10 @@ Thực chất, các mảnh ghép nền tảng đều đã quen thuộc: phân ph
 Sinh viên nên nắm vững giải tích cơ bản, giải tích nhiều biến và biến đổi Fourier ở mức độ Chương 08. Việc đã học phân phối ở Chương 12 và ký hiệu ở Chương 14 là lợi thế lớn, nhưng bài học này sẽ hệ thống lại đầy đủ các phần cần thiết cho đầu Chương 15.
 
 
+#### Video ngắn: Tắt Fourier — Hàm Trơn C∞ vs Góc Gãy
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1500-microlocal-prereq.mp4"></video>
+
 ### Giải thích: So sánh tốc độ tắt Fourier của một hàm có góc gãy vs. một hàm trơn vô hạn
 
 Đối chiếu hai hàm rất quen thuộc trên $\mathbb{R}$ đều tắt nhanh khi $|x| \to \infty$:

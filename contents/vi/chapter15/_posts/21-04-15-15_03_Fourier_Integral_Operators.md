@@ -33,6 +33,10 @@ Bài học này giới thiệu toán tử tích phân Fourier (FIO) như lớp t
 
 Sinh viên nên nắm toán tử giả vi phân, tập mặt sóng và trực giác rằng sự lan truyền kỳ dị đòi hỏi lớp toán tử tổng quát hơn phép lọc tần số cục bộ. Kiến thức trực giác về pha dao động và phương trình Hamilton–Jacobi cũng rất hữu ích.
 
+### Video ngắn: Toán Tử Tích Phân Fourier (FIO) & Pha Dừng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1503-fourier-integral-operators.mp4"></video>
+
 ## Dẫn nhập
 
 Toán tử giả vi phân rất hiệu quả nhưng về bản chất vẫn hành xử như các bộ lọc tần số cục bộ (giữ nguyên vị trí của tập mặt sóng). Trong các bài toán truyền sóng, điều đó chưa đủ vì sóng còn bị dịch chuyển, xoay pha, hội tụ, tán xạ và biến đổi hình học. Để mô tả các quá trình này, ta mở rộng sang lớp toán tử tích phân Fourier (FIO).

@@ -33,6 +33,10 @@ Bài học tùy chọn này kết nối các ý tưởng của Chương 15 với
 
 Sinh viên nên nắm không gian Hilbert, bài toán trị riêng, toán tử tự liên hợp và phương trình Schrödinger cơ bản. Kiến thức về giải tích bán cổ điển và tiệm cận phổ từ các bài trước sẽ giúp liên kết nội dung bài học thành một bức tranh thống nhất.
 
+### Video ngắn: Cơ Học Lượng Tử & Giao Hoán Tử [x̂, p̂] = iħ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1507-quantum-mechanics-commutator.mp4"></video>
+
 ## Dẫn nhập
 
 Cơ học lượng tử là lĩnh vực mà lý thuyết toán tử không chỉ đóng vai trò công cụ toán học mà trực tiếp là ngôn ngữ diễn tả vật lý: trạng thái hệ được biểu diễn bởi hàm sóng, sự tiến hóa tuân theo phương trình Schrödinger, và các mức năng lượng được xác định bởi phổ của toán tử Hamilton. Nhờ vậy, lý thuyết phổ, tính tự liên hợp, giới hạn bán cổ điển và cấu trúc kỳ dị hội tụ rất tự nhiên tại đây.

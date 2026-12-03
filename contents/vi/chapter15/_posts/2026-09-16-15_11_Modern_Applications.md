@@ -33,6 +33,10 @@ Bài học tùy chọn này kết nối tập mặt sóng, sự lan truyền k�
 
 Sinh viên cần nắm vững tập mặt sóng (wave front set), định lý lan truyền kỳ dị cho toán tử kiểu chính thực, khái niệm toán tử tích phân Fourier (FIO) và bài tùy chọn về bài toán ngược. Bài “Các hướng nghiên cứu hiện nay” vẽ bản đồ từ phía giải tích; bài này bổ sung góc nhìn từ học máy.
 
+### Video ngắn: Bài Toán Ngược Học Được & Prior Vi Cục Bộ (CT)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1590-learned-inverse-microlocal.mp4"></video>
+
 ## Dẫn nhập
 
 Giải tích vi địa phương được xây dựng nhằm trả lời bài toán về tính khả kiến (visibility): những kỳ dị nào của thế ẩn, vận tốc âm thanh hay hệ số suy giảm thực sự truyền tới được đầu thu, và những kỳ dị nào rơi vào vùng khuất? Những câu hỏi đó không hề trở nên lỗi thời khi mạng nơ-ron xuất hiện; trái lại, chúng càng cấp thiết hơn vì mạng học sâu có thể tạo ra các biên cạnh sắc nét dù không có tia truyền, quan hệ chính tắc hay toán tử FIO nào mang thông tin đó tới dữ liệu đo.

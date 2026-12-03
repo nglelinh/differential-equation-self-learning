@@ -33,6 +33,10 @@ Bài học này mở ra cầu nối từ giáo trình sang các hướng nghiên
 
 Sinh viên nên nắm các chủ đề chính của chương: tập mặt sóng, sự lan truyền kỳ dị, toán tử tích phân Fourier, giải tích bán cổ điển, tiệm cận phổ, bài toán ngược và cơ học lượng tử. Bài học tập trung liên kết các mảng này thành một bức tranh nghiên cứu tổng thể thay vì bổ sung kỹ thuật mới.
 
+### Video ngắn: Hướng Nghiên Cứu PDE Hiện Đại — Siêu Phân Giải
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1508-research-super-resolution.mp4"></video>
+
 ## Dẫn nhập
 
 Đến cuối chương, trọng tâm đã dịch chuyển vượt ra khỏi các câu hỏi truyền thống như “nghiệm có tồn tại hay trơn không?” sang những câu hỏi tinh hơn: kỳ dị lan truyền theo quỹ đạo nào, phổ tiết lộ những bất biến hình học gì, dữ liệu đo ghi nhận được phần nào của cấu trúc ẩn, và giới hạn tần số cao nối với động lực học cổ điển ra sao. Đó chính là điểm xuất phát của nhiều hướng nghiên cứu hiện nay.

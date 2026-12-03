@@ -34,6 +34,10 @@ Bài học tùy chọn này giới thiệu tiệm cận phổ (spectral asymptot
 
 Sinh viên nên nắm bài toán trị riêng, toán tử Laplace, không gian Hilbert và trực giác bán cổ điển rằng trị riêng lớn tương ứng với tần số cao. Kiến thức về lý thuyết phổ từ Chương 12 là nền tảng trực tiếp cho bài học này.
 
+### Video ngắn: Tiệm Cận Phổ & Định Luật Weyl
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1505-spectral-asymptotics-weyl.mp4"></video>
+
 ## Dẫn nhập
 
 Khi xét từng trị riêng riêng lẻ, phổ toán tử có vẻ như một dãy số phức tạp. Tuy nhiên, ở quy mô năng lượng lớn, một quy luật hình học rõ rệt xuất hiện: số lượng trị riêng nhỏ hơn một ngưỡng cao tăng theo một hàm lũy thừa phụ thuộc trực tiếp vào số chiều không gian và bậc của toán tử. Đó là nội dung của tiệm cận phổ.

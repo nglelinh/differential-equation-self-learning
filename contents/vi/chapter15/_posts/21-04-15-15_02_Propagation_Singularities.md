@@ -37,6 +37,10 @@ Bài học này giới thiệu một trong những định lý nền tảng nh�
 
 Sinh viên nên nắm vững tập mặt sóng (wave front set), ký hiệu chính của toán tử và phương pháp đường đặc trưng trong phương trình sóng hoặc phương trình đối lưu. Cần nhớ lại rằng dữ liệu ban đầu có kỳ dị của phương trình sóng thường tạo ra mặt sóng lan truyền rõ rệt thay vì bị làm trơn ngay lập tức.
 
+### Video ngắn: Định Lý Lan Truyền Kỳ Dị (Hörmander)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1502-propagation-singularities.mp4"></video>
+
 ## Dẫn nhập
 
 Một kết quả cốt lõi của giải tích vi địa phương là điểm kỳ dị có quỹ đạo xác định. Khi nghiệm của một PDE chứa kỳ dị, kỳ dị đó không biến mất hay phân tán hỗn loạn mà di chuyển dọc theo các đường quỹ đạo quyết định bởi ký hiệu chính của toán tử. Đây là phiên bản sắc nét hơn nhiều của trực giác “sóng truyền theo đường đặc trưng”.

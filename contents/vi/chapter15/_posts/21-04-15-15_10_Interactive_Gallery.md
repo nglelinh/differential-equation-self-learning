@@ -36,6 +36,10 @@ Nên sử dụng bộ minh họa theo cách đối chiếu song song với bài 
 Trang này cũng tạo cầu nối giữa bài giảng sau đại học và tài liệu nghiên cứu, nơi góc nhìn hình học trên không gian pha thường được mặc định là đã quen thuộc.
 
 
+#### Video ngắn: Không Gian Pha (x, ξ) & Gói Sóng Gaussian
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1511-phase-space-gallery.mp4"></video>
+
 ### Giải thích: Đọc tọa độ không gian pha $(x_0, \xi_0)$ của một gói sóng Gaussian trên đồ thị tương tác
 
 Xét một gói sóng dao động nhanh 1D:
