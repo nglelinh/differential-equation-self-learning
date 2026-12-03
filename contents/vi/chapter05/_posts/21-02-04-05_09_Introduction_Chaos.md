@@ -33,6 +33,12 @@ Sinh viên nên nắm vững hệ phi tuyến, mặt phẳng pha, chu trình gi�
 
 ## Dẫn nhập
 
+### Video ngắn: Hệ Hỗn Loạn Lorenz 3D & Hiệu Ứng Cánh Bướm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0509-lorenz-chaos.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dựng tập hút lạ Lorenz 3D bằng ống phát sáng và giải thích sự phân kỳ theo hàm mũ.
+
 ![Cấu trúc hỗn loạn và độ nhạy điều kiện đầu]({{ site.imgurl }}/chapter_img/chapter05/09_introduction_chaos.svg)
 
 Trong đời sống hằng ngày, từ "hỗn loạn" thường bị đồng nhất với sự ngẫu nhiên hoàn toàn và không theo quy luật nào. Tuy nhiên, trong động lực học, hỗn loạn mang ý nghĩa khác hẳn: hệ hoàn toàn tuân theo các phương trình tất định, không hề có yếu tố ngẫu nhiên, nhưng vẫn rất khó dự báo dài hạn do độ nhạy rất lớn đối với sai số ở điều kiện đầu.

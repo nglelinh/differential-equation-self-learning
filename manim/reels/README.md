@@ -51,3 +51,16 @@
 | `de_0411_trace_det_plane.py` | — | `de-0411-trace-det-plane.mp4` | `chapter04` |
 | `de_0412_systems_history.py` | — | `de-0412-systems-history.mp4` | `chapter04` |
 | `de_0490_latent_ode_skew.py` | — | `de-0490-latent-ode-skew.mp4` | `chapter04` |
+| `de_0501_autonomous_phase_plane.py` | — | `de-0501-autonomous-phase-plane.mp4` | `chapter05` |
+| `de_0502_jacobian_linearization.py` | — | `de-0502-jacobian-linearization.mp4` | `chapter05` |
+| `de_0503_stability_classification.py` | — | `de-0503-stability-classification.mp4` | `chapter05` |
+| `de_0504_lyapunov_energy.py` | — | `de-0504-lyapunov-energy.mp4` | `chapter05` |
+| `de_0505_limit_cycles.py` | — | `de-0505-limit-cycles.mp4` | `chapter05` |
+| `de_0506_bifurcations.py` | — | `de-0506-bifurcations.mp4` | `chapter05` |
+| `de_0507_predator_prey.py` | — | `de-0507-predator-prey.mp4` | `chapter05` |
+| `de_0508_competing_species.py` | — | `de-0508-competing-species.mp4` | `chapter05` |
+| `de_0509_lorenz_chaos.py` | — | `de-0509-lorenz-chaos.mp4` | `chapter05` |
+| `de_0510_sir_epidemiology.py` | — | `de-0510-sir-epidemiology.mp4` | `chapter05` |
+| `de_0511_hopf_bifurcation.py` | — | `de-0511-hopf-bifurcation.mp4` | `chapter05` |
+| `de_0512_pendulum_lyapunov.py` | — | `de-0512-pendulum-lyapunov.mp4` | `chapter05` |
+| `de_0590_koopman_sindy.py` | — | `de-0590-koopman-sindy.mp4` | `chapter05` |

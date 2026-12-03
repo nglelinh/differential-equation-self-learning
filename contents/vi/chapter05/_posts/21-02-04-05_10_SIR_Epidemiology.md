@@ -33,6 +33,12 @@ Sinh viên cần nắm vững mô hình ngăn, hệ phi tuyến và trực giác
 
 ## Dẫn nhập
 
+### Video ngắn: Mô Hình Dịch Tễ SIR & Ngưỡng Miễn Dịch Cộng Đồng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0510-sir-epidemiology.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi S(t), I(t), R(t) và thời điểm đỉnh dịch khi S = γ/β.
+
 ![Mô hình dịch tễ SIR và dòng chuyển giữa các ngăn]({{ site.imgurl }}/chapter_img/chapter05/10_sir_epidemiology.svg)
 
 Một đợt dịch không chỉ là chuỗi số liệu ca mắc theo thời gian, mà là quá trình chuyển dịch dân số giữa các trạng thái: dễ nhiễm (Susceptible), đang nhiễm (Infectious) và hồi phục hoặc miễn dịch (Recovered). Mô hình SIR giữ lại cấu trúc cốt lõi của quá trình chuyển dịch này dưới dạng một hệ phương trình tương đối gọn.

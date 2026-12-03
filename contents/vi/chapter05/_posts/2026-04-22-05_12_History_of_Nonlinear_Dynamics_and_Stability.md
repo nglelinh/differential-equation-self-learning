@@ -36,6 +36,12 @@ Từ phát hiện này, toán học hình thành một hướng tiếp cận m�
 
 ### Giải thích: Áp dụng trực tiếp Hàm Lyapunov $V(x, y) = \frac{1}{2}y^2 + (1 - \cos x)$ để chứng minh con lắc phi tuyến có cản luôn dừng về đáy!
 
+#### Video ngắn: Con Lắc Toán Học & Đường Phân Ly Mắt Mèo (Lyapunov)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0512-pendulum-lyapunov.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vẽ đường đồng mức năng lượng V(x,y) = ½y² + (1-cos x) phân tách vùng dao động và quay tròn.
+
 Xét con lắc phi tuyến góc lớn có ma sát $\dot{x} = y,\; \dot{y} = -\sin x - 0{,}5 y$ (không có nghiệm sơ cấp!):
 1. **Chọn hàm Lyapunov là cơ năng toàn phần**:
    $$V(x, y) = \underbrace{\frac{1}{2}y^2}_{\text{động năng}} + \underbrace{(1 - \cos x)}_{\text{thế năng}}.$$

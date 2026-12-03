@@ -33,6 +33,12 @@ Sinh viên cần nắm vững mặt phẳng pha, điểm cân bằng, tính ổn
 
 ## Dẫn nhập
 
+### Video ngắn: Chu Trình Giới Hạn Van der Pol (Limit Cycle)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0505-limit-cycles.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quỹ đạo từ bên trong xoắn ra và từ bên ngoài xoắn vào cùng hội tụ về vòng kín duy nhất.
+
 ![Chu trình giới hạn và quỹ đạo lân cận]({{ site.imgurl }}/chapter_img/chapter05/05_limit_cycles.svg)
 
 Không phải mọi hệ động lực đều hội tụ về một điểm cân bằng. Nhiều hệ thực tế — từ nhịp đập của tim, mạch dao động điện tử tự kích đến các phản ứng hóa học dao động — duy trì chuyển động lặp lại theo chu kỳ và bền vững trước nhiễu nhỏ. Trong động lực học, quỹ đạo như vậy thường là một chu trình giới hạn.

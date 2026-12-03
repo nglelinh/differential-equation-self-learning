@@ -44,6 +44,12 @@ Bài học bổ sung này tập hợp toàn bộ các minh họa JavaScript củ
 
 ### Giải thích: Quan sát rẽ nhánh Hopf sinh chu trình giới hạn ngay bằng tay trên hệ cực $\dot{r} = r(\mu - r^2),\; \dot{\theta} = 1$
 
+#### Video ngắn: Rẽ Nhánh Hopf — Từ Điểm Cân Bằng Nở Thành Vòng Tròn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0511-hopf-bifurcation.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng μ từ âm sang dương khiến gốc O nở thành chu trình giới hạn bán kính √μ.
+
 Đây là mô hình chuẩn mực nhất trong bộ minh họa rẽ nhánh Hopf:
 1. **Khi $\mu = -1 < 0$**:
    $\dot{r} = r(-1 - r^2) < 0$ với mọi $r > 0$. Mọi quỹ đạo đều xoáy thu vào gốc $r = 0$ (**xoáy ốc hút duy nhất**).

@@ -33,6 +33,12 @@ Sinh viên cần nắm vững khái niệm điểm cân bằng, tính ổn đị
 
 ## Dẫn nhập
 
+### Video ngắn: Rẽ Nhánh Chạc Ba (Pitchfork) x' = μx - x³
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0506-bifurcations.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khi tham số μ vượt 0, một điểm cân bằng tách làm hai nhánh ổn định ±√μ.
+
 ![Bifurcation diagram cho hệ tham số]({{ site.imgurl }}/chapter_img/chapter05/06_bifurcations.svg)
 
 Một hệ động lực không chỉ phụ thuộc vào điều kiện đầu mà còn phụ thuộc vào các tham số của mô hình. Thông thường, thay đổi rất nhỏ ở tham số chỉ làm quỹ đạo dịch chuyển nhẹ. Tuy nhiên, tại một số giá trị ngưỡng, một thay đổi rất nhỏ của tham số có thể làm thay đổi số lượng điểm cân bằng, đảo ngược tính ổn định hoặc làm xuất hiện một dao động tuần hoàn mới. Hiện tượng đó được gọi là **phân nhánh** (bifurcation).

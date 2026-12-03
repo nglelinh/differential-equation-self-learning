@@ -35,6 +35,12 @@ Sinh viên cần nắm hệ tự trị, tuyến tính hóa bằng ma trận Jaco
 
 ## Dẫn nhập
 
+### Video ngắn: Toán Tử Koopman & Khám Phá PTVP Thưa (SINDy)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0590-koopman-sindy.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khôi phục phương trình vi phân ẩn từ dữ liệu nhiễu bằng hồi quy thưa.
+
 Hàm Lyapunov đóng vai trò như một chứng chỉ dạng năng lượng: nếu $$V$$ xác định dương và $$\dot V\le 0$$ dọc theo quỹ đạo, điểm cân bằng là ổn định. Tuy nhiên, việc tìm hàm $$V$$ bằng tay thường rất khó. Ý tưởng hiện đại là tham số hóa $$V_\theta$$ bằng mạng nơ-ron và huấn luyện nó — thường đồng thời với bộ điều khiển $$u_\theta$$ — sao cho các bất đẳng thức Lyapunov được đưa vào hàm mất mát. Chang, Roohi và Gao (*Neural Lyapunov Control*, NeurIPS 2019) đã đề xuất một khuôn khổ nền tảng có ảnh hưởng lớn cho hướng tiếp cận này. Sau đó, Dawson, Gao và Fan khảo sát toàn cảnh về các chứng chỉ Lyapunov, barrier và contraction nơ-ron trên *IEEE Transactions on Robotics* 39 (2023): 1749–1767 ([https://doi.org/10.1109/TRO.2022.3232542](https://doi.org/10.1109/TRO.2022.3232542); [arXiv:2202.11762](https://arxiv.org/abs/2202.11762)).
 
 Wu, Clark, Kantaros và Vorobeychik (*Neural Lyapunov Control for Discrete-Time Systems*, NeurIPS 2023; [arXiv:2305.06547](https://arxiv.org/abs/2305.06547)) mở rộng ý tưởng này sang hệ thời gian rời rạc bằng kiểm chứng quy hoạch nguyên hỗn hợp (mixed-integer), tạo ra các bộ điều khiển ổn định có chứng minh trên những bài toán chuẩn phi tuyến. Thông điệp khái niệm cốt lõi cho chương này rất rõ ràng: mạng nơ-ron không nới lỏng định lý Lyapunov, mà chỉ tìm kiếm một hàm đáp ứng đúng các điều kiện của định lý.

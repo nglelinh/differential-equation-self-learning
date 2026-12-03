@@ -33,6 +33,12 @@ Sinh viên cần nắm vững phép tuyến tính hóa và trị riêng của ma
 
 ## Dẫn nhập
 
+### Video ngắn: Ổn Định Tiệm Cận vs Ổn Định Lyapunov vs Bất Ổn
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0503-stability-classification.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu trực tiếp 3 loại quỹ đạo trong vùng (δ, ε) quanh điểm cân bằng.
+
 ![Phân loại ổn định từ phổ của Jacobian]({{ site.imgurl }}/chapter_img/chapter05/03_stability_classification.svg)
 
 Trong ngôn ngữ đời thường, từ "ổn định" thường được dùng khá mơ hồ. Tuy nhiên, trong động lực học, khái niệm này cần được định nghĩa chặt chẽ. Khi tác động một nhiễu nhỏ làm hệ lệch khỏi vị trí cân bằng, hệ sẽ duy trì gần vị trí đó, quay trở về đúng vị trí đó, hay rời xa dần? Ba tình huống này tuy gần nhau về trực giác nhưng tương ứng với ba khái niệm toán học khác biệt.

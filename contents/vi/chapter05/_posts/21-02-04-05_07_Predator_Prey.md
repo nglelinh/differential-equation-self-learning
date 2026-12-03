@@ -33,6 +33,12 @@ Sinh viên cần nắm vững hệ tự trị, mặt phẳng pha, điểm cân b
 
 ## Dẫn nhập
 
+### Video ngắn: Mô Hình Con Mồi – Thú Săn Mồi Lotka–Volterra
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0507-predator-prey.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): các chu kỳ đóng kín trên mặt phẳng pha và hai dao động quần thể lệch pha nhau.
+
 ![Mô hình săn mồi con mồi Lotka-Volterra]({{ site.imgurl }}/chapter_img/chapter05/07_predator_prey.svg)
 
 Nếu xét riêng quần thể con mồi, số lượng của chúng có xu hướng tăng trưởng; nếu xét riêng quần thể săn mồi, số lượng của chúng sẽ suy giảm khi thiếu nguồn thức ăn. Khi hai quần thể tương tác, một vòng phản hồi hình thành: nhiều con mồi giúp loài săn mồi tăng lên, loài săn mồi tăng lại làm con mồi suy giảm, con mồi giảm khiến loài săn mồi thiếu thức ăn và giảm theo, nhờ đó con mồi lại phục hồi. Quá trình này tạo nên một hệ động lực học hoàn chỉnh.

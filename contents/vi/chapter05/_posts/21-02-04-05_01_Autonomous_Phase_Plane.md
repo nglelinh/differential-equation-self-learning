@@ -33,6 +33,12 @@ Sinh viên nên nắm vững hệ phương trình vi phân hai chiều, hệ tuy
 
 ## Dẫn nhập
 
+### Video ngắn: Mặt Phẳng Pha Tự Trị & Đường Đẳng Không (Nullclines)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0501-autonomous-phase-plane.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giao điểm hai đường nullcline x' = 0 và y' = 0 xác định các điểm cân bằng.
+
 ![Mặt phẳng pha của hệ tự trị hai chiều]({{ site.imgurl }}/chapter_img/chapter05/01_autonomous_phase_plane.svg)
 
 ### Động lực học phi tuyến là gì?

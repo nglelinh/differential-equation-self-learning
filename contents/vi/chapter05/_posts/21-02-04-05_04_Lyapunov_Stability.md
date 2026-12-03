@@ -35,6 +35,12 @@ Sinh viên cần nắm vững khái niệm điểm cân bằng, đạo hàm theo
 
 ## Dẫn nhập
 
+### Video ngắn: Hàm Năng Lượng Lyapunov V(x) > 0 và V'(x) < 0
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0504-lyapunov-energy.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quỹ đạo trượt xuống đáy các đường mức năng lượng V(x, y) = c khi V'(t) < 0.
+
 ![Hàm Lyapunov như năng lượng suy giảm]({{ site.imgurl }}/chapter_img/chapter05/04_lyapunov_stability.svg)
 
 Nhiều hệ phi tuyến quan trọng không thể giải được bằng công thức tường minh. Nếu chỉ xét tính ổn định sau khi tìm được nghiệm đóng, ta sẽ không thể phân tích phần lớn các mô hình thực tế. Phương pháp Lyapunov mở ra một hướng tiếp cận khác: thay vì theo dõi trực tiếp quỹ đạo, ta xây dựng một hàm vô hướng đóng vai trò tương tự năng lượng rồi khảo sát xem đại lượng đó tăng, giảm hay giữ nguyên dọc theo chuyển động.

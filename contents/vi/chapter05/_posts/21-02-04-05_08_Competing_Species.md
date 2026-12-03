@@ -33,6 +33,12 @@ Sinh viên cần nắm vững mặt phẳng pha, đường nullcline, điểm c�
 
 ## Dẫn nhập
 
+### Video ngắn: Hai Loài Cạnh Tranh & Trạng Thái Cộng Sinh
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0508-competing-species.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai đường nullcline cắt nhau tạo điểm cân bằng ổn định cho cả hai loài cùng tồn tại.
+
 ![Hai loài cạnh tranh nguồn lực]({{ site.imgurl }}/chapter_img/chapter05/08_competing_species.svg)
 
 Không phải mọi tương tác sinh thái đều thuộc dạng săn mồi – con mồi. Trong nhiều trường hợp, hai loài không tiêu thụ nhau nhưng cùng khai thác một nguồn tài nguyên hữu hạn. Khi đó, tốc độ tăng trưởng của mỗi loài vừa bị giới hạn bởi mật độ của chính nó, vừa bị kìm hãm bởi sự hiện diện của loài kia. Câu hỏi động lực học đặt ra là: hai loài có thể cùng tồn tại lâu dài hay một loài sẽ chiếm ưu thế và đẩy loài còn lại đến tuyệt chủng?
