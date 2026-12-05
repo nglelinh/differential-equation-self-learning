@@ -155,7 +155,7 @@ Một câu hỏi mở đáng suy nghĩ: những tính chất giải tích nào c
 ## Video tham khảo
 
 - Xem trước: [Neural ODEs (NODEs) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=nJphsM4obOk) — Steve Brunton, tiếng Anh. Giới thiệu neural ODE với mạng nơ-ron đóng vai trò trường vector của mô hình độ sâu liên tục.
-- [David Duvenaud | Reflecting on Neural ODEs | NeurIPS 2019](https://www.youtube.com/watch?v=YZ-_E7A3V2w) — Preserve Knowledge, tiếng Anh. David Duvenaud trao đổi lại về ý tưởng Neural ODE và vai trò của phương pháp liên hợp.
+- [David Duvenaud &#124; Reflecting on Neural ODEs &#124; NeurIPS 2019](https://www.youtube.com/watch?v=YZ-_E7A3V2w) — Preserve Knowledge, tiếng Anh. David Duvenaud trao đổi lại về ý tưởng Neural ODE và vai trò của phương pháp liên hợp.
 - [On Neural Differential Equations](https://www.youtube.com/watch?v=TGfGiBhDEi0) — Patrick Kidger, tiếng Anh. Bài giảng của Patrick Kidger về hệ phương trình vi phân nơ-ron như một khung mô hình thống nhất.
 
 ## Bài tập

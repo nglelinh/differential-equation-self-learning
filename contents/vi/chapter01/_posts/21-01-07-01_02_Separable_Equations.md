@@ -313,7 +313,7 @@ Nghiệm cho thấy đàn cá tăng nhanh ở giai đoạn đầu rồi tăng ch
 
 ## Video tham khảo
 
-- Xem trước: [17. Phương trình vi phân tách biến | Phương trình vi phân | Khan Academy](https://www.youtube.com/watch?v=_A1F5ygjdKk) — Khan Academy Vietnam, tiếng Việt. Hướng dẫn giải phương trình vi phân cấp một tách biến bằng tiếng Việt.
+- Xem trước: [17. Phương trình vi phân tách biến &#124; Phương trình vi phân &#124; Khan Academy](https://www.youtube.com/watch?v=_A1F5ygjdKk) — Khan Academy Vietnam, tiếng Việt. Hướng dẫn giải phương trình vi phân cấp một tách biến bằng tiếng Việt.
 - [Separation of Variables //  Differential Equations](https://www.youtube.com/watch?v=7Y-frhf-1Zk) — Dr. Trefor Bazett, tiếng Anh. Giải thích bước tách $$ dy/g(y)=f(x)\,dx $$ và điều kiện áp dụng phương pháp.
 - [Newton's Law of Cooling  // Separable ODE Example](https://www.youtube.com/watch?v=_bAjWNsNrQA) — Dr. Trefor Bazett, tiếng Anh. Giải chi tiết định luật làm nguội Newton như một ví dụ phương trình tách biến.
 

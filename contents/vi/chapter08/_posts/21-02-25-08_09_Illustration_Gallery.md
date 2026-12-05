@@ -72,6 +72,6 @@ Khi kéo thanh trượt số hạng $$N$$ trong bộ minh họa sóng vuông $$f
 
 ## Video tham khảo
 
-- Xem trước: [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Minh họa hoạt ảnh vẽ đường cong bằng các vòng tròn quay, tương ứng với trực giác trong bộ minh họa.
+- Xem trước: [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Minh họa hoạt ảnh vẽ đường cong bằng các vòng tròn quay, tương ứng với trực giác trong bộ minh họa.
 - [But what is the Fourier Transform?  A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, tiếng Anh. Minh họa trực quan biến đổi Fourier để đối chiếu cùng các khung hình trong bài.
 - [Complex Fourier Series](https://www.youtube.com/watch?v=4cfctnaHyFM) — Steve Brunton, tiếng Anh. Diễn giải chuỗi Fourier phức như các vectơ pha quay, bổ sung thêm một góc nhìn cho bộ minh họa.

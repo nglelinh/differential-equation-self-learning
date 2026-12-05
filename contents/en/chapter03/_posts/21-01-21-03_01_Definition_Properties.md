@@ -248,7 +248,7 @@ The formula matters, but so does the region of convergence: the growth rate of t
 ## Video tham khảo
 
 - xem trước: [But what is a Laplace Transform?](https://www.youtube.com/watch?v=j0wJBEZdwLs) — 3Blue1Brown, English. What the Laplace transform is and why an integral in time becomes algebra in s.
-- [Laplace Transform: Basics | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, English. MIT's short lecture on the definition and the first properties.
+- [Laplace Transform: Basics &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, English. MIT's short lecture on the definition and the first properties.
 - [(GT3) Chương 3 (Phần 1): Phép biến đổi Laplace và Laplace ngược](https://www.youtube.com/watch?v=qQ7cP5BmPPE) — CLB Hỗ trợ Học tập, Vietnamese. A Vietnamese lecture introducing the Laplace transform and its inverse.
 
 ## References

@@ -298,9 +298,9 @@ $$
 
 ## Video tham khảo
 
-- Xem trước: [Computing Fourier Series | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=jzzpxqVohhI) — MIT OpenCourseWare, tiếng Anh. Hướng dẫn cách tính các hệ số Fourier từ công thức tích phân.
-- [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giải thích vì sao các tích phân hệ số chính là phép lấy tích vô hướng với sin và cos.
-- [Manipulating Fourier Series | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=v4YcejwdQC0) — MIT OpenCourseWare, tiếng Anh. Trình bày cách biến đổi chuỗi Fourier khi đã biết các hệ số.
+- Xem trước: [Computing Fourier Series &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=jzzpxqVohhI) — MIT OpenCourseWare, tiếng Anh. Hướng dẫn cách tính các hệ số Fourier từ công thức tích phân.
+- [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giải thích vì sao các tích phân hệ số chính là phép lấy tích vô hướng với sin và cos.
+- [Manipulating Fourier Series &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=v4YcejwdQC0) — MIT OpenCourseWare, tiếng Anh. Trình bày cách biến đổi chuỗi Fourier khi đã biết các hệ số.
 
 ## Tài liệu tham khảo
 

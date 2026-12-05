@@ -166,7 +166,7 @@ Phương trình nhiệt là mô hình chuẩn cho quá trình khuếch tán, vư
 ## Video tham khảo
 
 - Xem trước: [Deriving the Heat Equation: A Parabolic Partial Differential Equation for Heat Energy Conservation](https://www.youtube.com/watch?v=9d8PwnKVA-U) — Steve Brunton, tiếng Anh. Giải thích sự tương đồng giữa truyền nhiệt và khuếch tán như cùng một định luật bảo toàn áp dụng cho các mật độ khác nhau.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Minh họa hiệu ứng làm trơn và suy giảm tần số cao — đặc trưng định tính của quá trình khuếch tán.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Minh họa hiệu ứng làm trơn và suy giảm tần số cao — đặc trưng định tính của quá trình khuếch tán.
 - [Solving the Heat Equation with the Fourier Transform](https://www.youtube.com/watch?v=7haZCrQDHpA) — Steve Brunton, tiếng Anh. Thiết lập tường minh nhân Gaussian của quá trình khuếch tán trên toàn trục thực.
 
 ## Tài liệu tham khảo

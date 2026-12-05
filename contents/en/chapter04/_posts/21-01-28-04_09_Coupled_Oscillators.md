@@ -282,7 +282,7 @@ The first mode is in phase and the second is out of phase. Any real motion is a 
 
 ## Video tham khảo
 
-- xem trước: [Coupled oscillators | Lecture 46 | Differential Equations for Engineers](https://www.youtube.com/watch?v=-pXnfzQfupE) — Jeffrey Chasnov, English. Jeffrey Chasnov derives the normal modes of two coupled oscillators.
+- xem trước: [Coupled oscillators &#124; Lecture 46 &#124; Differential Equations for Engineers](https://www.youtube.com/watch?v=-pXnfzQfupE) — Jeffrey Chasnov, English. Jeffrey Chasnov derives the normal modes of two coupled oscillators.
 - [4. Coupled Oscillators, Normal Modes](https://www.youtube.com/watch?v=BX4QPdP7fT8) — MIT OpenCourseWare, English. MIT 8.03 on coupled oscillators and normal modes.
 - [Solving Systems of Differential Equations with Eigenvalues and Eigenvectors](https://www.youtube.com/watch?v=Zwb5eiYcL8w) — Steve Brunton, English. The eigenvalue step that turns the coupled system into independent modes.
 

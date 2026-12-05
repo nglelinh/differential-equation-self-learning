@@ -174,7 +174,7 @@ Nghiệm d'Alembert biểu diễn nghiệm của phương trình sóng một chi
 
 ## Video tham khảo
 
-- Xem trước: [PDE 10 | Wave equation: d'Alembert's formula](https://www.youtube.com/watch?v=j2G91naZ8bo) — commutant, tiếng Anh. Thiết lập công thức d'Alembert cho phương trình sóng trên dây vô hạn.
+- Xem trước: [PDE 10 &#124; Wave equation: d'Alembert's formula](https://www.youtube.com/watch?v=j2G91naZ8bo) — commutant, tiếng Anh. Thiết lập công thức d'Alembert cho phương trình sóng trên dây vô hạn.
 - [D'Alembert Solution to the Wave Equation](https://www.youtube.com/watch?v=Sc21aPg2RyE) — Faculty of Khan, tiếng Anh. Trình bày chi tiết cách suy ra và áp dụng nghiệm d'Alembert.
 - [The Method of Characteristics and the Wave Equation](https://www.youtube.com/watch?v=eI2x99SxJgU) — Steve Brunton, tiếng Anh. Giải thích phương pháp đường đặc trưng làm nền tảng cho công thức d'Alembert.
 

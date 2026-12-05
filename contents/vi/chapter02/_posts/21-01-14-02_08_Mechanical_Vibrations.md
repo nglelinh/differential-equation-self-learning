@@ -219,7 +219,7 @@ Hệ vẫn dao động với biên độ suy giảm theo $$ e^{-t} $$, mô tả 
 
 - Xem trước: [Undamped Mechanical Vibrations & Hooke's Law // Simple Harmonic Motion](https://www.youtube.com/watch?v=Z52emur7Rko) — Dr. Trefor Bazett, tiếng Anh. Giới thiệu dao động Hooke không cản và ý nghĩa của tần số riêng.
 - [Mechanical Vibrations: Underdamped vs Overdamped vs Critically Damped](https://www.youtube.com/watch?v=CTd1uVq5-l8) — Dr. Trefor Bazett, tiếng Anh. So sánh dao động tự do dưới tắt dần, quá tắt dần và tắt dần tới hạn.
-- [Damped Harmonic Oscillators | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=2-5oq-igwtU) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về dao động điều hòa có cản.
+- [Damped Harmonic Oscillators &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=2-5oq-igwtU) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về dao động điều hòa có cản.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: phần dao động cơ học trình bày trực quan và hệ thống.

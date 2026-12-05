@@ -58,5 +58,5 @@ Thay vì vẽ ngẫu nhiên từng điểm, hãy tìm các đường mà độ d
 ## Video tham khảo
 
 - Xem trước: [The Geometric Meaning of Differential Equations // Slope Fields, Integral Curves & Isoclines](https://www.youtube.com/watch?v=ccDMpj2UK_M) — Dr. Trefor Bazett, tiếng Anh. Giới thiệu trường hướng và đường cong tích phân tương ứng với các hình tương tác trong bộ minh họa.
-- [Differential equations, a tourist's guide | DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Tổng quan trực quan về các mô hình cấp một trước khi thao tác trên khung tương tác.
-- [Direction Fields | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=jOBBwI4CYjM) — MIT OpenCourseWare, tiếng Anh. Buổi hướng dẫn của MIT về trường hướng đi kèm công cụ trực quan hóa.
+- [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Tổng quan trực quan về các mô hình cấp một trước khi thao tác trên khung tương tác.
+- [Direction Fields &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=jOBBwI4CYjM) — MIT OpenCourseWare, tiếng Anh. Buổi hướng dẫn của MIT về trường hướng đi kèm công cụ trực quan hóa.

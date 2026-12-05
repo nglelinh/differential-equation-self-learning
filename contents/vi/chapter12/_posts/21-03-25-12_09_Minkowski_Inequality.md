@@ -39,7 +39,7 @@ Sinh viên cần nắm định nghĩa chuẩn $$ L^p $$, bất đẳng thức H�
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1209-minkowski-holder.mp4"></video>
 
-Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): bất đẳng thức tam giác bảo đảm ||·||_p là chuẩn mê-tric hoàn chỉnh.
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): bất đẳng thức tam giác bảo đảm &#124;&#124;·&#124;&#124;_p là chuẩn mê-tric hoàn chỉnh.
 
 Với vector hữu hạn chiều, bất đẳng thức tam giác
 $$

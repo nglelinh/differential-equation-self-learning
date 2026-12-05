@@ -178,7 +178,7 @@ Khi sóng gặp biên hoặc mặt phân cách, nó thường tách thành sóng
 
 - Xem trước: [Strings: reflection and transmission of an incoming wave at a discontinuity.](https://www.youtube.com/watch?v=Zokrkuc2EgU) — Mooc Bogazici, tiếng Anh. Phân tích sự phản xạ và truyền qua của sóng tới tại điểm gián đoạn trên dây.
 - [Reflection and Transmission of Transverse Waves](https://www.youtube.com/watch?v=L5-RuMtXDyo) — Physics Ninja, tiếng Anh. Giải thích chi tiết hiện tượng phản xạ và truyền qua đối với sóng ngang.
-- [PDE 10 | Wave equation: d'Alembert's formula](https://www.youtube.com/watch?v=j2G91naZ8bo) — commutant, tiếng Anh. Ôn lại cấu trúc sóng truyền sang phải và sang trái trong nghiệm d'Alembert.
+- [PDE 10 &#124; Wave equation: d'Alembert's formula](https://www.youtube.com/watch?v=j2G91naZ8bo) — commutant, tiếng Anh. Ôn lại cấu trúc sóng truyền sang phải và sang trái trong nghiệm d'Alembert.
 
 ## Tài liệu tham khảo
 

@@ -150,7 +150,7 @@ A good question to carry forward is: which properties of $$f$$ (Lipschitz consta
 ## Video tham khảo
 
 - xem trước: [Neural ODEs (NODEs) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=nJphsM4obOk) — Steve Brunton, English. Brunton's introduction to neural ODEs: a network as the vector field of a continuous-depth model.
-- [David Duvenaud | Reflecting on Neural ODEs | NeurIPS 2019](https://www.youtube.com/watch?v=YZ-_E7A3V2w) — Preserve Knowledge, English. David Duvenaud reflects on the Neural ODE paper and what the adjoint method is for.
+- [David Duvenaud &#124; Reflecting on Neural ODEs &#124; NeurIPS 2019](https://www.youtube.com/watch?v=YZ-_E7A3V2w) — Preserve Knowledge, English. David Duvenaud reflects on the Neural ODE paper and what the adjoint method is for.
 - [On Neural Differential Equations](https://www.youtube.com/watch?v=TGfGiBhDEi0) — Patrick Kidger, English. Patrick Kidger's lecture on neural differential equations as a modeling framework.
 
 ## Exercises

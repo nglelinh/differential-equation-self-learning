@@ -128,7 +128,7 @@ What does it mean physically if a learned heat solver violates the maximum princ
 
 - xem trước: [Diffusion and Score-Based Generative Models](https://www.youtube.com/watch?v=wMmqCMwuM2Q) — MITCBMM, English. MIT CBMM on diffusion and score-based generative models, the modern topic of this lesson.
 - [Physics Informed Neural Networks (PINNs) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=-zrY7P2dVC4) — Steve Brunton, English. A physics-informed network for a diffusion PDE, the scientific-computing cousin of those models.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, English. The classical heat equation those learned diffusion models are built from.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, English. The classical heat equation those learned diffusion models are built from.
 
 ## Exercises
 

@@ -162,8 +162,8 @@ Xét phương trình $$ y' = f(y) $$ với $$ f $$ liên tục đều trên $$ \
 
 ## Video tham khảo
 
-- Xem trước: [This is the Epsilon Delta Definition of Continuity | Real Analysis](https://www.youtube.com/watch?v=O98eOlHyWmQ) — Wrath of Math, tiếng Anh. Trình bày một chứng minh $$ \varepsilon $$–$$ \delta $$ cho tính liên tục, đúng với định nghĩa được sử dụng trong bài.
-- [Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, tiếng Việt. Diễn giải giới hạn và tính liên tục như bài toán khống chế sai số bằng $$ \delta $$.
+- Xem trước: [This is the Epsilon Delta Definition of Continuity &#124; Real Analysis](https://www.youtube.com/watch?v=O98eOlHyWmQ) — Wrath of Math, tiếng Anh. Trình bày một chứng minh $$ \varepsilon $$–$$ \delta $$ cho tính liên tục, đúng với định nghĩa được sử dụng trong bài.
+- [Limits, L'Hôpital's rule, and epsilon delta definitions &#124; Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, tiếng Việt. Diễn giải giới hạn và tính liên tục như bài toán khống chế sai số bằng $$ \delta $$.
 - [Metric Spaces 8: Cauchy Sequences](https://www.youtube.com/watch?v=UhEaX-uctnM) — Math at Andrews University, tiếng Anh. Trình bày dãy Cauchy trong không gian metric và cách khống chế khoảng cách liên quan mật thiết đến tính liên tục đều.
 
 ## Tài liệu tham khảo

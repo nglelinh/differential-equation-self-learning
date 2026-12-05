@@ -80,6 +80,6 @@ Một điểm duy nhất có thể đồng thời nằm ngoài, trên biên và 
 
 ## Video tham khảo
 
-- Xem trước: [Differential equations, a tourist's guide | DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Giới thiệu trực quan về phương trình vi phân, phù hợp để đối chiếu với các hình trong bộ minh họa.
+- Xem trước: [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Giới thiệu trực quan về phương trình vi phân, phù hợp để đối chiếu với các hình trong bộ minh họa.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, tiếng Anh. Chuỗi minh họa giải tích giúp đọc hiểu nhanh các hình về đạo hàm và tích phân trong bộ minh họa.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Minh họa vector riêng theo phương kéo giãn, tương ứng với phần đại số tuyến tính của chương.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Minh họa vector riêng theo phương kéo giãn, tương ứng với phần đại số tuyến tính của chương.

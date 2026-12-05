@@ -332,7 +332,7 @@ Số hạng $$ 80 $$ là nhiệt độ cân bằng dài hạn, còn $$ -58e^{-0.
 
 ## Video tham khảo
 
-- Xem trước: [Phương trình vi phân Tuyến tính cấp 1 (Bài 13.2) | Vi tích phân 2/Toán C](https://www.youtube.com/watch?v=m8BFHJQrLSM) — Nguyễn Văn Thùy, tiếng Việt. Bài giảng tiếng Việt về phương trình tuyến tính cấp một và nhân tử tích phân.
+- Xem trước: [Phương trình vi phân Tuyến tính cấp 1 (Bài 13.2) &#124; Vi tích phân 2/Toán C](https://www.youtube.com/watch?v=m8BFHJQrLSM) — Nguyễn Văn Thùy, tiếng Việt. Bài giảng tiếng Việt về phương trình tuyến tính cấp một và nhân tử tích phân.
 - [Linear Differential Equations & the Method of Integrating Factors](https://www.youtube.com/watch?v=2H6BZHlD_3g) — Dr. Trefor Bazett, tiếng Anh. Giải thích vì sao nhân tử $$ e^{\int p} $$ đưa phương trình tuyến tính về dạng đạo hàm của một tích.
 - [The Method of Integrating Factors for Linear 1st Order ODEs **full example**](https://www.youtube.com/watch?v=20x2dNVztlU) — Dr. Trefor Bazett, tiếng Anh. Trình bày trọn vẹn một ví dụ giải bằng nhân tử tích phân kèm điều kiện đầu.
 

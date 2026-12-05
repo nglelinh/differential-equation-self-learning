@@ -279,7 +279,7 @@ while $$ u_1 $$ follows from integration. Even though the integrals are less ele
 
 ## Video tham khảo
 
-- xem trước: [Variation of Parameters || How to solve non-homogeneous ODEs](https://www.youtube.com/watch?v=wSMad7QpaqE) — Dr. Trefor Bazett, English. Variation of parameters when undetermined coefficients do not apply.
+- xem trước: [Variation of Parameters &#124;&#124; How to solve non-homogeneous ODEs](https://www.youtube.com/watch?v=wSMad7QpaqE) — Dr. Trefor Bazett, English. Variation of parameters when undetermined coefficients do not apply.
 - [Differential Equations with Forcing: Method of Variation of Parameters](https://www.youtube.com/watch?v=wCeDUbZQ_zA) — Steve Brunton, English. Brunton's derivation of the formula for a particular solution from a fundamental set.
 - [Undetermined Coefficients: Solving non-homogeneous ODEs](https://www.youtube.com/watch?v=AgyeJEO2a-k) — Dr. Trefor Bazett, English. Contrast this with undetermined coefficients, the method the lesson is generalizing.
 

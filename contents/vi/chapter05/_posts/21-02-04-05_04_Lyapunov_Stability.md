@@ -268,7 +268,7 @@ với mọi điểm khác gốc. Do đó gốc tọa độ là ổn định ti�
 ## Video tham khảo
 
 - Xem trước: [What is a Lyapunov function](https://www.youtube.com/watch?v=uXAx_641FPM) — richard pates, tiếng Anh. Giới thiệu khái niệm hàm Lyapunov và cách sự suy giảm của nó chứng minh tính ổn định.
-- [A Visual Explanation of Lyapunov Stability](https://www.youtube.com/watch?v=W8YpgG0KuOo) — Prof Gio | Giordano Scarciotti, tiếng Anh. Diễn giải trực quan về ổn định Lyapunov.
+- [A Visual Explanation of Lyapunov Stability](https://www.youtube.com/watch?v=W8YpgG0KuOo) — Prof Gio &#124; Giordano Scarciotti, tiếng Anh. Diễn giải trực quan về ổn định Lyapunov.
 - [MAE5790-7 Conservative Systems](https://www.youtube.com/watch?v=3s2lmZspEU8) — Cornell MAE, tiếng Anh. Strogatz trình bày về hệ bảo toàn, nơi năng lượng đóng vai trò hàm Lyapunov.
 
 ## Tài liệu tham khảo

@@ -212,9 +212,9 @@ Dòng điện $$ i(t)=q'(t) $$ cũng tắt dần về 0. Đây là đáp ứng q
 
 ## Video tham khảo
 
-- Xem trước: [PHYS 102 | RLC Circuits 1 - The Differential Equation for the RLC Circuit](https://www.youtube.com/watch?v=gmjyBJ9nyZU) — Professor Hafner, tiếng Anh. Xây dựng phương trình vi phân cấp hai cho mạch RLC nối tiếp, tương đồng với dao động có cản.
+- Xem trước: [PHYS 102 &#124; RLC Circuits 1 - The Differential Equation for the RLC Circuit](https://www.youtube.com/watch?v=gmjyBJ9nyZU) — Professor Hafner, tiếng Anh. Xây dựng phương trình vi phân cấp hai cho mạch RLC nối tiếp, tương đồng với dao động có cản.
 - [Lecture 20 - RLC circuits and resonance](https://www.youtube.com/watch?v=JSiTC1tCLBg) — Thomas Carr - Math Lectures, tiếng Anh. Phân tích hiện tượng cộng hưởng từ phương trình mạch RLC.
-- [Forced Oscillations | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=xJz3NZap1lw) — MIT OpenCourseWare, tiếng Anh. Phân tích dao động cưỡng bức và đáp ứng tuần hoàn ổn định, áp dụng tương tự cho mạch điện chịu nguồn xoay chiều.
+- [Forced Oscillations &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=xJz3NZap1lw) — MIT OpenCourseWare, tiếng Anh. Phân tích dao động cưỡng bức và đáp ứng tuần hoàn ổn định, áp dụng tương tự cho mạch điện chịu nguồn xoay chiều.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ sự tương đồng giữa mạch RLC và dao động cơ học.

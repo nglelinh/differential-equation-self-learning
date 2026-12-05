@@ -121,7 +121,7 @@ Một câu hỏi mở đáng chú ý là: mạng thân nơ-ron có tạo ra hàm
 
 - Xem trước: [Fourier Neural Operator (FNO) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=W8PybqAk6Ik) — Steve Brunton, tiếng Anh. Giới thiệu toán tử nơ-ron Fourier sử dụng cơ sở phổ, gắn trực tiếp với nội dung bài học.
 - [Deep Operator Networks (DeepONet) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=CDCyOHXDRcI) — Steve Brunton, tiếng Anh. Giới thiệu DeepONet với kiến trúc nhánh–thân (branch–trunk) bên cạnh các cơ sở phổ.
-- [Taylor series | Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, tiếng Anh. Chuỗi cổ điển đóng vai trò cơ sở phổ dựng tay mà các mạng học toán tử tổng quát hóa.
+- [Taylor series &#124; Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, tiếng Anh. Chuỗi cổ điển đóng vai trò cơ sở phổ dựng tay mà các mạng học toán tử tổng quát hóa.
 
 ## Bài tập
 

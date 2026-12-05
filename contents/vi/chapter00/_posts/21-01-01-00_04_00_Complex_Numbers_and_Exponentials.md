@@ -212,8 +212,8 @@ Số phức là ngôn ngữ gọn gàng cho phép quay và dao động. Dạng �
 ## Video tham khảo
 
 - Xem trước: [Taylor Series of the Exponential Function and Euler's Formula!](https://www.youtube.com/watch?v=H0Zbg_CqMCs) — Steve Brunton, tiếng Anh. Suy ra công thức Euler từ chuỗi Taylor của hàm mũ, nền tảng cho nghiệm đặc trưng phức.
-- [What's so special about Euler's number e? | Chapter 5, Essence of calculus](https://www.youtube.com/watch?v=m2MIpDrF7Es) — 3Blue1Brown, tiếng Anh. Giải thích vì sao hàm mũ cơ số $$ e $$ không đổi qua phép lấy đạo hàm.
-- [Complex Numbers and Euler's Formula | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=sn3orkHWqUQ) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về số phức và công thức Euler theo đúng cách vận dụng trong khóa 18.03.
+- [What's so special about Euler's number e? &#124; Chapter 5, Essence of calculus](https://www.youtube.com/watch?v=m2MIpDrF7Es) — 3Blue1Brown, tiếng Anh. Giải thích vì sao hàm mũ cơ số $$ e $$ không đổi qua phép lấy đạo hàm.
+- [Complex Numbers and Euler's Formula &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=sn3orkHWqUQ) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về số phức và công thức Euler theo đúng cách vận dụng trong khóa 18.03.
 
 ## Tài liệu tham khảo
 

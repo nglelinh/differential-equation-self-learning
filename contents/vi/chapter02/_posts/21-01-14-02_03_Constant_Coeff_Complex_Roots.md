@@ -240,7 +240,7 @@ $$
 ## Video tham khảo
 
 - Xem trước: [Constant Coefficient ODEs: Real & Distinct vs Real & Repeated vs Complex Pair](https://www.youtube.com/watch?v=r8Uk4tbuxVE) — Dr. Trefor Bazett, tiếng Anh. Phân tích trường hợp cặp nghiệm phức và cách phần thực, phần ảo tạo thành nghiệm dao động.
-- [Lec 10 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=YQ7HEE8-OfA) — MIT OpenCourseWare, tiếng Anh. Bài giảng của giáo sư Mattuck về nghiệm đặc trưng phức.
+- [Lec 10 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=YQ7HEE8-OfA) — MIT OpenCourseWare, tiếng Anh. Bài giảng của giáo sư Mattuck về nghiệm đặc trưng phức.
 - [Taylor Series of the Exponential Function and Euler's Formula!](https://www.youtube.com/watch?v=H0Zbg_CqMCs) — Steve Brunton, tiếng Anh. Trình bày công thức Euler — bước chuyển đổi từ hàm mũ phức sang sin và cos.
 
 ## Tài liệu tham khảo

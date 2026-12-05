@@ -364,7 +364,7 @@ Các trị riêng đều có phần thực âm nên điểm cân bằng ổn đ�
 ## Video tham khảo
 
 - Xem trước: [Linearizing Nonlinear Differential Equations Near a Fixed Point](https://www.youtube.com/watch?v=RCWkzzLgwf0) — Steve Brunton, tiếng Anh. Tuyến tính hóa trường vector phi tuyến tại điểm cân bằng và sử dụng ma trận Jacobian trong lân cận điểm đó.
-- [Linearization | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=UCpMao94iFg) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về phép tuyến tính hóa.
+- [Linearization &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=UCpMao94iFg) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về phép tuyến tính hóa.
 - [MAE5790-6 Two dimensional nonlinear systems   fixed points](https://www.youtube.com/watch?v=9yh9DmNqdk4) — Cornell MAE, tiếng Anh. Strogatz trình bày về điểm cân bằng của hệ phi tuyến hai chiều.
 
 ## Tài liệu tham khảo

@@ -248,7 +248,7 @@ Giao điểm của hai đường thẳng này nằm trong góc phần tư dươn
 
 ## Video tham khảo
 
-- Xem trước: [Lotka-Volterra Competition Explained: Rabbits vs. Sheep | Phase Plane Analysis](https://www.youtube.com/watch?v=07V_UNLz0qs) — Dr. Shane Ross, tiếng Anh. Shane Ross phân tích mô hình cạnh tranh Lotka–Volterra, đường nullcline và nguyên lý loại trừ cạnh tranh.
+- Xem trước: [Lotka-Volterra Competition Explained: Rabbits vs. Sheep &#124; Phase Plane Analysis](https://www.youtube.com/watch?v=07V_UNLz0qs) — Dr. Shane Ross, tiếng Anh. Shane Ross phân tích mô hình cạnh tranh Lotka–Volterra, đường nullcline và nguyên lý loại trừ cạnh tranh.
 - [Competition Explained by Lotka-Volterra Model](https://www.youtube.com/watch?v=8GxwFrAyD9Q) — EcologyTalks, tiếng Anh. Giải thích cạnh tranh sinh học thông qua phân tích mặt phẳng pha.
 - [V7-4e Two Competing Species, critical points, stability, phase portrait. Elem Differential Equations](https://www.youtube.com/watch?v=btQVm3PGT4k) — wenshenpsu, tiếng Anh. Xác định điểm cân bằng, tính ổn định và chân dung pha của hai loài cạnh tranh.
 

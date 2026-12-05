@@ -249,8 +249,8 @@ The physical interpretation is clean: the system is inactive until the strike, t
 
 ## Video tham khảo
 
-- xem trước: [Step and Delta Functions | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=q0PxCQWG3ic) — MIT OpenCourseWare, English. The delta impulse as the formal derivative of a step, and its transform.
-- [Unit Step and Impulse Response | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=LjqUV6vqwkg) — MIT OpenCourseWare, English. Impulse response next to step response.
+- xem trước: [Step and Delta Functions &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=q0PxCQWG3ic) — MIT OpenCourseWare, English. The delta impulse as the formal derivative of a step, and its transform.
+- [Unit Step and Impulse Response &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=LjqUV6vqwkg) — MIT OpenCourseWare, English. Impulse response next to step response.
 - [Dirac Delta: Not a Function but a Distribution](https://www.youtube.com/watch?v=XZKf1G5ATkM) — Scintropy, English. Why the delta is not an ordinary function but a distribution.
 
 ## References

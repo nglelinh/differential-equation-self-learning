@@ -183,7 +183,7 @@ Tổng quát cho tham số phức, $$ \mathcal{L}\{1\} = 1/s $$ khi $$ \operator
 
 ## Video tham khảo
 
-- Xem trước: [Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus](https://www.youtube.com/watch?v=rfG8ce4nNh0) — 3Blue1Brown, tiếng Anh. Giải thích định lý cơ bản của giải tích—lý do bài toán $$ y'=f(t) $$ quy về phép lấy tích phân.
+- Xem trước: [Integration and the fundamental theorem of calculus &#124; Chapter 8, Essence of calculus](https://www.youtube.com/watch?v=rfG8ce4nNh0) — 3Blue1Brown, tiếng Anh. Giải thích định lý cơ bản của giải tích—lý do bài toán $$ y'=f(t) $$ quy về phép lấy tích phân.
 - [Numerical Integration: Discrete Riemann Integrals and Trapezoid Rule](https://www.youtube.com/watch?v=Xw6W3Ph3Wzc) — Steve Brunton, tiếng Anh. Trình bày tổng Riemann và quy tắc hình thang, cơ sở tích phân rời rạc của nhiều sơ đồ giải số ODE.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, tiếng Anh. Trực giác về diện tích và sự tích lũy như phép ngược của đạo hàm, hữu ích cho phương pháp biến thiên hằng số về sau.
 

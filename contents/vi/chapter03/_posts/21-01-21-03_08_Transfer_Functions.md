@@ -212,7 +212,7 @@ và biến đổi ngược thu được $$ y(t)=1-e^{-t/(RC)} $$. Ví dụ minh 
 ## Video tham khảo
 
 - Xem trước: [Control Systems Lectures - Transfer Functions](https://www.youtube.com/watch?v=RJleGwXorUk) — Brian Douglas, tiếng Anh. Giới thiệu hàm truyền như ánh xạ vào – ra của một hệ tuyến tính.
-- [Pole Diagrams | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=pUFSXhoazY8) — MIT OpenCourseWare, tiếng Anh. Giải thích cách các cực của hàm truyền quyết định tăng trưởng, tắt dần và dao động.
+- [Pole Diagrams &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=pUFSXhoazY8) — MIT OpenCourseWare, tiếng Anh. Giải thích cách các cực của hàm truyền quyết định tăng trưởng, tắt dần và dao động.
 - [The Laplace Transform and the Important Role it Plays](https://www.youtube.com/watch?v=VJ9phDRys_I) — Brian Douglas, tiếng Anh. Phân tích vì sao biến đổi Laplace là ngôn ngữ tự nhiên cho hàm truyền.
 
 ## Tài liệu tham khảo

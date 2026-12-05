@@ -59,6 +59,6 @@ Hãy thử 2 giá trị $$x$$ đối lập nhau khi tăng số hạng $$N = 2, 5
 
 ## Video tham khảo
 
-- Xem trước: [Taylor series | Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, tiếng Anh. Trực quan hóa các đa thức Taylor làm nền tảng cho quá trình xấp xỉ bằng chuỗi trong bộ minh họa.
+- Xem trước: [Taylor series &#124; Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, tiếng Anh. Trực quan hóa các đa thức Taylor làm nền tảng cho quá trình xấp xỉ bằng chuỗi trong bộ minh họa.
 - [Advanced Engineering Mathematics, Lecture 2.7: Bessel's equation](https://www.youtube.com/watch?v=lcvWAgrdFn0) — Professor Macauley, tiếng Anh. Giới thiệu phương trình và hàm Bessel để đối chiếu với các khung minh họa hàm đặc biệt.
 - [Intro to Legendre Polynomials](https://www.youtube.com/watch?v=djlUmwbPw20) — Physics and Math Lectures, tiếng Anh. Giới thiệu đa thức Legendre, một họ hàm đặc biệt tiêu biểu khác được vẽ trong bộ minh họa.

@@ -130,7 +130,7 @@ Câu hỏi cần đặt ra khi đọc mọi công trình trong lĩnh vực này 
 
 - xem trước: [Fourier Neural Operator (FNO) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=W8PybqAk6Ik) — Steve Brunton, tiếng Anh. Trình bày học toán tử trên không gian hàm như một ứng dụng hiện đại của khuôn khổ Sobolev.
 - [Deep Operator Networks (DeepONet) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=CDCyOHXDRcI) — Steve Brunton, tiếng Anh. Giới thiệu DeepONet dưới góc nhìn ánh xạ giữa các không gian hàm.
-- [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Giải thích không gian Sobolev — nền tảng để phát biểu các ước lượng sai số trong học toán tử.
+- [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Giải thích không gian Sobolev — nền tảng để phát biểu các ước lượng sai số trong học toán tử.
 
 ## Bài tập
 

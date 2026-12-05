@@ -220,9 +220,9 @@ Không gian tích vô hướng mở rộng hình học Euclid sang các không g
 
 ## Video tham khảo
 
-- Xem trước: [Inner Products and Inner Product Spaces | Linear Algebra](https://www.youtube.com/watch?v=RWLhjq2rfcw) — Wrath of Math, tiếng Anh. Trình bày các tiên đề tích vô hướng và chuẩn cảm sinh từ tích vô hướng.
-- [Proof of the Cauchy-Schwarz inequality | Vectors and spaces | Linear Algebra | Khan Academy](https://www.youtube.com/watch?v=r2PogGDl8_U) — Khan Academy, tiếng Anh. Chứng minh bất đẳng thức Cauchy–Schwarz, cơ sở của khái niệm góc và các ước lượng Fourier.
-- [Dot products and duality | Chapter 9, Essence of linear algebra](https://www.youtube.com/watch?v=LyGKycYT2v0) — 3Blue1Brown, tiếng Anh. Cách nhìn hình học về tích vô hướng và tính đối ngẫu, hữu ích trước khi học tích vô hướng trừu tượng.
+- Xem trước: [Inner Products and Inner Product Spaces &#124; Linear Algebra](https://www.youtube.com/watch?v=RWLhjq2rfcw) — Wrath of Math, tiếng Anh. Trình bày các tiên đề tích vô hướng và chuẩn cảm sinh từ tích vô hướng.
+- [Proof of the Cauchy-Schwarz inequality &#124; Vectors and spaces &#124; Linear Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=r2PogGDl8_U) — Khan Academy, tiếng Anh. Chứng minh bất đẳng thức Cauchy–Schwarz, cơ sở của khái niệm góc và các ước lượng Fourier.
+- [Dot products and duality &#124; Chapter 9, Essence of linear algebra](https://www.youtube.com/watch?v=LyGKycYT2v0) — 3Blue1Brown, tiếng Anh. Cách nhìn hình học về tích vô hướng và tính đối ngẫu, hữu ích trước khi học tích vô hướng trừu tượng.
 
 ## Tài liệu tham khảo
 

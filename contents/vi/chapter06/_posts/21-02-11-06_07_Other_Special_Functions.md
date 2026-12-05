@@ -248,7 +248,7 @@ Trong cơ học lượng tử, bậc của đa thức Hermite tương ứng tr�
 ## Video tham khảo
 
 - Xem trước: [The Gamma Function, its Properties, and Application to Bessel Functions](https://www.youtube.com/watch?v=PwCl7vVyXwY) — Faculty of Khan, tiếng Anh. Giới thiệu hàm gamma — công cụ chuẩn hóa xuất hiện trong nhiều họ hàm đặc biệt của bài học.
-- [Hermite and Laguerre Polynomials | Differential Equations](https://www.youtube.com/watch?v=1WlTe-DzO5E) — The Cynical Philosopher, tiếng Anh. Trình bày đa thức Hermite và Laguerre như các họ đa thức trực giao cổ điển.
+- [Hermite and Laguerre Polynomials &#124; Differential Equations](https://www.youtube.com/watch?v=1WlTe-DzO5E) — The Cynical Philosopher, tiếng Anh. Trình bày đa thức Hermite và Laguerre như các họ đa thức trực giao cổ điển.
 - [Intro to the Gamma Function](https://www.youtube.com/watch?v=c7_F4P71E2E) — Physics and Math Lectures, tiếng Anh. Phân tích tích phân gamma xuất hiện trong các hệ số của những họ hàm đặc biệt.
 
 ## Tài liệu tham khảo

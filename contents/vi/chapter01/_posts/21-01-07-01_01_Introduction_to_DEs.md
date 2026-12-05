@@ -268,9 +268,9 @@ Trong ngắn hạn, phần đóng góp đều tạo ra phần lớn sự gia tă
 
 ## Video tham khảo
 
-- Xem trước: [Differential equations, a tourist's guide | DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Giới thiệu tổng quan về ODE, từ bài toán vật rơi đến cách viết quy luật vật lý qua tốc độ biến thiên.
+- Xem trước: [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Giới thiệu tổng quan về ODE, từ bài toán vật rơi đến cách viết quy luật vật lý qua tốc độ biến thiên.
 - [What is a DIFFERENTIAL EQUATION??   **Intro to my full ODE course**](https://www.youtube.com/watch?v=B5IjsTONKkw) — Dr. Trefor Bazett, tiếng Anh. Trình bày khái niệm bậc, nghiệm và điều kiện đầu tương ứng với phần phân loại mở đầu.
-- [Lec 1 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=XDhJ8lVGbl8) — MIT OpenCourseWare, tiếng Anh. Bài giảng mở đầu của Mattuck về trường hướng trong trường hợp không có nghiệm dạng đóng.
+- [Lec 1 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=XDhJ8lVGbl8) — MIT OpenCourseWare, tiếng Anh. Bài giảng mở đầu của Mattuck về trường hướng trong trường hợp không có nghiệm dạng đóng.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ ngôn ngữ mô hình hóa và phân loại ODE.

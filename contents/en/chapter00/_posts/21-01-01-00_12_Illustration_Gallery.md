@@ -70,6 +70,6 @@ Work through the gallery in lesson order and ask what later differential-equatio
 
 ## Video tham khảo
 
-- xem trước: [Differential equations, a tourist's guide | DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, English. The visual tour of what a differential equation is, matching the pictures this gallery is for.
+- xem trước: [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, English. The visual tour of what a differential equation is, matching the pictures this gallery is for.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, English. Animated calculus that makes the derivative and integral pictures in the gallery easier to read.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. Eigenvectors drawn as stretching directions, the picture behind the linear-algebra frames of this chapter.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. Eigenvectors drawn as stretching directions, the picture behind the linear-algebra frames of this chapter.

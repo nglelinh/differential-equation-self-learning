@@ -308,9 +308,9 @@ Công thức ma trận mũ vừa giữ rõ cấu trúc các thành phần nghi�
 
 ## Video tham khảo
 
-- Xem trước: [How (and why) to raise e to the power of a matrix | DE6](https://www.youtube.com/watch?v=O85OWBJ2ayo) — 3Blue1Brown, tiếng Anh. Giải thích vì sao $$ e^{At} $$ giải hệ $$ \mathbf{x}'=A\mathbf{x} $$ và cách tính hàm mũ ma trận.
-- [Matrix Exponentials | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=qbyeQum8qTE) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về hàm mũ ma trận.
-- [Lec 29 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=zreI4HllD80) — MIT OpenCourseWare, tiếng Anh. Bài giảng đầy đủ của giáo sư Mattuck xây dựng công thức hàm mũ ma trận.
+- Xem trước: [How (and why) to raise e to the power of a matrix &#124; DE6](https://www.youtube.com/watch?v=O85OWBJ2ayo) — 3Blue1Brown, tiếng Anh. Giải thích vì sao $$ e^{At} $$ giải hệ $$ \mathbf{x}'=A\mathbf{x} $$ và cách tính hàm mũ ma trận.
+- [Matrix Exponentials &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=qbyeQum8qTE) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về hàm mũ ma trận.
+- [Lec 29 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=zreI4HllD80) — MIT OpenCourseWare, tiếng Anh. Bài giảng đầy đủ của giáo sư Mattuck xây dựng công thức hàm mũ ma trận.
 
 ## Tài liệu tham khảo
 

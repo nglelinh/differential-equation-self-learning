@@ -332,8 +332,8 @@ Từ biểu diễn này ta đọc được trực tiếp:
 ## Video tham khảo
 
 - Xem trước: [Matrix Systems of Differential Equations](https://www.youtube.com/watch?v=Vtijyyo5fKI) — Steve Brunton, tiếng Anh. Trình bày hệ ma trận và lý do các cột của ma trận nghiệm cơ bản tạo thành cơ sở nghiệm.
-- [Linear Systems of Equations | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=_Fo3Jq1blKk) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về hệ phương trình tuyến tính.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Minh họa trực quan vai trò hình học của vector riêng trong việc tách rời hệ ma trận.
+- [Linear Systems of Equations &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=_Fo3Jq1blKk) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về hệ phương trình tuyến tính.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Minh họa trực quan vai trò hình học của vector riêng trong việc tách rời hệ ma trận.
 
 ## Tài liệu tham khảo
 

@@ -236,9 +236,9 @@ Kết quả là một dao động tắt dần điển hình, minh họa rõ mố
 
 ## Video tham khảo
 
-- Xem trước: [Partial Fractions and Laplace Inverse | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=D6Rd1K93nSA) — MIT OpenCourseWare, tiếng Anh. Hướng dẫn phân tích phân thức đơn và biến đổi Laplace ngược.
-- [Laplace: Solving ODE's | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=5av3kiejazQ) — MIT OpenCourseWare, tiếng Anh. Minh họa việc dùng biến đổi ngược để tìm lại $$ y(t) $$ sau khi giải phương trình đại số.
-- [Laplace Transform: Basics | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, tiếng Anh. Ôn lại bảng biến đổi xuôi làm cơ sở cho phép biến đổi ngược.
+- Xem trước: [Partial Fractions and Laplace Inverse &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=D6Rd1K93nSA) — MIT OpenCourseWare, tiếng Anh. Hướng dẫn phân tích phân thức đơn và biến đổi Laplace ngược.
+- [Laplace: Solving ODE's &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=5av3kiejazQ) — MIT OpenCourseWare, tiếng Anh. Minh họa việc dùng biến đổi ngược để tìm lại $$ y(t) $$ sau khi giải phương trình đại số.
+- [Laplace Transform: Basics &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, tiếng Anh. Ôn lại bảng biến đổi xuôi làm cơ sở cho phép biến đổi ngược.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ kỹ thuật Laplace ngược bằng phân thức đơn.

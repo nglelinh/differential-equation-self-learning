@@ -136,7 +136,7 @@ A good question: is a neural trunk a new special function, or a numerical approx
 
 - xem trước: [Fourier Neural Operator (FNO) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=W8PybqAk6Ik) — Steve Brunton, English. A Fourier neural operator uses spectral basis functions as its trunk, the idea of this lesson.
 - [Deep Operator Networks (DeepONet) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=CDCyOHXDRcI) — Steve Brunton, English. DeepONet, the branch-trunk operator network named alongside spectral bases.
-- [Taylor series | Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, English. Classical series as the hand-built spectral basis those networks generalize.
+- [Taylor series &#124; Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, English. Classical series as the hand-built spectral basis those networks generalize.
 
 ## Exercises
 

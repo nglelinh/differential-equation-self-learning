@@ -237,7 +237,7 @@ If $$ r $$ is chosen too large, the numerical solution can blow up even though t
 
 ## Video tham khảo
 
-- xem trước: [PDE | Finite differences: introduction](https://www.youtube.com/watch?v=g3Xw1r7QGOE) — commutant, English. commutant introduces finite differences for PDEs.
+- xem trước: [PDE &#124; Finite differences: introduction](https://www.youtube.com/watch?v=g3Xw1r7QGOE) — commutant, English. commutant introduces finite differences for PDEs.
 - [Finite Difference Method for PDES: Solution of Heat Equation](https://www.youtube.com/watch?v=ACduEf-K9qk) — Easy Mathematics, English. A finite-difference scheme written for the heat equation.
 - [Deriving Forward Euler and Backward/Implicit Euler Integration Schemes for Differential Equations](https://www.youtube.com/watch?v=MstPeOTCVzQ) — Steve Brunton, English. Forward and backward Euler, the time discretizations those heat schemes use.
 

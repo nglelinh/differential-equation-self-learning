@@ -214,7 +214,7 @@ Phương pháp tách biến cho phương trình sóng trên đoạn hữu hạn 
 
 - Xem trước: [Solving the Wave Equation with Separation of Variables... and Guitar String Physics](https://www.youtube.com/watch?v=ywrgWRSQ3PY) — Steve Brunton, tiếng Anh. Giải phương trình sóng trên dây hữu hạn bằng tách biến và liên hệ với các họa âm của dây đàn.
 - [Deriving the Wave Equation](https://www.youtube.com/watch?v=UXqUXYaRyGU) — Steve Brunton, tiếng Anh. Ôn lại quá trình thiết lập phương trình sóng trước khi áp dụng phương pháp tách biến.
-- [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Ôn lại chuỗi Fourier dùng để tổng hợp các mode không gian của dây.
+- [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Ôn lại chuỗi Fourier dùng để tổng hợp các mode không gian của dây.
 
 ## Tài liệu tham khảo
 

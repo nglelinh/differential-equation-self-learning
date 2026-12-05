@@ -77,5 +77,5 @@ Xét sợi dây $$x \ge 0$$ cố định tại $$x = 0$$ ($$u(0, t) = 0$$) với
 ## Video tham khảo
 
 - Xem trước: [Solving the Wave Equation with Separation of Variables... and Guitar String Physics](https://www.youtube.com/watch?v=ywrgWRSQ3PY) — Steve Brunton, tiếng Anh. Hoạt ảnh dao động dây đàn gắn trực tiếp với các hình minh họa trong bài.
-- [PDE 10 | Wave equation: d'Alembert's formula](https://www.youtube.com/watch?v=j2G91naZ8bo) — commutant, tiếng Anh. Minh họa trực quan các sóng chạy trong công thức d'Alembert.
+- [PDE 10 &#124; Wave equation: d'Alembert's formula](https://www.youtube.com/watch?v=j2G91naZ8bo) — commutant, tiếng Anh. Minh họa trực quan các sóng chạy trong công thức d'Alembert.
 - [Phase Velocity versus Group Velocity:  Wave Dispersion](https://www.youtube.com/watch?v=EIqKG5TiSYs) — Physics Videos by Eugene Khutoryansky, tiếng Anh. Minh họa gói sóng tán sắc để đối chiếu với các khung hình sóng lý tưởng.

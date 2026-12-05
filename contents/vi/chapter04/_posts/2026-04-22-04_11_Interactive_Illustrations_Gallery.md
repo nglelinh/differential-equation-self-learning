@@ -57,6 +57,6 @@ Nhớ $$\lambda^2 - \tau\lambda + \Delta = 0$$ và biệt thức $$D = \tau^2 - 
 
 ## Video tham khảo
 
-- Xem trước: [Phase Portraits | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=zmzyW1rP-hk) — MIT OpenCourseWare, tiếng Anh. Giới thiệu các dạng chân dung pha cơ bản để đối chiếu trực tiếp với bộ minh họa.
-- [Trace-Determinant Diagram | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=oEskbXrhkkk) — MIT OpenCourseWare, tiếng Anh. Phân tích giản đồ vết – định thức đứng sau việc phân loại các chân dung pha.
-- [How (and why) to raise e to the power of a matrix | DE6](https://www.youtube.com/watch?v=O85OWBJ2ayo) — 3Blue1Brown, tiếng Anh. Giải thích trực quan hàm mũ ma trận như toán tử sinh ra quỹ đạo tuyến tính.
+- Xem trước: [Phase Portraits &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=zmzyW1rP-hk) — MIT OpenCourseWare, tiếng Anh. Giới thiệu các dạng chân dung pha cơ bản để đối chiếu trực tiếp với bộ minh họa.
+- [Trace-Determinant Diagram &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=oEskbXrhkkk) — MIT OpenCourseWare, tiếng Anh. Phân tích giản đồ vết – định thức đứng sau việc phân loại các chân dung pha.
+- [How (and why) to raise e to the power of a matrix &#124; DE6](https://www.youtube.com/watch?v=O85OWBJ2ayo) — 3Blue1Brown, tiếng Anh. Giải thích trực quan hàm mũ ma trận như toán tử sinh ra quỹ đạo tuyến tính.

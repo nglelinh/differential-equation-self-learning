@@ -249,7 +249,7 @@ $$ \sqrt{\lambda}=\frac{j_{0,1}}{a}. $$
 
 - Xem trước: [Advanced Engineering Mathematics, Lecture 2.7: Bessel's equation](https://www.youtube.com/watch?v=lcvWAgrdFn0) — Professor Macauley, tiếng Anh. Bài giảng chi tiết về phương trình Bessel.
 - [Bessel Functions and the Frobenius Method](https://www.youtube.com/watch?v=uLORiAWe63A) — Faculty of Khan, tiếng Anh. Xây dựng hàm Bessel bằng phương pháp Frobenius.
-- [Bessel's Equation - Ordinary Differential Equations | Lecture 29](https://www.youtube.com/watch?v=HoV5MiyYO3M) — Jason Bramburger, tiếng Anh. Bài giảng chuyên sâu về phương trình Bessel.
+- [Bessel's Equation - Ordinary Differential Equations &#124; Lecture 29](https://www.youtube.com/watch?v=HoV5MiyYO3M) — Jason Bramburger, tiếng Anh. Bài giảng chuyên sâu về phương trình Bessel.
 
 ## Tài liệu tham khảo
 

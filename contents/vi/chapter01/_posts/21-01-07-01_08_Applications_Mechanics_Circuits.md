@@ -296,7 +296,7 @@ Với hằng số thời gian $$ \tau = 4\text{ s} $$, sau $$ 4\text{ s} $$ vậ
 
 - Xem trước: [Second-Order Ordinary Differential Equations: Solving the Harmonic Oscillator Four Ways](https://www.youtube.com/watch?v=8ePqqZXSMQs) — Steve Brunton, tiếng Anh. Giới thiệu dao động điều hòa theo bốn góc nhìn, bước tiếp theo từ các mô hình cơ học cấp một.
 - [Example Second-Order ODE: Spring-Mass-Damper](https://www.youtube.com/watch?v=r1eWerqrcqo) — Steve Brunton, tiếng Anh. Thiết lập và giải hệ lò xo–khối lượng–giảm chấn từ định luật Newton.
-- [Differential equations, a tourist's guide | DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Minh họa chuyển động rơi dưới trọng lực như ví dụ mở đầu của ODE cơ học.
+- [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, tiếng Anh. Minh họa chuyển động rơi dưới trọng lực như ví dụ mở đầu của ODE cơ học.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ các mô hình cơ học, mạch điện và ý nghĩa tham số.

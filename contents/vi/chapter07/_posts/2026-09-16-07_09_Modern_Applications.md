@@ -139,7 +139,7 @@ Câu hỏi phản tư: nếu một PINN có phần dư vi phân nhỏ nhưng vi 
 ## Video tham khảo
 
 - Xem trước: [Physics Informed Neural Networks (PINNs) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=-zrY7P2dVC4) — Steve Brunton, tiếng Anh. Giới thiệu mạng nơ-ron tích hợp vật lý áp đặt phần dư phương trình vi phân và điều kiện biên.
-- [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Nền tảng lý thuyết Sturm–Liouville cổ điển mà các mô hình học cần tuân thủ.
+- [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Nền tảng lý thuyết Sturm–Liouville cổ điển mà các mô hình học cần tuân thủ.
 - [Deep Operator Networks (DeepONet) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=CDCyOHXDRcI) — Steve Brunton, tiếng Anh. Giới thiệu mạng học toán tử như một hướng tiếp cận khác cho ánh xạ nghiệm của bài toán giá trị biên.
 
 ## Bài tập

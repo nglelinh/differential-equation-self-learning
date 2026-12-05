@@ -310,4 +310,4 @@ phân kỳ nên hàm không thuộc $$ H^2 $$. Ví dụ này minh họa rằng b
 
 - xem trước: [Lec 36 Sobolev lemma](https://www.youtube.com/watch?v=ln4N51019qk) — NPTEL - Indian Institute of Science, Bengaluru, tiếng Anh. Trình bày bổ đề Sobolev — một kết quả cốt lõi trong hệ thống lý thuyết của bài.
 - [PDE, Sobolev spaces: Lecture of Sobolev inequalities.](https://www.youtube.com/watch?v=oQaErD9DeWA) — Yifu Wang, tiếng Anh. Bài giảng chuyên sâu về các bất đẳng thức Sobolev.
-- [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Ôn lại các không gian W^{1,p} và H^1 làm nền cho các bất đẳng thức nhúng.
+- [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Ôn lại các không gian W^{1,p} và H^1 làm nền cho các bất đẳng thức nhúng.

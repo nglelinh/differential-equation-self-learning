@@ -37,11 +37,11 @@ Sinh viên cần nắm đạo hàm cổ điển, tích phân từng phần, hàm
 
 ## Dẫn nhập
 
-### Video ngắn: Đạo Hàm Yếu Của Hàm Gấp Khúc |x|
+### Video ngắn: Đạo Hàm Yếu Của Hàm Gấp Khúc &#124;x&#124;
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1202-weak-derivatives.mp4"></video>
 
-Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): làm trơn góc gãy của |x| bằng tích phân từng phần với hàm thử.
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): làm trơn góc gãy của &#124;x&#124; bằng tích phân từng phần với hàm thử.
 
 Trong nhiều bài toán thực tế, nghiệm không trơn mà có thể xuất hiện góc nhọn, điểm gãy hoặc thay đổi đột ngột. Nếu giữ chặt khái niệm đạo hàm cổ điển, ta sẽ phải loại bỏ các hàm này vì chúng không khả vi tại mọi điểm.
 
@@ -280,6 +280,6 @@ với mọi $$ \varphi \in C_c^\infty(-1,1) $$.
 
 ## Video tham khảo
 
-- xem trước: [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Giải thích tổng hợp đạo hàm yếu, không gian W^{1,p} và H^1.
+- xem trước: [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Giải thích tổng hợp đạo hàm yếu, không gian W^{1,p} và H^1.
 - [UPB Math 237 LEC5A Sobolev Spaces](https://www.youtube.com/watch?v=GhBM6L-avYU) — Gilbert Peralta, tiếng Anh. Bài giảng xây dựng không gian Sobolev xuất phát từ đạo hàm yếu.
 - [Lec 36 Sobolev lemma](https://www.youtube.com/watch?v=ln4N51019qk) — NPTEL - Indian Institute of Science, Bengaluru, tiếng Anh. Trình bày bổ đề Sobolev về mức độ trơn có thể suy ra từ đạo hàm yếu.

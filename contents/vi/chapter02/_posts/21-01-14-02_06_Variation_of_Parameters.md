@@ -235,7 +235,7 @@ Suy ra $$ u_2=-\cos t $$, còn $$ u_1 $$ tìm được qua phép tích phân nh�
 
 ## Video tham khảo
 
-- Xem trước: [Variation of Parameters || How to solve non-homogeneous ODEs](https://www.youtube.com/watch?v=wSMad7QpaqE) — Dr. Trefor Bazett, tiếng Anh. Hướng dẫn biến thiên hằng số khi không áp dụng được hệ số bất định.
+- Xem trước: [Variation of Parameters &#124;&#124; How to solve non-homogeneous ODEs](https://www.youtube.com/watch?v=wSMad7QpaqE) — Dr. Trefor Bazett, tiếng Anh. Hướng dẫn biến thiên hằng số khi không áp dụng được hệ số bất định.
 - [Differential Equations with Forcing: Method of Variation of Parameters](https://www.youtube.com/watch?v=wCeDUbZQ_zA) — Steve Brunton, tiếng Anh. Xây dựng công thức nghiệm riêng từ một hệ nghiệm cơ bản.
 - [Undetermined Coefficients: Solving non-homogeneous ODEs](https://www.youtube.com/watch?v=AgyeJEO2a-k) — Dr. Trefor Bazett, tiếng Anh. Đặt cạnh phương pháp hệ số bất định để thấy rõ mối quan hệ tổng quát hóa.
 

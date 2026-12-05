@@ -336,7 +336,7 @@ Ví dụ minh họa trực tiếp sự xuất hiện tất yếu của thừa s�
 ## Video tham khảo
 
 - Xem trước: [Repeated Eigenvalues and Secular Terms: Transient Growth in Non-Normal Systems](https://www.youtube.com/watch?v=9xWqNPXRl7o) — Steve Brunton, tiếng Anh. Phân tích trị riêng lặp, thừa số $$ t $$ và hiện tượng tăng trưởng tạm thời.
-- [Lec 26 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=hEtWqTPPXuc) — MIT OpenCourseWare, tiếng Anh. Bài giảng của giáo sư Mattuck về trường hợp trị riêng lặp.
+- [Lec 26 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=hEtWqTPPXuc) — MIT OpenCourseWare, tiếng Anh. Bài giảng của giáo sư Mattuck về trường hợp trị riêng lặp.
 - [Systems of Differential Equations: Diagonalization and Jordan Canonical Form](https://www.youtube.com/watch?v=SsCiQym5yQU) — Steve Brunton, tiếng Anh. Trình bày dạng chuẩn Jordan khi thiếu vector riêng độc lập.
 
 ## Tài liệu tham khảo

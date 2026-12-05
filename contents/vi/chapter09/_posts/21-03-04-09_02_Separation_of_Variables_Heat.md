@@ -238,7 +238,7 @@ Phương pháp tách biến chuyển phương trình nhiệt thành một bài t
 ## Video tham khảo
 
 - Xem trước: [(PT đạo hàm riêng) Bài 2: Phương Trình Truyền Nhiệt](https://www.youtube.com/watch?v=fFyhBMbUhLQ) — Học Toán Cùng Hải Sơn, tiếng Việt. Giới thiệu phương trình truyền nhiệt và cách giải cơ bản bằng tiếng Việt.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Trình bày phương pháp tách biến và minh họa sự suy giảm của các mode Fourier theo thời gian.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Trình bày phương pháp tách biến và minh họa sự suy giảm của các mode Fourier theo thời gian.
 - [PDE 101: Separation of Variables! ...or how I learned to stop worrying and solve Laplace's equation](https://www.youtube.com/watch?v=VjWtMl6vQ3Q) — Steve Brunton, tiếng Anh. Trình bày tổng quan phương pháp tách biến, có thể áp dụng tương tự cho phương trình nhiệt.
 
 ## Tài liệu tham khảo

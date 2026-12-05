@@ -189,7 +189,7 @@ Trong hai và ba chiều, phương trình sóng có dạng $$ u_{tt}=c^2\Delta u
 
 ## Video tham khảo
 
-- Xem trước: [Vibrating Circular Membranes - Partial Differential Equations | Lecture 31](https://www.youtube.com/watch?v=DeG6dq4vlO4) — Jason Bramburger, tiếng Anh. Giải bài toán màng tròn dao động và chỉ rõ vai trò của hàm Bessel trong bài toán trị riêng theo bán kính.
+- Xem trước: [Vibrating Circular Membranes - Partial Differential Equations &#124; Lecture 31](https://www.youtube.com/watch?v=DeG6dq4vlO4) — Jason Bramburger, tiếng Anh. Giải bài toán màng tròn dao động và chỉ rõ vai trò của hàm Bessel trong bài toán trị riêng theo bán kính.
 - [Deriving the Wave Equation](https://www.youtube.com/watch?v=UXqUXYaRyGU) — Steve Brunton, tiếng Anh. Ôn lại cách thiết lập phương trình sóng một chiều trước khi mở rộng sang nhiều chiều.
 - [Deriving the Heat Equation in 2D & 3D (& in N Dimensions!) with Control Volumes and Vector Calculus](https://www.youtube.com/watch?v=lBZIxv1bZDo) — Steve Brunton, tiếng Anh. Minh họa kỹ thuật thể tích kiểm soát trong 2D và 3D, tương đồng với cách thiết lập PDE ở chiều cao hơn.
 

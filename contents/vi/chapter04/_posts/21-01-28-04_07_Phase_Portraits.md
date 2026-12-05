@@ -268,8 +268,8 @@ Vì $$ \Delta=-2<0 $$, gốc là điểm yên ngựa với trục $$ x_1 $$ là 
 
 ## Video tham khảo
 
-- Xem trước: [Phase Portraits | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=zmzyW1rP-hk) — MIT OpenCourseWare, tiếng Anh. Giới thiệu các dạng chân dung pha tuyến tính cơ bản.
-- [Trace-Determinant Diagram | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=oEskbXrhkkk) — MIT OpenCourseWare, tiếng Anh. Phân loại chân dung pha trên mặt phẳng vết – định thức.
+- Xem trước: [Phase Portraits &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=zmzyW1rP-hk) — MIT OpenCourseWare, tiếng Anh. Giới thiệu các dạng chân dung pha tuyến tính cơ bản.
+- [Trace-Determinant Diagram &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=oEskbXrhkkk) — MIT OpenCourseWare, tiếng Anh. Phân loại chân dung pha trên mặt phẳng vết – định thức.
 - [MAE5790-5 Two dimensional linear systems](https://www.youtube.com/watch?v=QrHRaA93Nrg) — Cornell MAE, tiếng Anh. Giáo sư Strogatz trình bày phân loại hệ tuyến tính hai chiều từ trị riêng.
 
 ## Tài liệu tham khảo

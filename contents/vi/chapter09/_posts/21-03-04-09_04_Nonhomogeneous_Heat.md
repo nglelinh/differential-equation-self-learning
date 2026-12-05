@@ -222,7 +222,7 @@ Với bài toán nhiệt không thuần nhất, chiến lược chuẩn là tác
 ## Video tham khảo
 
 - Xem trước: [Solving PDEs with the Laplace Transform: The Heat Equation](https://www.youtube.com/watch?v=xuBJFSh6Bu4) — Steve Brunton, tiếng Anh. Trình bày cách giải bài toán nhiệt bằng biến đổi Laplace, một hướng tiếp cận khác cho dữ liệu không thuần nhất.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Ôn lại nghiệm bài toán thuần nhất làm nền cho bước hiệu chỉnh bằng trạng thái dừng hoặc khai triển hàm riêng.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Ôn lại nghiệm bài toán thuần nhất làm nền cho bước hiệu chỉnh bằng trạng thái dừng hoặc khai triển hàm riêng.
 - [The Heat Equation and the Steady State Heat Distribution via Laplace's Equation](https://www.youtube.com/watch?v=OoRwXVIXpL0) — Steve Brunton, tiếng Anh. Phân tích phân bố nhiệt dừng ứng với điều kiện biên không thuần nhất.
 
 ## Tài liệu tham khảo

@@ -141,7 +141,7 @@ A reflective prompt: if a PINN residual is small but the discrete Green’s iden
 ## Video tham khảo
 
 - xem trước: [Physics Informed Neural Networks (PINNs) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=-zrY7P2dVC4) — Steve Brunton, English. Physics-informed networks enforce a boundary-value residual, the method of this lesson.
-- [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, English. The classical Sturm-Liouville problem those networks are being asked to respect.
+- [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, English. The classical Sturm-Liouville problem those networks are being asked to respect.
 - [Deep Operator Networks (DeepONet) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=CDCyOHXDRcI) — Steve Brunton, English. Operator networks as another way to learn a boundary-value solution map.
 
 ## Exercises

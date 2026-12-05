@@ -43,7 +43,7 @@ Vì vậy, phương pháp thế rèn luyện tư duy nhận diện cấu trúc: 
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0105-substitution-homogeneous.mp4"></video>
 
-Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa độ dốc không đổi dọc theo các tia y = vx và biến đổi về nghiệm y = x ln|x| + Cx.
+Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa độ dốc không đổi dọc theo các tia y = vx và biến đổi về nghiệm y = x ln&#124;x&#124; + Cx.
 
 1. **Nhận diện cấu trúc $$y/x$$**:
    $$\frac{dy}{dx} = 1 + \frac{y}{x}.$$

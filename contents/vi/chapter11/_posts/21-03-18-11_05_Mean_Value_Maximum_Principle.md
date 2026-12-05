@@ -178,7 +178,7 @@ Hàm điều hòa có giá trị tại mỗi điểm bằng trung bình các gi�
 
 - xem trước: [Harmonic functions: Mean value theorem](https://www.youtube.com/watch?v=p60dU_62KcQ) — Dr Chris Tisdell, tiếng Anh. Chứng minh tính chất giá trị trung bình của hàm điều hòa.
 - [Properties of harmonic functions part 2: the mean value property](https://www.youtube.com/watch?v=_bC91Xqirgs) — William Nesse, tiếng Anh. Phát biểu và áp dụng tính chất giá trị trung bình.
-- [Qualitative Properties of Laplace's Equation - Partial Differential Equations | Lecture 12](https://www.youtube.com/watch?v=Mi25YqpsxlM) — Jason Bramburger, tiếng Anh. Trình bày các tính chất định tính của phương trình Laplace, bao gồm nguyên lý cực đại.
+- [Qualitative Properties of Laplace's Equation - Partial Differential Equations &#124; Lecture 12](https://www.youtube.com/watch?v=Mi25YqpsxlM) — Jason Bramburger, tiếng Anh. Trình bày các tính chất định tính của phương trình Laplace, bao gồm nguyên lý cực đại.
 
 ## Tài liệu tham khảo
 

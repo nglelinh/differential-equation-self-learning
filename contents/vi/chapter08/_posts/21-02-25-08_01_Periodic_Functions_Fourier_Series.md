@@ -274,7 +274,7 @@ $$
 ## Video tham khảo
 
 - Xem trước: [TTV: Chuỗi Fourier - Chuỗi có thể vẽ bất kỳ hình dạng gì mà bạn muốn](https://www.youtube.com/watch?v=Ya-feoX0Qkk) — Toán Thú Vị, tiếng Việt. Minh họa trực quan cách chuỗi Fourier có thể tái tạo các hình vẽ phức tạp.
-- [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giải thích bản chất chuỗi Fourier từ bài toán truyền nhiệt đến việc vẽ đường cong bằng các vòng tròn quay.
+- [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giải thích bản chất chuỗi Fourier từ bài toán truyền nhiệt đến việc vẽ đường cong bằng các vòng tròn quay.
 - [Intro to FOURIER SERIES: The Big Idea](https://www.youtube.com/watch?v=wmCIrpLBFds) — Dr. Trefor Bazett, tiếng Anh. Trình bày ý tưởng cốt lõi của chuỗi Fourier trước khi đi vào các công thức tính hệ số.
 
 ## Tài liệu tham khảo

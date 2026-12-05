@@ -42,7 +42,7 @@ Trang này cũng hữu ích để ôn tập trước các chương tiếp theo v
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1211-h1-energy-blowup.mp4"></video>
 
-Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dốc 1/ε làm chuẩn ||u_ε'||_{L²}² bùng nổ, chứng minh bước nhảy không thuộc H¹.
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dốc 1/ε làm chuẩn &#124;&#124;u_ε'&#124;&#124;_{L²}² bùng nổ, chứng minh bước nhảy không thuộc H¹.
 
 Xét hàm dốc chuyển tiếp mượt từ $0$ lên $1$ trong khoảng rộng $$\varepsilon > 0$$:
 $$H_\varepsilon(x) = \begin{cases} 0, & x < 0, \\ x/\varepsilon, & 0 \le x \le \varepsilon, \\ 1, & x > \varepsilon. \end{cases}$$
@@ -82,5 +82,5 @@ Trên đoạn $[-1, 1]$ với $$\varepsilon = 0{,}01$$:
 ## Video tham khảo
 
 - xem trước: [Dirac Delta: Not a Function but a Distribution](https://www.youtube.com/watch?v=XZKf1G5ATkM) — Scintropy, tiếng Anh. Giải thích phân phối delta Dirac gắn với phần minh họa mở đầu về đối tượng suy rộng.
-- [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Trình bày không gian Sobolev và ý nghĩa của đạo hàm yếu.
+- [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Trình bày không gian Sobolev và ý nghĩa của đạo hàm yếu.
 - [Peter Lax - Lax-Milgram Theorem](https://www.youtube.com/watch?v=d6lx6kKV9-E) — Simons Foundation, tiếng Anh. Trình bày trực tiếp từ Peter Lax về định lý Lax–Milgram minh họa trong chương.

@@ -146,7 +146,7 @@ Xét bài toán $$ y' = \sqrt{1 - y^2} $$, $$ y(0) = 0 $$. Để chứng minh ng
 ## Video tham khảo
 
 - Xem trước: [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, tiếng Anh. Giới thiệu bức tranh tổng quan về đạo hàm và giới hạn trước khi dùng chúng làm ngôn ngữ mô tả sự biến thiên trong các chương ODE.
-- [Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, tiếng Việt. Phần $$ \varepsilon $$–$$ \delta $$ trình bày đúng ý nghĩa chặt chẽ của định nghĩa giới hạn được ôn tập trong bài.
+- [Limits, L'Hôpital's rule, and epsilon delta definitions &#124; Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, tiếng Việt. Phần $$ \varepsilon $$–$$ \delta $$ trình bày đúng ý nghĩa chặt chẽ của định nghĩa giới hạn được ôn tập trong bài.
 - [Cauchy sequences and complete metric spaces, Real Analysis II](https://www.youtube.com/watch?v=m2iG0vR-7fM) — Dr. Bevin Maultsby, tiếng Anh. Trình bày về dãy Cauchy và tính đầy đủ trong không gian metric, làm nền tảng cho định lý ánh xạ co sau này.
 
 ## Tài liệu tham khảo

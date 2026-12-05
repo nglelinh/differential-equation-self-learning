@@ -270,7 +270,7 @@ $$ \int_0^L \phi_m(x)\phi_n(x)\,dx=0\qquad (m\ne n). $$
 ## Video tham khảo
 
 - Xem trước: [Sturm-Liouville Theorem and Proof](https://www.youtube.com/watch?v=_F0ck1JncLE) — Faculty of Khan, tiếng Anh. Trình bày dạng tự liên hợp, trị riêng thực và tính trực giao của hàm riêng.
-- [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Phát triển đầy đủ lý thuyết Sturm–Liouville từ toán tử vi phân.
+- [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Phát triển đầy đủ lý thuyết Sturm–Liouville từ toán tử vi phân.
 - [Sturm-Liouville Theory](https://www.youtube.com/watch?v=12d15vI52b8) — Nathan Kutz, tiếng Anh. Tổng quan lý thuyết và tính toán về Sturm–Liouville.
 
 ## Tài liệu tham khảo

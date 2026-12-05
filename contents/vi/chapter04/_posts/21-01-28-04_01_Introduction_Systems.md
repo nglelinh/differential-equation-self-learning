@@ -302,7 +302,7 @@ Biểu diễn này giữ nguyên thông tin của phương trình gốc đồng 
 
 - Xem trước: [Systems of Differential Equations // Part 1: Linear Systems and the Eigenvalue Method](https://www.youtube.com/watch?v=aTMNQtzU0rU) — Dr. Trefor Bazett, tiếng Anh. Cách chuyển phương trình bậc cao thành hệ cấp một và viết hệ tuyến tính.
 - [Matrix Systems of Differential Equations](https://www.youtube.com/watch?v=Vtijyyo5fKI) — Steve Brunton, tiếng Anh. Giới thiệu dạng ma trận $$ \mathbf{x}'=A\mathbf{x} $$ cho hệ phương trình vi phân.
-- [Lec 24 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=MCrDzhpu3-s) — MIT OpenCourseWare, tiếng Anh. Bài giảng mở đầu của giáo sư Mattuck về hệ cấp một trong khóa MIT 18.03.
+- [Lec 24 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=MCrDzhpu3-s) — MIT OpenCourseWare, tiếng Anh. Bài giảng mở đầu của giáo sư Mattuck về hệ cấp một trong khóa MIT 18.03.
 
 ## Tài liệu tham khảo
 

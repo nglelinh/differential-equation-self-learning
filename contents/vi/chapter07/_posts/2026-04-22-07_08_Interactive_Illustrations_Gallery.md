@@ -57,6 +57,6 @@ Hãy tự thử 3 giá trị $$(\lambda, B)$$ để thấy sự mong manh đặc
 
 ## Video tham khảo
 
-- Xem trước: [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Trực quan hóa các chế độ nhiệt tắt dần tương ứng với phần tương tác trong bộ minh họa.
+- Xem trước: [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Trực quan hóa các chế độ nhiệt tắt dần tương ứng với phần tương tác trong bộ minh họa.
 - [Solving the Wave Equation with Separation of Variables... and Guitar String Physics](https://www.youtube.com/watch?v=ywrgWRSQ3PY) — Steve Brunton, tiếng Anh. Các chế độ dao động của dây đàn để đối chiếu với các khung minh họa dây rung.
 - [Green's functions: the genius way to solve DEs](https://www.youtube.com/watch?v=ism2SfZgFJg) — Mathemaniac, tiếng Anh. Minh họa đáp ứng xung của hàm Green trong các bài toán giá trị biên.

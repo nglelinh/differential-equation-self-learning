@@ -342,4 +342,4 @@ So với nghiệm đúng tại $$ t=1 $$ là $$ e \approx 2.718 $$, sai số nà
 
 - xem trước: [Deriving Forward Euler and Backward/Implicit Euler Integration Schemes for Differential Equations](https://www.youtube.com/watch?v=MstPeOTCVzQ) — Steve Brunton, tiếng Anh. Dẫn xuất chi tiết lược đồ Euler tiến và Euler ẩn.
 - [Numerical Integration of ODEs with Forward Euler and Backward Euler in Python and Matlab](https://www.youtube.com/watch?v=ITFolyl_66U) — Steve Brunton, tiếng Anh. Cài đặt và so sánh hai lược đồ Euler trong Python và MATLAB.
-- [Euler's Method | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=X5-ucBtneVM) — MIT OpenCourseWare, tiếng Anh. Trình bày ngắn gọn về phương pháp Euler cho bài toán y'=f(x,y).
+- [Euler's Method &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=X5-ucBtneVM) — MIT OpenCourseWare, tiếng Anh. Trình bày ngắn gọn về phương pháp Euler cho bài toán y'=f(x,y).

@@ -249,7 +249,7 @@ Tại điểm này, tốc độ sinh trưởng tự nhiên của con mồi cân 
 
 ## Video tham khảo
 
-- Xem trước: [Predator-Prey Population Models || Lotka-Volterra Equations](https://www.youtube.com/watch?v=DDEvlLa9z_U) — Exploring Maths, tiếng Anh. Giới thiệu phương trình Lotka–Volterra và quỹ đạo đóng của hệ săn mồi – con mồi.
+- Xem trước: [Predator-Prey Population Models &#124;&#124; Lotka-Volterra Equations](https://www.youtube.com/watch?v=DDEvlLa9z_U) — Exploring Maths, tiếng Anh. Giới thiệu phương trình Lotka–Volterra và quỹ đạo đóng của hệ săn mồi – con mồi.
 - [Predator-Prey Model (Lotka-Volterra)](https://www.youtube.com/watch?v=Tc05IbqTsFM) — Mike Saint-Antoine, tiếng Anh. Trình bày chi tiết mô hình cùng phân tích mặt phẳng pha.
 - [Lotka-Volterra Equation and Their Periodic Solutions](https://www.youtube.com/watch?v=WPck8AhuOsc) — Mike, the Mathematician, tiếng Anh. Giải thích vì sao các nghiệm tuần hoàn của Lotka–Volterra không bền vững về mặt cấu trúc.
 

@@ -260,7 +260,7 @@ có nghiệm kép $$ r=0 $$. Đây là dấu hiệu cho thấy hệ có một ng
 
 ## Video tham khảo
 
-- Xem trước: [The Frobenius Method - Ordinary Differential Equations | Lecture 28](https://www.youtube.com/watch?v=saPepQrIjqM) — Jason Bramburger, tiếng Anh. Trình bày phương pháp Frobenius tại điểm kỳ dị chính quy.
+- Xem trước: [The Frobenius Method - Ordinary Differential Equations &#124; Lecture 28](https://www.youtube.com/watch?v=saPepQrIjqM) — Jason Bramburger, tiếng Anh. Trình bày phương pháp Frobenius tại điểm kỳ dị chính quy.
 - [When can you use Series to solve ODEs? Ordinary vs Singular Points](https://www.youtube.com/watch?v=nCT3P8EsoPw) — Dr. Trefor Bazett, tiếng Anh. Tiêu chuẩn phân biệt điểm thường với điểm kỳ dị chính quy.
 - [Lecture-15-16: Regular Singular Point, Frobenius Series Solution, Indicial Equation](https://www.youtube.com/watch?v=1eAr1XYYEto) — iTMK, tiếng Anh. Phân tích chi tiết phương trình chỉ số trong chuỗi Frobenius.
 

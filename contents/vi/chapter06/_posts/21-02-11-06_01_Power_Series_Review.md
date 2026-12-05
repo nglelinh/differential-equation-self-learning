@@ -351,7 +351,7 @@ Ví dụ này minh họa nguyên lý cơ bản của chương: trong miền hộ
 
 ## Video tham khảo
 
-- Xem trước: [Taylor series | Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, tiếng Anh. Chuỗi Taylor làm nền tảng trực quan cho việc xây dựng nghiệm chuỗi cục bộ.
+- Xem trước: [Taylor series &#124; Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) — 3Blue1Brown, tiếng Anh. Chuỗi Taylor làm nền tảng trực quan cho việc xây dựng nghiệm chuỗi cục bộ.
 - [Taylor Series and Power Series Made Easy (with Pictures): Review of Calculus](https://www.youtube.com/watch?v=ebfOSDj4j3I) — Steve Brunton, tiếng Anh. Ôn tập trực quan chuỗi Taylor và chuỗi lũy thừa trước khi áp dụng cho ODE.
 - [Taylor Series of the Exponential Function and Euler's Formula!](https://www.youtube.com/watch?v=H0Zbg_CqMCs) — Steve Brunton, tiếng Anh. Chuỗi hàm mũ — ví dụ chuẩn thường dùng để đối chiếu với các hệ thức truy hồi về sau.
 

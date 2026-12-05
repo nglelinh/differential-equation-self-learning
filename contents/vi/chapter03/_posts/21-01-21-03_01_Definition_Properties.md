@@ -229,7 +229,7 @@ Tốc độ tăng trưởng của tín hiệu quyết định trực tiếp mi�
 
 - Xem trước: [(GT3) Chương 3 (Phần 1): Phép biến đổi Laplace và Laplace ngược](https://www.youtube.com/watch?v=qQ7cP5BmPPE) — CLB Hỗ trợ Học tập, tiếng Việt. Giới thiệu phép biến đổi Laplace và biến đổi Laplace ngược.
 - [But what is a Laplace Transform?](https://www.youtube.com/watch?v=j0wJBEZdwLs) — 3Blue1Brown, tiếng Anh. Giải thích trực quan biến đổi Laplace và lý do tích phân theo thời gian chuyển thành đại số theo $$ s $$.
-- [Laplace Transform: Basics | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về định nghĩa và các tính chất cơ bản.
+- [Laplace Transform: Basics &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về định nghĩa và các tính chất cơ bản.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: phần mở đầu về biến đổi Laplace trình bày dễ tiếp cận.

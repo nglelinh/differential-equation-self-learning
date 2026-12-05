@@ -208,9 +208,9 @@ Theo góc nhìn hệ thống, khi đầu vào là bước đơn vị và đáp �
 
 ## Video tham khảo
 
-- Xem trước: [Lec 21 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=3ejfkMHr_DE) — MIT OpenCourseWare, tiếng Anh. Bài giảng của giáo sư Mattuck về định lý tích chập trong biến đổi Laplace.
+- Xem trước: [Lec 21 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=3ejfkMHr_DE) — MIT OpenCourseWare, tiếng Anh. Bài giảng của giáo sư Mattuck về định lý tích chập trong biến đổi Laplace.
 - [Laplace Transforms and Convolution](https://www.youtube.com/watch?v=WZMQdLW4COQ) — MIT OpenCourseWare, tiếng Anh. Trình bày mối liên hệ giữa biến đổi Laplace và phép tích chập.
-- [Convolution and Green's Formula | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=IGk-7EKR35A) — MIT OpenCourseWare, tiếng Anh. Liên hệ tích chập với công thức Green cho bài toán giá trị đầu tuyến tính.
+- [Convolution and Green's Formula &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=IGk-7EKR35A) — MIT OpenCourseWare, tiếng Anh. Liên hệ tích chập với công thức Green cho bài toán giá trị đầu tuyến tính.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: phần tích chập trình bày rõ bước chuyển sang ngôn ngữ hệ thống.

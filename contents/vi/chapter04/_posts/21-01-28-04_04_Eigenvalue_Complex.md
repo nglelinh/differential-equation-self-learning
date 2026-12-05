@@ -284,7 +284,7 @@ Các quỹ đạo là đường tròn quanh gốc, minh họa trực tiếp vi�
 ## Video tham khảo
 
 - Xem trước: [2x2 Systems of ODEs: Imaginary Eigenvalues and Center Fixed Points](https://www.youtube.com/watch?v=b7389fIVey0) — Steve Brunton, tiếng Anh. Phân tích cặp trị riêng thuần ảo và điểm tâm trên mặt phẳng pha.
-- [Linear Systems: Complex Roots | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=TRVS5Wo9LoM) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về hệ tuyến tính có trị riêng phức.
+- [Linear Systems: Complex Roots &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=TRVS5Wo9LoM) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về hệ tuyến tính có trị riêng phức.
 - [MAE5790-5 Two dimensional linear systems](https://www.youtube.com/watch?v=QrHRaA93Nrg) — Cornell MAE, tiếng Anh. Giáo sư Strogatz phân loại hệ tuyến tính hai chiều, bao gồm các trường hợp xoắn ốc.
 
 ## Tài liệu tham khảo

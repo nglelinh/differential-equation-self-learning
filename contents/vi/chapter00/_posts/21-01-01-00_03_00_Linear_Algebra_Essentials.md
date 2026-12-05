@@ -157,9 +157,9 @@ cho hai trị riêng $$ \lambda = -1 $$ và $$ \lambda = -3 $$. Vì cả hai đ�
 
 ## Video tham khảo
 
-- Xem trước: [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Giải thích trực quan vector riêng là các phương mà phép biến đổi tuyến tính chỉ co giãn, nền tảng của cách giải $$ x'=Ax $$.
-- [Vectors | Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, tiếng Anh. Ôn tập vector và tổ hợp tuyến tính—ngôn ngữ mô tả vector trạng thái trong hệ phương trình cấp một.
-- [How (and why) to raise e to the power of a matrix | DE6](https://www.youtube.com/watch?v=O85OWBJ2ayo) — 3Blue1Brown, tiếng Anh. Giải thích vì sao hàm mũ ma trận cho nghiệm dạng đóng của hệ tuyến tính hệ số hằng.
+- Xem trước: [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Giải thích trực quan vector riêng là các phương mà phép biến đổi tuyến tính chỉ co giãn, nền tảng của cách giải $$ x'=Ax $$.
+- [Vectors &#124; Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, tiếng Anh. Ôn tập vector và tổ hợp tuyến tính—ngôn ngữ mô tả vector trạng thái trong hệ phương trình cấp một.
+- [How (and why) to raise e to the power of a matrix &#124; DE6](https://www.youtube.com/watch?v=O85OWBJ2ayo) — 3Blue1Brown, tiếng Anh. Giải thích vì sao hàm mũ ma trận cho nghiệm dạng đóng của hệ tuyến tính hệ số hằng.
 
 ## Tài liệu tham khảo
 - Axler — *Linear Algebra Done Right*: cách tiếp cận khái niệm rõ ràng và mạch lạc.

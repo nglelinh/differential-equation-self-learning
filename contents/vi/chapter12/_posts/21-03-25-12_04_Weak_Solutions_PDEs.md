@@ -304,5 +304,5 @@ Dạng yếu là tìm $$ u \in H_0^1(0,1) $$ sao cho $$ \int_0^1 u'v'\,dx = \int
 ## Video tham khảo
 
 - xem trước: [Lax-Milgram, application to Poisson equation.](https://www.youtube.com/watch?v=s5P3e1FhpTk) — Learn Maths with Dr Alex, tiếng Anh. Áp dụng định lý Lax–Milgram cho phương trình Poisson để thu được nghiệm yếu.
-- [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Trình bày không gian Sobolev H^1 nơi nghiệm yếu tồn tại.
+- [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Trình bày không gian Sobolev H^1 nơi nghiệm yếu tồn tại.
 - [Lax-Milgram lemma](https://www.youtube.com/watch?v=w8QjyVug78M) — Numerical Analysis by Julian Roth, tiếng Anh. Trình bày chi tiết chứng minh bổ đề Lax–Milgram.

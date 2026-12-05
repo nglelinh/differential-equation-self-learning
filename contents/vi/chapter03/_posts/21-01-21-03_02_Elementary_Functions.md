@@ -214,7 +214,7 @@ Cách làm này minh họa việc kết hợp hai quy luật gốc thay vì tra 
 
 ## Video tham khảo
 
-- Xem trước: [Laplace Transform: Basics | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, tiếng Anh. Xây dựng biến đổi Laplace của các hàm sơ cấp cho bảng công thức cơ bản.
+- Xem trước: [Laplace Transform: Basics &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=BniJM-ireXQ) — MIT OpenCourseWare, tiếng Anh. Xây dựng biến đổi Laplace của các hàm sơ cấp cho bảng công thức cơ bản.
 - [But what is a Laplace Transform?](https://www.youtube.com/watch?v=j0wJBEZdwLs) — 3Blue1Brown, tiếng Anh. Giới thiệu định nghĩa tích phân làm cơ sở để suy ra các mục trong bảng.
 - [Why Laplace transforms are so useful](https://www.youtube.com/watch?v=FE-hM1kRK4Y) — 3Blue1Brown, tiếng Anh. Giải thích lợi thế tính toán khi đã có hệ thống công thức sơ cấp.
 

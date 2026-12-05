@@ -306,7 +306,7 @@ $$
 
 ## Video tham khảo
 
-- Xem trước: [How to solve ODEs with infinite series | Intro & Easiest Example: y'=y](https://www.youtube.com/watch?v=xeeM3TT4Zgg) — Dr. Trefor Bazett, tiếng Anh. Tìm nghiệm chuỗi cho phương trình $$ y'=y $$ tại điểm thường làm khuôn mẫu của phương pháp.
+- Xem trước: [How to solve ODEs with infinite series &#124; Intro & Easiest Example: y'=y](https://www.youtube.com/watch?v=xeeM3TT4Zgg) — Dr. Trefor Bazett, tiếng Anh. Tìm nghiệm chuỗi cho phương trình $$ y'=y $$ tại điểm thường làm khuôn mẫu của phương pháp.
 - [When can you use Series to solve ODEs? Ordinary vs Singular Points](https://www.youtube.com/watch?v=nCT3P8EsoPw) — Dr. Trefor Bazett, tiếng Anh. Phân biệt điểm thường với điểm kỳ dị và điều kiện áp dụng chuỗi lũy thừa thông thường.
 - [Solving Differential Equations with Power Series: A Simple Example](https://www.youtube.com/watch?v=3icbG3geC60) — Steve Brunton, tiếng Anh. Giải một phương trình vi phân đơn giản bằng chuỗi lũy thừa và hệ thức truy hồi.
 

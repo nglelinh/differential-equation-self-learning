@@ -147,8 +147,8 @@ The main interpretation is geometric: the dynamics are trapped on a level set of
 
 ## Video tham khảo
 
-- xem trước: [Exact equations intuition 1 (proofy) | First order differential equations | Khan Academy](https://www.youtube.com/watch?v=iEpqcdaJNTQ) — Khan Academy, English. The exactness test ∂M/∂y=∂N/∂x and the potential function it comes from.
-- [Exact equations example 1 | First order differential equations | Khan Academy](https://www.youtube.com/watch?v=Pb04ntcDJcQ) — Khan Academy, English. A first worked exact equation, useful beside the formal test.
+- xem trước: [Exact equations intuition 1 (proofy) &#124; First order differential equations &#124; Khan Academy](https://www.youtube.com/watch?v=iEpqcdaJNTQ) — Khan Academy, English. The exactness test ∂M/∂y=∂N/∂x and the potential function it comes from.
+- [Exact equations example 1 &#124; First order differential equations &#124; Khan Academy](https://www.youtube.com/watch?v=Pb04ntcDJcQ) — Khan Academy, English. A first worked exact equation, useful beside the formal test.
 - [Giải tích 6.2 PTVP Cấp 1: Phương trình Vi phân Toàn phần - Phần 1](https://www.youtube.com/watch?v=KrJzMAG3wUU) — Eureka! Uni, Vietnamese. Eureka Uni's Vietnamese lecture on exact first-order equations.
 
 ## References

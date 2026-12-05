@@ -261,9 +261,9 @@ tại điểm gián đoạn $$ x=0 $$, nên giá trị giới hạn là $$ 0 $$ 
 
 ## Video tham khảo
 
-- Xem trước: [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Minh họa các tổng riêng và dao động Gibbs, cung cấp bức tranh trực quan về sự hội tụ.
-- [Lec 16 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=xWa5_OXI6VM) — MIT OpenCourseWare, tiếng Anh. Arthur Mattuck mở rộng chuỗi Fourier cho chu kỳ tổng quát và thảo luận các vấn đề hội tụ.
-- [Lec 15 | MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=EWWw0jryj1A) — MIT OpenCourseWare, tiếng Anh. Bài giảng MIT giới thiệu cấu trúc chuỗi Fourier làm nền cho việc xét hội tụ.
+- Xem trước: [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Minh họa các tổng riêng và dao động Gibbs, cung cấp bức tranh trực quan về sự hội tụ.
+- [Lec 16 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=xWa5_OXI6VM) — MIT OpenCourseWare, tiếng Anh. Arthur Mattuck mở rộng chuỗi Fourier cho chu kỳ tổng quát và thảo luận các vấn đề hội tụ.
+- [Lec 15 &#124; MIT 18.03 Differential Equations, Spring 2006](https://www.youtube.com/watch?v=EWWw0jryj1A) — MIT OpenCourseWare, tiếng Anh. Bài giảng MIT giới thiệu cấu trúc chuỗi Fourier làm nền cho việc xét hội tụ.
 
 ## Tài liệu tham khảo
 

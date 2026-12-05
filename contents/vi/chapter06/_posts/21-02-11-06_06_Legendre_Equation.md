@@ -274,7 +274,7 @@ tương ứng với thành phần tứ cực (quadrupole) chuẩn trong điện 
 
 - Xem trước: [Intro to Legendre Polynomials](https://www.youtube.com/watch?v=djlUmwbPw20) — Physics and Math Lectures, tiếng Anh. Giới thiệu đa thức Legendre và lý do phương trình cho nghiệm đa thức tại các bậc nguyên.
 - [Lecture 42 part 3 (Orthogonality of Legendre Polynomials)](https://www.youtube.com/watch?v=gwTmJN8mucE) — Daniel Maxin, tiếng Anh. Chứng minh và phân tích tính trực giao của đa thức Legendre trên $$ [-1,1] $$.
-- [Legendre Polynomial | Orthogonal Properties of Legendre Polynomial](https://www.youtube.com/watch?v=RDU7FTqgx7s) — Dr.Gajendra Purohit, tiếng Anh. Trình bày các hệ thức trực giao phục vụ khai triển hàm số.
+- [Legendre Polynomial &#124; Orthogonal Properties of Legendre Polynomial](https://www.youtube.com/watch?v=RDU7FTqgx7s) — Dr.Gajendra Purohit, tiếng Anh. Trình bày các hệ thức trực giao phục vụ khai triển hàm số.
 
 ## Tài liệu tham khảo
 

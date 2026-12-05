@@ -70,6 +70,6 @@ Students can also use this page for review before moving into the heat equation,
 
 ## Video tham khảo
 
-- xem trước: [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, English. The circle-drawing animation this gallery is echoing.
+- xem trước: [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, English. The circle-drawing animation this gallery is echoing.
 - [But what is the Fourier Transform?  A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, English. The transform pictures to set beside the gallery frames.
 - [Complex Fourier Series](https://www.youtube.com/watch?v=4cfctnaHyFM) — Steve Brunton, English. The complex series as rotating phasors, another gallery picture.

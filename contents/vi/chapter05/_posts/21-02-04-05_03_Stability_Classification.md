@@ -255,7 +255,7 @@ cho hai trị riêng $$ -1 $$ và $$ -2 $$. Do cả hai đều âm, điểm cân
 ## Video tham khảo
 
 - Xem trước: [Stability and Eigenvalues: What does it mean to be a "stable" eigenvalue?](https://www.youtube.com/watch?v=XXjoh8L1HkE) — Steve Brunton, tiếng Anh. Giải thích ý nghĩa của trị riêng ổn định đối với hành vi dài hạn của quỹ đạo.
-- [Trace-Determinant Diagram | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=oEskbXrhkkk) — MIT OpenCourseWare, tiếng Anh. Phân loại nút, yên ngựa, tiêu điểm xoắn và tâm trên giản đồ vết–định thức.
+- [Trace-Determinant Diagram &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=oEskbXrhkkk) — MIT OpenCourseWare, tiếng Anh. Phân loại nút, yên ngựa, tiêu điểm xoắn và tâm trên giản đồ vết–định thức.
 - [MAE5790-5 Two dimensional linear systems](https://www.youtube.com/watch?v=QrHRaA93Nrg) — Cornell MAE, tiếng Anh. Bài giảng phân loại hệ tuyến tính phẳng của Strogatz.
 
 ## Tài liệu tham khảo

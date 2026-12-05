@@ -56,7 +56,7 @@ This lesson reviews essential concepts from real analysis that form the foundati
 ## Video tham khảo
 
 - xem trước: [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, English. Watch the big picture of derivative and limit before using them as the language of change in later ODE chapters.
-- [Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, Vietnamese. The epsilon-delta segment is the precise meaning of the limit definition reviewed in this lesson.
+- [Limits, L'Hôpital's rule, and epsilon delta definitions &#124; Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, Vietnamese. The epsilon-delta segment is the precise meaning of the limit definition reviewed in this lesson.
 - [Cauchy sequences and complete metric spaces, Real Analysis II](https://www.youtube.com/watch?v=m2iG0vR-7fM) — Dr. Bevin Maultsby, English. Cauchy sequences and completeness in a metric space, the setting later used for contraction mappings.
 
 ## References

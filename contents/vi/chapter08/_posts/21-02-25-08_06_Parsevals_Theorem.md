@@ -40,7 +40,7 @@ Sinh viên cần nắm chuỗi Fourier, tính trực giao và khái niệm chu�
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0806-parsevals-energy.mp4"></video>
 
-Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): bảo toàn tổng năng lượng từ miền thời gian sang phổ tần số |cₙ|².
+Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): bảo toàn tổng năng lượng từ miền thời gian sang phổ tần số &#124;cₙ&#124;².
 
 Khi phân tách một hàm thành các mode Fourier, một câu hỏi tự nhiên đặt ra: liệu "năng lượng" của hàm có bị thay đổi khi chuyển từ miền không gian sang miền tần số hay không? Định lý Parseval cho câu trả lời rõ ràng: không. Năng lượng toàn phần trong miền không gian bằng đúng tổng năng lượng đóng góp bởi từng mode Fourier.
 

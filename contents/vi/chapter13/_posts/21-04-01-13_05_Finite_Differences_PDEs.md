@@ -376,6 +376,6 @@ trong đó $$ r=\frac{\alpha \Delta t}{\Delta x^2} $$. Về mặt vật lý, nhi
 
 ## Video tham khảo
 
-- xem trước: [PDE | Finite differences: introduction](https://www.youtube.com/watch?v=g3Xw1r7QGOE) — commutant, tiếng Anh. Giới thiệu cách thiết lập lưới sai phân hữu hạn cho PDE.
+- xem trước: [PDE &#124; Finite differences: introduction](https://www.youtube.com/watch?v=g3Xw1r7QGOE) — commutant, tiếng Anh. Giới thiệu cách thiết lập lưới sai phân hữu hạn cho PDE.
 - [Finite Difference Method for PDES: Solution of Heat Equation](https://www.youtube.com/watch?v=ACduEf-K9qk) — Easy Mathematics, tiếng Anh. Rời rạc hóa phương trình nhiệt theo không gian và thời gian bằng sai phân hữu hạn.
 - [Numerical Differentiation with Finite Difference Derivatives](https://www.youtube.com/watch?v=9fGaTU1-f-0) — Steve Brunton, tiếng Anh. Trình bày các công thức đạo hàm sai phân — nền tảng của lưới sai phân hữu hạn.

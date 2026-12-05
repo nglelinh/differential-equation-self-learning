@@ -185,7 +185,7 @@ Trên miền vô hạn, phương trình nhiệt được giải tự nhiên bằ
 ## Video tham khảo
 
 - Xem trước: [Solving the Heat Equation with the Fourier Transform](https://www.youtube.com/watch?v=7haZCrQDHpA) — Steve Brunton, tiếng Anh. Trình bày cách dùng biến đổi Fourier để giải phương trình nhiệt trên toàn trục thực.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Minh họa cơ chế suy giảm theo tần số, đối chiếu giữa miền hữu hạn và miền vô hạn.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Minh họa cơ chế suy giảm theo tần số, đối chiếu giữa miền hữu hạn và miền vô hạn.
 - [But what is the Fourier Transform?  A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, tiếng Anh. Giới thiệu trực quan biến đổi Fourier như phép đổi hệ tọa độ sang miền tần số.
 
 ## Tài liệu tham khảo

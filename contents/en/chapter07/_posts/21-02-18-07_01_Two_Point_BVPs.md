@@ -250,7 +250,7 @@ This very simple example already shows the distinctive logic of a BVP: the const
 
 ## Video tham khảo
 
-- xem trước: [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, English. Jason Bramburger sets up a Sturm-Liouville boundary-value problem against an initial-value problem.
+- xem trước: [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, English. Jason Bramburger sets up a Sturm-Liouville boundary-value problem against an initial-value problem.
 - [Sturm-Liouville Theory](https://www.youtube.com/watch?v=12d15vI52b8) — Nathan Kutz, English. Nathan Kutz's introduction to Sturm-Liouville theory from the boundary conditions.
 - [Green's functions: the genius way to solve DEs](https://www.youtube.com/watch?v=ism2SfZgFJg) — Mathemaniac, English. Green's functions as the other way a two-point problem is solved.
 

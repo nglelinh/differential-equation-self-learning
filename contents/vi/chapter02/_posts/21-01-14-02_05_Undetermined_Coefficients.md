@@ -225,7 +225,7 @@ Thừa số $$ t $$ cho thấy ngoại lực kích thích đúng tần số riê
 ## Video tham khảo
 
 - Xem trước: [Undetermined Coefficients: Solving non-homogeneous ODEs](https://www.youtube.com/watch?v=AgyeJEO2a-k) — Dr. Trefor Bazett, tiếng Anh. Hướng dẫn chọn dạng nghiệm riêng cho vế phải đa thức, hàm mũ và lượng giác.
-- [Undetermined Coefficients | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=pGECDB15L9o) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về phương pháp hệ số bất định.
+- [Undetermined Coefficients &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=pGECDB15L9o) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về phương pháp hệ số bất định.
 - [Differential Equations with Forcing: Method of Undetermined Coefficients](https://www.youtube.com/watch?v=Jvmb2jeRaGE) — Steve Brunton, tiếng Anh. Xây dựng phương pháp hệ số bất định cho phương trình tuyến tính có ngoại lực.
 
 ## Tài liệu tham khảo

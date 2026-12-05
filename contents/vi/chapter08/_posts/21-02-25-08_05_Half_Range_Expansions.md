@@ -272,9 +272,9 @@ Nếu mở rộng chẵn thì ta thu được một chuỗi cos khác hẳn. Đi
 
 ## Video tham khảo
 
-- Xem trước: [Fourier sine and cosine series | Lecture 50 | Differential Equations for Engineers](https://www.youtube.com/watch?v=v5aithNXpE0) — Jeffrey Chasnov, tiếng Anh. Trình bày khai triển sin và cos nửa khoảng trên đoạn có độ dài $$ L $$.
+- Xem trước: [Fourier sine and cosine series &#124; Lecture 50 &#124; Differential Equations for Engineers](https://www.youtube.com/watch?v=v5aithNXpE0) — Jeffrey Chasnov, tiếng Anh. Trình bày khai triển sin và cos nửa khoảng trên đoạn có độ dài $$ L $$.
 - [Half Range Fourier sine series and cosine series](https://www.youtube.com/watch?v=liAPB8gVL5o) — MEXAMS, tiếng Anh. Giải mẫu một ví dụ chuỗi sin nửa khoảng và một ví dụ chuỗi cos nửa khoảng.
-- [Introduction To Half Range Fourier Series | Sine And Cosine Series](https://www.youtube.com/watch?v=kc8e6IZoYIo) — DrAvitech, tiếng Anh. Giải thích cách lựa chọn giữa mở rộng sin và mở rộng cos.
+- [Introduction To Half Range Fourier Series &#124; Sine And Cosine Series](https://www.youtube.com/watch?v=kc8e6IZoYIo) — DrAvitech, tiếng Anh. Giải thích cách lựa chọn giữa mở rộng sin và mở rộng cos.
 
 ## Tài liệu tham khảo
 

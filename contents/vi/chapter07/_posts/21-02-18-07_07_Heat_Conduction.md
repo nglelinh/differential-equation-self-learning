@@ -254,7 +254,7 @@ $$ T(x)=\frac{x(1-x)}{2}. $$
 ## Video tham khảo
 
 - Xem trước: [Deriving the Heat Equation: A Parabolic Partial Differential Equation for Heat Energy Conservation](https://www.youtube.com/watch?v=9d8PwnKVA-U) — Steve Brunton, tiếng Anh. Xây dựng phương trình nhiệt từ định luật bảo toàn năng lượng.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Giải phương trình nhiệt bằng các chế độ Fourier.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Giải phương trình nhiệt bằng các chế độ Fourier.
 - [The Heat Equation and the Steady State Heat Distribution via Laplace's Equation](https://www.youtube.com/watch?v=OoRwXVIXpL0) — Steve Brunton, tiếng Anh. Trạng thái dừng của phương trình nhiệt dẫn về phương trình Laplace — nền tảng cân bằng của bài học này.
 
 ## Tài liệu tham khảo

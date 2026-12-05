@@ -181,7 +181,7 @@ Phương trình nhiệt hình thành từ sự kết hợp giữa bảo toàn n�
 
 - Xem trước: [(PHƯƠNG TRÌNH ĐẠO HÀM RIÊNG) PHƯƠNG TRÌNH TRUYỀN NHIỆT](https://www.youtube.com/watch?v=LJ6rd2EGVEI) — Đặng Pete, tiếng Việt. Thiết lập và giới thiệu phương trình truyền nhiệt bằng tiếng Việt.
 - [Deriving the Heat Equation: A Parabolic Partial Differential Equation for Heat Energy Conservation](https://www.youtube.com/watch?v=9d8PwnKVA-U) — Steve Brunton, tiếng Anh. Trình bày cách suy ra phương trình nhiệt một chiều từ nguyên lý bảo toàn năng lượng.
-- [But what is a partial differential equation?  | DE2](https://www.youtube.com/watch?v=ly4S0oi3Yz8) — 3Blue1Brown, tiếng Anh. Giới thiệu khái niệm phương trình đạo hàm riêng lấy phương trình truyền nhiệt làm ví dụ trung tâm.
+- [But what is a partial differential equation?  &#124; DE2](https://www.youtube.com/watch?v=ly4S0oi3Yz8) — 3Blue1Brown, tiếng Anh. Giới thiệu khái niệm phương trình đạo hàm riêng lấy phương trình truyền nhiệt làm ví dụ trung tâm.
 
 ## Tài liệu tham khảo
 

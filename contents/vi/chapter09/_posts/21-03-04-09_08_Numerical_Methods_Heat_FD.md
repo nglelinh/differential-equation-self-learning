@@ -220,7 +220,7 @@ Phương pháp sai phân hữu hạn chuyển phương trình nhiệt thành bà
 
 ## Video tham khảo
 
-- Xem trước: [PDE | Finite differences: introduction](https://www.youtube.com/watch?v=g3Xw1r7QGOE) — commutant, tiếng Anh. Giới thiệu tổng quan về phương pháp sai phân hữu hạn cho PDE.
+- Xem trước: [PDE &#124; Finite differences: introduction](https://www.youtube.com/watch?v=g3Xw1r7QGOE) — commutant, tiếng Anh. Giới thiệu tổng quan về phương pháp sai phân hữu hạn cho PDE.
 - [Finite Difference Method for PDES: Solution of Heat Equation](https://www.youtube.com/watch?v=ACduEf-K9qk) — Easy Mathematics, tiếng Anh. Trình bày cụ thể cách thiết lập sơ đồ sai phân cho phương trình nhiệt.
 - [Deriving Forward Euler and Backward/Implicit Euler Integration Schemes for Differential Equations](https://www.youtube.com/watch?v=MstPeOTCVzQ) — Steve Brunton, tiếng Anh. Giải thích phương pháp Euler thuận và Euler lùi, nền tảng cho bước rời rạc hóa theo thời gian.
 

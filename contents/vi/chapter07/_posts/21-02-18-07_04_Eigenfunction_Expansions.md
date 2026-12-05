@@ -300,9 +300,9 @@ $$
 
 ## Video tham khảo
 
-- Xem trước: [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giới thiệu chuỗi Fourier như khai triển theo hàm riêng tiêu biểu xuất phát từ phương trình nhiệt.
-- [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Giải thích vì sao hệ hàm riêng Sturm–Liouville lập thành cơ sở khai triển tự nhiên.
-- [Computing Fourier Series | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=jzzpxqVohhI) — MIT OpenCourseWare, tiếng Anh. Tính hệ số Fourier làm mẫu cho hệ số khai triển suy rộng.
+- Xem trước: [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giới thiệu chuỗi Fourier như khai triển theo hàm riêng tiêu biểu xuất phát từ phương trình nhiệt.
+- [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Giải thích vì sao hệ hàm riêng Sturm–Liouville lập thành cơ sở khai triển tự nhiên.
+- [Computing Fourier Series &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=jzzpxqVohhI) — MIT OpenCourseWare, tiếng Anh. Tính hệ số Fourier làm mẫu cho hệ số khai triển suy rộng.
 
 ## Tài liệu tham khảo
 

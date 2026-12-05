@@ -262,7 +262,7 @@ với các tần số $$ \omega_1<\omega_2 $$. Chế độ $$ \mathbf{v}_1 $$ l�
 
 ## Video tham khảo
 
-- Xem trước: [Coupled oscillators | Lecture 46 | Differential Equations for Engineers](https://www.youtube.com/watch?v=-pXnfzQfupE) — Jeffrey Chasnov, tiếng Anh. Xây dựng và giải các chế độ chuẩn cho hai dao động tử ghép.
+- Xem trước: [Coupled oscillators &#124; Lecture 46 &#124; Differential Equations for Engineers](https://www.youtube.com/watch?v=-pXnfzQfupE) — Jeffrey Chasnov, tiếng Anh. Xây dựng và giải các chế độ chuẩn cho hai dao động tử ghép.
 - [4. Coupled Oscillators, Normal Modes](https://www.youtube.com/watch?v=BX4QPdP7fT8) — MIT OpenCourseWare, tiếng Anh. Bài giảng MIT 8.03 về dao động tử ghép và chế độ dao động chuẩn.
 - [Solving Systems of Differential Equations with Eigenvalues and Eigenvectors](https://www.youtube.com/watch?v=Zwb5eiYcL8w) — Steve Brunton, tiếng Anh. Minh họa bước dùng trị riêng để tách hệ ghép thành các chế độ độc lập.
 

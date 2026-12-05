@@ -72,6 +72,6 @@ Với nguồn điểm ở gốc ($$\alpha = 1$$), đỉnh nhân nhiệt là $$\P
 
 ## Video tham khảo
 
-- Xem trước: [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Hoạt ảnh minh họa quá trình truyền nhiệt gắn trực tiếp với các hình trong bộ minh họa.
-- [But what is a partial differential equation?  | DE2](https://www.youtube.com/watch?v=ly4S0oi3Yz8) — 3Blue1Brown, tiếng Anh. Giới thiệu trực quan bản chất của phương trình đạo hàm riêng trước khi xem các khung minh họa chi tiết.
+- Xem trước: [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Hoạt ảnh minh họa quá trình truyền nhiệt gắn trực tiếp với các hình trong bộ minh họa.
+- [But what is a partial differential equation?  &#124; DE2](https://www.youtube.com/watch?v=ly4S0oi3Yz8) — 3Blue1Brown, tiếng Anh. Giới thiệu trực quan bản chất của phương trình đạo hàm riêng trước khi xem các khung minh họa chi tiết.
 - [Deriving the Heat Equation: A Parabolic Partial Differential Equation for Heat Energy Conservation](https://www.youtube.com/watch?v=9d8PwnKVA-U) — Steve Brunton, tiếng Anh. Trình bày cách thiết lập phương trình nhiệt từ định luật bảo toàn năng lượng để đối chiếu cùng các hình vẽ.

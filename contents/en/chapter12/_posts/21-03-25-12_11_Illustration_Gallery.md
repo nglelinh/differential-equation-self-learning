@@ -78,5 +78,5 @@ Consider the sequence of smooth functions $$v_n(x) = \frac{1}{n}\sin(nx)$$ on $$
 ## Video tham khảo
 
 - xem trước: [Dirac Delta: Not a Function but a Distribution](https://www.youtube.com/watch?v=XZKf1G5ATkM) — Scintropy, English. The delta distribution, the picture this functional-analysis gallery starts from.
-- [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, English. Sobolev regularity as a gain of weak derivatives.
+- [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, English. Sobolev regularity as a gain of weak derivatives.
 - [Peter Lax - Lax-Milgram Theorem](https://www.youtube.com/watch?v=d6lx6kKV9-E) — Simons Foundation, English. Lax-Milgram from its author, the theorem the frames are about.

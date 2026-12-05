@@ -221,9 +221,9 @@ Biến đổi ngược thu được $$ y(t)=1+e^{-t} $$. Nghiệm cho thấy h�
 
 ## Video tham khảo
 
-- Xem trước: [Laplace: Solving ODE's | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=5av3kiejazQ) — MIT OpenCourseWare, tiếng Anh. Giải bài toán giá trị đầu bằng cách biến đổi toàn bộ ODE kèm điều kiện đầu.
+- Xem trước: [Laplace: Solving ODE's &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=5av3kiejazQ) — MIT OpenCourseWare, tiếng Anh. Giải bài toán giá trị đầu bằng cách biến đổi toàn bộ ODE kèm điều kiện đầu.
 - [Why Laplace transforms are so useful](https://www.youtube.com/watch?v=FE-hM1kRK4Y) — 3Blue1Brown, tiếng Anh. Giải thích vì sao biến đổi Laplace chuyển bài toán vi phân thành đại số.
-- [Partial Fractions and Laplace Inverse | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=D6Rd1K93nSA) — MIT OpenCourseWare, tiếng Anh. Bước phân tích phân thức đơn để hoàn tất lời giải từ miền $$ s $$.
+- [Partial Fractions and Laplace Inverse &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=D6Rd1K93nSA) — MIT OpenCourseWare, tiếng Anh. Bước phân tích phân thức đơn để hoàn tất lời giải từ miền $$ s $$.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: phần giải IVP bằng Laplace trình bày rõ ràng, hệ thống.

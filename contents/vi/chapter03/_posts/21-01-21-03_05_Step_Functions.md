@@ -233,9 +233,9 @@ Ta viết gọn $$ f(t)=3u(t-2) $$ và thu được $$ \mathcal{L}\{f(t)\}=3\fra
 
 ## Video tham khảo
 
-- Xem trước: [Step and Delta Functions | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=q0PxCQWG3ic) — MIT OpenCourseWare, tiếng Anh. Giới thiệu hàm bước đơn vị và cách biểu diễn ngoại lực gián đoạn bằng hàm Heaviside.
-- [Unit Step and Impulse Response | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=LjqUV6vqwkg) — MIT OpenCourseWare, tiếng Anh. Trình bày đáp ứng bước của hệ tuyến tính.
-- [Laplace: Solving ODE's | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=5av3kiejazQ) — MIT OpenCourseWare, tiếng Anh. Minh họa quy trình giải ODE giữ nguyên sau khi vế phải được viết bằng hàm bước.
+- Xem trước: [Step and Delta Functions &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=q0PxCQWG3ic) — MIT OpenCourseWare, tiếng Anh. Giới thiệu hàm bước đơn vị và cách biểu diễn ngoại lực gián đoạn bằng hàm Heaviside.
+- [Unit Step and Impulse Response &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=LjqUV6vqwkg) — MIT OpenCourseWare, tiếng Anh. Trình bày đáp ứng bước của hệ tuyến tính.
+- [Laplace: Solving ODE's &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=5av3kiejazQ) — MIT OpenCourseWare, tiếng Anh. Minh họa quy trình giải ODE giữ nguyên sau khi vế phải được viết bằng hàm bước.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: giải thích rõ định lý dịch thời gian.

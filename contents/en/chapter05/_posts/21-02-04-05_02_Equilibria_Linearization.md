@@ -279,7 +279,7 @@ Its eigenvalues have negative real part, so the equilibrium is locally asymptoti
 ## Video tham khảo
 
 - xem trước: [Linearizing Nonlinear Differential Equations Near a Fixed Point](https://www.youtube.com/watch?v=RCWkzzLgwf0) — Steve Brunton, English. Linearize a nonlinear field at a fixed point and trust the Jacobian nearby.
-- [Linearization | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=UCpMao94iFg) — MIT OpenCourseWare, English. MIT's short lecture on linearization.
+- [Linearization &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=UCpMao94iFg) — MIT OpenCourseWare, English. MIT's short lecture on linearization.
 - [MAE5790-6 Two dimensional nonlinear systems   fixed points](https://www.youtube.com/watch?v=9yh9DmNqdk4) — Cornell MAE, English. Strogatz on fixed points of two-dimensional nonlinear systems.
 
 ## References

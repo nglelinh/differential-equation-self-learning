@@ -191,7 +191,7 @@ Xét phương trình $$ \frac{dy}{dx} = g(x)h(y) $$ với $$ h(y) \neq 0 $$. Khi
 
 ## Video tham khảo
 
-- Xem trước: [Visualizing the chain rule and product rule | Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, tiếng Anh. Minh họa trực quan quy tắc dây chuyền, công cụ thiết yếu khi vế phải ODE phụ thuộc nhiều biến.
+- Xem trước: [Visualizing the chain rule and product rule &#124; Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, tiếng Anh. Minh họa trực quan quy tắc dây chuyền, công cụ thiết yếu khi vế phải ODE phụ thuộc nhiều biến.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, tiếng Anh. Giới thiệu đạo hàm như tốc độ biến thiên tức thời, đúng với ý nghĩa của $$ y' $$ trong các mô hình vi phân.
 - [Calculus Review: The Derivative (and the Power Law and Chain Rule)](https://www.youtube.com/watch?v=-NhgElcA3K8) — Steve Brunton, tiếng Anh. Ôn nhanh các quy tắc đạo hàm thường dùng khi kiểm tra nghiệm của ODE.
 

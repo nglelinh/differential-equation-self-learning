@@ -214,8 +214,8 @@ Vì $$ \mathcal{L}^{-1}\left\{\frac{1}{s^2+1}\right\}=\sin t $$, ta thu được
 
 ## Video tham khảo
 
-- Xem trước: [Step and Delta Functions | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=q0PxCQWG3ic) — MIT OpenCourseWare, tiếng Anh. Giới thiệu xung delta như đạo hàm suy rộng của hàm bước cùng biến đổi Laplace tương ứng.
-- [Unit Step and Impulse Response | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=LjqUV6vqwkg) — MIT OpenCourseWare, tiếng Anh. So sánh trực tiếp đáp ứng xung và đáp ứng bước.
+- Xem trước: [Step and Delta Functions &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=q0PxCQWG3ic) — MIT OpenCourseWare, tiếng Anh. Giới thiệu xung delta như đạo hàm suy rộng của hàm bước cùng biến đổi Laplace tương ứng.
+- [Unit Step and Impulse Response &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=LjqUV6vqwkg) — MIT OpenCourseWare, tiếng Anh. So sánh trực tiếp đáp ứng xung và đáp ứng bước.
 - [Dirac Delta: Not a Function but a Distribution](https://www.youtube.com/watch?v=XZKf1G5ATkM) — Scintropy, tiếng Anh. Giải thích bản chất phân bố (hàm suy rộng) của delta Dirac.
 
 ## Tài liệu tham khảo

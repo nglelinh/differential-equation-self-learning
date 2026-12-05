@@ -266,5 +266,5 @@ Hàm $$ u(x)=\lvert x-\tfrac12\rvert $$ trên $$ [0,1] $$ không khả vi cổ �
 ## Video tham khảo
 
 - xem trước: [UPB Math 237 LEC5A Sobolev Spaces](https://www.youtube.com/watch?v=GhBM6L-avYU) — Gilbert Peralta, tiếng Anh. Bài giảng định nghĩa không gian Sobolev từ đạo hàm yếu.
-- [Sobolev Spaces Explained | Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Giải thích đạo hàm yếu, W^{1,p} và H^1 trong cùng một bài giảng.
+- [Sobolev Spaces Explained &#124; Weak Derivatives, W¹ᵖ and H¹](https://www.youtube.com/watch?v=bUIZGQ7T0rU) — Sciwords, tiếng Anh. Giải thích đạo hàm yếu, W^{1,p} và H^1 trong cùng một bài giảng.
 - [Index Theory Lecture 7: Sobolev space theory](https://www.youtube.com/watch?v=Q1JecioLurc) — Masoud Khalkhali, tiếng Anh. Bài giảng chuyên sâu về lý thuyết không gian Sobolev.

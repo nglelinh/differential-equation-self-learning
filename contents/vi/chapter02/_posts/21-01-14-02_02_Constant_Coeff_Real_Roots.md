@@ -234,7 +234,7 @@ Nghiệm cho thấy hệ không dao động, và về dài hạn thành phần $
 ## Video tham khảo
 
 - Xem trước: [How to Solve Constant Coefficient Homogeneous Differential Equations](https://www.youtube.com/watch?v=znO6v-8pvXo) — Dr. Trefor Bazett, tiếng Anh. Giới thiệu phương trình đặc trưng và các nghiệm hàm mũ cho phương trình hệ số hằng.
-- [Homogeneous Constant Coefficient Equations: Real Roots | MIT 18.03SC Differential Equations](https://www.youtube.com/watch?v=zNPK_t03zds) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT tập trung vào trường hợp nghiệm thực của đa thức đặc trưng.
+- [Homogeneous Constant Coefficient Equations: Real Roots &#124; MIT 18.03SC Differential Equations](https://www.youtube.com/watch?v=zNPK_t03zds) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT tập trung vào trường hợp nghiệm thực của đa thức đặc trưng.
 - [Constant Coefficient ODEs: Real & Distinct vs Real & Repeated vs Complex Pair](https://www.youtube.com/watch?v=r8Uk4tbuxVE) — Dr. Trefor Bazett, tiếng Anh. So sánh ba trường hợp nghiệm thực phân biệt, nghiệm kép và cặp nghiệm phức.
 
 ## Tài liệu tham khảo

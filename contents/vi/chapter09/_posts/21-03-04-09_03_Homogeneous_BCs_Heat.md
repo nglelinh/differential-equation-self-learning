@@ -212,7 +212,7 @@ Có thể yêu cầu sinh viên khảo sát sơ bộ phương trình siêu việ
 
 ## Video tham khảo
 
-- Xem trước: [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Giải thích vai trò của điều kiện biên thuần nhất trong việc chọn các mode sin phù hợp cho thanh dẫn nhiệt.
+- Xem trước: [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Giải thích vai trò của điều kiện biên thuần nhất trong việc chọn các mode sin phù hợp cho thanh dẫn nhiệt.
 - [Deriving the Heat Equation: A Parabolic Partial Differential Equation for Heat Energy Conservation](https://www.youtube.com/watch?v=9d8PwnKVA-U) — Steve Brunton, tiếng Anh. Thiết lập phương trình nhiệt kèm phân tích các số hạng biên dẫn tới điều kiện biên thuần nhất.
 - [PDE 101: Separation of Variables! ...or how I learned to stop worrying and solve Laplace's equation](https://www.youtube.com/watch?v=VjWtMl6vQ3Q) — Steve Brunton, tiếng Anh. Trình bày cách tách biến với điều kiện biên áp đặt lên bài toán trị riêng không gian.
 

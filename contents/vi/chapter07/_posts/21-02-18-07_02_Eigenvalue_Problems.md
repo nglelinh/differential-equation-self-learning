@@ -267,9 +267,9 @@ $$ \mu=\frac{n\pi}{L}. $$
 
 ## Video tham khảo
 
-- Xem trước: [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Giới thiệu trị riêng và hàm riêng của toán tử vi phân kèm điều kiện biên.
+- Xem trước: [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Giới thiệu trị riêng và hàm riêng của toán tử vi phân kèm điều kiện biên.
 - [Sturm-Liouville Theorem and Proof](https://www.youtube.com/watch?v=_F0ck1JncLE) — Faculty of Khan, tiếng Anh. Phát biểu và chứng minh định lý Sturm–Liouville.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Trực giác hình học về trị riêng hữu hạn chiều mà bài toán vi phân mở rộng.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Trực giác hình học về trị riêng hữu hạn chiều mà bài toán vi phân mở rộng.
 
 ## Tài liệu tham khảo
 

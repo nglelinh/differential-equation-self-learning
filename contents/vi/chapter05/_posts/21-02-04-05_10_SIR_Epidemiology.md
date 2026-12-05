@@ -257,7 +257,7 @@ cho thấy khái niệm ngưỡng bùng phát xuất phát trực tiếp từ ph
 
 ## Video tham khảo
 
-- Xem trước: [The MATH of Pandemics | Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, tiếng Anh. Xây dựng mô hình SIR và giải thích số sinh sản cơ bản.
+- Xem trước: [The MATH of Pandemics &#124; Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, tiếng Anh. Xây dựng mô hình SIR và giải thích số sinh sản cơ bản.
 - [Oxford Mathematician explains SIR Disease Model for COVID-19 (Coronavirus)](https://www.youtube.com/watch?v=NKMHhm2Zbkw) — Tom Rocks Maths, tiếng Anh. Tom Crawford phân tích hệ phương trình SIR trong bối cảnh dịch bệnh thực tế.
 - [SIR Model for Epidemiology, Ordinary Differential Equations](https://www.youtube.com/watch?v=f1Ewm1hyPWY) — Dr. Bevin Maultsby, tiếng Anh. Bài giảng bám sát các phương trình vi phân của mô hình SIR.
 

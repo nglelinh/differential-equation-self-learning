@@ -231,7 +231,7 @@ Biểu thức này cho thấy hệ dao động điều hòa với tần số gó
 
 ## Video tham khảo
 
-- Xem trước: [38. Phương Trình Vi Phân Tuyến Tính Thuần Nhất Cấp 2 (Phần 1) | Phương Trình Vi Phân | KHAN ACADEMY](https://www.youtube.com/watch?v=csE5tFTVzGU) — Khan Academy Vietnam, tiếng Việt. Giới thiệu phương trình tuyến tính cấp hai thuần nhất.
+- Xem trước: [38. Phương Trình Vi Phân Tuyến Tính Thuần Nhất Cấp 2 (Phần 1) &#124; Phương Trình Vi Phân &#124; KHAN ACADEMY](https://www.youtube.com/watch?v=csE5tFTVzGU) — Khan Academy Vietnam, tiếng Việt. Giới thiệu phương trình tuyến tính cấp hai thuần nhất.
 - [The Theory of 2nd Order ODEs // Existence & Uniqueness, Superposition, & Linear Independence](https://www.youtube.com/watch?v=VpZOuOJ_ob4) — Dr. Trefor Bazett, tiếng Anh. Trình bày định lý tồn tại, nguyên lý chồng chất và độc lập tuyến tính cho phương trình tuyến tính cấp hai.
 - [Second-Order Ordinary Differential Equations: Solving the Harmonic Oscillator Four Ways](https://www.youtube.com/watch?v=8ePqqZXSMQs) — Steve Brunton, tiếng Anh. Giải bài toán dao động điều hòa theo bốn cách, phác họa tổng quan các phương pháp trong chương.
 

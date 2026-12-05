@@ -264,7 +264,7 @@ Cộng hai phương trình thu được $$ \frac{d}{dt}(x_1+x_2)=-k_{01}x_1 $$, 
 
 ## Video tham khảo
 
-- Xem trước: [The MATH of Pandemics | Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, tiếng Anh. Giới thiệu mô hình dịch tễ SIR như một hệ ngăn tiêu biểu.
+- Xem trước: [The MATH of Pandemics &#124; Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, tiếng Anh. Giới thiệu mô hình dịch tễ SIR như một hệ ngăn tiêu biểu.
 - [SIR Model for Epidemiology, Ordinary Differential Equations](https://www.youtube.com/watch?v=f1Ewm1hyPWY) — Dr. Bevin Maultsby, tiếng Anh. Trình bày cách viết và đọc các phương trình SIR theo nguyên tắc cân bằng khoang.
 - [❖ Mixing Problems and Separable Differential Equations ❖](https://www.youtube.com/watch?v=6wk9zWa-Fww) — Patrick J, tiếng Anh. Bài toán bể trộn — phiên bản một ngăn của cùng nguyên tắc cân bằng dòng vào – dòng ra.
 

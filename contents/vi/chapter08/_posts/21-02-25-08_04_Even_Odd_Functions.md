@@ -231,9 +231,9 @@ Ví dụ này cho thấy tính đối xứng giúp giảm đáng kể khối lư
 
 ## Video tham khảo
 
-- Xem trước: [Fourier sine and cosine series | Lecture 50 | Differential Equations for Engineers](https://www.youtube.com/watch?v=v5aithNXpE0) — Jeffrey Chasnov, tiếng Anh. Trình bày chuỗi sin, chuỗi cos và cách rút gọn nhờ tính chẵn lẻ.
-- [Manipulating Fourier Series | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=v4YcejwdQC0) — MIT OpenCourseWare, tiếng Anh. Trình bày cách biến đổi chuỗi Fourier, bao gồm việc tính chẵn lẻ triệt tiêu một nửa số hệ số.
-- [But what is a Fourier series?  From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Minh họa trực quan phần chẵn và phần lẻ bên trong một chuỗi Fourier tổng quát.
+- Xem trước: [Fourier sine and cosine series &#124; Lecture 50 &#124; Differential Equations for Engineers](https://www.youtube.com/watch?v=v5aithNXpE0) — Jeffrey Chasnov, tiếng Anh. Trình bày chuỗi sin, chuỗi cos và cách rút gọn nhờ tính chẵn lẻ.
+- [Manipulating Fourier Series &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=v4YcejwdQC0) — MIT OpenCourseWare, tiếng Anh. Trình bày cách biến đổi chuỗi Fourier, bao gồm việc tính chẵn lẻ triệt tiêu một nửa số hệ số.
+- [But what is a Fourier series?  From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Minh họa trực quan phần chẵn và phần lẻ bên trong một chuỗi Fourier tổng quát.
 
 ## Tài liệu tham khảo
 

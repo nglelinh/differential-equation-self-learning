@@ -285,7 +285,7 @@ Dù phép tính đại số đơn giản, ví dụ này minh họa rõ sự khá
 
 ## Video tham khảo
 
-- Xem trước: [Sturm-Liouville Theory - Partial Differential Equations | Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Giới thiệu bài toán biên Sturm–Liouville trong sự đối chiếu với bài toán giá trị đầu.
+- Xem trước: [Sturm-Liouville Theory - Partial Differential Equations &#124; Lecture 23](https://www.youtube.com/watch?v=q6R734ukoCo) — Jason Bramburger, tiếng Anh. Giới thiệu bài toán biên Sturm–Liouville trong sự đối chiếu với bài toán giá trị đầu.
 - [Sturm-Liouville Theory](https://www.youtube.com/watch?v=12d15vI52b8) — Nathan Kutz, tiếng Anh. Nhập môn lý thuyết Sturm–Liouville xuất phát từ điều kiện biên.
 - [Green's functions: the genius way to solve DEs](https://www.youtube.com/watch?v=ism2SfZgFJg) — Mathemaniac, tiếng Anh. Giới thiệu hàm Green như một phương pháp tổng quát để giải bài toán biên hai điểm.
 

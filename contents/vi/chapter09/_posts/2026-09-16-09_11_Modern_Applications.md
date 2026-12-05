@@ -128,7 +128,7 @@ Nếu một bộ giải nhiệt học được vi phạm nguyên lý cực đạ
 
 - Xem trước: [Diffusion and Score-Based Generative Models](https://www.youtube.com/watch?v=wMmqCMwuM2Q) — MITCBMM, tiếng Anh. Giới thiệu khuếch tán và mô hình sinh dựa trên hàm score, chủ đề hiện đại trọng tâm của bài.
 - [Physics Informed Neural Networks (PINNs) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=-zrY7P2dVC4) — Steve Brunton, tiếng Anh. Trình bày mạng nơ-ron tích hợp vật lý cho các bài toán PDE khuếch tán.
-- [Solving the heat equation | DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Ôn lại phương trình nhiệt cổ điển làm nền tảng cho các mô hình khuếch tán hiện đại.
+- [Solving the heat equation &#124; DE3](https://www.youtube.com/watch?v=ToIXSwZ1pJU) — 3Blue1Brown, tiếng Anh. Ôn lại phương trình nhiệt cổ điển làm nền tảng cho các mô hình khuếch tán hiện đại.
 
 ## Bài tập
 

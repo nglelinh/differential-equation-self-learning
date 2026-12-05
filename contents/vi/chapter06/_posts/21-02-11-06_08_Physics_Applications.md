@@ -254,7 +254,7 @@ ta thu được phương trình Hermite cho $$ H $$. Điều kiện nghiệm kh�
 
 ## Video tham khảo
 
-- Xem trước: [Vibrating Circular Membranes - Partial Differential Equations | Lecture 31](https://www.youtube.com/watch?v=DeG6dq4vlO4) — Jason Bramburger, tiếng Anh. Phân tích màng tròn dao động, nơi hàm Bessel đóng vai trò các hàm riêng hướng kính.
+- Xem trước: [Vibrating Circular Membranes - Partial Differential Equations &#124; Lecture 31](https://www.youtube.com/watch?v=DeG6dq4vlO4) — Jason Bramburger, tiếng Anh. Phân tích màng tròn dao động, nơi hàm Bessel đóng vai trò các hàm riêng hướng kính.
 - [Advanced Engineering Mathematics, Lecture 2.7: Bessel's equation](https://www.youtube.com/watch?v=lcvWAgrdFn0) — Professor Macauley, tiếng Anh. Trình bày phương trình Bessel trong bối cảnh ứng dụng hướng kính.
 - [Intro to Legendre Polynomials](https://www.youtube.com/watch?v=djlUmwbPw20) — Physics and Math Lectures, tiếng Anh. Đa thức Legendre như thành phần góc của bài toán đối xứng cầu.
 

@@ -278,7 +278,7 @@ The factor $$ t $$ records cumulative energy injection at resonance.
 ## Video tham khảo
 
 - xem trước: [Undetermined Coefficients: Solving non-homogeneous ODEs](https://www.youtube.com/watch?v=AgyeJEO2a-k) — Dr. Trefor Bazett, English. How to guess a particular solution for polynomial, exponential, and trigonometric forcing.
-- [Undetermined Coefficients | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=pGECDB15L9o) — MIT OpenCourseWare, English. MIT's short lecture on undetermined coefficients.
+- [Undetermined Coefficients &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=pGECDB15L9o) — MIT OpenCourseWare, English. MIT's short lecture on undetermined coefficients.
 - [Differential Equations with Forcing: Method of Undetermined Coefficients](https://www.youtube.com/watch?v=Jvmb2jeRaGE) — Steve Brunton, English. Brunton derives the same guessing method from the forced linear equation.
 
 ## References

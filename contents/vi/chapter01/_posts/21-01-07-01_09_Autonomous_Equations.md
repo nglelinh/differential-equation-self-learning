@@ -286,7 +286,7 @@ Các điểm cân bằng là nghiệm của $$ x^2-x+0.16=0 $$, tức $$ x=0.2 $
 ## Video tham khảo
 
 - Xem trước: [Autonomous Equations, Equilibrium Solutions, and Stability](https://www.youtube.com/watch?v=pZOmToxx-R8) — Dr. Trefor Bazett, tiếng Anh. Trình bày nghiệm cân bằng và phân loại tính ổn định từ đường pha.
-- [Autonomous Equations and Phase Lines | MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=elMskF8Uzmg) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về phương trình tự trị và đường pha.
+- [Autonomous Equations and Phase Lines &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=elMskF8Uzmg) — MIT OpenCourseWare, tiếng Anh. Bài giảng ngắn của MIT về phương trình tự trị và đường pha.
 - [MAE5790-2 One dimensional Systems](https://www.youtube.com/watch?v=YNIm2Op7UPg) — Cornell MAE, tiếng Anh. Bài giảng của Strogatz về hệ động lực một chiều theo cách nhìn hình học.
 
 ## Tài liệu tham khảo
