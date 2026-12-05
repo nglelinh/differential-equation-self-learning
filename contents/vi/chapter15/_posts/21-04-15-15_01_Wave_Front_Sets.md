@@ -440,11 +440,13 @@ plt.show()
 
 **Lý thuyết sâu hơn:** Tập mặt sóng có nhiều định nghĩa tương đương: qua tốc độ suy giảm Fourier cục bộ, qua biến đổi FBI (Fourier–Bros–Iagolnitzer), hoặc phiên bản giải tích qua tập mặt sóng giải tích (định nghĩa Sato). Mỗi cách tiếp cận mở ra một nhánh lý thuyết riêng.
 
+<div class="textbook-statement" markdown="1">
 **Tính chất quan trọng:**
 1. **Phép chiếu:** $$ \pi_x(WF(u)) = \text{sing supp}(u) $$.
 2. **Phép vi phân:** Nếu $$ P $$ là toán tử vi phân bậc $$ m $$, thì $$ WF(Pu) \subset WF(u) $$.
 3. **Phép nhân:** $$WF(uv) \subset WF(u) \cup WF(v) \cup (WF(u) + WF(v))$$ (với điều kiện tổng hai hướng đối ngẫu không triệt tiêu).
 4. **Tính chính quy elliptic:** Nếu $$ P $$ elliptic tại $$ (x_0, \xi_0) $$ thì $$ (x_0, \xi_0) \notin WF(u) $$ mỗi khi $$ (x_0, \xi_0) \notin WF(Pu) $$.
+</div>
 
 **Kết nối lý thuyết:** Tập mặt sóng là tiền đề để định nghĩa tính elliptic vi địa phương, xây dựng parametrix vi địa phương và chứng minh định lý lan truyền kỳ dị của Hörmander.
 

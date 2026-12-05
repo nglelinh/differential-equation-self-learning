@@ -65,7 +65,9 @@ So sánh đồ thị của $$ f(x) = x^2 $$ trên $$ \mathbb{R} $$ (minh họa t
 
 **Liên tục đều trên tập $$ A $$**: Với mọi $$ \varepsilon > 0 $$, tồn tại $$ \delta > 0 $$ chỉ phụ thuộc vào $$ \varepsilon $$ (không phụ thuộc vào vị trí điểm) sao cho với mọi $$ x, y \in A $$, điều kiện $$ \lvert x - y \rvert < \delta $$ kéo theo $$ \lvert f(x) - f(y) \rvert < \varepsilon $$.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Heine–Cantor**: Nếu $$ f $$ liên tục trên tập compact $$ K $$, thì $$ f $$ liên tục đều trên $$ K $$.
+</div>
 
 ## Những ngộ nhận thường gặp
 - "Liên tục đều chỉ là cách nói nhấn mạnh của liên tục." Sai. Trên $$ \mathbb{R} $$, một hàm liên tục chưa chắc liên tục đều; đây là hai tính chất khác nhau về bản chất (cục bộ so với toàn cục).

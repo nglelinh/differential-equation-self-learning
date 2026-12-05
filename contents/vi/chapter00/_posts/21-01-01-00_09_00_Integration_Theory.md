@@ -67,7 +67,9 @@ Xét đồ thị hàm $$ f(x) = 1/\sqrt{x} $$ trên $$ \left(0,1\right] $$: khi 
 
 **Tiêu chuẩn so sánh**: Nếu $$ 0 \le f(x) \le g(x) $$ và $$ \int g $$ hội tụ thì $$ \int f $$ cũng hội tụ. Ngược lại, nếu $$ 0 \le g(x) \le f(x) $$ và $$ \int g $$ phân kỳ thì $$ \int f $$ cũng phân kỳ.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Fubini**: Nếu $$ f $$ khả tích tuyệt đối trên hình chữ nhật $$ R = [a,b]\times[c,d] $$, thì
+</div>
 
 $$
 \iint_R f(x,y)\,dA = \int_a^b \int_c^d f(x,y)\,dy\,dx = \int_c^d \int_a^b f(x,y)\,dx\,dy.

@@ -450,7 +450,9 @@ $$ WF(Tu) \subset C \circ WF(u). $$
 - ΨDO: quan hệ chính tắc là đường chéo (ánh xạ đồng nhất) nên không dịch chuyển tập mặt sóng.
 - FIO tổng quát: quan hệ chính tắc là một phép biến đổi chính tắc (hoặc quan hệ chính tắc) tổng quát.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý hợp thành:** Nếu $$ A $$ là FIO có quan hệ chính tắc $$ C_A $$ và $$ B $$ là FIO có quan hệ chính tắc $$ C_B $$, thì dưới các điều kiện cắt ngang thích hợp, hợp thành $$ AB $$ cũng là FIO với quan hệ chính tắc $$ C_A \circ C_B $$.
+</div>
 
 **Ứng dụng trong lý thuyết:** Toán tử tiến hóa của phương trình sóng $$ e^{it\sqrt{-\Delta}} $$ là một FIO có quan hệ chính tắc là *dòng trắc địa* (geodesic flow) — kết nối trực tiếp với giải tích bán cổ điển và hình học phổ.
 

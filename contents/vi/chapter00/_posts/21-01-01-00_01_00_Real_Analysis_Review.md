@@ -65,7 +65,9 @@ Khi vẽ đồ thị của một hàm số liên tục trên đoạn $$ [a,b] $$
 ### Cách nhìn hình thức
 **Định lý Giá trị Trung gian (IVT)**: Nếu $$ f $$ liên tục trên $$ [a,b] $$ và $$ f(a)f(b) < 0 $$, thì tồn tại $$ c \in (a,b) $$ sao cho $$ f(c) = 0 $$.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Weierstrass**: Nếu $$ f $$ liên tục trên tập compact $$ K $$, thì $$ f(K) $$ là tập compact. Đặc biệt, $$ f $$ đạt giá trị lớn nhất và giá trị nhỏ nhất trên $$ K $$.
+</div>
 
 **Dãy và Giới hạn**: Dãy $$ \left(x_n\right) $$ hội tụ đến $$ L $$ nếu với mọi $$ \varepsilon > 0 $$, tồn tại $$ N $$ sao cho với mọi $$ n > N $$, ta có $$ \lvert x_n - L \rvert < \varepsilon $$. Đây là cơ sở cho các phương pháp xấp xỉ liên tiếp trong lý thuyết giải ODE.
 

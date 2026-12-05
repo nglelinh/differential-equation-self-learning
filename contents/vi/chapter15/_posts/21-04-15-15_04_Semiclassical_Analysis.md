@@ -434,11 +434,13 @@ Op_h(a) \circ Op_h(b) = Op_h(a \# b),
 $$
 trong đó $$\{a,b\} = \nabla_\xi a \cdot \nabla_x b - \nabla_x a \cdot \nabla_\xi b$$ là ngoặc Poisson.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Egorov:** Nếu $$ \Phi_t $$ là dòng Hamilton của $$ p $$, thì
 $$
 e^{itP_h/h} \circ Op_h(a) \circ e^{-itP_h/h} = Op_h(a \circ \Phi_t) + O(h),
 $$
 nghĩa là toán tử tiến hóa lượng tử làm biến đổi đại lượng quan sát dọc theo dòng cổ điển — biểu thức toán học chặt chẽ của nguyên lý tương ứng.
+</div>
 
 **Liên kết với FIO:** Toán tử tiến hóa $$ e^{-itP_h/h} $$ là một FIO có hàm pha là hàm tác dụng Hamilton–Jacobi.
 

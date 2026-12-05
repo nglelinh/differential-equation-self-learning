@@ -54,7 +54,9 @@ Giả sử hệ Lorenz có số mũ Lyapunov lớn nhất $$\lambda \approx 0{,}
 2. **Đầu tư thiết bị đo xịn gấp $$1.000.000\times$$** ($$\delta_0 = 10^{-9}$$, chính xác 9 chữ số!):
    $$T_2 = \frac{\ln(10^9)}{0{,}906} \approx \frac{20{,}72}{0{,}906} \approx \mathbf{22{,}9\text{ giây}}.$$
 
+<div class="textbook-statement" markdown="1">
 **Bài học gây sốc của hàm logarit**: Giảm sai số đo ban đầu tới **1 triệu lần** chỉ kéo dài thời gian dự báo thêm vỏn vẹn **3 lần** (`7,6 s → 22,9 s`)! Đó là lý do toán học giải thích vì sao dự báo thời tiết chính xác từng giờ chỉ khả thi trong khoảng 1–2 tuần dù siêu máy tính có mạnh đến đâu.
+</div>
 
 ## Khái niệm theo ba cách
 

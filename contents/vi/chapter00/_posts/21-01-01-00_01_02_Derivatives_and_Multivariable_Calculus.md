@@ -70,13 +70,17 @@ Xét mặt paraboloid $$ z = x^2 + y^2 $$. Tại điểm $$ \left(1,1,2\right) $
 
 **Ma trận Jacobi (Jacobian)**: Với ánh xạ $$ F:\mathbb{R}^n \to \mathbb{R}^m $$, ma trận Jacobi $$ DF $$ có các phần tử $$ \left(DF\right)_{ij} = \partial f_i/\partial x_j $$. Đây là ánh xạ tuyến tính xấp xỉ tốt nhất cho $$ F $$ trong lân cận mỗi điểm.
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc dây chuyền**: Nếu $$ x = x(t) $$, $$ y = y(t) $$ và $$ z = f(x(t), y(t)) $$, thì
+</div>
 
 $$
 \frac{dz}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}.
 $$
 
+<div class="textbook-theorem" markdown="1">
 **Định lý hàm ẩn**: Nếu $$ F(x,y) = 0 $$ và $$ \partial F/\partial y \neq 0 $$ tại $$ \left(a,b\right) $$ (với $$ F $$ khả vi liên tục quanh $$ (a,b) $$), thì tồn tại hàm $$ y = f(x) $$ xác định bởi $$ F(x,f(x)) = 0 $$ trong một lân cận của $$ a $$, thỏa mãn
+</div>
 
 $$
 f'(a) = -\frac{\partial F/\partial x(a,b)}{\partial F/\partial y(a,b)}.

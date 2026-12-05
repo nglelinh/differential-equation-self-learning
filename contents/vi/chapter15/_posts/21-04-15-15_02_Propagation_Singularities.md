@@ -425,6 +425,7 @@ plt.show()
 
 ### Mức sau đại học (Graduate)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Hörmander (1971):** Với toán tử $$ P $$ kiểu chính thực (real principal type), nếu $$ Pu = f $$ và $$ (x_0, \xi_0) \notin WF(f) $$, thì tập mặt sóng của $$ u $$ trên tập đặc trưng $$ \{p = 0\} $$ bất biến dưới dòng Hamilton của $$ p $$:
 $$
 H_p = \sum_j \left(\frac{\partial p}{\partial \xi_j} \partial_{x_j} - \frac{\partial p}{\partial x_j} \partial_{\xi_j}\right).
@@ -435,6 +436,7 @@ Nói cách khác, nếu $$ (x_0, \xi_0) \in WF(u) $$ và $$ p(x_0, \xi_0) = 0 $$
 - Toán tử elliptic không có đường song đặc trưng thực nên không lan truyền kỳ dị.
 - Toán tử sóng $$ \Box = \partial_t^2 - c^2\Delta $$ thuộc lớp kiểu chính thực nên định lý áp dụng đầy đủ.
 - Đây là nền tảng giải tích cho các phương pháp tái tạo ảnh hiện đại.
+</div>
 
 **Kết nối với cơ học Hamilton:** Hệ phương trình song đặc trưng
 $$
