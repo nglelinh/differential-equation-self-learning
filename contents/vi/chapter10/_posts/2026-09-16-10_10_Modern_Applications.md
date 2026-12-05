@@ -10,20 +10,20 @@ categories:
 lesson_type: optional
 ---
 
-Làm sao các nhà địa chất biết bên dưới lớp đất đá sâu 5 km có túi dầu, mỏ địa nhiệt hay đứt gãy động đất mà không thể đào cả thành phố lên? Họ tạo một xung chấn nhỏ trên mặt đất, ghi lại tiếng vang bằng hàng nghìn cảm biến (*geophones*), rồi giải bài toán ngược **Full Waveform Inversion (FWI)** trên phương trình sóng $u_{tt} = c(x, z)^2 \nabla^2 u$—và ngày nay kết hợp với **mạng nơ-ron lan truyền sóng** để dựng bản đồ lòng đất nhanh gấp hàng chục lần!
+Làm sao các nhà địa chất biết bên dưới lớp đất đá sâu 5 km có túi dầu, mỏ địa nhiệt hay đứt gãy động đất mà không thể đào cả thành phố lên? Họ tạo một xung chấn nhỏ trên mặt đất, ghi lại tiếng vang bằng hàng nghìn cảm biến (*geophones*), rồi giải bài toán ngược **Full Waveform Inversion (FWI)** trên phương trình sóng $$u_{tt} = c(x, z)^2 \nabla^2 u$$—và ngày nay kết hợp với **mạng nơ-ron lan truyền sóng** để dựng bản đồ lòng đất nhanh gấp hàng chục lần!
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Ảnh Địa chấn & Lan truyền Sóng Nơ-ron
 
 ![Phương trình Sóng trong Địa chấn, Âm học & PINN]({{ site.imgurl }}/chapter_img/modern_apps/ma_10_wave_pinn.svg)
 
 1. **Bài toán Thuận (Forward Modeling) vs. Bài toán Ngược (Inversion / FWI)**:
-   Bài toán thuận biết vận tốc đá $c(x, z)$ và mô phỏng sóng $u(x, z, t)$. Bài toán ngược chỉ đo được $u$ trên mặt đất $z = 0$ và phải khôi phục lại bản đồ ẩn $c(x, z)$ sâu hàng km bên dưới!
+   Bài toán thuận biết vận tốc đá $$c(x, z)$$ và mô phỏng sóng $$u(x, z, t)$$. Bài toán ngược chỉ đo được $$u$$ trên mặt đất $$z = 0$$ và phải khôi phục lại bản đồ ẩn $$c(x, z)$$ sâu hàng km bên dưới!
 2. **Phương pháp Trạng thái Liên hợp (Adjoint-State Method)**:
-   Cơ chế lan truyền ngược (backpropagation) trong vật lý sóng: chạy sóng dư sai số ngược thời gian từ các cảm biến xuống lòng đất rồi tương quan chéo với sóng nguồn xuôi để tìm gradient $\nabla_c \mathcal{L}$!
+   Cơ chế lan truyền ngược (backpropagation) trong vật lý sóng: chạy sóng dư sai số ngược thời gian từ các cảm biến xuống lòng đất rồi tương quan chéo với sóng nguồn xuôi để tìm gradient $$\nabla_c \mathcal{L}$$!
 3. **Mô hình thay thế Nơ-ron (FNO / PINN cho sóng)**:
-   Huấn luyện mạng nơ-ron xấp xỉ bản đồ từ trường vận tốc $c(x, z)$ sang địa chấn đồ, rút thời gian mỗi lượt lặp FWI từ hàng giờ xuống mili-giây.
+   Huấn luyện mạng nơ-ron xấp xỉ bản đồ từ trường vận tốc $$c(x, z)$$ sang địa chấn đồ, rút thời gian mỗi lượt lặp FWI từ hàng giờ xuống mili-giây.
 4. **Thách thức đặc thù của Sóng (Cycle Skipping & Tần số cao)**:
-   Khác với khuếch tán mượt mà, sóng dao động mạnh nên hàm mất mát $L^2$ có vô số cực tiểu địa phương (*cycle skipping*)—đòi hỏi chiến lược tối ưu đa tỷ lệ (từ tần số thấp lên tần số cao).
+   Khác với khuếch tán mượt mà, sóng dao động mạnh nên hàm mất mát $$L^2$$ có vô số cực tiểu địa phương (*cycle skipping*)—đòi hỏi chiến lược tối ưu đa tỷ lệ (từ tần số thấp lên tần số cao).
 
 ## Mục tiêu
 
@@ -49,11 +49,11 @@ Rasht-Behesht, de Hoop và cộng sự đã minh họa việc dùng PINN cho bà
 
 ### Giải thích: Tính tay độ sâu lớp đá phản xạ từ thời gian dội sóng địa chấn
 
-Giả sử lớp đất mặt có vận tốc sóng $c_1 = 2.000\text{ m/s}$. Một nguồn nổ ở bề mặt phát xung tại $t = 0$, và cảm biến đặt ngay sát nguồn thu được tiếng vang phản xạ đầu tiên ở $t = 1{,}6\text{ giây}$:
-- Tổng quãng đường sóng đi xuống tới mặt phân cách rồi dội ngược lên là $2d = c_1 \cdot t$.
+Giả sử lớp đất mặt có vận tốc sóng $$c_1 = 2.000\text{ m/s}$$. Một nguồn nổ ở bề mặt phát xung tại $$t = 0$$, và cảm biến đặt ngay sát nguồn thu được tiếng vang phản xạ đầu tiên ở $$t = 1{,}6\text{ giây}$$:
+- Tổng quãng đường sóng đi xuống tới mặt phân cách rồi dội ngược lên là $$2d = c_1 \cdot t$$.
 - Độ sâu của tầng đá phản xạ:
   $$d = \frac{c_1 t}{2} = \frac{2.000 \times 1{,}6}{2} = \mathbf{1.600\text{ m}} \quad (1{,}6\text{ km}).$$
-Nếu cảm biến thứ hai đặt cách nguồn $x = 2.400\text{ m}$ thu được sóng phản xạ tại $t_2 = 2{,}0\text{ s}$, theo Pythagoras $\sqrt{(x/2)^2 + d^2} = \frac{c_1 t_2}{2} \implies \sqrt{1200^2 + 1600^2} = 2000 = \frac{2000 \times 2{,}0}{2}$ — cho phép đồng thời ước lượng **cả độ sâu $d$ lẫn vận tốc $c_1$** mà chưa biết trước!
+Nếu cảm biến thứ hai đặt cách nguồn $$x = 2.400\text{ m}$$ thu được sóng phản xạ tại $$t_2 = 2{,}0\text{ s}$$, theo Pythagoras $$\sqrt{(x/2)^2 + d^2} = \frac{c_1 t_2}{2} \implies \sqrt{1200^2 + 1600^2} = 2000 = \frac{2000 \times 2{,}0}{2}$$ — cho phép đồng thời ước lượng **cả độ sâu $$d$$ lẫn vận tốc $$c_1$$** mà chưa biết trước!
 
 ## Khái niệm then chốt
 
@@ -91,7 +91,7 @@ Mạng perceptron đa tầng (MLP) toàn cục gặp nhiều khó khăn khi ph�
 
 ### Ví dụ 1: Kiểm tra rò rỉ vượt tốc độ sóng
 
-Khởi tạo $$u(x,0)=\exp(-x^2/\varepsilon^2)$$, $$u_t(x,0)=0$$ trên một miền lớn và đánh giá bộ giải học được tại các điểm có $$|x|>cT+\sqrt{\varepsilon}$$. Giá trị khác 0 đáng kể tại vùng này cho thấy mô hình đã vi phạm nón đặc trưng. Phép kiểm chứng này chỉ cần một lượt chạy thuận và sử dụng trực tiếp kiến thức của chương.
+Khởi tạo $$u(x,0)=\exp(-x^2/\varepsilon^2)$$, $$u_t(x,0)=0$$ trên một miền lớn và đánh giá bộ giải học được tại các điểm có $$\vert x\vert >cT+\sqrt{\varepsilon}$$. Giá trị khác 0 đáng kể tại vùng này cho thấy mô hình đã vi phạm nón đặc trưng. Phép kiểm chứng này chỉ cần một lượt chạy thuận và sử dụng trực tiếp kiến thức của chương.
 
 ### Ví dụ 2: Sự trôi năng lượng của PINN
 
@@ -134,7 +134,7 @@ Câu hỏi suy ngẫm: nếu một mạng nơ-ron bảo toàn tốt năng lượ
 
 ## Bài tập
 
-1. **Nón đặc trưng (nón ánh sáng).** Từ công thức d’Alembert, hãy chứng minh dữ liệu ban đầu có giá compact nằm trong $$[-R,R]$$ sẽ giữ giá của nghiệm trong miền $$|x|\le R+ct$$. Thiết kế một phép kiểm chứng số tương ứng cho bộ giải học được.
+1. **Nón đặc trưng (nón ánh sáng).** Từ công thức d’Alembert, hãy chứng minh dữ liệu ban đầu có giá compact nằm trong $$[-R,R]$$ sẽ giữ giá của nghiệm trong miền $$\vert x\vert \le R+ct$$. Thiết kế một phép kiểm chứng số tương ứng cho bộ giải học được.
 
 2. **Năng lượng của một mode đơn lẻ.** Tính năng lượng của mode $$u=\sin(nx)\cos(nct)$$ trên đoạn $$[0,\pi]$$. Làm thế nào đưa đẳng thức bảo toàn năng lượng vào ràng buộc huấn luyện mà không phá vỡ nguyên lý chồng chất?
 

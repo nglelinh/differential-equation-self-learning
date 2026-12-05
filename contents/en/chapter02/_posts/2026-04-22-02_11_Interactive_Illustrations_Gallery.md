@@ -31,7 +31,7 @@ $$u'' + 25u = 9\cos(4t), \qquad u(0) = 0, \quad u'(0) = 0.$$
 2. **Solve the IVP via undetermined coefficients:**
    Trial $$u_p = A\cos(4t) \implies (-16 + 25)A = 9 \implies A = 1$$.
    General solution: $$u(t) = c_1\cos(5t) + c_2\sin(5t) + \cos(4t)$$.
-   Applying $$u(0) = 0 \implies c_1 = -1$$ and $$u'(0) = 0 \implies c_2 = 0$:
+   Applying $$u(0) = 0 \implies c_1 = -1$$ and $$u'(0) = 0 \implies c_2 = 0$$:
    $$u(t) = \cos(4t) - \cos(5t).$$
 3. **Apply the sum-to-product trigonometric identity $$\cos\alpha - \cos\beta = 2\sin\!\left(\frac{\beta-\alpha}{2}\right)\sin\!\left(\frac{\beta+\alpha}{2}\right)$$:**
    $$u(t) = \underbrace{2\sin\!\left(\frac{t}{2}\right)}_{\text{slow envelope}}\,\underbrace{\sin\!\left(\frac{9t}{2}\right)}_{\text{fast carrier}}.$$

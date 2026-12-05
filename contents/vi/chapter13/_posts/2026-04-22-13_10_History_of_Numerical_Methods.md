@@ -14,11 +14,11 @@ Hầu hết các phương trình vi phân thực tế—từ quỹ đạo tàu A
 ## Kiến thức cần nhớ: Bốn bước ngoặt lịch sử của Giải tích Số cho ODE & PDE
 
 1. **Euler (1768) & Runge–Kutta (1895–1901) — Đột phá độ chính xác cho ODE**:
-   Euler đề xuất bước tiếp tuyến bậc 1 $O(h)$; hơn một thế kỷ sau, Carl Runge và Martin Kutta tạo ra sơ đồ 4 điểm thử đạt sai số $O(h^4)$ mà không cần tính đạo hàm bậc cao bằng tay!
+   Euler đề xuất bước tiếp tuyến bậc 1 $$O(h)$$; hơn một thế kỷ sau, Carl Runge và Martin Kutta tạo ra sơ đồ 4 điểm thử đạt sai số $$O(h^4)$$ mà không cần tính đạo hàm bậc cao bằng tay!
 2. **Courant–Friedrichs–Lewy (1928) — Điều kiện CFL trứ danh**:
-   Trước cả khi có máy tính điện tử, bộ ba CFL phát hiện ra rằng lưới sai phân cho phương trình sóng chỉ hội tụ khi miền phụ thuộc số **bao trùm** miền phụ thuộc vật lý ($c\Delta t / \Delta x \le 1$).
+   Trước cả khi có máy tính điện tử, bộ ba CFL phát hiện ra rằng lưới sai phân cho phương trình sóng chỉ hội tụ khi miền phụ thuộc số **bao trùm** miền phụ thuộc vật lý ($$c\Delta t / \Delta x \le 1$$).
 3. **von Neumann (1940s) & Định lý Tương đương Lax (1956)**:
-   Trong dự án tính toán sóng xung kích, John von Neumann dùng phân tích Fourier tìm ngưỡng ổn định, còn Peter Lax đóng đinh định lý trung tâm của ngành: *Nhất quán + Ổn định $\iff$ Hội tụ*!
+   Trong dự án tính toán sóng xung kích, John von Neumann dùng phân tích Fourier tìm ngưỡng ổn định, còn Peter Lax đóng đinh định lý trung tâm của ngành: *Nhất quán + Ổn định $$\iff$$ Hội tụ*!
 4. **Courant (1943), Turner–Clough (1956) & Kỷ nguyên Phần tử Hữu hạn (FEM)**:
    Hợp nhất công thức yếu (Chương 12) với chia lưới tam giác linh hoạt, FEM cho phép mô phỏng chính xác máy bay, cầu treo và tim người trên mọi hình học cong phức tạp!
 
@@ -42,12 +42,12 @@ Với phương trình $$y' = y$$ và bước lưới $$h=0.1$$, phương pháp E
 
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): 133 năm tiến hóa từ sai số bậc 1 lên bậc 4 trong giải tích số.
 
-Giải $y' = y$, $y(0) = 1$ để ước lượng $y(0{,}5) = e^{0{,}5} \approx \mathbf{1{,}648721}$ chỉ với đúng **1 bước** $h = 0{,}5$:
+Giải $$y' = y$$, $$y(0) = 1$$ để ước lượng $$y(0{,}5) = e^{0{,}5} \approx \mathbf{1{,}648721}$$ chỉ với đúng **1 bước** $$h = 0{,}5$$:
 1. **Phương pháp Euler (bậc 1)**:
    $$y_1^{\text{Euler}} = 1 + 0{,}5(1) = \mathbf{1{,}500000} \quad (\text{sai số } \approx 0{,}1487 \text{ hay } 9{,}0\%).$$
-2. **Phương pháp RK4 (bậc 4)** — khớp đúng đa thức Taylor bậc 4 của $e^h$:
+2. **Phương pháp RK4 (bậc 4)** — khớp đúng đa thức Taylor bậc 4 của $$e^h$$:
    $$y_1^{\text{RK4}} = 1 + 0{,}5 + \frac{0{,}5^2}{2} + \frac{0{,}5^3}{6} + \frac{0{,}5^4}{24} = 1 + 0{,}5 + 0{,}125 + 0{,}020833 + 0{,}002604 = \mathbf{1{,}648438}.$$
-   Sai số chỉ còn $\mathbf{0{,}000284}$ ($0{,}017\%$)—**chính xác hơn Euler trên 500 lần** ngay trên cùng một bước lưới $h = 0{,}5$!
+   Sai số chỉ còn $$\mathbf{0{,}000284}$$ ($$0{,}017\%$$)—**chính xác hơn Euler trên 500 lần** ngay trên cùng một bước lưới $$h = 0{,}5$$!
 ## Mạch truyện lớn
 Tiến trình lịch sử bắt đầu từ phương pháp Euler, khi việc tính xấp xỉ từng bước còn được thực hiện thủ công. Sang đầu thế kỷ XX, Runge và Kutta cải tiến mạnh các phương pháp một bước; Adams và các đồng nghiệp phát triển phương pháp nhiều bước; đến giữa thế kỷ XX, Dahlquist, Courant–Friedrichs–Lewy (CFL), Crank–Nicolson cùng nhiều nhà toán học khác đã xây dựng nền tảng lý thuyết chặt chẽ cho câu hỏi khi nào một phép tính số là đáng tin cậy.
 

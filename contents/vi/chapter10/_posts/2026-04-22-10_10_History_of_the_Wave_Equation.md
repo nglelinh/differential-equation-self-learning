@@ -9,18 +9,18 @@ categories:
 - chapter10
 ---
 
-Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộc về **âm thanh, ánh sáng và sự truyền tin**: **Phương trình Sóng** $u_{tt} = c^2 u_{xx}$ là phương trình đạo hàm riêng **đầu tiên trong lịch sử nhân loại** được viết ra và giải thành công bởi Jean le Rond d'Alembert năm 1747! Cuộc tranh luận kịch tính suốt 50 năm sau đó giữa d'Alembert, Euler và Daniel Bernoulli về sợi dây đàn rung đã đặt nền móng cho toàn bộ lý thuyết PDE, giải tích Fourier và cả phương trình Maxwell về sóng điện từ!
+Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộc về **âm thanh, ánh sáng và sự truyền tin**: **Phương trình Sóng** $$u_{tt} = c^2 u_{xx}$$ là phương trình đạo hàm riêng **đầu tiên trong lịch sử nhân loại** được viết ra và giải thành công bởi Jean le Rond d'Alembert năm 1747! Cuộc tranh luận kịch tính suốt 50 năm sau đó giữa d'Alembert, Euler và Daniel Bernoulli về sợi dây đàn rung đã đặt nền móng cho toàn bộ lý thuyết PDE, giải tích Fourier và cả phương trình Maxwell về sóng điện từ!
 
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử vĩ đại của Phương trình Sóng
 
-1. **d'Alembert (1747) — Nghiệm sóng chạy $F(x - ct) + G(x + ct)$**:
-   Chứng minh mọi sóng 1D đơn giản là chồng chất của một sóng chạy sang phải và một sóng chạy sang trái với cùng vận tốc hữu hạn $c$.
+1. **d'Alembert (1747) — Nghiệm sóng chạy $$F(x - ct) + G(x + ct)$$**:
+   Chứng minh mọi sóng 1D đơn giản là chồng chất của một sóng chạy sang phải và một sóng chạy sang trái với cùng vận tốc hữu hạn $$c$$.
 2. **Euler (1748) & Bernoulli (1753) — Hai góc nhìn Sóng chạy vs. Sóng đứng**:
    Euler mở rộng nghiệm d'Alembert cho cả hình dạng dây có góc gãy (nghiệm yếu!), còn Bernoulli biểu diễn bằng chuỗi vô hạn sóng đứng sin—hai bức tranh tưởng đối lập nhưng thực chất tương đương hoàn toàn nhờ công thức lượng giác!
 3. **James Clerk Maxwell (1865) — Thống nhất Ánh sáng và Điện từ**:
-   Từ 4 phương trình điện từ, Maxwell rút ra phương trình sóng 3D cho điện trường $\mathbf{E}$ và từ trường $\mathbf{B}$ với vận tốc $c = 1/\sqrt{\mu_0 \varepsilon_0} \approx 3 \times 10^8\text{ m/s}$—khám phá ra ánh sáng chính là sóng điện từ!
+   Từ 4 phương trình điện từ, Maxwell rút ra phương trình sóng 3D cho điện trường $$\mathbf{E}$$ và từ trường $$\mathbf{B}$$ với vận tốc $$c = 1/\sqrt{\mu_0 \varepsilon_0} \approx 3 \times 10^8\text{ m/s}$$—khám phá ra ánh sáng chính là sóng điện từ!
 4. **Einstein (1916) & LIGO (2015) — Sóng hấp dẫn**:
-   Ngay cả không–thời gian cong trong Thuyết Tương đối Rộng cũng truyền dao động theo phương trình sóng với vận tốc ánh sáng $c$!
+   Ngay cả không–thời gian cong trong Thuyết Tương đối Rộng cũng truyền dao động theo phương trình sóng với vận tốc ánh sáng $$c$$!
 
 ## Mục tiêu
 Bài học này tái hiện lịch sử phát triển của phương trình sóng, từ bài toán dây rung cho đến âm học, quang học và điện từ học. Qua đó, sinh viên thấy được Chương 10 là nơi lý thuyết PDE bắt đầu mô hình hóa sự lan truyền, quá trình truyền tín hiệu và tốc độ truyền hữu hạn.
@@ -41,10 +41,10 @@ Từ đó ra đời công thức nổi tiếng $$u(x,t)=F(x-ct)+G(x+ct)$$. Chỉ
 
 Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thống nhất góc nhìn sóng đứng (tổng mode) và sóng chạy ngược chiều.
 
-Tại sao một sóng đứng $\sin(kx)\cos(kct)$ lại chính là tổng của hai sóng chạy ngược chiều? Chỉ cần dùng đúng công thức tích thành tổng lớp 10:
+Tại sao một sóng đứng $$\sin(kx)\cos(kct)$$ lại chính là tổng của hai sóng chạy ngược chiều? Chỉ cần dùng đúng công thức tích thành tổng lớp 10:
 $$\sin(kx)\cos(kct) = \mathbf{\frac{1}{2}\sin\big(k(x - ct)\big) + \frac{1}{2}\sin\big(k(x + ct)\big)}!$$
-- Số hạng thứ nhất $\frac{1}{2}\sin(k(x - ct))$ là sóng chạy sang **phải** tốc độ $c$.
-- Số hạng thứ hai $\frac{1}{2}\sin(k(x + ct))$ là sóng chạy sang **trái** tốc độ $c$.
+- Số hạng thứ nhất $$\frac{1}{2}\sin(k(x - ct))$$ là sóng chạy sang **phải** tốc độ $$c$$.
+- Số hạng thứ hai $$\frac{1}{2}\sin(k(x + ct))$$ là sóng chạy sang **trái** tốc độ $$c$$.
 Cuộc tranh cãi nảy lửa nửa thế kỷ giữa d'Alembert và Bernoulli hóa ra chỉ là hai mặt của cùng một đồng xu lượng giác!
 
 ## Mạch truyện lớn

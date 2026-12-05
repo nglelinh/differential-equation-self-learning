@@ -15,13 +15,13 @@ Mọi hàm đặc biệt ở Chương 6 không phải do các nhà toán học "
 ## Kiến thức cần nhớ: Bốn bài toán Vật lý kinh điển gắn với Hàm Đặc biệt
 
 1. **Màng trống tròn rung (Phương trình sóng 2D cực → Bessel)**:
-   Điều kiện biên cố định ở vành $r = R$ buộc $J_m(k R) = 0 \implies$ tần số riêng của trống tỷ lệ với các nghiệm không $j_{m,n}$ (không còn là bội nguyên $1:2:3$ như dây đàn guitar!).
+   Điều kiện biên cố định ở vành $$r = R$$ buộc $$J_m(k R) = 0 \implies$$ tần số riêng của trống tỷ lệ với các nghiệm không $$j_{m,n}$$ (không còn là bội nguyên $1:2:3$ như dây đàn guitar!).
 2. **Thế tĩnh điện & Trường hấp dẫn quanh quả cầu (Laplace 3D cầu → Legendre)**:
-   Khai triển đa cực (đơn cực $P_0$, lưỡng cực $P_1$, tứ cực $P_2$) mô tả chính xác từ trường Trái Đất và điện trường phân tử.
+   Khai triển đa cực (đơn cực $$P_0$$, lưỡng cực $$P_1$$, tứ cực $$P_2$$) mô tả chính xác từ trường Trái Đất và điện trường phân tử.
 3. **Dao động tử điều hòa lượng tử (Schrödinger 1D → Hermite)**:
-   Điều kiện hàm sóng $\psi(x) \to 0$ khi $\vert x \vert \to \infty$ lượng tử hóa năng lượng thành các bậc cách đều $E_n = \hbar\omega\left(n + \frac{1}{2}\right)$.
+   Điều kiện hàm sóng $$\psi(x) \to 0$$ khi $$\vert x \vert \to \infty$$ lượng tử hóa năng lượng thành các bậc cách đều $$E_n = \hbar\omega\left(n + \frac{1}{2}\right)$$.
 4. **Nguyên tử Hydro (Schrödinger 3D cầu → Laguerre + Cầu điều hòa)**:
-   Kết hợp phần bán kính (Laguerre) và phần góc (Legendre liên kết) sinh ra đúng bảng tuần hoàn hóa học với các số lượng tử $(n, \ell, m)$!
+   Kết hợp phần bán kính (Laguerre) và phần góc (Legendre liên kết) sinh ra đúng bảng tuần hoàn hóa học với các số lượng tử $$(n, \ell, m)$$!
 
 ## Mục tiêu
 
@@ -47,11 +47,11 @@ Nói cách khác, khi hình học của bài toán vật lý thay đổi, họ h
 
 ### Giải thích: Tính tỷ số hòa âm của màng trống tròn (Bessel) so với dây đàn guitar
 
-Một dây đàn guitar có các tần số riêng tỷ lệ nguyên hoàn hảo $1 : 2 : 3 : 4$. Với màng trống tròn bán kính $R$, các tần số riêng tỷ lệ với các nghiệm không $j_{m, n}$ của $J_m$:
-- Mode cơ bản $(m=0, n=1)$: $j_{0,1} \approx 2{,}405 \implies$ tỷ số $= \mathbf{1{,}00}$.
-- Mode kế tiếp $(m=1, n=1)$: $j_{1,1} \approx 3{,}832 \implies \frac{3{,}832}{2{,}405} \approx \mathbf{1{,}59}$ (không phải $2{,}00$!).
-- Mode $(m=2, n=1)$: $j_{2,1} \approx 5{,}136 \implies \frac{5{,}136}{2{,}405} \approx \mathbf{2{,}14}$.
-- Mode xuyên tâm thứ hai $(m=0, n=2)$: $j_{0,2} \approx 5{,}520 \implies \frac{5{,}520}{2{,}405} \approx \mathbf{2{,}30}$.
+Một dây đàn guitar có các tần số riêng tỷ lệ nguyên hoàn hảo $1 : 2 : 3 : 4$. Với màng trống tròn bán kính $$R$$, các tần số riêng tỷ lệ với các nghiệm không $$j_{m, n}$$ của $$J_m$$:
+- Mode cơ bản $$(m=0, n=1)$$: $$j_{0,1} \approx 2{,}405 \implies$$ tỷ số $$= \mathbf{1{,}00}$$.
+- Mode kế tiếp $$(m=1, n=1)$$: $$j_{1,1} \approx 3{,}832 \implies \frac{3{,}832}{2{,}405} \approx \mathbf{1{,}59}$$ (không phải $2{,}00$!).
+- Mode $$(m=2, n=1)$$: $$j_{2,1} \approx 5{,}136 \implies \frac{5{,}136}{2{,}405} \approx \mathbf{2{,}14}$$.
+- Mode xuyên tâm thứ hai $$(m=0, n=2)$$: $$j_{0,2} \approx 5{,}520 \implies \frac{5{,}520}{2{,}405} \approx \mathbf{2{,}30}$$.
 
 Chính vì các tỷ số $1 : 1{,}59 : 2{,}14 : 2{,}30$ **không phải số nguyên** nên tiếng trống nghe "bùm" không có cao độ nốt nhạc rõ nét như dây đàn—một sự thật âm học giải thích trực tiếp từ nghiệm không của hàm Bessel!
 

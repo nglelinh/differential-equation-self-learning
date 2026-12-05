@@ -148,7 +148,7 @@ A reflective question is therefore: if two networks achieve the same residual, w
 
 1. **Chain rule and autodiff.** Let $$y=\sin(e^{x^2})$$. Compute $$y'$$ by hand and check the result with automatic differentiation. What quantity is being stored on the computational graph at each elementary operation?
 
-2. **Lipschitz constants and uniqueness.** Consider $$x'=|x|^{1/2}$$ with $$x(0)=0$$. Explain why Picard–Lindelöf fails, and discuss what would go wrong if a neural ODE used a vector field with the same local regularity.
+2. **Lipschitz constants and uniqueness.** Consider $$x'=\vert x\vert ^{1/2}$$ with $$x(0)=0$$. Explain why Picard–Lindelöf fails, and discuss what would go wrong if a neural ODE used a vector field with the same local regularity.
 
 3. **Norms on a mesh.** Take $$u_h(x)=\sin(2\pi n x)$$ sampled on $$N$$ uniform nodes of $$[0,1]$$. Compare the Euclidean nodal norm with a trapezoidal approximation of $$\|u_h\|_{L^2}$$ and of $$\|u_h'\|_{L^2}$$ as $$n$$ grows. Which norm detects the oscillation?
 

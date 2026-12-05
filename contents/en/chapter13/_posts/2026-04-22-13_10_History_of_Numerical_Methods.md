@@ -59,12 +59,12 @@ It also reminds students that a good algorithm must respect the mathematics of t
 
 ### Worked example: Reconstructing the 1928 CFL Domain-of-Dependence Argument
 
-Reproduce the classic geometric argument of Courant, Friedrichs, and Lewy for the 1D wave equation $u_{tt} = c^2 u_{xx}$ discretized by the explicit leapfrog stencil
+Reproduce the classic geometric argument of Courant, Friedrichs, and Lewy for the 1D wave equation $$u_{tt} = c^2 u_{xx}$$ discretized by the explicit leapfrog stencil
 $$U_j^{n+1} = 2U_j^n - U_j^{n-1} + \left(\frac{c\Delta t}{\Delta x}\right)^2 (U_{j+1}^n - 2U_j^n + U_{j-1}^n).$$
 
-1. **Find the physical domain of dependence at $(x_0, T)$:** By d'Alembert's formula, the exact value $u(x_0, T)$ depends on all initial data in the interval $[x_0 - cT,\; x_0 + cT]$ of half-width $cT$.
-2. **Find the numerical domain of dependence after $N = T / \Delta t$ steps:** Each time step reaches at most one grid point left ($j-1$) and one right ($j+1$). Tracing backward $N$ steps from $(x_0, T)$ reaches only the interval $[x_0 - N\Delta x,\; x_0 + N\Delta x]$ of half-width $N\Delta x$.
-3. **Impose the CFL inclusion test:** Suppose $N\Delta x < cT$, i.e., $\frac{c\Delta t}{\Delta x} > 1$. Then we could modify the initial data $u(x,0)$ strictly inside $[x_0 - cT,\; x_0 - N\Delta x)$, which changes the true solution $u(x_0, T)$ while leaving the numerical solution $U_0^N$ completely untouched!
+1. **Find the physical domain of dependence at $$(x_0, T)$$:** By d'Alembert's formula, the exact value $$u(x_0, T)$$ depends on all initial data in the interval $$[x_0 - cT,\; x_0 + cT]$$ of half-width $$cT$$.
+2. **Find the numerical domain of dependence after $$N = T / \Delta t$$ steps:** Each time step reaches at most one grid point left ($$j-1$$) and one right ($$j+1$$). Tracing backward $$N$$ steps from $$(x_0, T)$$ reaches only the interval $$[x_0 - N\Delta x,\; x_0 + N\Delta x]$$ of half-width $$N\Delta x$$.
+3. **Impose the CFL inclusion test:** Suppose $$N\Delta x < cT$$, i.e., $$\frac{c\Delta t}{\Delta x} > 1$$. Then we could modify the initial data $$u(x,0)$$ strictly inside $$[x_0 - cT,\; x_0 - N\Delta x)$$, which changes the true solution $$u(x_0, T)$$ while leaving the numerical solution $$U_0^N$$ completely untouched!
 4. **Conclude the necessary CFL condition:** For convergence to be possible for all initial data, we must have:
    $$N\Delta x \ge cT = c N\Delta t \iff \frac{c\Delta t}{\Delta x} \le 1.$$
    Even without computing a single eigenvalue, pure causality forbids an explicit scheme from outrunning its own stencil.

@@ -11,20 +11,20 @@ lesson_type: optional
 ---
 
 
-Đằng sau những mô hình Học máy Khoa học (Scientific Machine Learning) gây tiếng vang những năm 2020—như mạng nơ-ron tích hợp vật lý (PINN) hay Neural Operator—không phải là phép màu hộp đen, mà chính là các công cụ kinh điển của Chương 00: đạo hàm riêng, tích vô hướng $L^2$, chuẩn Sobolev và đạo hàm tự động (Autodiff). Khi bạn hiểu nền tảng giải tích và đại số tuyến tính ở mức độ hình học, bạn sẽ nhìn xuyên qua mọi kiến trúc AI vật lý hiện đại.
+Đằng sau những mô hình Học máy Khoa học (Scientific Machine Learning) gây tiếng vang những năm 2020—như mạng nơ-ron tích hợp vật lý (PINN) hay Neural Operator—không phải là phép màu hộp đen, mà chính là các công cụ kinh điển của Chương 00: đạo hàm riêng, tích vô hướng $$L^2$$, chuẩn Sobolev và đạo hàm tự động (Autodiff). Khi bạn hiểu nền tảng giải tích và đại số tuyến tính ở mức độ hình học, bạn sẽ nhìn xuyên qua mọi kiến trúc AI vật lý hiện đại.
 
 ## Kiến thức cần nhớ: Bốn trụ cột toán học của Học máy Khoa học hiện đại
 
 ![Nền tảng Giải tích – Đại số trong PINNs & Neural Operators]({{ site.imgurl }}/chapter_img/modern_apps/ma_00_foundations.svg)
 
 1. **Giải tích đa biến & Đạo hàm tự động (Automatic Differentiation)**:
-   Quy tắc dây chuyền (chain rule) áp dụng trên đồ thị tính toán cho phép tính chính xác đạo hàm riêng $\partial_t u_\theta, \partial_{xx} u_\theta$ đến sai số máy $10^{-16}$ mà không cần sai phân hữu hạn.
+   Quy tắc dây chuyền (chain rule) áp dụng trên đồ thị tính toán cho phép tính chính xác đạo hàm riêng $$\partial_t u_\theta, \partial_{xx} u_\theta$$ đến sai số máy $10^{-16}$ mà không cần sai phân hữu hạn.
 2. **Không gian chuẩn & Hàm mất mát vật lý (Physics-Informed Loss)**:
-   Sai số phần dư của PTVP được đo bằng chuẩn $L^2$ rời rạc $\frac{1}{N}\sum \vert \mathcal{N}[u_\theta](x_i)\vert^2$, biến việc giải phương trình vi phân thành bài toán tối ưu hóa trên không gian tham số $\theta$.
+   Sai số phần dư của PTVP được đo bằng chuẩn $$L^2$$ rời rạc $$\frac{1}{N}\sum \vert \mathcal{N}[u_\theta](x_i)\vert^2$$, biến việc giải phương trình vi phân thành bài toán tối ưu hóa trên không gian tham số $$\theta$$.
 3. **Đại số tuyến tính phổ & Tính điều kiện (Conditioning)**:
-   Phổ trị riêng của ma trận Hessian hoặc nhân tiếp tuyến nơ-ron (NTK) quyết định tốc độ hội tụ; tỷ số điều kiện $\kappa = \lambda_{\max}/\lambda_{\min}$ lớn gây ra hiện tượng học chậm các tần số cao.
+   Phổ trị riêng của ma trận Hessian hoặc nhân tiếp tuyến nơ-ron (NTK) quyết định tốc độ hội tụ; tỷ số điều kiện $$\kappa = \lambda_{\max}/\lambda_{\min}$$ lớn gây ra hiện tượng học chậm các tần số cao.
 4. **Không gian hàm vô hạn chiều & Học Toán tử (Operator Learning)**:
-   Thay vì xấp xỉ một nghiệm đơn lẻ, các mạng như FNO hay DeepONet học trực tiếp ánh xạ giữa hai không gian Banach $\mathcal{G}: \mathcal{A} \to \mathcal{U}$.
+   Thay vì xấp xỉ một nghiệm đơn lẻ, các mạng như FNO hay DeepONet học trực tiếp ánh xạ giữa hai không gian Banach $$\mathcal{G}: \mathcal{A} \to \mathcal{U}$$.
 
 ## Mục tiêu
 
@@ -44,17 +44,17 @@ Các công cụ cổ điển trong Chương 00 ban đầu được xây dựng �
 
 Hai câu hỏi cụ thể minh họa rõ mối liên hệ này. Thứ nhất, nếu một mạng dư (residual network) là một hệ động lực rời rạc, điều gì xảy ra khi bước rời rạc tiến về $$ 0 $$ và kiến trúc mạng trở thành một trường vector liên tục? Thứ hai, nếu một PDE xác định ánh xạ từ dữ liệu đầu vào $$a$$ sang nghiệm $$u$$, liệu ta có thể học ánh xạ đó như một toán tử giữa các không gian Banach thay vì chỉ như một vector giá trị tại các nút lưới? Cả hai câu hỏi đều đòi hỏi trực tiếp ngôn ngữ của chương này: điều kiện Lipschitz, ma trận Jacobi, tính đầy đủ và các chuẩn độc lập với phép rời rạc hóa lưới.
 
-### Giải thích: Tính tay hàm mất mát PINN cho phương trình tăng trưởng $u'(t) = u(t),\; u(0) = 1$
+### Giải thích: Tính tay hàm mất mát PINN cho phương trình tăng trưởng $$u'(t) = u(t),\; u(0) = 1$$
 
-Giả sử ta dùng một mô hình đơn giản có 2 tham số $u_\theta(t) = a + b\,t$ trên đoạn $[0, 1]$ với 2 điểm kiểm tra nội bộ $t_1 = 0{,}5,\; t_2 = 1{,}0$ (biết nghiệm đúng là $e^t$):
-1. **Phần dư điều kiện đầu**: $r_{\text{IC}} = u_\theta(0) - 1 = a - 1$.
-2. **Phần dư phương trình vi phân**: $r_{\text{ODE}}(t) = u_\theta'(t) - u_\theta(t) = b - (a + bt)$.
-   - Tại $t_1 = 0{,}5$: $r_1 = b - a - 0{,}5b = 0{,}5b - a$.
-   - Tại $t_2 = 1{,}0$: $r_2 = b - a - b = -a$.
-3. **Thử giá trị tham số** $(a, b) = (1, 1{,}5)$:
-   - $r_{\text{IC}} = 0$, $r_1 = 0{,}75 - 1 = -0{,}25$, $r_2 = -1$.
-   - Hàm mất mát tổng: $\mathcal{L}(1, 1{,}5) = 0^2 + \frac{1}{2}\left[(-0{,}25)^2 + (-1)^2\right] = \frac{1{,}0625}{2} = \mathbf{0{,}53125}$.
-4. **Tính gradient theo $b$**: $\frac{\partial \mathcal{L}}{\partial b} = \frac{1}{2}\cdot 2(0{,}5b - a)(0{,}5) = 0{,}5(0{,}5b - a) = -0{,}125 < 0$, báo cho thuật toán tối ưu cần **tăng $b$** (tiến gần hệ số góc trung bình của $e^t$ trên $[0,1]$ là $e - 1 \approx 1{,}718$).
+Giả sử ta dùng một mô hình đơn giản có 2 tham số $$u_\theta(t) = a + b\,t$$ trên đoạn $[0, 1]$ với 2 điểm kiểm tra nội bộ $$t_1 = 0{,}5,\; t_2 = 1{,}0$$ (biết nghiệm đúng là $$e^t$$):
+1. **Phần dư điều kiện đầu**: $$r_{\text{IC}} = u_\theta(0) - 1 = a - 1$$.
+2. **Phần dư phương trình vi phân**: $$r_{\text{ODE}}(t) = u_\theta'(t) - u_\theta(t) = b - (a + bt)$$.
+   - Tại $$t_1 = 0{,}5$$: $$r_1 = b - a - 0{,}5b = 0{,}5b - a$$.
+   - Tại $$t_2 = 1{,}0$$: $$r_2 = b - a - b = -a$$.
+3. **Thử giá trị tham số** $$(a, b) = (1, 1{,}5)$$:
+   - $$r_{\text{IC}} = 0$$, $$r_1 = 0{,}75 - 1 = -0{,}25$$, $$r_2 = -1$$.
+   - Hàm mất mát tổng: $$\mathcal{L}(1, 1{,}5) = 0^2 + \frac{1}{2}\left[(-0{,}25)^2 + (-1)^2\right] = \frac{1{,}0625}{2} = \mathbf{0{,}53125}$$.
+4. **Tính gradient theo $$b$$**: $$\frac{\partial \mathcal{L}}{\partial b} = \frac{1}{2}\cdot 2(0{,}5b - a)(0{,}5) = 0{,}5(0{,}5b - a) = -0{,}125 < 0$$, báo cho thuật toán tối ưu cần **tăng $$b$$** (tiến gần hệ số góc trung bình của $$e^t$$ trên $[0,1]$ là $$e - 1 \approx 1{,}718$$).
 
 ## Khái niệm then chốt
 
@@ -147,7 +147,7 @@ Hai câu hỏi gợi mở đáng suy nghĩ: nếu hai mạng đạt cùng mức 
 
 1. **Quy tắc dây chuyền và đạo hàm tự động.** Cho $$y=\sin(e^{x^2})$$. Hãy tính $$y'$$ bằng tay rồi kiểm chứng bằng đạo hàm tự động. Tại mỗi phép toán sơ cấp trên đồ thị tính toán, cần lưu lại đại lượng trung gian nào?
 
-2. **Điều kiện Lipschitz và tính duy nhất.** Xét bài toán $$x'=|x|^{1/2}$$ với $$x(0)=0$$. Hãy giải thích vì sao định lý Picard–Lindelöf không áp dụng được, và điều gì có thể xảy ra nếu một neural ODE sử dụng trường vector có cùng mức độ chính quy cục bộ như vậy.
+2. **Điều kiện Lipschitz và tính duy nhất.** Xét bài toán $$x'=\vert x\vert ^{1/2}$$ với $$x(0)=0$$. Hãy giải thích vì sao định lý Picard–Lindelöf không áp dụng được, và điều gì có thể xảy ra nếu một neural ODE sử dụng trường vector có cùng mức độ chính quy cục bộ như vậy.
 
 3. **Chuẩn trên lưới.** Xét hàm $$u_h(x)=\sin(2\pi n x)$$ lấy mẫu trên $$N$$ nút cách đều thuộc $$[0,1]$$. Hãy so sánh chuẩn Euclid trên vector giá trị nút với xấp xỉ hình thang của $$\|u_h\|_{L^2}$$ và $$\|u_h'\|_{L^2}$$ khi $$n$$ tăng. Chuẩn nào phát hiện được dao động tần số cao?
 

@@ -25,7 +25,7 @@ Even more profoundly, d'Alembert's formula introduces the relativistic-looking g
 
 ### Worked example: Tracking a Pluck + Hammer Impulse via d'Alembert's Formula
 
-**Problem:** An infinite string with wave speed $$ c = 2 $$ starts with zero initial displacement $$ f(x) = 0 $$ and localized boxcar initial velocity $$ g(x) = 4 $$ for $$ |x| < 1 $$ and $$ g(x) = 0 $$ for $$ |x| > 1 $$. Use d'Alembert's formula to compute the exact string displacement $$ u(x, t) $$ at $$ t = 1 $$ for $$ x = 0, 2, 4 $$, and sketch the expanding plateau!
+**Problem:** An infinite string with wave speed $$ c = 2 $$ starts with zero initial displacement $$ f(x) = 0 $$ and localized boxcar initial velocity $$ g(x) = 4 $$ for $$ \vert x\vert  < 1 $$ and $$ g(x) = 0 $$ for $$ \vert x\vert  > 1 $$. Use d'Alembert's formula to compute the exact string displacement $$ u(x, t) $$ at $$ t = 1 $$ for $$ x = 0, 2, 4 $$, and sketch the expanding plateau!
 
 1. **Simplify d'Alembert's formula for $$ f \equiv 0, c = 2 $$:**
    $$ u(x, t) = \frac{1}{2(2)}\int_{x - 2t}^{x + 2t} g(s)\,ds = \frac{1}{4}\int_{x - 2t}^{x + 2t} g(s)\,ds. $$

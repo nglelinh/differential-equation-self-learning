@@ -17,8 +17,8 @@ Beyond mere formulas, the rate at which those coefficients $$ a_n, b_n $$ shrink
 ## Key ideas: Euler–Fourier Projection and Coefficient Decay
 
 1. **Orthogonal Projection in $$ L^2([-L, L]) $$ (Geometric Meaning):** Just as $$ c_k = \frac{\mathbf{v}\cdot \mathbf{e}_k}{\|\mathbf{e}_k\|^2} $$ extracts coordinates in $$ \mathbb{R}^n $$, the Euler–Fourier integrals $$ a_n = \frac{1}{L}\int_{-L}^L f(x)\cos\!\left(\frac{n\pi x}{L}\right)dx $$ and $$ b_n = \frac{1}{L}\int_{-L}^L f(x)\sin\!\left(\frac{n\pi x}{L}\right)dx $$ project $$ f $$ onto each orthogonal axis of the Hilbert space $$ L^2([-L, L]) $$.
-2. **Best Mean-Square Approximation Property:** Among all trigonometric polynomials of degree $$ \le N $$, the $$ N $$-th Fourier partial sum $$ S_N(x) $$ uniquely minimizes the mean-square error $$ \int_{-L}^L |f(x) - T_N(x)|^2\,dx $$.
-3. **Smoothness Governs Decay Rate (Integration by Parts):** Each time you integrate by parts, a factor of $$ \frac{L}{n\pi} $$ drops into the denominator. Therefore, a jump discontinuity forces $$ |a_n|, |b_n| = O(1/n) $$, a continuous function with a jump in $$ f' $$ decays as $$ O(1/n^2) $$, and a $$ C^k $$ periodic function decays as $$ o(1/n^k) $$.
+2. **Best Mean-Square Approximation Property:** Among all trigonometric polynomials of degree $$ \le N $$, the $$ N $$-th Fourier partial sum $$ S_N(x) $$ uniquely minimizes the mean-square error $$ \int_{-L}^L \vert f(x) - T_N(x)\vert ^2\,dx $$.
+3. **Smoothness Governs Decay Rate (Integration by Parts):** Each time you integrate by parts, a factor of $$ \frac{L}{n\pi} $$ drops into the denominator. Therefore, a jump discontinuity forces $$ \vert a_n\vert , \vert b_n\vert  = O(1/n) $$, a continuous function with a jump in $$ f' $$ decays as $$ O(1/n^2) $$, and a $$ C^k $$ periodic function decays as $$ o(1/n^k) $$.
 4. **Riemann–Lebesgue Lemma:** For any integrable function $$ f \in L^1([-L, L]) $$, $$ a_n \to 0 $$ and $$ b_n \to 0 $$ as $$ n \to \infty $$—high-frequency oscillations eventually average out any integrable profile.
 
 ### Worked example: Full Fourier Coefficients of the Ramp $$ f(x) = x $$ on $$ (-\pi, \pi) $$

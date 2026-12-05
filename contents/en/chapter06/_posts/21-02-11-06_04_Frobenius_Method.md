@@ -22,7 +22,7 @@ That single modification unlocks almost every special function of nineteenth- an
    - *Case 1 ($$ r_1 - r_2 \notin \mathbb{Z} $$):* Two independent Frobenius series exist directly.
    - *Case 2 ($$ r_1 = r_2 $$):* One Frobenius series plus a second solution containing $$ y_1(x)\ln x $$.
    - *Case 3 ($$ r_1 - r_2 \in \mathbb{Z}_{>0} $$):* The recurrence for $$ r_2 $$ hits division by $$ I(r_2 + N) = I(r_1) = 0 $$, which may require a $$ C y_1(x)\ln x $$ term (or occasionally decouples cleanly with $$ C = 0 $$).
-4. **Guaranteed Convergence Radius (Fuchs–Frobenius Theorem):** Any Frobenius series converges on $$ 0 < |x - x_0| < R $$, where $$ R $$ is at least the distance from $$ x_0 $$ to the nearest *other* complex singularity of $$ (x-x_0)P(x) $$ or $$ (x-x_0)^2 Q(x) $$.
+4. **Guaranteed Convergence Radius (Fuchs–Frobenius Theorem):** Any Frobenius series converges on $$ 0 < \vert x - x_0\vert  < R $$, where $$ R $$ is at least the distance from $$ x_0 $$ to the nearest *other* complex singularity of $$ (x-x_0)P(x) $$ or $$ (x-x_0)^2 Q(x) $$.
 
 ### Worked example: Frobenius Solution of $$ 2x^2 y'' - x y' + (1 + x) y = 0 $$
 

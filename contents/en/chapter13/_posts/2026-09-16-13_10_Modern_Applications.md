@@ -24,10 +24,10 @@ Students should know forward and backward Euler, RK4, linear stability regions, 
 
 Four foundational concepts power modern differentiable solvers and Neural SDEs:
 
-1. **Neural ODEs as Continuous ResNets:** Viewing a residual block $h_{k+1} = h_k + f_\theta(h_k)$ as a single forward Euler step with $h=1$ leads to the continuous-time model $\frac{dh}{dt} = f_\theta(h(t), t)$, decoupling model architecture from numerical step count.
-2. **Adjoint Sensitivity Method ($O(1)$ Memory Backpropagation):** Rather than storing every intermediate RK stage in GPU memory (discretize-then-optimize), the continuous adjoint ODE $\frac{da}{dt} = -a^\top \frac{\partial f_\theta}{\partial h}$ integrates gradients backward from $t=T$ to $t=0$ in constant memory.
+1. **Neural ODEs as Continuous ResNets:** Viewing a residual block $$h_{k+1} = h_k + f_\theta(h_k)$$ as a single forward Euler step with $$h=1$$ leads to the continuous-time model $$\frac{dh}{dt} = f_\theta(h(t), t)$$, decoupling model architecture from numerical step count.
+2. **Adjoint Sensitivity Method ($$O(1)$$ Memory Backpropagation):** Rather than storing every intermediate RK stage in GPU memory (discretize-then-optimize), the continuous adjoint ODE $$\frac{da}{dt} = -a^\top \frac{\partial f_\theta}{\partial h}$$ integrates gradients backward from $$t=T$$ to $$t=0$$ in constant memory.
 3. **Optimize-Then-Discretize vs. Discretize-Then-Optimize:** Integrating the continuous adjoint backward can suffer slight numerical drift on stiff or chaotic trajectories; checkpointed discrete reverse-mode AD trades modest memory for exact discrete gradients.
-4. **Neural SDEs and Generative Diffusion Models:** Adding a learned diffusion term $dX_t = f_\theta(X_t,t)\,dt + g_\theta(X_t,t)\,dW_t$ connects stochastic numerics directly to score-based generative modeling and uncertainty quantification.
+4. **Neural SDEs and Generative Diffusion Models:** Adding a learned diffusion term $$dX_t = f_\theta(X_t,t)\,dt + g_\theta(X_t,t)\,dW_t$$ connects stochastic numerics directly to score-based generative modeling and uncertainty quantification.
 
 ## Introduction
 
@@ -76,17 +76,17 @@ Software documentation is part of the method. Diffrax’s solver API and `torchd
 
 ### Worked example: Computing an Exact Neural ODE Gradient via the Adjoint Equation
 
-Consider the scalar Neural ODE $\frac{dy}{dt} = \theta y$ on $t \in [0, 1]$ with $y(0) = 1$ and terminal squared-error loss $L(\theta) = \frac{1}{2}(y(1) - 2)^2$. Compute $\frac{dL}{d\theta}$ using the continuous adjoint method and verify it against direct differentiation.
+Consider the scalar Neural ODE $$\frac{dy}{dt} = \theta y$$ on $$t \in [0, 1]$$ with $$y(0) = 1$$ and terminal squared-error loss $$L(\theta) = \frac{1}{2}(y(1) - 2)^2$$. Compute $$\frac{dL}{d\theta}$$ using the continuous adjoint method and verify it against direct differentiation.
 
 1. **Solve the forward ODE:**
    $$y(t) = e^{\theta t} \implies y(1) = e^\theta.$$
-2. **Set up and solve the backward adjoint ODE:** For $f(y, \theta) = \theta y$, we have $\frac{\partial f}{\partial y} = \theta$ and $\frac{\partial f}{\partial \theta} = y$. The adjoint state $a(t) = \frac{\partial L}{\partial y(t)}$ satisfies:
+2. **Set up and solve the backward adjoint ODE:** For $$f(y, \theta) = \theta y$$, we have $$\frac{\partial f}{\partial y} = \theta$$ and $$\frac{\partial f}{\partial \theta} = y$$. The adjoint state $$a(t) = \frac{\partial L}{\partial y(t)}$$ satisfies:
    $$\frac{da}{dt} = -a(t)\frac{\partial f}{\partial y} = -\theta a(t), \qquad a(1) = \frac{dL}{dy(1)} = y(1) - 2 = e^\theta - 2.$$
-   Solving backward from $t = 1$ gives:
+   Solving backward from $$t = 1$$ gives:
    $$a(t) = (e^\theta - 2)e^{\theta(1 - t)}.$$
 3. **Integrate to obtain the parameter gradient:**
    $$\frac{dL}{d\theta} = \int_0^1 a(t)\frac{\partial f}{\partial \theta}\,dt = \int_0^1 (e^\theta - 2)e^{\theta(1-t)} \cdot e^{\theta t}\,dt = \int_0^1 (e^\theta - 2)e^\theta\,dt = e^\theta(e^\theta - 2).$$
-4. **Verify by direct calculus:** Since $L(\theta) = \frac{1}{2}(e^\theta - 2)^2$, differentiating directly gives $\frac{dL}{d\theta} = (e^\theta - 2)e^\theta$—an exact match! Notice that the adjoint integral needed *no* intermediate trajectory storage, scaling cleanly to million-parameter Neural ODEs.
+4. **Verify by direct calculus:** Since $$L(\theta) = \frac{1}{2}(e^\theta - 2)^2$$, differentiating directly gives $$\frac{dL}{d\theta} = (e^\theta - 2)e^\theta$$—an exact match! Notice that the adjoint integral needed *no* intermediate trajectory storage, scaling cleanly to million-parameter Neural ODEs.
 
 ### Example 1: Implicit Euler adjoint
 

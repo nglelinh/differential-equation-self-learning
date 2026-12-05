@@ -17,7 +17,7 @@ In 1747, Jean le Rond d'Alembert applied Newton's second law $$ F = ma $$ to an 
 ## Key ideas: Newton's Law on a Continuum
 
 1. **Force Balance on an Infinitesimal Element ($$ F = ma $$):** On a string segment $$ [x, x + \Delta x] $$ of mass $$ \rho \Delta x $$, vertical acceleration $$ \rho \Delta x\, u_{tt} $$ is driven by the net vertical tension $$ T\sin\theta(x + \Delta x) - T\sin\theta(x) $$.
-2. **Small-Slope Linearization ($$ \sin\theta \approx \tan\theta = u_x $$):** Assuming small transverse deflections ($$ |u_x| \ll 1 $$), tension stays nearly uniform and $$ \sin\theta \approx u_x $$. Dividing by $$ \Delta x $$ and letting $$ \Delta x \to 0 $$ produces $$ u_{tt} = c^2 u_{xx} $$ with wave speed $$ c = \sqrt{T/\rho} $$.
+2. **Small-Slope Linearization ($$ \sin\theta \approx \tan\theta = u_x $$):** Assuming small transverse deflections ($$ \vert u_x\vert  \ll 1 $$), tension stays nearly uniform and $$ \sin\theta \approx u_x $$. Dividing by $$ \Delta x $$ and letting $$ \Delta x \to 0 $$ produces $$ u_{tt} = c^2 u_{xx} $$ with wave speed $$ c = \sqrt{T/\rho} $$.
 3. **Hyperbolic vs. Parabolic Physics (Curvature Drives *Acceleration*, Not Velocity):** In the heat equation, concave-down curvature $$ u_{xx} < 0 $$ makes a peak move downward and stop when flat. In the wave equation, $$ u_{xx} < 0 $$ gives downward *acceleration* $$ u_{tt} < 0 $$, so the string shoots past equilibrium with momentum and oscillates!
 4. **Universal Wave Structure:** The same derivation—restoring force proportional to spatial strain balanced against inertia—yields acoustic waves in air ($$ c = \sqrt{B/\rho} $$), longitudinal elastic bars ($$ c = \sqrt{E/\rho} $$), and electromagnetic waves in vacuum ($$ c = 1/\sqrt{\mu_0\varepsilon_0} $$).
 

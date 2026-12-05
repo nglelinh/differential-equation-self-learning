@@ -17,7 +17,7 @@ This lesson separates three distinct modes of convergence—pointwise, uniform, 
 ## Key ideas: Pointwise, Uniform, and Mean-Square Convergence
 
 1. **Dirichlet's Pointwise Theorem (Midpoint Rule at Jumps):** If $$ f $$ is piecewise smooth on $$ [-L, L] $$, its Fourier series converges at every point $$ x $$ to the symmetric average $$ \frac{1}{2}\bigl[f(x^+) + f(x^-)\bigr] $$. At points of continuity this equals $$ f(x) $$; at jump discontinuities it lands squarely halfway up the cliff.
-2. **Uniform Convergence Criterion (Continuity + Periodicity):** If $$ f $$ is continuous *everywhere* on $$ \mathbb{R} $$ (including matching endpoints $$ f(-L) = f(L) $$) and piecewise smooth, then $$ \sum (|a_n| + |b_n|) < \infty $$, so by the Weierstrass M-test the Fourier series converges *uniformly*—no Gibbs horns!
+2. **Uniform Convergence Criterion (Continuity + Periodicity):** If $$ f $$ is continuous *everywhere* on $$ \mathbb{R} $$ (including matching endpoints $$ f(-L) = f(L) $$) and piecewise smooth, then $$ \sum (\vert a_n\vert  + \vert b_n\vert ) < \infty $$, so by the Weierstrass M-test the Fourier series converges *uniformly*—no Gibbs horns!
 3. **The Gibbs Phenomenon (Universal $$ \approx 8.95\% $$ Overshoot):** Near a jump of height $$ \Delta = f(x_0^+) - f(x_0^-) $$, the $$ N $$-th partial sum overshoots by $$ \frac{1}{\pi}\int_0^\pi \frac{\sin t}{t}\,dt - \frac{1}{2} \approx 0.08949 $$ times $$ \Delta $$. As $$ N \to \infty $$, the spike gets narrower (width $$ O(1/N) $$) but never shorter!
 4. **Mean-Square ($$ L^2 $$) Convergence (Energy Disappears):** Even with Gibbs horns, the *area* under the squared spike shrinks as $$ O(1/N) \to 0 $$, so $$ \|f - S_N\|_{L^2} \to 0 $$ for *every* $$ f \in L^2([-L, L]) $$.
 

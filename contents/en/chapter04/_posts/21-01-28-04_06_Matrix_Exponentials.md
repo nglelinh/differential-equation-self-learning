@@ -39,7 +39,7 @@ $$A = \begin{pmatrix} 2 & 1 & 3 \\ 0 & 2 & 4 \\ 0 & 0 & 2 \end{pmatrix}.$$
    $$e^{At} = e^{2t}\left[\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} + t\begin{pmatrix} 0 & 1 & 3 \\ 0 & 0 & 4 \\ 0 & 0 & 0 \end{pmatrix} + \frac{t^2}{2}\begin{pmatrix} 0 & 0 & 4 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}\right] = e^{2t}\begin{pmatrix} 1 & t & 3t + 2t^2 \\ 0 & 1 & 4t \\ 0 & 0 & 1 \end{pmatrix}.$$
 4. **Hand-verify at $$t = 0$$ and by differentiation:**
    - $$e^{A\cdot 0} = I$$.
-   - $$\left.\frac{d}{dt}e^{At}\right|_{t=0} = \begin{pmatrix} 2 & 1 & 3 \\ 0 & 2 & 4 \\ 0 & 0 & 2 \end{pmatrix} = A$$.
+   - $$\left.\frac{d}{dt}e^{At}\right\vert _{t=0} = \begin{pmatrix} 2 & 1 & 3 \\ 0 & 2 & 4 \\ 0 & 0 & 2 \end{pmatrix} = A$$.
    No messy $$3\times 3$$ eigenvector chains needed!
 
 ## Learning Objectives

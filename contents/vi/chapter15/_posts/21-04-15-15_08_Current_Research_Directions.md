@@ -21,7 +21,7 @@ Kết thúc một hành trình dài từ phương trình vi phân cấp 1 đến
 2. **Bài toán Ngược Phi tuyến, Chụp ảnh Siêu phân giải & Siêu vật liệu**:
    Tái tạo môi trường bất đẳng hướng, bài toán ngược cho phương trình sóng phi tuyến (tận dụng tương tác sóng tạo ra tần số mới giúp nhìn rõ hơn cả bài toán tuyến tính!) và thiết kế vật liệu tàng hình (cloaking).
 3. **Hỗn loạn Lượng tử (Quantum Chaos) & Định lý Ergodic Lượng tử**:
-   Khi dòng chảy trắc địa cổ điển trên mặt cong là hỗn loạn (như sân billiard Bunimovich), các hàm riêng tần số cao $\phi_k$ của $-\Delta$ phân bố đều khắp mặt hay tập trung dọc các quỹ đạo tuần hoàn (*quantum scars*)?
+   Khi dòng chảy trắc địa cổ điển trên mặt cong là hỗn loạn (như sân billiard Bunimovich), các hàm riêng tần số cao $$\phi_k$$ của $$-\Delta$$ phân bố đều khắp mặt hay tập trung dọc các quỹ đạo tuần hoàn (*quantum scars*)?
 4. **Giao thoa PDE – Học máy Khoa học (SciML & Neural Operators)**:
    Xây dựng nền tảng toán học chặt chẽ cho tốc độ hội tụ, khả năng tổng quát hóa và tính bảo toàn định luật vật lý (symplectic, bảo toàn năng lượng, điều kiện biên) của các bộ giải PDE dựa trên mạng nơ-ron.
 
@@ -46,12 +46,12 @@ Giải tích vi địa phương không đứng tách biệt mà giao thoa trực
 
 ### Giải thích: Tính nhanh giới hạn phân giải nhiễu xạ (Rayleigh) trong siêu âm y khoa—động lực của chụp ảnh siêu phân giải hiện đại
 
-Trong các bài toán ngược sóng hiện đại, giới hạn nhiễu xạ cơ bản cho biết sóng có bước sóng $\lambda = c/f$ chỉ phân giải được chi tiết kích thước cỡ $d_{\min} \approx \frac{\lambda}{2}$. Xét siêu âm y khoa trong mô mềm ($c \approx 1.540\text{ m/s}$):
-1. **Đầu dò tiêu chuẩn $f = 5\text{ MHz}$ ($5 \times 10^6\text{ Hz}$)**:
+Trong các bài toán ngược sóng hiện đại, giới hạn nhiễu xạ cơ bản cho biết sóng có bước sóng $$\lambda = c/f$$ chỉ phân giải được chi tiết kích thước cỡ $$d_{\min} \approx \frac{\lambda}{2}$$. Xét siêu âm y khoa trong mô mềm ($$c \approx 1.540\text{ m/s}$$):
+1. **Đầu dò tiêu chuẩn $$f = 5\text{ MHz}$$ ($$5 \times 10^6\text{ Hz}$$)**:
    $$\lambda = \frac{1.540}{5 \times 10^6} = 0{,}308\text{ mm} \implies d_{\min} \approx \mathbf{0{,}154\text{ mm}}.$$
-2. **Đầu dò tần số cao $f = 10\text{ MHz}$**:
+2. **Đầu dò tần số cao $$f = 10\text{ MHz}$$**:
    $$\lambda = 0{,}154\text{ mm} \implies d_{\min} \approx \mathbf{0{,}077\text{ mm}} \quad (\text{nét gấp đôi!}).$$
-3. **Đánh đổi nghiên cứu hiện đại**: Tăng tần số $f$ giúp tăng độ nét nhưng độ suy hao năng lượng trong mô cũng tăng mạnh khiến sóng không xuyên sâu được—đó là lý do nghiên cứu hiện nay tập trung vào **chụp ảnh đa tán xạ**, **sóng phi tuyến** và **prior học sâu** để phá vỡ giới hạn $\lambda/2$ mà không cần tăng tần số quá cao!
+3. **Đánh đổi nghiên cứu hiện đại**: Tăng tần số $$f$$ giúp tăng độ nét nhưng độ suy hao năng lượng trong mô cũng tăng mạnh khiến sóng không xuyên sâu được—đó là lý do nghiên cứu hiện nay tập trung vào **chụp ảnh đa tán xạ**, **sóng phi tuyến** và **prior học sâu** để phá vỡ giới hạn $$\lambda/2$$ mà không cần tăng tần số quá cao!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác

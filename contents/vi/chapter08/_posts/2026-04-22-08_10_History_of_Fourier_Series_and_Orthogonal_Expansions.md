@@ -14,12 +14,12 @@ Năm 1807, khi Joseph Fourier trình lên Viện Hàn lâm Khoa học Pháp tuy�
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử của Giải tích Fourier
 
 1. **Fourier (1807/1822) — *Théorie analytique de la chaleur***:
-   Dùng chuỗi lượng giác giải phương trình nhiệt và tìm ra công thức tích phân cho hệ số $a_n, b_n$.
+   Dùng chuỗi lượng giác giải phương trình nhiệt và tìm ra công thức tích phân cho hệ số $$a_n, b_n$$.
 2. **Dirichlet (1829) — Định nghĩa hàm hiện đại & Điều kiện hội tụ**:
    Chứng minh định lý hội tụ đầu tiên của chuỗi Fourier cho hàm trơn từng khúc, đồng thời cho thấy tổng riêng tiến về **trung bình cộng hai giới hạn trái–phải** tại điểm nhảy!
 3. **Wilbraham (1848) & Gibbs (1899) — Hiện tượng vọt lố tại bước nhảy**:
-   Khám phá ra đỉnh nhọn vọt lố $\approx 9\%$ không bao giờ biến mất dù lấy bao nhiêu số hạng gần điểm gián đoạn.
-4. **Cooley & Tukey (1965) — Thuật toán FFT ($O(N \log N)$)**:
+   Khám phá ra đỉnh nhọn vọt lố $$\approx 9\%$$ không bao giờ biến mất dù lấy bao nhiêu số hạng gần điểm gián đoạn.
+4. **Cooley & Tukey (1965) — Thuật toán FFT ($$O(N \log N)$$)**:
    Đưa biến đổi Fourier từ công thức giấy bút thành phép tính siêu tốc chạy trong mọi điện thoại, Wi-Fi, 5G và mạng nơ-ron hiện đại!
 
 ## Mục tiêu
@@ -41,12 +41,12 @@ Xét một ví dụ kinh điển: trên đoạn $$[0,\pi]$$, hàm $$f(x)=x$$ kh�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tổng 3 sóng sin đầu tiên phác họa nên sóng vuông gián đoạn.
 
-Sóng vuông $f(x) = +1$ trên $(0, \pi)$ và $-1$ trên $(-\pi, 0)$ có chuỗi Fourier chỉ gồm các họa âm lẻ:
+Sóng vuông $$f(x) = +1$$ trên $$(0, \pi)$$ và $-1$ trên $$(-\pi, 0)$$ có chuỗi Fourier chỉ gồm các họa âm lẻ:
 $$f(x) \sim \frac{4}{\pi}\left(\sin x + \frac{\sin 3x}{3} + \frac{\sin 5x}{5} + \dots\right).$$
-Thử tính tay tại điểm giữa $x = \pi/2$ (nơi $f(\pi/2) = 1$):
-- $S_1(\pi/2) = \frac{4}{\pi}(1) \approx \mathbf{1{,}273}$.
-- $S_3(\pi/2) = \frac{4}{\pi}\left(1 - \frac{1}{3}\right) = \frac{8}{3\pi} \approx \mathbf{0{,}849}$.
-- $S_5(\pi/2) = \frac{4}{\pi}\left(1 - \frac{1}{3} + \frac{1}{5}\right) = \frac{52}{15\pi} \approx \mathbf{1{,}103} \to 1$ (đồng thời rút ra ngay công thức Leibniz kinh điển $\frac{\pi}{4} = 1 - \frac{1}{3} + \frac{1}{5} - \dots$!).
+Thử tính tay tại điểm giữa $$x = \pi/2$$ (nơi $$f(\pi/2) = 1$$):
+- $$S_1(\pi/2) = \frac{4}{\pi}(1) \approx \mathbf{1{,}273}$$.
+- $$S_3(\pi/2) = \frac{4}{\pi}\left(1 - \frac{1}{3}\right) = \frac{8}{3\pi} \approx \mathbf{0{,}849}$$.
+- $$S_5(\pi/2) = \frac{4}{\pi}\left(1 - \frac{1}{3} + \frac{1}{5}\right) = \frac{52}{15\pi} \approx \mathbf{1{,}103} \to 1$$ (đồng thời rút ra ngay công thức Leibniz kinh điển $$\frac{\pi}{4} = 1 - \frac{1}{3} + \frac{1}{5} - \dots$$!).
 
 ## Mạch truyện lớn
 Lịch sử chuỗi Fourier thường mở đầu bằng cuộc tranh luận về dây rung, trong đó Daniel Bernoulli ủng hộ mô tả theo các mode điều hòa, còn d'Alembert và Euler hoài nghi tính tổng quát của khẳng định đó. Về sau, Fourier đẩy ý tưởng này đi xa hơn khi tuyên bố rằng một lớp hàm rất rộng có thể khai triển thành chuỗi lượng giác để giải bài toán truyền nhiệt. Từ một trực giác vật lý táo bạo, chuỗi Fourier trở thành bài toán nền tảng đặt ra thách thức lớn cho toàn bộ ngành giải tích.

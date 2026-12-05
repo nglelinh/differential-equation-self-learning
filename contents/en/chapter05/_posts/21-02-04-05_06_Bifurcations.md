@@ -33,8 +33,8 @@ Find all equilibria, their stability, and the exact critical harvesting rate $$h
    $$9 - h = 0 \implies h_c = \mathbf{9}.$$
 3. **Classify the three parameter regimes using $$f'(y) = 6 - 2y$$:**
    - **$$0 \le h < 9$$ (Two equilibria):**
-     - Upper equilibrium $$y_+(h) = 3 + \sqrt{9 - h} > 3 \implies f'(y_+) = -2\sqrt{9 - h} < 0$ (**asymptotically stable sink**).
-     - Lower equilibrium $$y_-(h) = 3 - \sqrt{9 - h} < 3 \implies f'(y_-) = +2\sqrt{9 - h} > 0$ (**unstable source / extinction threshold**).
+     - Upper equilibrium $$y_+(h) = 3 + \sqrt{9 - h} > 3 \implies f'(y_+) = -2\sqrt{9 - h} < 0$$ (**asymptotically stable sink**).
+     - Lower equilibrium $$y_-(h) = 3 - \sqrt{9 - h} < 3 \implies f'(y_-) = +2\sqrt{9 - h} > 0$$ (**unstable source / extinction threshold**).
    - **$$h = 9$$ (Saddle-node collision):** Both equilibria collide at $$y^* = 3$$ (semistable; $$f'(3) = 0$$).
    - **$$h > 9$$ (Collapse):** $$y' = -(y - 3)^2 - (h - 9) < 0$$ everywhere—**no equilibria exist**, and *every* initial population crashes to $$0$$ in finite time!
 4. **Practical warning:** At $$h = 8.9$$, the fishery still looks healthy around $$y_+ \approx 3.32$$—yet increasing harvesting by just $$1.2\%$$ to $$h = 9.01$$ annihilates the equilibrium completely!

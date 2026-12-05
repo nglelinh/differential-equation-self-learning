@@ -17,11 +17,11 @@ Suốt gần hai thế kỷ kể từ Newton và Leibniz, các nhà toán học 
 1. **Giải tích hình học & Vô cùng bé (Thế kỷ XVII–XVIII)**:
    Newton, Leibniz và Euler coi đạo hàm là tỷ số các đại lượng vô cùng bé, mở đường cho cơ học cổ điển nhưng dễ vấp nghịch lý khi gặp hàm không trơn hoặc chuỗi phân kỳ.
 2. **Số học hóa Giải tích (Cauchy & Weierstrass, Thế kỷ XIX)**:
-   Ngôn ngữ $\varepsilon\text{--}\delta$, dãy Cauchy và tính liên tục đều thay thế hoàn toàn trực giác mơ hồ, giúp chứng minh chặt chẽ định lý tồn tại–duy nhất nghiệm Picard–Lindelöf.
+   Ngôn ngữ $$\varepsilon\text{--}\delta$$, dãy Cauchy và tính liên tục đều thay thế hoàn toàn trực giác mơ hồ, giúp chứng minh chặt chẽ định lý tồn tại–duy nhất nghiệm Picard–Lindelöf.
 3. **Không gian hàm & Giải tích Hàm (Hilbert, Banach, Fréchet)**:
-   Coi mỗi hàm số $y(t)$ như một *điểm* trong không gian vô hạn chiều giúp biến phương trình vi phân thành phương trình điểm bất động $T(y) = y$ hoặc phương trình toán tử tuyến tính $Ly = f$.
+   Coi mỗi hàm số $$y(t)$$ như một *điểm* trong không gian vô hạn chiều giúp biến phương trình vi phân thành phương trình điểm bất động $$T(y) = y$$ hoặc phương trình toán tử tuyến tính $$Ly = f$$.
 4. **Lý thuyết Độ đo & Tích phân Lebesgue (Thế kỷ XX)**:
-   Mở rộng tích phân Riemann sang tích phân Lebesgue tạo ra không gian đầy đủ $L^2$ và không gian Sobolev $H^k$—ngôn ngữ chuẩn mực của PDE hiện đại và phân tích số.
+   Mở rộng tích phân Riemann sang tích phân Lebesgue tạo ra không gian đầy đủ $$L^2$$ và không gian Sobolev $$H^k$$—ngôn ngữ chuẩn mực của PDE hiện đại và phân tích số.
 
 ## Mục tiêu
 Bài lịch sử này giúp sinh viên thấy rằng các kiến thức nền của khóa học không xuất hiện cùng lúc mà được tích lũy qua hơn hai nghìn năm phát triển toán học. Sau bài học, sinh viên có thể gắn kết giải tích thực, vi tích phân, đại số tuyến tính, số phức, lý thuyết tích phân, giải tích vector và hàm đặc biệt với những nhà toán học, bài toán khoa học và công trình lịch sử đã thúc đẩy chúng ra đời.
@@ -38,14 +38,14 @@ Vì thế, công việc của ông không chỉ là giảng lại kỹ thuật t
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0013-epsilon-delta-history.mp4"></video>
 
-### Giải thích: Thấy tận mắt vì sao ngôn ngữ $\varepsilon\text{--}\delta$ và hội tụ đều cứu vãn phép lấy đạo hàm dưới dấu giới hạn
+### Giải thích: Thấy tận mắt vì sao ngôn ngữ $$\varepsilon\text{--}\delta$$ và hội tụ đều cứu vãn phép lấy đạo hàm dưới dấu giới hạn
 
-Xét dãy hàm trơn $f_n(x) = \frac{\sin(nx)}{n}$ trên $\mathbb{R}$ khi $n \to \infty$:
-1. **Giới hạn của chính dãy hàm**: Với mọi $x \in \mathbb{R}$, $\left\vert f_n(x) - 0 \right\vert \le \frac{1}{n} \to 0$. Vậy $f_n \to f \equiv 0$ **hội tụ đều** trên toàn $\mathbb{R}$, và $f'(x) \equiv 0$.
-2. **Giới hạn của dãy đạo hàm**: Tính đạo hàm từng số hạng ta được $f_n'(x) = \cos(nx)$.
-   - Tại $x = 0$: $f_n'(0) = \cos(0) = 1 \not\to 0 = f'(0)$!
-   - Tại $x = \pi$: $f_n'(\pi) = (-1)^n$, thậm chí **không có giới hạn**!
-3. **Bài học lịch sử**: Ngay cả khi $f_n \to f$ hội tụ đều, ta vẫn **không được tự ý đổi chỗ** $\lim$ và $\frac{d}{dx}$ trừ khi chính dãy đạo hàm $f_n'$ hội tụ đều. Chính những phản ví dụ sắc bén như thế này đã buộc toán học thế kỷ XIX phải xây dựng nền tảng chặt chẽ ở Chương 00.
+Xét dãy hàm trơn $$f_n(x) = \frac{\sin(nx)}{n}$$ trên $$\mathbb{R}$$ khi $$n \to \infty$$:
+1. **Giới hạn của chính dãy hàm**: Với mọi $$x \in \mathbb{R}$$, $$\left\vert f_n(x) - 0 \right\vert \le \frac{1}{n} \to 0$$. Vậy $$f_n \to f \equiv 0$$ **hội tụ đều** trên toàn $$\mathbb{R}$$, và $$f'(x) \equiv 0$$.
+2. **Giới hạn của dãy đạo hàm**: Tính đạo hàm từng số hạng ta được $$f_n'(x) = \cos(nx)$$.
+   - Tại $$x = 0$$: $$f_n'(0) = \cos(0) = 1 \not\to 0 = f'(0)$$!
+   - Tại $$x = \pi$$: $$f_n'(\pi) = (-1)^n$$, thậm chí **không có giới hạn**!
+3. **Bài học lịch sử**: Ngay cả khi $$f_n \to f$$ hội tụ đều, ta vẫn **không được tự ý đổi chỗ** $$\lim$$ và $$\frac{d}{dx}$$ trừ khi chính dãy đạo hàm $$f_n'$$ hội tụ đều. Chính những phản ví dụ sắc bén như thế này đã buộc toán học thế kỷ XIX phải xây dựng nền tảng chặt chẽ ở Chương 00.
 
 ## Mạch truyện lớn
 Mạch phát triển của chương này chia thành ba chặng rõ rệt. Chặng thứ nhất thuộc thời cổ đại, khi Euclid và Archimedes đặt chuẩn mực cho chứng minh, phép xấp xỉ và cách kiểm soát sai số. Chặng thứ hai là giai đoạn bùng nổ của thế kỷ XVII–XVIII: Descartes gắn hình học với phương trình đại số, Newton và Leibniz xây dựng phép tính vi tích phân để mô tả chuyển động, còn Euler phát triển các công cụ đó thành bộ máy tính toán mạnh mẽ.

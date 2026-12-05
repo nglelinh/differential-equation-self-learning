@@ -18,7 +18,7 @@ Four structural rules generate almost the entire standard Laplace transform tabl
 
 1. **Gamma Function & Powers:** Integrating $$\int_0^\infty t^n e^{-st}\,dt$$ by parts yields $$\mathcal{L}\{t^n\} = \frac{n!}{s^{n+1}}$$ (and $$\frac{\Gamma(\alpha+1)}{s^{\alpha+1}}$$ for non-integer $$\alpha > -1$$, e.g., $$\mathcal{L}\{\sqrt{t}\} = \frac{\sqrt{\pi}}{2s^{3/2}}$$).
 2. **Euler's Formula for Trig & Hyperbolic Functions:** Transforming $$e^{i\omega t}$$ gives $$\frac{1}{s - i\omega} = \frac{s + i\omega}{s^2 + \omega^2}$$; reading real and imaginary parts immediately proves $$\mathcal{L}\{\cos\omega t\} = \frac{s}{s^2+\omega^2}$$ and $$\mathcal{L}\{\sin\omega t\} = \frac{\omega}{s^2+\omega^2}$$ without a single integration by parts!
-3. **First Shifting Theorem ($$s$-Shift):** Multiplying $$f(t)$$ by an exponential envelope $$e^{at}$$ simply shifts the transform argument: $$\mathcal{L}\{e^{at}f(t)\}(s) = F(s - a)$$ for $$s > a + \sigma_0$$.
+3. **First Shifting Theorem ($$s$$-Shift):** Multiplying $$f(t)$$ by an exponential envelope $$e^{at}$$ simply shifts the transform argument: $$\mathcal{L}\{e^{at}f(t)\}(s) = F(s - a)$$ for $$s > a + \sigma_0$$.
 4. **Multiplication by $$t^n$$ (Frequency Differentiation):** Differentiating under the integral sign gives $$\mathcal{L}\{t^n f(t)\} = (-1)^n \frac{d^n}{ds^n}F(s)$$, instantly producing transforms of secular resonance terms like $$t\sin(\omega t)$$.
 
 ### Worked example: Combining Shifting and Differentiation for $$\mathcal{L}\{t\,e^{-3t}\sin(2t)\}$$

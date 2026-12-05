@@ -21,8 +21,8 @@ Students should know the main analytical content of Chapter 11: separation of va
 
 Tracing how potential theory matured from astronomy into functional analysis highlights four pivotal shifts:
 
-1. **Laplace's Celestial Potential (1782–1799):** Replacing vector gravitational forces with a single scalar potential $V$ revealed that $V$ satisfies $\Delta V = 0$ outside attracting bodies, launching spherical harmonics and separation of variables in spherical coordinates.
-2. **Poisson's Interior Source Correction (1813):** Siméon Denis Poisson discovered that inside a mass distribution of density $\rho$, Laplace's equation acquires a right-hand side, $\Delta V = 4\pi G\rho$, unifying interior and exterior potential theory.
+1. **Laplace's Celestial Potential (1782–1799):** Replacing vector gravitational forces with a single scalar potential $$V$$ revealed that $$V$$ satisfies $$\Delta V = 0$$ outside attracting bodies, launching spherical harmonics and separation of variables in spherical coordinates.
+2. **Poisson's Interior Source Correction (1813):** Siméon Denis Poisson discovered that inside a mass distribution of density $$\rho$$, Laplace's equation acquires a right-hand side, $$\Delta V = 4\pi G\rho$$, unifying interior and exterior potential theory.
 3. **George Green's 1828 Nottingham Essay:** Introducing Green's identities and impulse-response kernels, Green converted boundary-value PDEs into integral representations—work nearly lost until William Thomson (Lord Kelvin) rediscovered it in 1845.
 4. **Dirichlet's Principle, Weierstrass's Critique, and Hilbert's Rescue (1850–1900):** Riemann leaned heavily on minimizing Dirichlet's energy integral to prove existence of harmonic functions; Weierstrass showed in 1870 that energy minimization can fail in general variational problems; and Hilbert (1900) finally made Dirichlet's Principle rigorous, directly catalyzing modern Sobolev spaces.
 
@@ -58,17 +58,17 @@ It also explains why elliptic PDE feel different from heat and wave equations. I
 
 ### Worked example: Reconstructing Laplace's 1782 Calculation for Newton's Potential
 
-Let us reproduce Laplace's landmark verification that the 3D Newtonian potential $\Phi(x,y,z) = \frac{1}{r}$ (where $r = \sqrt{x^2 + y^2 + z^2} > 0$) satisfies $\Delta \Phi = 0$ away from the origin, and then compute its boundary flux to see why Poisson's source term appears at $r = 0$.
+Let us reproduce Laplace's landmark verification that the 3D Newtonian potential $$\Phi(x,y,z) = \frac{1}{r}$$ (where $$r = \sqrt{x^2 + y^2 + z^2} > 0$$) satisfies $$\Delta \Phi = 0$$ away from the origin, and then compute its boundary flux to see why Poisson's source term appears at $$r = 0$$.
 
-1. **Differentiate $r^{-1}$ once with respect to $x$:** Since $\frac{\partial r}{\partial x} = \frac{x}{r}$,
+1. **Differentiate $$r^{-1}$$ once with respect to $$x$$:** Since $$\frac{\partial r}{\partial x} = \frac{x}{r}$$,
    $$\frac{\partial}{\partial x}(r^{-1}) = -r^{-2}\frac{x}{r} = -x r^{-3}.$$
-2. **Differentiate a second time with respect to $x$:** By the product rule,
+2. **Differentiate a second time with respect to $$x$$:** By the product rule,
    $$\frac{\partial^2}{\partial x^2}(r^{-1}) = -r^{-3} - x(-3 r^{-4})\frac{x}{r} = -r^{-3} + 3x^2 r^{-5}.$$
-3. **Sum symmetrically over $x, y, z$:**
+3. **Sum symmetrically over $$x, y, z$$:**
    $$\Delta(r^{-1}) = \big(-r^{-3} + 3x^2 r^{-5}\big) + \big(-r^{-3} + 3y^2 r^{-5}\big) + \big(-r^{-3} + 3z^2 r^{-5}\big) = -3r^{-3} + 3(x^2+y^2+z^2)r^{-5} = -3r^{-3} + 3r^{-3} = 0.$$
-4. **Integrate the flux over a sphere $S_R$ of radius $R$ centered at the origin:** On $S_R$, $\nabla(r^{-1}) = -\frac{\mathbf{x}}{r^3} = -R^{-2}\mathbf{n}$, so:
+4. **Integrate the flux over a sphere $$S_R$$ of radius $$R$$ centered at the origin:** On $$S_R$$, $$\nabla(r^{-1}) = -\frac{\mathbf{x}}{r^3} = -R^{-2}\mathbf{n}$$, so:
    $$\iint_{S_R} \nabla(r^{-1}) \cdot \mathbf{n}\,dS = \iint_{S_R} (-R^{-2})\,dS = (-R^{-2})(4\pi R^2) = -4\pi.$$
-   Because this flux equals $-4\pi$ for *every* radius $R > 0$—even as $R \to 0$—the Divergence Theorem reveals a concentrated point mass at the origin: $-\Delta\left(\frac{1}{4\pi r}\right) = \delta_0$.
+   Because this flux equals $$-4\pi$$ for *every* radius $$R > 0$$—even as $$R \to 0$$—the Divergence Theorem reveals a concentrated point mass at the origin: $$-\Delta\left(\frac{1}{4\pi r}\right) = \delta_0$$.
 
 ## Discussion Prompts
 1. Why did potential theory become such a fertile meeting ground for physics and analysis?

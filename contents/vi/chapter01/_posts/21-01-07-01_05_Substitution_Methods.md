@@ -15,14 +15,14 @@ Nhiều phương trình vi phân thoạt nhìn trông vừa không tách biến,
 
 ## Kiến thức cần nhớ: Bốn họ Phép thế kinh điển cho PTVP Cấp Một
 
-1. **Phương trình đẳng cấp $y' = F(y/x)$ (Đối xứng co giãn)**:
-   Đặt $v = y/x \implies y = vx,\; y' = v + xv'$; phương trình lập tức tách biến được giữa $v$ và $x$.
-2. **Phương trình Bernoulli $y' + P(x)y = Q(x)y^n$ ($n \ne 0, 1$)**:
-   Đặt $u = y^{1-n}$ biến phương trình phi tuyến bậc $n$ thành phương trình **tuyến tính cấp một** cho $u(x)$.
-3. **Phép thế tổ hợp tuyến tính $y' = G(ax + by + c)$**:
-   Đặt $u = ax + by + c \implies u' = a + b\,G(u)$, đưa ngay về phương trình tách biến thuần túy.
-4. **Phương trình Riccati $y' = P(x) + Q(x)y + R(x)y^2$**:
-   Khi biết trước một nghiệm riêng $y_1(x)$, phép thế $y = y_1 + \frac{1}{u}$ biến phương trình phi tuyến bậc hai thành tuyến tính cấp một!
+1. **Phương trình đẳng cấp $$y' = F(y/x)$$ (Đối xứng co giãn)**:
+   Đặt $$v = y/x \implies y = vx,\; y' = v + xv'$$; phương trình lập tức tách biến được giữa $$v$$ và $$x$$.
+2. **Phương trình Bernoulli $$y' + P(x)y = Q(x)y^n$$ ($$n \ne 0, 1$$)**:
+   Đặt $$u = y^{1-n}$$ biến phương trình phi tuyến bậc $$n$$ thành phương trình **tuyến tính cấp một** cho $$u(x)$$.
+3. **Phép thế tổ hợp tuyến tính $$y' = G(ax + by + c)$$**:
+   Đặt $$u = ax + by + c \implies u' = a + b\,G(u)$$, đưa ngay về phương trình tách biến thuần túy.
+4. **Phương trình Riccati $$y' = P(x) + Q(x)y + R(x)y^2$$**:
+   Khi biết trước một nghiệm riêng $$y_1(x)$$, phép thế $$y = y_1 + \frac{1}{u}$$ biến phương trình phi tuyến bậc hai thành tuyến tính cấp một!
 
 ## Mục tiêu
 Bài học này giúp sinh viên nhận ra rằng nhiều phương trình vi phân phi tuyến có vẻ phức tạp thực chất ẩn chứa một biến phụ tự nhiên. Khi chọn đúng phép thế, phương trình được đưa về các dạng quen thuộc như tách biến, tuyến tính hoặc toàn phần. Trọng tâm bài học là nhận diện và giải thành thạo các dạng tiêu biểu gồm phương trình Bernoulli và phương trình thuần nhất cấp một.
@@ -37,7 +37,7 @@ Trong toán học ứng dụng, hình thức ban đầu của một phương tr�
 
 Vì vậy, phương pháp thế rèn luyện tư duy nhận diện cấu trúc: thay vì vội biến đổi rời rạc, ta đặt câu hỏi phương trình đang lặp lại tổ hợp, tỉ số hay lũy thừa nào để chọn phép đổi biến hợp lý.
 
-### Giải thích: Giải phương trình đẳng cấp $\frac{dy}{dx} = \frac{x + y}{x}$ ($x > 0$) qua phép thế $v = y/x$
+### Giải thích: Giải phương trình đẳng cấp $$\frac{dy}{dx} = \frac{x + y}{x}$$ ($$x > 0$$) qua phép thế $$v = y/x$$
 
 #### Video ngắn: Phép Thế y = vx Cho Phương Trình Đẳng Cấp
 
@@ -45,16 +45,16 @@ Vì vậy, phương pháp thế rèn luyện tư duy nhận diện cấu trúc: 
 
 Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa độ dốc không đổi dọc theo các tia y = vx và biến đổi về nghiệm y = x ln|x| + Cx.
 
-1. **Nhận diện cấu trúc $y/x$**:
+1. **Nhận diện cấu trúc $$y/x$$**:
    $$\frac{dy}{dx} = 1 + \frac{y}{x}.$$
-2. **Đặt $v = \frac{y}{x} \implies y = vx \implies \frac{dy}{dx} = v + x\frac{dv}{dx}$**:
+2. **Đặt $$v = \frac{y}{x} \implies y = vx \implies \frac{dy}{dx} = v + x\frac{dv}{dx}$$**:
    Thay vào phương trình:
    $$v + x\frac{dv}{dx} = 1 + v \implies x\frac{dv}{dx} = 1.$$
 3. **Tách biến và tích phân**:
    $$dv = \frac{dx}{x} \implies v(x) = \ln x + C.$$
-4. **Trả về biến gốc $y = vx$**:
+4. **Trả về biến gốc $$y = vx$$**:
    $$y(x) = \mathbf{x\ln x + C x}.$$
-   Kiểm chứng lại trực tiếp: $y' = (\ln x + 1) + C = 1 + \frac{x\ln x + Cx}{x} = 1 + \frac{y}{x}$, khớp 100%!
+   Kiểm chứng lại trực tiếp: $$y' = (\ln x + 1) + C = 1 + \frac{x\ln x + Cx}{x} = 1 + \frac{y}{x}$$, khớp 100%!
 
 ## Khái niệm theo ba cách
 

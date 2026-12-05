@@ -28,7 +28,7 @@ Before we feed power series into second-order ODEs, we have to know when an infi
 1. **Apply the Ratio Test for $$ R $$:** Let $$ u_n(x) = \frac{n+1}{3^n} x^n $$. Then
    $$ \left|\frac{u_{n+1}(x)}{u_n(x)}\right| = \frac{n+2}{3^{n+1}} \cdot \frac{3^n}{n+1} |x| = \frac{n+2}{3(n+1)} |x| \xrightarrow{n\to\infty} \frac{|x|}{3}. $$
    Convergence requires $$ \frac{|x|}{3} < 1 \iff |x| < 3 $$, so $$ R = 3 $$.
-2. **Differentiate term by term (valid for $$ |x| < 3 $$):**
+2. **Differentiate term by term (valid for $$ \vert x\vert  < 3 $$):**
    $$ f'(x) = \sum_{n=1}^{\infty} \frac{n(n+1)}{3^n} x^{n-1}. $$
    Notice the $$ n=0 $$ term vanishes upon differentiation.
 3. **Shift indices in $$ (1 - x)f'(x) = f'(x) - x f'(x) $$:**
@@ -38,7 +38,7 @@ Before we feed power series into second-order ODEs, we have to know when an infi
      $$ x f'(x) = \sum_{k=1}^{\infty} \frac{k(k+1)}{3^k} x^k. $$
 4. **Combine like powers of $$ x^k $$:** Pull out the $$ k = 0 $$ term from the first sum (which is $$ \frac{1 \cdot 2}{3^1} = \frac{2}{3} $$), then merge for $$ k \ge 1 $$:
    $$ (1 - x)f'(x) = \frac{2}{3} + \sum_{k=1}^{\infty} \left[ \frac{(k+1)(k+2)}{3^{k+1}} - \frac{3k(k+1)}{3^{k+1}} \right] x^k = \frac{2}{3} + \sum_{k=1}^{\infty} \frac{(k+1)(2 - 2k)}{3^{k+1}} x^k. $$
-5. **Hand-verify against the closed form:** Since $$ \sum_{n=0}^\infty (n+1) r^n = \frac{1}{(1-r)^2} $$ for $$ |r| < 1 $$, setting $$ r = x/3 $$ gives $$ f(x) = \frac{1}{(1 - x/3)^2} = \frac{9}{(3 - x)^2} $$, so $$ f'(x) = \frac{18}{(3 - x)^3} $$.
+5. **Hand-verify against the closed form:** Since $$ \sum_{n=0}^\infty (n+1) r^n = \frac{1}{(1-r)^2} $$ for $$ \vert r\vert  < 1 $$, setting $$ r = x/3 $$ gives $$ f(x) = \frac{1}{(1 - x/3)^2} = \frac{9}{(3 - x)^2} $$, so $$ f'(x) = \frac{18}{(3 - x)^3} $$.
    - At $$ x = 0 $$: closed form gives $$ (1 - 0)f'(0) = \frac{18}{27} = \frac{2}{3} $$, matching the $$ k=0 $$ term $$ \frac{2}{3} $$ exactly.
    - Look at the $$ k = 1 $$ term in our combined series: $$ \frac{2(2 - 2)}{3^2} = 0 $$. Check the derivative of $$ g(x) = \frac{18(1-x)}{(3-x)^3} $$ at $$ x = 0 $$: $$ g'(x) = 18 \frac{-(3-x) + 3(1-x)}{(3-x)^4} = \frac{-36x}{(3-x)^4} $$, so $$ g'(0) = 0 $$. Every coefficient matches!
 

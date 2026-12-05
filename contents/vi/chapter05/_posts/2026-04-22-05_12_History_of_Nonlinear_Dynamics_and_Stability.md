@@ -17,7 +17,7 @@ Năm 1889, nhân dịp sinh nhật lần thứ 60 của Vua Oscar II nước Th�
 1. **Henri Poincaré (1880s–1890s) — Khai sinh Hình học Định tính**:
    Thay câu hỏi "công thức nghiệm là gì?" bằng "hình dáng quỹ đạo ra sao?", sáng chế mặt phẳng pha, lát cắt Poincaré và chứng minh định lý Poincaré–Bendixson khẳng định **hỗn loạn không thể xảy ra trong hệ tự trị liên tục 2 chiều**!
 2. **Aleksandr Lyapunov (1892) — Lý thuyết Ổn định Tổng quát**:
-   Xây dựng hai phương pháp bất hủ: ổn định bằng tuyến tính hóa (phương pháp thứ nhất) và ổn định toàn cục bằng hàm năng lượng suy rộng $V(\mathbf{x})$ không cần giải PTVP (phương pháp thứ hai).
+   Xây dựng hai phương pháp bất hủ: ổn định bằng tuyến tính hóa (phương pháp thứ nhất) và ổn định toàn cục bằng hàm năng lượng suy rộng $$V(\mathbf{x})$$ không cần giải PTVP (phương pháp thứ hai).
 3. **Lotka, Volterra, Van der Pol & Andronov (1920s–1930s)**:
    Đưa động lực học phi tuyến vào sinh thái học (mô hình thú săn mồi–con mồi), kỹ thuật vô tuyến (dao động tự kích Van der Pol) và lý thuyết rẽ nhánh cấu trúc.
 4. **Edward Lorenz (1963) — Khám phá Hỗn loạn Tất định**:
@@ -34,7 +34,7 @@ Tại Paris vào cuối những năm 1880, Henri Poincaré nghiên cứu bài to
 
 Từ phát hiện này, toán học hình thành một hướng tiếp cận mới: thay vì chỉ tìm nghiệm tường minh, ta phân tích cấu trúc hình học của hệ. Với một hệ như $$x' = x(1-x) - ay$$, $$y' = by - xy$$, dù không có công thức nghiệm đóng đơn giản, các điểm cân bằng, đường nullcline và quỹ đạo lân cận vẫn cho thấy rõ hệ sẽ ổn định hay dao động. Về sau, Lyapunov hệ thống hóa trực giác này thành lý thuyết ổn định chặt chẽ, còn Lorenz phát triển xa hơn khi chỉ ra rằng hai quỹ đạo xuất phát rất gần nhau vẫn có thể tách xa nhanh chóng. Tính phi tuyến vì vậy không còn được xem là một trở ngại đại số, mà trở thành đối tượng nghiên cứu trọng tâm về hành vi dài hạn.
 
-### Giải thích: Áp dụng trực tiếp Hàm Lyapunov $V(x, y) = \frac{1}{2}y^2 + (1 - \cos x)$ để chứng minh con lắc phi tuyến có cản luôn dừng về đáy!
+### Giải thích: Áp dụng trực tiếp Hàm Lyapunov $$V(x, y) = \frac{1}{2}y^2 + (1 - \cos x)$$ để chứng minh con lắc phi tuyến có cản luôn dừng về đáy!
 
 #### Video ngắn: Con Lắc Toán Học & Đường Phân Ly Mắt Mèo (Lyapunov)
 
@@ -42,13 +42,13 @@ Từ phát hiện này, toán học hình thành một hướng tiếp cận m�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vẽ đường đồng mức năng lượng V(x,y) = ½y² + (1-cos x) phân tách vùng dao động và quay tròn.
 
-Xét con lắc phi tuyến góc lớn có ma sát $\dot{x} = y,\; \dot{y} = -\sin x - 0{,}5 y$ (không có nghiệm sơ cấp!):
+Xét con lắc phi tuyến góc lớn có ma sát $$\dot{x} = y,\; \dot{y} = -\sin x - 0{,}5 y$$ (không có nghiệm sơ cấp!):
 1. **Chọn hàm Lyapunov là cơ năng toàn phần**:
    $$V(x, y) = \underbrace{\frac{1}{2}y^2}_{\text{động năng}} + \underbrace{(1 - \cos x)}_{\text{thế năng}}.$$
-   Gần gốc $(0, 0)$ (với $\vert x\vert < \pi$): $V(0, 0) = 0$ và $V(x, y) > 0$ tại mọi điểm khác $(0, 0)$.
-2. **Tính đạo hàm dọc theo quỹ đạo (KHÔNG cần biết nghiệm $x(t), y(t)$!)**:
+   Gần gốc $(0, 0)$ (với $$\vert x\vert < \pi$$): $$V(0, 0) = 0$$ và $$V(x, y) > 0$$ tại mọi điểm khác $(0, 0)$.
+2. **Tính đạo hàm dọc theo quỹ đạo (KHÔNG cần biết nghiệm $$x(t), y(t)$$!)**:
    $$\dot{V} = y\dot{y} + (\sin x)\dot{x} = y(-\sin x - 0{,}5 y) + (\sin x)y = \mathbf{-0{,}5\,y^2 \le 0}!$$
-3. **Kết luận chuẩn Lyapunov–LaSalle**: Cơ năng luôn giảm chừng nào con lắc còn chuyển động ($y \ne 0$), và chỉ có thể dừng lại hẳn tại trạng thái cân bằng $(0, 0)$. Không cần giải nổi một dòng công thức nghiệm, ta vẫn chứng minh được tuyệt đối tính ổn định tiệm cận!
+3. **Kết luận chuẩn Lyapunov–LaSalle**: Cơ năng luôn giảm chừng nào con lắc còn chuyển động ($$y \ne 0$$), và chỉ có thể dừng lại hẳn tại trạng thái cân bằng $(0, 0)$. Không cần giải nổi một dòng công thức nghiệm, ta vẫn chứng minh được tuyệt đối tính ổn định tiệm cận!
 
 ## Mạch truyện lớn
 Lịch sử của chương thường bắt đầu từ Poincaré và bài toán ba vật thể. Ông chỉ ra một thực tế mang tính nền tảng: tồn tại những hệ hoàn toàn xác định nhưng không thể mô tả trọn vẹn bằng công thức nghiệm đóng. Từ đó, hình học định tính, mặt phẳng pha và quỹ đạo trở thành công cụ nghiên cứu trung tâm.

@@ -16,12 +16,12 @@ Beyond physics and electrical engineering (where it guarantees conservation of s
 
 ## Key ideas: Infinite-Dimensional Pythagoras and Spectral Energy
 
-1. **Bessel's Inequality vs. Parseval's Equality (Completeness Test):** For any orthonormal system, $$ \sum |c_n|^2 \le \|f\|^2 $$ (Bessel's inequality—the shadow cannot be longer than the vector). Equality holds for *all* $$ f \in L^2([-L, L]) $$ if and only if the trigonometric system is *complete* (no nonzero function is orthogonal to every mode).
+1. **Bessel's Inequality vs. Parseval's Equality (Completeness Test):** For any orthonormal system, $$ \sum \vert c_n\vert ^2 \le \|f\|^2 $$ (Bessel's inequality—the shadow cannot be longer than the vector). Equality holds for *all* $$ f \in L^2([-L, L]) $$ if and only if the trigonometric system is *complete* (no nonzero function is orthogonal to every mode).
 2. **Real Parseval Formula on $$ [-L, L] $$:**
    $$ \frac{1}{L}\int_{-L}^{L} |f(x)|^2\,dx = \frac{a_0^2}{2} + \sum_{n=1}^{\infty} (a_n^2 + b_n^2). $$
    Watch the factor of $$ \frac{1}{2} $$ on $$ a_0^2 $$—because $$ \frac{a_0}{2} $$ is the constant term while $$ \frac{1}{L}\int_{-L}^L \left(\frac{a_0}{2}\right)^2 dx = \frac{a_0^2}{2} $$!
 3. **Exact $$ L^2 $$ Truncation Error Accounting:** The mean-square error of the $$ N $$-th partial sum is literally the tail energy $$ \frac{1}{L}\|f - S_N\|_2^2 = \sum_{n=N+1}^\infty (a_n^2 + b_n^2) $$, giving engineers an exact criterion for how many harmonics are needed to capture 99% of a signal's power.
-4. **Evaluating Zeta Values $$ \zeta(2k) $$:** Plugging polynomial functions ($$ x, x^2, |x| $$) into Parseval's identity instantly evaluates $$ \zeta(2) = \frac{\pi^2}{6} $$, $$ \zeta(4) = \frac{\pi^4}{90} $$, and higher even zeta values in three lines of arithmetic.
+4. **Evaluating Zeta Values $$ \zeta(2k) $$:** Plugging polynomial functions ($$ x, x^2, \vert x\vert  $$) into Parseval's identity instantly evaluates $$ \zeta(2) = \frac{\pi^2}{6} $$, $$ \zeta(4) = \frac{\pi^4}{90} $$, and higher even zeta values in three lines of arithmetic.
 
 ### Worked example: Proving $$ \sum_{n=1}^{\infty} \frac{1}{n^4} = \frac{\pi^4}{90} $$ via Parseval's Theorem
 

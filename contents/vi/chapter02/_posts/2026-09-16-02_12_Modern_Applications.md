@@ -18,13 +18,13 @@ Nếu bạn huấn luyện một mạng nơ-ron thông thường để dự đo�
 ![ODE Bậc 2 & Động lực Học sâu (Momentum / Hamiltonian NN)]({{ site.imgurl }}/chapter_img/modern_apps/ma_02_second_order_flow.svg)
 
 1. **Hamiltonian Neural Networks (HNN)**:
-   Thay vì học trực tiếp $(\dot{q}, \dot{p})$, mạng học một hàm vô hướng duy nhất—năng lượng $H_\theta(q, p)$—rồi suy ra động lực qua phương trình Hamilton $\dot{q} = \frac{\partial H_\theta}{\partial p},\; \dot{p} = -\frac{\partial H_\theta}{\partial q}$, bảo toàn $H_\theta$ chính xác theo cấu trúc!
+   Thay vì học trực tiếp $$(\dot{q}, \dot{p})$$, mạng học một hàm vô hướng duy nhất—năng lượng $$H_\theta(q, p)$$—rồi suy ra động lực qua phương trình Hamilton $$\dot{q} = \frac{\partial H_\theta}{\partial p},\; \dot{p} = -\frac{\partial H_\theta}{\partial q}$$, bảo toàn $$H_\theta$$ chính xác theo cấu trúc!
 2. **Lagrangian Neural Networks (LNN)**:
-   Học trực tiếp hàm Lagrange $\mathcal{L}_\theta(q, \dot{q})$ và tự động lấy phương trình Euler–Lagrange bậc hai, lý tưởng cho robot nhiều khớp có tọa độ suy rộng phức tạp.
+   Học trực tiếp hàm Lagrange $$\mathcal{L}_\theta(q, \dot{q})$$ và tự động lấy phương trình Euler–Lagrange bậc hai, lý tưởng cho robot nhiều khớp có tọa độ suy rộng phức tạp.
 3. **Bộ tích phân Symplectic (Verlet / Leapfrog)**:
    Khi rời rạc hóa hệ cấp hai, bộ giải Euler làm trôi năng lượng theo thời gian; bộ giải symplectic bảo toàn thể tích không gian pha và giữ sai số năng lượng bị chặn suốt hàng triệu bước.
 4. **Second-Order Neural ODE (SONODE)**:
-   Mở rộng Neural ODE lên bậc hai $\ddot{\mathbf{x}} = f_\theta(\mathbf{x}, \dot{\mathbf{x}}, t)$, cho phép học trực tiếp các hệ dao động, quán tính và quỹ đạo cắt nhau trong không gian vị trí.
+   Mở rộng Neural ODE lên bậc hai $$\ddot{\mathbf{x}} = f_\theta(\mathbf{x}, \dot{\mathbf{x}}, t)$$, cho phép học trực tiếp các hệ dao động, quán tính và quỹ đạo cắt nhau trong không gian vị trí.
 
 ## Mục tiêu
 
@@ -42,7 +42,7 @@ Greydanus, Dzamba và Yosinski đã đề xuất mạng nơ-ron Hamiltonian (Ham
 
 Tất cả các hướng nghiên cứu trên đều cho thấy một cách nhìn hiện đại đối với Chương 02: cấu trúc tuyến tính cấp hai, năng lượng và tính độc lập tuyến tính của các chế độ dao động không chỉ là công cụ giải tích mà còn là định hướng thiết kế kiến trúc mô hình.
 
-### Giải thích: So sánh độ trôi năng lượng của Euler cổ điển vs. Symplectic Euler cho dao động tử $q'' + q = 0$ ($H = \frac{1}{2}(q^2 + p^2)$)
+### Giải thích: So sánh độ trôi năng lượng của Euler cổ điển vs. Symplectic Euler cho dao động tử $$q'' + q = 0$$ ($$H = \frac{1}{2}(q^2 + p^2)$$)
 
 #### Video ngắn: Euler Cổ Điển vs Symplectic Euler Trong Dao Động Điều Hòa
 
@@ -50,13 +50,13 @@ Tất cả các hướng nghiên cứu trên đều cho thấy một cách nhìn
 
 Video dài khoảng 16 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu quỹ đạo xoắn ốc phình năng lượng của Euler cổ điển với quỹ đạo đóng kín của Symplectic Euler.
 
-Xuất phát từ $(q_0, p_0) = (1, 0)$ (năng lượng ban đầu $H_0 = 0{,}5$) với bước thời gian $h = 0{,}5$:
+Xuất phát từ $$(q_0, p_0) = (1, 0)$$ (năng lượng ban đầu $$H_0 = 0{,}5$$) với bước thời gian $$h = 0{,}5$$:
 1. **Euler hiện (không bảo toàn năng lượng)**:
-   - $q_1 = q_0 + h p_0 = 1 + 0 = 1$, $\;p_1 = p_0 - h q_0 = -0{,}5$.
-   - Năng lượng sau 1 bước: $H_1 = \frac{1}{2}(1^2 + 0{,}5^2) = \mathbf{0{,}625}$ (tăng vọt **$+25\%$** chỉ sau 1 bước! Sau $N$ bước tăng theo $(1+h^2)^N \to \infty$).
-2. **Symplectic Euler (dùng $p_1$ vừa cập nhật để tính $q_1$)**:
-   - $p_1 = p_0 - h q_0 = -0{,}5$, $\;q_1 = q_0 + h p_1 = 1 + 0{,}5(-0{,}5) = 0{,}75$.
-   - Năng lượng sau 1 bước: $H_1 = \frac{1}{2}(0{,}75^2 + 0{,}5^2) = \mathbf{0{,}40625}$—nó **dao động bị chặn** quanh $0{,}5$ chứ không bao giờ phình ra vô hạn! Đây là lý do HNN luôn đi cặp với bộ giải symplectic.
+   - $$q_1 = q_0 + h p_0 = 1 + 0 = 1$$, $$\;p_1 = p_0 - h q_0 = -0{,}5$$.
+   - Năng lượng sau 1 bước: $$H_1 = \frac{1}{2}(1^2 + 0{,}5^2) = \mathbf{0{,}625}$$ (tăng vọt **$$+25\%$$** chỉ sau 1 bước! Sau $$N$$ bước tăng theo $$(1+h^2)^N \to \infty$$).
+2. **Symplectic Euler (dùng $$p_1$$ vừa cập nhật để tính $$q_1$$)**:
+   - $$p_1 = p_0 - h q_0 = -0{,}5$$, $$\;q_1 = q_0 + h p_1 = 1 + 0{,}5(-0{,}5) = 0{,}75$$.
+   - Năng lượng sau 1 bước: $$H_1 = \frac{1}{2}(0{,}75^2 + 0{,}5^2) = \mathbf{0{,}40625}$$—nó **dao động bị chặn** quanh $0{,}5$ chứ không bao giờ phình ra vô hạn! Đây là lý do HNN luôn đi cặp với bộ giải symplectic.
 
 ## Khái niệm then chốt
 

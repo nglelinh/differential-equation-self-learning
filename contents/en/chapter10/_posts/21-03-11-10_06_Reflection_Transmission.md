@@ -23,7 +23,7 @@ Everything boils down to two simple continuity rules at the junction $$ x = 0 $$
 3. **Reflection & Transmission Coefficients ($$ R $$ and $$ T_{\text{tr}} $$):** For a string of uniform tension $$ T $$ with densities $$ \rho_1, \rho_2 $$ (so $$ c_1 = \sqrt{T/\rho_1}, c_2 = \sqrt{T/\rho_2} $$), solving the two interface equations yields
    $$ R = \frac{c_2 - c_1}{c_2 + c_1} = \frac{Z_1 - Z_2}{Z_1 + Z_2}, \qquad T_{\text{tr}} = \frac{2c_2}{c_2 + c_1} = \frac{2Z_1}{Z_1 + Z_2}. $$
    Notice $$ 1 + R = T_{\text{tr}} $$, and if $$ Z_2 > Z_1 $$ (entering a heavier medium), $$ R < 0 $$ (phase inversion)!
-4. **Energy Flux Conservation ($$ |R|^2 + \frac{Z_2}{Z_1}|T_{\text{tr}}|^2 = 1 $$):** Even when $$ T_{\text{tr}} > 1 $$ (entering a lighter rope!), energy is never created—the transmitted power fraction $$ \frac{Z_2}{Z_1} T_{\text{tr}}^2 $$ plus reflected power fraction $$ R^2 $$ always sums to *exact* $$ 1 $$!
+4. **Energy Flux Conservation ($$ \vert R\vert ^2 + \frac{Z_2}{Z_1}\vert T_{\text{tr}}\vert ^2 = 1 $$):** Even when $$ T_{\text{tr}} > 1 $$ (entering a lighter rope!), energy is never created—the transmitted power fraction $$ \frac{Z_2}{Z_1} T_{\text{tr}}^2 $$ plus reflected power fraction $$ R^2 $$ always sums to *exact* $$ 1 $$!
 
 ### Worked example: Pulse Crossing from a Light Rope to a Heavy Rope (Energy Balance Check)
 

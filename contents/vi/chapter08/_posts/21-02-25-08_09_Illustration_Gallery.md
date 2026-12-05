@@ -14,10 +14,10 @@ Chuỗi Fourier là một trong những khái niệm trực quan đẹp nhất t
 
 ## Kiến thức cần nhớ: Bốn điều cần quan sát kỹ trong Gallery Chương 08
 
-1. **Tổng riêng $S_N(x)$ tiến sát $f(x)$**: So sánh độ mượt của $S_5, S_{15}, S_{50}$ giữa hàm liên tục (sóng tam giác) và hàm gián đoạn (sóng vuông).
-2. **Đỉnh Gibbs $8{,}95\%$ không biến mất**: Tăng $N$ từ 10 lên 200 sẽ thấy tai thỏ Gibbs chỉ dạt sát vào vách nhảy chứ chiều cao không hề giảm!
-3. **Phổ tần số (Magnitude Spectrum $\vert c_n \vert$)**: Nhìn độ dốc suy giảm $1/n$ (có nhảy) so với $1/n^2$ (liên tục có góc gãy).
-4. **Mở rộng chẵn vs. lẻ trên nửa khoảng $[0, L]$**: Thấy rõ vì sao mở rộng chẵn giữ mịn biên còn mở rộng lẻ tạo bước nhảy ở $x = 0$.
+1. **Tổng riêng $$S_N(x)$$ tiến sát $$f(x)$$**: So sánh độ mượt của $$S_5, S_{15}, S_{50}$$ giữa hàm liên tục (sóng tam giác) và hàm gián đoạn (sóng vuông).
+2. **Đỉnh Gibbs $$8{,}95\%$$ không biến mất**: Tăng $$N$$ từ 10 lên 200 sẽ thấy tai thỏ Gibbs chỉ dạt sát vào vách nhảy chứ chiều cao không hề giảm!
+3. **Phổ tần số (Magnitude Spectrum $$\vert c_n \vert$$)**: Nhìn độ dốc suy giảm $$1/n$$ (có nhảy) so với $$1/n^2$$ (liên tục có góc gãy).
+4. **Mở rộng chẵn vs. lẻ trên nửa khoảng $$[0, L]$$**: Thấy rõ vì sao mở rộng chẵn giữ mịn biên còn mở rộng lẻ tạo bước nhảy ở $$x = 0$$.
 
 ## Mục Đích Của Bài Hỗ Trợ
 
@@ -39,10 +39,10 @@ Trang này cũng thuận tiện để ôn tập trước khi chuyển sang phư�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu tốc độ suy giảm hệ số ~1/n (hàm nhảy) với ~1/n² (hàm liên tục).
 
-Khi kéo thanh trượt số hạng $N$ trong bộ minh họa sóng vuông $f(x) = \pm 1$:
-- Tại $N = 1$: biên độ đỉnh là $\frac{4}{\pi} \approx 1{,}273$ (sai số cực đại $27{,}3\%$).
-- Tại $N = 9$: gần $x = 0^+$ xuất hiện tai Gibbs cao $\approx 1{,}18$ (vọt lố $\approx 9\%$ của bước nhảy độ cao $2$).
-- Khi tăng lên $N = 99$: ở giữa khoảng $(0{,}2, \pi - 0{,}2)$ sóng phẳng gần như hoàn hảo ($\pm 0{,}006$), nhưng ngay sát $x = 0^+$ tai Gibbs vẫn giữ nguyên chiều cao $\approx \mathbf{1{,}179}$!
+Khi kéo thanh trượt số hạng $$N$$ trong bộ minh họa sóng vuông $$f(x) = \pm 1$$:
+- Tại $$N = 1$$: biên độ đỉnh là $$\frac{4}{\pi} \approx 1{,}273$$ (sai số cực đại $$27{,}3\%$$).
+- Tại $$N = 9$$: gần $$x = 0^+$$ xuất hiện tai Gibbs cao $$\approx 1{,}18$$ (vọt lố $$\approx 9\%$$ của bước nhảy độ cao $2$).
+- Khi tăng lên $$N = 99$$: ở giữa khoảng $$(0{,}2, \pi - 0{,}2)$$ sóng phẳng gần như hoàn hảo ($$\pm 0{,}006$$), nhưng ngay sát $$x = 0^+$$ tai Gibbs vẫn giữ nguyên chiều cao $$\approx \mathbf{1{,}179}$$!
 
 ## Gallery Nhúng Trực Tiếp
 

@@ -14,14 +14,14 @@ Trong Thế chiến thứ nhất, sản lượng cá mập ở biển Adriatic b
 
 ## Kiến thức cần nhớ: Bốn trục phân tích Mô hình Lotka–Volterra
 
-1. **Bốn tham số sinh thái của hệ $\dot{x} = \alpha x - \beta xy,\; \dot{y} = -\gamma y + \delta xy$**:
-   $\alpha$: tốc độ sinh trưởng tự nhiên của con mồi $x$; $\beta$: tỷ lệ bị săn khi gặp thú săn mồi $y$; $\gamma$: tỷ lệ chết tự nhiên của thú săn mồi khi thiếu thức ăn; $\delta$: hiệu suất chuyển hóa con mồi thành thú săn mồi mới.
+1. **Bốn tham số sinh thái của hệ $$\dot{x} = \alpha x - \beta xy,\; \dot{y} = -\gamma y + \delta xy$$**:
+   $$\alpha$$: tốc độ sinh trưởng tự nhiên của con mồi $$x$$; $$\beta$$: tỷ lệ bị săn khi gặp thú săn mồi $$y$$; $$\gamma$$: tỷ lệ chết tự nhiên của thú săn mồi khi thiếu thức ăn; $$\delta$$: hiệu suất chuyển hóa con mồi thành thú săn mồi mới.
 2. **Hai điểm cân bằng**:
-   Gốc $(0, 0)$ (tuyệt chủng — điểm yên ngựa) và điểm cùng tồn tại $E^* = (\gamma/\delta,\; \alpha/\beta)$ (tâm trung tính!).
+   Gốc $(0, 0)$ (tuyệt chủng — điểm yên ngựa) và điểm cùng tồn tại $$E^* = (\gamma/\delta,\; \alpha/\beta)$$ (tâm trung tính!).
 3. **Bất biến bảo toàn (Hàm hằng dọc quỹ đạo)**:
-   Khử $dt$ và tách biến cho ra đại lượng bảo toàn $H(x, y) = \delta x - \gamma \ln x + \beta y - \alpha \ln y = \text{hằng số}$, chứng minh mọi quỹ đạo quanh $E^*$ đều là các đường cong đóng tuần hoàn!
+   Khử $$dt$$ và tách biến cho ra đại lượng bảo toàn $$H(x, y) = \delta x - \gamma \ln x + \beta y - \alpha \ln y = \text{hằng số}$$, chứng minh mọi quỹ đạo quanh $$E^*$$ đều là các đường cong đóng tuần hoàn!
 4. **Nguyên lý Volterra (Đánh bắt đều cả hai loài)**:
-   Đánh bắt làm giảm $\alpha \to \alpha - \epsilon$ và tăng $\gamma \to \gamma + \epsilon$, khiến mật độ trung bình con mồi $x^* = (\gamma+\epsilon)/\delta$ **tăng** còn thú săn mồi $y^* = (\alpha-\epsilon)/\beta$ **giảm**—giải thích trọn vẹn bí ẩn cá mập ở biển Adriatic!
+   Đánh bắt làm giảm $$\alpha \to \alpha - \epsilon$$ và tăng $$\gamma \to \gamma + \epsilon$$, khiến mật độ trung bình con mồi $$x^* = (\gamma+\epsilon)/\delta$$ **tăng** còn thú săn mồi $$y^* = (\alpha-\epsilon)/\beta$$ **giảm**—giải thích trọn vẹn bí ẩn cá mập ở biển Adriatic!
 
 ## Mục tiêu
 
@@ -47,18 +47,18 @@ Mô hình Lotka–Volterra có ý nghĩa quan trọng vì cho thấy dao động
 
 ### Giải thích: Tính tay điểm cân bằng và chu kỳ dao động nhỏ của hệ Lotka–Volterra cụ thể
 
-Xét hệ cụ thể với $\alpha = 2,\; \beta = 1,\; \gamma = 3,\; \delta = 1$:
+Xét hệ cụ thể với $$\alpha = 2,\; \beta = 1,\; \gamma = 3,\; \delta = 1$$:
 $$\dot{x} = 2x - xy, \qquad \dot{y} = -3y + xy.$$
 
-1. **Tìm điểm cân bằng cùng tồn tại $E^*$**:
-   $x(2 - y) = 0 \implies y^* = 2$; $y(-3 + x) = 0 \implies x^* = 3$. Vậy $E^* = (3, 2)$.
-2. **Tính Jacobian tại $E^* = (3, 2)$**:
+1. **Tìm điểm cân bằng cùng tồn tại $$E^*$$**:
+   $$x(2 - y) = 0 \implies y^* = 2$$; $$y(-3 + x) = 0 \implies x^* = 3$$. Vậy $$E^* = (3, 2)$$.
+2. **Tính Jacobian tại $$E^* = (3, 2)$$**:
    $$J(x, y) = \begin{pmatrix} 2 - y & -x \\ y & -3 + x \end{pmatrix} \implies J(3, 2) = \begin{pmatrix} 0 & -3 \\ 2 & 0 \end{pmatrix}.$$
-3. **Tính trị riêng & Chu kỳ dao động nhỏ quanh $E^*$**:
+3. **Tính trị riêng & Chu kỳ dao động nhỏ quanh $$E^*$$**:
    $$\det(J - \lambda I) = \lambda^2 + 6 = 0 \implies \lambda = \pm i\sqrt{6}.$$
-   - Tần số góc $\omega = \sqrt{\alpha\gamma} = \sqrt{6} \approx 2{,}45\text{ rad/năm}$.
-   - Chu kỳ dao động nhỏ quanh điểm cân bằng $(3, 2)$: $T = \frac{2\pi}{\sqrt{6}} \approx \mathbf{2{,}57\text{ năm}}$!
-   - Lưu ý pha: khi con mồi $x$ đạt đỉnh ($x > 3, y = 2$), ta có $\dot{y} = 2(x - 3) > 0$, tức quần thể thú săn mồi **đạt đỉnh trễ hơn con mồi 1/4 chu kỳ**.
+   - Tần số góc $$\omega = \sqrt{\alpha\gamma} = \sqrt{6} \approx 2{,}45\text{ rad/năm}$$.
+   - Chu kỳ dao động nhỏ quanh điểm cân bằng $(3, 2)$: $$T = \frac{2\pi}{\sqrt{6}} \approx \mathbf{2{,}57\text{ năm}}$$!
+   - Lưu ý pha: khi con mồi $$x$$ đạt đỉnh ($$x > 3, y = 2$$), ta có $$\dot{y} = 2(x - 3) > 0$$, tức quần thể thú săn mồi **đạt đỉnh trễ hơn con mồi 1/4 chu kỳ**.
 
 ## Khái niệm theo ba cách
 

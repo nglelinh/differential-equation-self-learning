@@ -12,19 +12,19 @@ lesson_type: required
 
 ![21 03 04 09 01 Derivation Heat Equation]({{ site.imgurl }}/chapter_img/chapter09/01_derivation_heat_equation.svg)
 
-Phương trình nhiệt $u_t = \alpha u_{xx}$ không rơi từ trên trời xuống—nó là kết quả trực tiếp của đúng **hai định luật vật lý sơ cấp**: định luật **Bảo toàn Năng lượng** trên một lát cắt vô cùng mỏng $[x, x+\Delta x]$ và **Định luật Fourier về Dẫn nhiệt** (nhiệt luôn chảy từ nơi nóng sang nơi lạnh tỷ lệ với độ dốc nhiệt độ).
+Phương trình nhiệt $$u_t = \alpha u_{xx}$$ không rơi từ trên trời xuống—nó là kết quả trực tiếp của đúng **hai định luật vật lý sơ cấp**: định luật **Bảo toàn Năng lượng** trên một lát cắt vô cùng mỏng $$[x, x+\Delta x]$$ và **Định luật Fourier về Dẫn nhiệt** (nhiệt luôn chảy từ nơi nóng sang nơi lạnh tỷ lệ với độ dốc nhiệt độ).
 
 ## Kiến thức cần nhớ: Bốn bước suy diễn Phương trình Nhiệt từ Nguyên lý Đầu tiên
 
-1. **Nhiệt năng trong phần tử thanh $[x, x + \Delta x]$**:
-   $E = c \rho A\, u(x, t)\, \Delta x$ ($c$: nhiệt dung riêng, $\rho$: khối lượng riêng, $A$: tiết diện thanh).
+1. **Nhiệt năng trong phần tử thanh $$[x, x + \Delta x]$$**:
+   $$E = c \rho A\, u(x, t)\, \Delta x$$ ($$c$$: nhiệt dung riêng, $$\rho$$: khối lượng riêng, $$A$$: tiết diện thanh).
 2. **Định luật Bảo toàn Năng lượng**:
-   Tốc độ tăng nhiệt năng bên trong lát cắt = (Nhiệt chảy vào ở đầu $x$) $-$ (Nhiệt chảy ra ở đầu $x + \Delta x$) + (Nguồn nhiệt sinh ra bên trong $Q$):
+   Tốc độ tăng nhiệt năng bên trong lát cắt = (Nhiệt chảy vào ở đầu $$x$$) $-$ (Nhiệt chảy ra ở đầu $$x + \Delta x$$) + (Nguồn nhiệt sinh ra bên trong $$Q$$):
    $$\frac{d}{dt}\int_a^b c\rho u\,dx = \phi(a, t) - \phi(b, t) + \int_a^b Q\,dx \implies c\rho u_t = -\frac{\partial \phi}{\partial x} + Q.$$
-3. **Định luật Dẫn nhiệt Fourier ($\phi = -k u_x$)**:
-   Dấu trừ cực kỳ quan trọng: nếu nhiệt độ tăng dần sang phải ($u_x > 0$), nhiệt phải chảy ngược sang **trái** ($\phi < 0$)!
+3. **Định luật Dẫn nhiệt Fourier ($$\phi = -k u_x$$)**:
+   Dấu trừ cực kỳ quan trọng: nếu nhiệt độ tăng dần sang phải ($$u_x > 0$$), nhiệt phải chảy ngược sang **trái** ($$\phi < 0$$)!
 4. **Hợp nhất thành Phương trình Nhiệt & Mở rộng 3D**:
-   Thế $\phi = -k u_x$ cho $u_t = \alpha u_{xx} + \frac{Q}{c\rho}$ với hệ số khuếch tán nhiệt $\alpha = \frac{k}{c\rho} > 0$ (và trong 3D: $u_t = \alpha \nabla^2 u$).
+   Thế $$\phi = -k u_x$$ cho $$u_t = \alpha u_{xx} + \frac{Q}{c\rho}$$ với hệ số khuếch tán nhiệt $$\alpha = \frac{k}{c\rho} > 0$$ (và trong 3D: $$u_t = \alpha \nabla^2 u$$).
 
 ## Mục tiêu
 
@@ -46,12 +46,12 @@ Trong nhiều tài liệu, phương trình nhiệt thường được viết nga
 
 Ý tưởng cốt lõi bắt nguồn từ cân bằng vật lý: nhiệt lượng trong một phần vật thể chỉ thay đổi khi có dòng nhiệt truyền qua biên hoặc có nguồn nhiệt sinh ra bên trong. Khi mật độ dòng nhiệt tỉ lệ với độ dốc nhiệt độ, phương trình cân bằng năng lượng tự động dẫn đến đạo hàm bậc hai theo không gian — dấu hiệu toán học đặc trưng của quá trình khuếch tán.
 
-### Giải thích: Kiểm tra dấu của $u_t = \alpha u_{xx}$ bằng hình học độ cong tại đỉnh nóng và đáy lạnh
+### Giải thích: Kiểm tra dấu của $$u_t = \alpha u_{xx}$$ bằng hình học độ cong tại đỉnh nóng và đáy lạnh
 
-Không cần giải phương trình, bạn vẫn đọc ngay được xu hướng nhiệt độ tại mọi điểm chỉ bằng đạo hàm bậc hai $u_{xx}$ (độ cong của đồ thị $u$ theo $x$):
-- **Tại đỉnh nóng** (ví dụ $u(x) = 100 - (x - 5)^2$ quanh $x = 5$): đồ thị úp xuống (lõm dưới) $\implies u_{xx} = -2 < 0 \implies u_t = \alpha(-2) < 0$: **đỉnh nóng lập tức nguội đi**!
-- **Tại đáy lạnh** (ví dụ $u(x) = 20 + (x - 5)^2$ quanh $x = 5$): đồ thị ngửa lên (lõm trên) $\implies u_{xx} = +2 > 0 \implies u_t = \alpha(+2) > 0$: **đáy lạnh lập tức ấm lên**!
-- **Khi phân bố tuyến tính** ($u(x) = 10 + 4x$): đồ thị là đường thẳng $\implies u_{xx} = 0 \implies u_t = 0$: nhiệt chảy vào bằng đúng nhiệt chảy ra, thanh đạt **trạng thái dừng (steady state)**!
+Không cần giải phương trình, bạn vẫn đọc ngay được xu hướng nhiệt độ tại mọi điểm chỉ bằng đạo hàm bậc hai $$u_{xx}$$ (độ cong của đồ thị $$u$$ theo $$x$$):
+- **Tại đỉnh nóng** (ví dụ $$u(x) = 100 - (x - 5)^2$$ quanh $$x = 5$$): đồ thị úp xuống (lõm dưới) $$\implies u_{xx} = -2 < 0 \implies u_t = \alpha(-2) < 0$$: **đỉnh nóng lập tức nguội đi**!
+- **Tại đáy lạnh** (ví dụ $$u(x) = 20 + (x - 5)^2$$ quanh $$x = 5$$): đồ thị ngửa lên (lõm trên) $$\implies u_{xx} = +2 > 0 \implies u_t = \alpha(+2) > 0$$: **đáy lạnh lập tức ấm lên**!
+- **Khi phân bố tuyến tính** ($$u(x) = 10 + 4x$$): đồ thị là đường thẳng $$\implies u_{xx} = 0 \implies u_t = 0$$: nhiệt chảy vào bằng đúng nhiệt chảy ra, thanh đạt **trạng thái dừng (steady state)**!
 
 ## Khái niệm theo ba cách
 

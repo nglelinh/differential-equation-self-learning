@@ -12,14 +12,14 @@ lesson_type: required
 
 Clap your hands in an open field (3D) and the sound arrives as a crisp snap followed by dead silence. Now drop a pebble into a still pond (2D) and watch: after the leading circular crest passes a floating leaf, the leaf keeps bobbing up and down in a lingering tail! Why does 3D space transmit crisp, echo-free speech and radio signals, whereas 2D flatland would leave every spoken word smeared in a muddled afterglow?
 
-The answer is **Huygens' Principle**, one of the deepest dimensional surprises in mathematical physics: Kirchhoff's formula in 3D depends *only* on the spherical surface $$ |\mathbf{y} - \mathbf{x}| = ct $$, whereas Hadamard's method of descent to 2D integrates over the entire filled disk $$ |\mathbf{y} - \mathbf{x}| \le ct $$!
+The answer is **Huygens' Principle**, one of the deepest dimensional surprises in mathematical physics: Kirchhoff's formula in 3D depends *only* on the spherical surface $$ \vert \mathbf{y} - \mathbf{x}\vert  = ct $$, whereas Hadamard's method of descent to 2D integrates over the entire filled disk $$ \vert \mathbf{y} - \mathbf{x}\vert  \le ct $$!
 
 ## Key ideas: Higher-Dimensional Waves and Huygens' Principle
 
 1. **Multi-Dimensional Laplacian & Rectangular Degeneracy:** On a 2D rectangular membrane $$ [0, a] \times [0, b] $$, separating $$ u_{tt} = c^2(u_{xx} + u_{yy}) $$ yields modes $$ \sin(m\pi x/a)\sin(n\pi y/b) $$ with frequencies $$ \omega_{mn} = c\pi\sqrt{\frac{m^2}{a^2} + \frac{n^2}{b^2}} $$. On a square ($$ a = b $$), distinct pairs like $$ (1, 2) $$ and $$ (2, 1) $$ share the exact same frequency—creating *degenerate* nodal patterns (Chladni figures)!
 2. **Spherical Symmetry Reduction (3D Reduces to 1D!):** For a radially symmetric 3D wave $$ u(r, t) $$, setting $$ w(r, t) = r\,u(r, t) $$ transforms $$ u_{tt} = c^2\left(u_{rr} + \frac{2}{r}u_r\right) $$ identically into the 1D wave equation $$ w_{tt} = c^2 w_{rr} $$, revealing the exact $$ 1/r $$ geometric amplitude decay of spherical waves!
 3. **Kirchhoff's Formula (3D — Sharp Huygens' Principle):** In $$ \mathbb{R}^3 $$, $$ u(\mathbf{x}, t) $$ depends *solely* on initial data on the thin spherical shell $$ \partial B(\mathbf{x}, ct) $$. Once the trailing edge of a localized pulse passes, $$ u $$ returns to *exact zero*.
-4. **Poisson's Formula via Method of Descent (2D — Lingering Tail):** Viewing a 2D wave as a $$ z $$-independent 3D wave projects the spherical shell onto the *entire interior* of the 2D disk $$ B(\mathbf{x}, ct) $$ with kernel $$ \frac{1}{\sqrt{c^2 t^2 - |\mathbf{x} - \mathbf{y}|^2}} $$, creating a permanent decaying wake behind every 2D wavefront!
+4. **Poisson's Formula via Method of Descent (2D — Lingering Tail):** Viewing a 2D wave as a $$ z $$-independent 3D wave projects the spherical shell onto the *entire interior* of the 2D disk $$ B(\mathbf{x}, ct) $$ with kernel $$ \frac{1}{\sqrt{c^2 t^2 - \vert \mathbf{x} - \mathbf{y}\vert ^2}} $$, creating a permanent decaying wake behind every 2D wavefront!
 
 ### Worked example: Degenerate Chladni Modes on a Square Membrane and 3D Radial Decay
 

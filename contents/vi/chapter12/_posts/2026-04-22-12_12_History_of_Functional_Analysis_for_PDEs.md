@@ -13,14 +13,14 @@ Cuối thế kỷ XIX, giải tích cổ điển rơi vào một cuộc khủng 
 
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử khai sinh Giải tích Hàm cho PDE
 
-1. **Lebesgue (1902) & Riesz–Fischer (1907) — Tích phân mới và Sự đầy đủ của $L^p$**:
-   Tích phân Riemann bị "thủng lỗ" khi lấy giới hạn dãy hàm; tích phân Lebesgue lấp kín mọi lỗ hổng ấy để tạo ra các không gian Banach/Hilbert đầy đủ $L^p$.
+1. **Lebesgue (1902) & Riesz–Fischer (1907) — Tích phân mới và Sự đầy đủ của $$L^p$$**:
+   Tích phân Riemann bị "thủng lỗ" khi lấy giới hạn dãy hàm; tích phân Lebesgue lấp kín mọi lỗ hổng ấy để tạo ra các không gian Banach/Hilbert đầy đủ $$L^p$$.
 2. **Hilbert (1900–1910) — Cứu vãn Nguyên lý Dirichlet & Lý thuyết Phổ**:
    David Hilbert phục hồi phương pháp trực tiếp của phép tính biến phân và hình học hóa không gian vô hạn chiều (không gian Hilbert) để phân tích toán tử tích phân và phương trình elliptic.
-3. **Sergei Sobolev (1936–1938) — Đạo hàm yếu và Không gian Sobolev $W^{k,p}$**:
+3. **Sergei Sobolev (1936–1938) — Đạo hàm yếu và Không gian Sobolev $$W^{k,p}$$**:
    Thay vì đòi hỏi hàm khả vi cổ điển tại từng điểm, Sobolev định nghĩa đạo hàm qua công thức tích phân từng phần với hàm thử—tạo ra ngôi nhà đúng nghĩa cho nghiệm yếu của PDE.
 4. **Laurent Schwartz (1945–1950) & Lax–Milgram (1954) — Phân phối và Khung Biến phân Hiện đại**:
-   Schwartz hợp thức hóa hàm delta Dirac thành lý thuyết phân phối $\mathcal{D}'$, còn Peter Lax và Arthur Milgram biến việc chứng minh tồn tại–duy nhất nghiệm PDE elliptic thành bài toán kiểm tra tính liên tục và tính cưỡng bức trên không gian Hilbert!
+   Schwartz hợp thức hóa hàm delta Dirac thành lý thuyết phân phối $$\mathcal{D}'$$, còn Peter Lax và Arthur Milgram biến việc chứng minh tồn tại–duy nhất nghiệm PDE elliptic thành bài toán kiểm tra tính liên tục và tính cưỡng bức trên không gian Hilbert!
 
 ## Mục tiêu
 Bài này trình bày sự hình thành của giải tích hàm như ngôn ngữ chuẩn của lý thuyết phương trình đạo hàm riêng (PDE) hiện đại. Qua đó, sinh viên thấy được bước chuyển của Chương 12 từ công thức tường minh và đạo hàm cổ điển sang không gian hàm, cấu trúc yếu, tính compact và lý thuyết toán tử.
@@ -31,10 +31,10 @@ Sinh viên cần nắm các nội dung chính của Chương 12, bao gồm khôn
 ## Câu chuyện mở màn
 Tại Moscow vào giữa thập niên 1930, Sergei Sobolev đối mặt với nhiều phương trình có ý nghĩa vật lý rõ ràng nhưng không có nghiệm cổ điển vì nghiệm thực tế không đủ trơn. Nếu giữ chặt định nghĩa đạo hàm cổ điển, hàng loạt bài toán về lan truyền sóng, đàn hồi và trường vật lý sẽ bị loại bỏ ngay từ đầu, bất chấp trực giác vật lý cho thấy chúng hoàn toàn xác định.
 
-Sobolev đã đề xuất một cách tiếp cận mới: thay vì hỏi hàm có đạo hàm cổ điển tại từng điểm hay không, hãy xem đạo hàm có thể được hiểu thông qua tích phân với các hàm thử trơn hay không. Chẳng hạn, hàm $$u(x)=|x|$$ không có đạo hàm cổ điển tại $$x=0$$, nhưng theo nghĩa yếu nó vẫn mang đầy đủ thông tin đạo hàm để tham gia vào PDE. Từ bước ngoặt đó, không gian $$L^p$$, không gian Sobolev, nghiệm yếu và lý thuyết phân bố dần gắn kết với nhau. Chương 12 vì thế không phải là bước rẽ sang toán trừu tượng tách rời PDE, mà là sự mở rộng chính khái niệm nghiệm để các bài toán vật lý được xử lý chặt chẽ.
+Sobolev đã đề xuất một cách tiếp cận mới: thay vì hỏi hàm có đạo hàm cổ điển tại từng điểm hay không, hãy xem đạo hàm có thể được hiểu thông qua tích phân với các hàm thử trơn hay không. Chẳng hạn, hàm $$u(x)=\vert x\vert $$ không có đạo hàm cổ điển tại $$x=0$$, nhưng theo nghĩa yếu nó vẫn mang đầy đủ thông tin đạo hàm để tham gia vào PDE. Từ bước ngoặt đó, không gian $$L^p$$, không gian Sobolev, nghiệm yếu và lý thuyết phân bố dần gắn kết với nhau. Chương 12 vì thế không phải là bước rẽ sang toán trừu tượng tách rời PDE, mà là sự mở rộng chính khái niệm nghiệm để các bài toán vật lý được xử lý chặt chẽ.
 
 
-### Giải thích: Phản ví dụ kinh điển của Weierstrass phơi bày "lỗ hổng" của không gian $C^1$
+### Giải thích: Phản ví dụ kinh điển của Weierstrass phơi bày "lỗ hổng" của không gian $$C^1$$
 
 #### Video ngắn: Lỗ Hổng Weierstrass & Sự Ra Đời Của Không Gian Hilbert
 
@@ -42,11 +42,11 @@ Sobolev đã đề xuất một cách tiếp cận mới: thay vì hỏi hàm c�
 
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vì sao nguyên lý biến phân cần tính đầy đủ của không gian Sobolev H¹.
 
-Xét bài toán cực tiểu hóa phiếm hàm năng lượng sau trên các hàm khả vi liên tục $u \in C^1([-1, 1])$ thỏa mãn $u(-1) = -1$ và $u(1) = 1$:
+Xét bài toán cực tiểu hóa phiếm hàm năng lượng sau trên các hàm khả vi liên tục $$u \in C^1([-1, 1])$$ thỏa mãn $$u(-1) = -1$$ và $$u(1) = 1$$:
 $$I(u) = \int_{-1}^{1} x^2 \big(u'(x)\big)^2\,dx \ge 0.$$
-1. **Dựng dãy hàm trơn tiến gần $0$**: Chọn $u_n(x) = \frac{\arctan(nx)}{\arctan(n)}$. Dễ thấy $u_n(-1) = -1$, $u_n(1) = 1$, và:
+1. **Dựng dãy hàm trơn tiến gần $0$**: Chọn $$u_n(x) = \frac{\arctan(nx)}{\arctan(n)}$$. Dễ thấy $$u_n(-1) = -1$$, $$u_n(1) = 1$$, và:
    $$I(u_n) = \frac{1}{(\arctan n)^2} \int_{-1}^1 \frac{n^2 x^2}{(1 + n^2 x^2)^2}\,dx \le \frac{1}{(\arctan n)^2} \int_{-1}^1 \frac{1}{1 + n^2 x^2}\,dx = \frac{2}{n\,\arctan n} \xrightarrow{n\to\infty} \mathbf{0}.$$
-2. **Nghịch lý**: Cận dưới đúng $\inf I(u) = 0$, nhưng **không có bất kỳ hàm $C^1$ nào đạt $I(u) = 0$** (vì $x^2(u')^2 = 0 \implies u' = 0$ ngoài $0$, buộc hàm phải là hàm bậc thang nhảy gián đoạn $\operatorname{sgn}(x)$)! Chính nghịch lý này thôi thúc toán học phát minh không gian đầy đủ $L^p$ và $W^{k,p}$.
+2. **Nghịch lý**: Cận dưới đúng $$\inf I(u) = 0$$, nhưng **không có bất kỳ hàm $$C^1$$ nào đạt $$I(u) = 0$$** (vì $$x^2(u')^2 = 0 \implies u' = 0$$ ngoài $0$, buộc hàm phải là hàm bậc thang nhảy gián đoạn $$\operatorname{sgn}(x)$$)! Chính nghịch lý này thôi thúc toán học phát minh không gian đầy đủ $$L^p$$ và $$W^{k,p}$$.
 ## Mạch truyện lớn
 Tiến trình phát triển của chủ đề này đi từ phương trình tích phân và không gian Hilbert tới đạo hàm yếu, phân bố và giải tích hàm cho PDE. Hilbert, Riesz, Banach, Sobolev, Schwartz cùng nhiều nhà toán học khác đã xây dựng khuôn khổ trong đó chuẩn, tính trực giao và tính chất toán tử giữ vai trò quan trọng ngang với các công thức vi phân cổ điển.
 
@@ -75,7 +75,7 @@ Tiến trình phát triển của chủ đề này đi từ phương trình tíc
 ## Những cảnh đáng nhớ
 Tích phân theo độ đo Lebesgue đã thay đổi khái niệm khả tích: một hàm không còn phải trơn hay liên tục từng khúc theo nghĩa Riemann mới có thể tham gia vào giải tích. Trên nền tảng đó, Fréchet, Hilbert, Riesz và Banach xây dựng ngôn ngữ không gian trừu tượng, đưa chuẩn, tính đầy đủ và toán tử trở thành đối tượng trung tâm thay cho từng phép tính đạo hàm riêng lẻ.
 
-Tiếp đó, các bài toán PDE buộc ngôn ngữ này phải xử lý các nghiệm không trơn. Sobolev và Schwartz định nghĩa lại đạo hàm và số hạng nguồn theo nghĩa yếu, giúp những đối tượng như $$|x|$$ hay hàm delta Dirac được khảo sát chính thống. Lax và Milgram đưa ra định lý tồn tại trừu tượng ngắn gọn: đặt bài toán vào đúng không gian và kiểm tra tính cưỡng bức, ta thu được nghiệm duy nhất. Lý thuyết chính quy giữa thế kỷ XX hoàn thiện cầu nối từ nghiệm yếu sang nghiệm trơn, khiến nghiệm yếu trở thành điểm khởi đầu chuẩn mực cho phân tích PDE.
+Tiếp đó, các bài toán PDE buộc ngôn ngữ này phải xử lý các nghiệm không trơn. Sobolev và Schwartz định nghĩa lại đạo hàm và số hạng nguồn theo nghĩa yếu, giúp những đối tượng như $$\vert x\vert $$ hay hàm delta Dirac được khảo sát chính thống. Lax và Milgram đưa ra định lý tồn tại trừu tượng ngắn gọn: đặt bài toán vào đúng không gian và kiểm tra tính cưỡng bức, ta thu được nghiệm duy nhất. Lý thuyết chính quy giữa thế kỷ XX hoàn thiện cầu nối từ nghiệm yếu sang nghiệm trơn, khiến nghiệm yếu trở thành điểm khởi đầu chuẩn mực cho phân tích PDE.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 12 đánh dấu thời điểm lý thuyết PDE bước vào giai đoạn hiện đại, cho thấy việc chọn đúng không gian hàm quan trọng ngang với bản thân phương trình.
@@ -95,7 +95,7 @@ Bối cảnh lịch sử này cũng giúp tháo gỡ một hiểu nhầm phổ b
 ## Tóm tắt kiến thức toán học
 - Giải tích hàm cho PDE hình thành khi khái niệm nghiệm cổ điển tỏ ra quá hẹp trước nhiều bài toán vật lý có ý nghĩa.
 - Tư tưởng chủ đạo là chuyển sang không gian hàm, đạo hàm yếu và nghiệm yếu để giữ vững các ước lượng và cấu trúc toán học.
-- Ví dụ tiêu biểu là hàm $$u(x)=|x|$$, minh họa một đối tượng không khả vi cổ điển tại gốc nhưng vẫn được xử lý tự nhiên trong khuôn khổ Sobolev và phân bố.
+- Ví dụ tiêu biểu là hàm $$u(x)=\vert x\vert $$, minh họa một đối tượng không khả vi cổ điển tại gốc nhưng vẫn được xử lý tự nhiên trong khuôn khổ Sobolev và phân bố.
 
 ## Tài liệu tham khảo
 - Brezis, *Functional Analysis, Sobolev Spaces and Partial Differential Equations*. Tài liệu hiện đại trình bày trực tiếp các ý tưởng cốt lõi của chương.

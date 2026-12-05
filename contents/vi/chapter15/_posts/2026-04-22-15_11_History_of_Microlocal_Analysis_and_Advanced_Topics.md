@@ -9,16 +9,16 @@ categories:
 - chapter15
 ---
 
-Vào cuối thập niên 1960, hai trường phái toán học độc lập ở hai đầu thế giới—Mikio Sato tại Nhật Bản và Lars Hörmander tại Thụy Điển—cùng đi tới một bước nhảy nhận thức làm rung chuyển toàn bộ giải tích PDE: chỉ hỏi một hàm *không trơn tại điểm $x$ nào* là chưa đủ; ta phải hỏi nó **không trơn theo hướng tần số $\xi$ nào**! Từ khám phá ấy ra đời **Phân tích Vi địa phương (Microlocal Analysis)**—đỉnh cao hiện đại nối liền PDE, hình học symplectic, cơ học lượng tử và chụp cắt lớp y khoa CT!
+Vào cuối thập niên 1960, hai trường phái toán học độc lập ở hai đầu thế giới—Mikio Sato tại Nhật Bản và Lars Hörmander tại Thụy Điển—cùng đi tới một bước nhảy nhận thức làm rung chuyển toàn bộ giải tích PDE: chỉ hỏi một hàm *không trơn tại điểm $$x$$ nào* là chưa đủ; ta phải hỏi nó **không trơn theo hướng tần số $$\xi$$ nào**! Từ khám phá ấy ra đời **Phân tích Vi địa phương (Microlocal Analysis)**—đỉnh cao hiện đại nối liền PDE, hình học symplectic, cơ học lượng tử và chụp cắt lớp y khoa CT!
 
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử của Phân tích Vi địa phương
 
-1. **Sato (1969) & Hörmander (1970) — Tập Mặt sóng (Wave Front Set $\operatorname{WF}(u)$)**:
-   Nâng cấp giá kỳ dị $\operatorname{sing\,supp}(u) \subset \mathbb{R}^n$ lên không gian pha $T^*\mathbb{R}^n \setminus 0$: mỗi kỳ dị giờ có cả **vị trí $x$ lẫn hướng dao động $\xi$**!
+1. **Sato (1969) & Hörmander (1970) — Tập Mặt sóng (Wave Front Set $$\operatorname{WF}(u)$$)**:
+   Nâng cấp giá kỳ dị $$\operatorname{sing\,supp}(u) \subset \mathbb{R}^n$$ lên không gian pha $$T^*\mathbb{R}^n \setminus 0$$: mỗi kỳ dị giờ có cả **vị trí $$x$$ lẫn hướng dao động $$\xi$$**!
 2. **Hörmander & Duistermaat (1971–1972) — Toán tử Tích phân Fourier (FIO) & Lan truyền Kỳ dị**:
    Chứng minh định lý kiệt xuất: kỳ dị của nghiệm phương trình sóng hay PDE hyperbolic không lan tỏa ngẫu nhiên mà **trượt chính xác dọc theo các đường lưỡng đặc trưng (bicharacteristics)**—tức các tia sáng của quang học hình học!
-3. **Weyl (1911) $\to$ Hörmander (1968) & Duistermaat–Guillemin (1975) — Tiệm cận Phổ**:
-   Dùng FIO cho toán tử sóng $e^{it\sqrt{-\Delta}}$ để chứng minh công thức Weyl sắc bén với phần dư tối ưu, kết nối phổ giá trị riêng với độ dài các đường trắc địa tuần hoàn ("Liệu có nghe được hình dáng của cái trống không?").
+3. **Weyl (1911) $$\to$$ Hörmander (1968) & Duistermaat–Guillemin (1975) — Tiệm cận Phổ**:
+   Dùng FIO cho toán tử sóng $$e^{it\sqrt{-\Delta}}$$ để chứng minh công thức Weyl sắc bén với phần dư tối ưu, kết nối phổ giá trị riêng với độ dài các đường trắc địa tuần hoàn ("Liệu có nghe được hình dáng của cái trống không?").
 4. **Calderón (1980), Uhlmann & Kỷ nguyên Bài toán Ngược Vi cục bộ**:
    Ứng dụng phân tích vi địa phương vào chụp ảnh y khoa CT, địa chấn và bài toán Calderón (EIT), xác định chính xác ranh giới mô nào nhìn thấy được hay bị mù trong ảnh cắt lớp!
 
@@ -38,13 +38,13 @@ Xét hàm bậc thang có một bước nhảy tại $$x=0$$. Theo nghĩa cổ �
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1512-hormander-history.mp4"></video>
 
-### Giải thích: So sánh Giá kỳ dị cổ điển và Tập Mặt sóng $\operatorname{WF}$ của một cạnh nhảy 2D
+### Giải thích: So sánh Giá kỳ dị cổ điển và Tập Mặt sóng $$\operatorname{WF}$$ của một cạnh nhảy 2D
 
-Xét ảnh đen–trắng 2D có một bờ cạnh thẳng đứng dọc trục $y$: $u(x_1, x_2) = H(x_1)$ (bằng $0$ bên trái $x_1 < 0$, bằng $1$ bên phải $x_1 > 0$):
-1. **Giá kỳ dị cổ điển ($\operatorname{sing\,supp}(u)$)**:
-   Chỉ nói được rằng hàm không trơn trên toàn đường thẳng $x_1 = 0$: $\operatorname{sing\,supp}(u) = \{(0, x_2) : x_2 \in \mathbb{R}\}$.
-2. **Tập Mặt sóng vi địa phương ($\operatorname{WF}(u)$)**:
-   Theo hướng dọc $x_2$, hàm $u$ hoàn toàn hằng số (trơn vô hạn!), nên biến đổi Fourier tắt siêu nhanh theo mọi hướng có $\xi_2 \neq 0$. Kỳ dị **chỉ xảy ra theo hướng ngang vuông góc với bờ cạnh**:
+Xét ảnh đen–trắng 2D có một bờ cạnh thẳng đứng dọc trục $$y$$: $$u(x_1, x_2) = H(x_1)$$ (bằng $0$ bên trái $$x_1 < 0$$, bằng $1$ bên phải $$x_1 > 0$$):
+1. **Giá kỳ dị cổ điển ($$\operatorname{sing\,supp}(u)$$)**:
+   Chỉ nói được rằng hàm không trơn trên toàn đường thẳng $$x_1 = 0$$: $$\operatorname{sing\,supp}(u) = \{(0, x_2) : x_2 \in \mathbb{R}\}$$.
+2. **Tập Mặt sóng vi địa phương ($$\operatorname{WF}(u)$$)**:
+   Theo hướng dọc $$x_2$$, hàm $$u$$ hoàn toàn hằng số (trơn vô hạn!), nên biến đổi Fourier tắt siêu nhanh theo mọi hướng có $$\xi_2 \neq 0$$. Kỳ dị **chỉ xảy ra theo hướng ngang vuông góc với bờ cạnh**:
    $$\operatorname{WF}(u) = \big\{((0, x_2),\; (\xi_1, 0)) : x_2 \in \mathbb{R},\; \xi_1 \neq 0\big\}!$$
    Chỉ một dòng ký hiệu đã ghi lại trọn vẹn cả **vị trí** lẫn **pháp tuyến của cạnh ảnh**!
 ## Mạch truyện lớn

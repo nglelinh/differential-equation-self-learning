@@ -18,15 +18,15 @@ Với phương trình nhiệt (Chương 9), ta chứng minh tính duy nhất ngh
 
 1. **Hàm Năng lượng của Sóng 1D**:
    $$E(t) = \frac{1}{2}\int_0^L \big(u_t^2 + c^2 u_x^2\big)\,dx \ge 0$$
-   gồm động năng ($\frac{1}{2}\int u_t^2\,dx$) và thế năng đàn hồi ($\frac{1}{2}\int c^2 u_x^2\,dx$).
-2. **Định luật Bảo toàn Năng lượng ($E'(t) = 0$)**:
-   Lấy đạo hàm theo $t$, tích phân từng phần và thay $u_{tt} = c^2 u_{xx}$ cho:
+   gồm động năng ($$\frac{1}{2}\int u_t^2\,dx$$) và thế năng đàn hồi ($$\frac{1}{2}\int c^2 u_x^2\,dx$$).
+2. **Định luật Bảo toàn Năng lượng ($$E'(t) = 0$$)**:
+   Lấy đạo hàm theo $$t$$, tích phân từng phần và thay $$u_{tt} = c^2 u_{xx}$$ cho:
    $$E'(t) = \big[c^2 u_t u_x\big]_0^L.$$
-   Với biên cố định ($u_t = 0$) hoặc biên tự do ($u_x = 0$), vế biên triệt tiêu $\implies E'(t) = 0 \implies E(t) = E(0)$ không đổi mãi mãi!
+   Với biên cố định ($$u_t = 0$$) hoặc biên tự do ($$u_x = 0$$), vế biên triệt tiêu $$\implies E'(t) = 0 \implies E(t) = E(0)$$ không đổi mãi mãi!
 3. **Chứng minh Tính Duy nhất Nghiệm trong 4 dòng**:
-   Xét hiệu hai nghiệm $w = u_1 - u_2$: $w(x, 0) = 0,\; w_t(x, 0) = 0 \implies E_w(0) = 0 \implies E_w(t) = 0 \implies w_t \equiv 0, w_x \equiv 0 \implies w \equiv 0$!
-4. **Sóng có ma sát ($u_{tt} + \gamma u_t = c^2 u_{xx}$, $\gamma > 0$)**:
-   Khi có lực cản, $E'(t) = -\gamma \int_0^L u_t^2\,dx \le 0$ — năng lượng giảm dần (tiêu tán), tính duy nhất vẫn giữ nguyên hoàn toàn!
+   Xét hiệu hai nghiệm $$w = u_1 - u_2$$: $$w(x, 0) = 0,\; w_t(x, 0) = 0 \implies E_w(0) = 0 \implies E_w(t) = 0 \implies w_t \equiv 0, w_x \equiv 0 \implies w \equiv 0$$!
+4. **Sóng có ma sát ($$u_{tt} + \gamma u_t = c^2 u_{xx}$$, $$\gamma > 0$$)**:
+   Khi có lực cản, $$E'(t) = -\gamma \int_0^L u_t^2\,dx \le 0$$ — năng lượng giảm dần (tiêu tán), tính duy nhất vẫn giữ nguyên hoàn toàn!
 
 ## Mục tiêu
 
@@ -48,11 +48,11 @@ Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Khác với phương trình nhiệt vốn làm tiêu tán năng lượng theo thời gian, phương trình sóng thuần nhất chuyển hóa qua lại giữa động năng và thế năng đàn hồi mà không làm thất thoát tổng năng lượng. Chính định luật bảo toàn này mang lại phép chứng minh tính duy nhất ngắn gọn và chặt chẽ.
 
-### Giải thích: Kiểm chứng trực tiếp bảo toàn năng lượng $E(t) = \text{hằng số}$ trên 1 sóng đứng $u(x, t) = A\cos(\omega t)\sin(kx)$
+### Giải thích: Kiểm chứng trực tiếp bảo toàn năng lượng $$E(t) = \text{hằng số}$$ trên 1 sóng đứng $$u(x, t) = A\cos(\omega t)\sin(kx)$$
 
-Với $L = \pi$, $k = 1$, $\omega = c$ (tức $u(x, t) = A\cos(ct)\sin x$):
-1. Tính các đạo hàm: $u_t = -Ac\sin(ct)\sin x$, $u_x = A\cos(ct)\cos x$.
-2. Tính động năng $K(t)$ và thế năng $U(t)$ (nhớ $\int_0^\pi \sin^2 x\,dx = \int_0^\pi \cos^2 x\,dx = \frac{\pi}{2}$):
+Với $$L = \pi$$, $$k = 1$$, $$\omega = c$$ (tức $$u(x, t) = A\cos(ct)\sin x$$):
+1. Tính các đạo hàm: $$u_t = -Ac\sin(ct)\sin x$$, $$u_x = A\cos(ct)\cos x$$.
+2. Tính động năng $$K(t)$$ và thế năng $$U(t)$$ (nhớ $$\int_0^\pi \sin^2 x\,dx = \int_0^\pi \cos^2 x\,dx = \frac{\pi}{2}$$):
    $$K(t) = \frac{1}{2}\int_0^\pi A^2 c^2 \sin^2(ct)\sin^2 x\,dx = \frac{\pi}{4} A^2 c^2 \sin^2(ct),$$
    $$U(t) = \frac{1}{2} c^2 \int_0^\pi A^2 \cos^2(ct)\cos^2 x\,dx = \frac{\pi}{4} A^2 c^2 \cos^2(ct).$$
 3. **Cộng tổng năng lượng**:

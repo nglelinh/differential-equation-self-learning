@@ -10,20 +10,20 @@ categories:
 lesson_type: optional
 ---
 
-Nhìn vào công thức của một tầng mạng Fourier Neural Operator (FNO): biến đổi FFT dữ liệu sang miền tần số, nhân với một ma trận trọng số học được $R(\xi)$, rồi biến đổi ngược IFFT! Dưới con mắt của Chương 14, FNO không hề là một "hộp đen bí ẩn"—nó chính là một **toán tử giả vi phân (hoặc bộ nhân Fourier) có ký hiệu được học trực tiếp từ dữ liệu**! Kết nối này mở ra cách thiết kế kiến trúc AI vật lý vừa tiết kiệm tham số, vừa đảm bảo tính bị chặn trên không gian Sobolev $H^s$.
+Nhìn vào công thức của một tầng mạng Fourier Neural Operator (FNO): biến đổi FFT dữ liệu sang miền tần số, nhân với một ma trận trọng số học được $$R(\xi)$$, rồi biến đổi ngược IFFT! Dưới con mắt của Chương 14, FNO không hề là một "hộp đen bí ẩn"—nó chính là một **toán tử giả vi phân (hoặc bộ nhân Fourier) có ký hiệu được học trực tiếp từ dữ liệu**! Kết nối này mở ra cách thiết kế kiến trúc AI vật lý vừa tiết kiệm tham số, vừa đảm bảo tính bị chặn trên không gian Sobolev $$H^s$$.
 
 ## Kiến thức cần nhớ: Bốn trụ cột nối Toán tử Giả vi phân với Neural Operators
 
 ![Toán tử Giả vi phân (PDO) trong Xử lý Ảnh & Tomographic]({{ site.imgurl }}/chapter_img/modern_apps/ma_14_pdo_imaging.svg)
 
 1. **Tầng FNO như Toán tử Giả vi phân Hệ số Hằng**:
-   Phép toán $\mathcal{F}^{-1}\big(R(\xi)\widehat{u}(\xi)\big)$ chính là $\operatorname{Op}(R)$ với ký hiệu chỉ phụ thuộc $\xi$. Cắt cụt tần số cao $|\xi| \le k_{\max}$ hoạt động như một toán tử làm trơn thuộc $\Psi^{-\infty}$!
-2. **Ký hiệu Phụ thuộc Không gian $p(x, \xi)$ và Kiến trúc Đa thang**:
-   Khi môi trường vật lý không đồng nhất (như đá địa chất hay vật liệu composite), một bộ nhân hằng không đủ; ta cần tổng các nhánh điều biến không gian $\sum_j a_j(x)\mathcal{F}^{-1}(R_j(\xi)\widehat{u}(\xi))$—xấp xỉ hạng thấp của ký hiệu đầy đủ $p(x, \xi)$!
-3. **Bậc $m$ của Ký hiệu quyết định Không gian Nguồn–Đích**:
-   Theo Định lý Calderón–Vaillancourt và tính bị chặn Sobolev, nếu ký hiệu học được suy giảm như $\langle\xi\rangle^m$ thì toán tử ánh xạ liên tục $H^s \to H^{s-m}$—giúp chẩn đoán ngay mô hình đang học toán tử làm trơn ($m < 0$) hay toán tử vi phân ($m > 0$).
+   Phép toán $$\mathcal{F}^{-1}\big(R(\xi)\widehat{u}(\xi)\big)$$ chính là $$\operatorname{Op}(R)$$ với ký hiệu chỉ phụ thuộc $$\xi$$. Cắt cụt tần số cao $$|\xi| \le k_{\max}$$ hoạt động như một toán tử làm trơn thuộc $$\Psi^{-\infty}$$!
+2. **Ký hiệu Phụ thuộc Không gian $$p(x, \xi)$$ và Kiến trúc Đa thang**:
+   Khi môi trường vật lý không đồng nhất (như đá địa chất hay vật liệu composite), một bộ nhân hằng không đủ; ta cần tổng các nhánh điều biến không gian $$\sum_j a_j(x)\mathcal{F}^{-1}(R_j(\xi)\widehat{u}(\xi))$$—xấp xỉ hạng thấp của ký hiệu đầy đủ $$p(x, \xi)$$!
+3. **Bậc $$m$$ của Ký hiệu quyết định Không gian Nguồn–Đích**:
+   Theo Định lý Calderón–Vaillancourt và tính bị chặn Sobolev, nếu ký hiệu học được suy giảm như $$\langle\xi\rangle^m$$ thì toán tử ánh xạ liên tục $$H^s \to H^{s-m}$$—giúp chẩn đoán ngay mô hình đang học toán tử làm trơn ($$m < 0$$) hay toán tử vi phân ($$m > 0$$).
 4. **Parametrix Học được làm Bộ Tiền điều kiện (Neural Preconditioners)**:
-   Thay vì ép mạng thay thế hoàn toàn bộ giải PDE, xu hướng tiên tiến nhất là dùng mạng học một **parametrix xấp xỉ** $Q_\theta \approx P^{-1}$ rồi dùng $Q_\theta$ làm bộ tiền điều kiện cho phương pháp lặp GMRES/CG đạt độ chính xác máy $10^{-12}$!
+   Thay vì ép mạng thay thế hoàn toàn bộ giải PDE, xu hướng tiên tiến nhất là dùng mạng học một **parametrix xấp xỉ** $$Q_\theta \approx P^{-1}$$ rồi dùng $$Q_\theta$$ làm bộ tiền điều kiện cho phương pháp lặp GMRES/CG đạt độ chính xác máy $10^{-12}$!
 
 ## Mục tiêu
 
@@ -46,21 +46,21 @@ Kovachki và cộng sự (*JMLR* 2023) đã mô tả FNO như một họ toán t
 Các công trình này trở nên dễ tiếp cận hơn nhiều khi người học đã nắm lớp ký hiệu $$S^m_{\rho,\delta}$$ và cách xây dựng parametrix. Về bản chất, việc học toán tử nghịch đảo của một toán tử elliptic từ dữ liệu chính là nỗ lực xấp xỉ một parametrix.
 
 
-### Giải thích: Đọc trực tiếp ký hiệu $p(x, \xi)$ của một tầng FNO điều biến không gian
+### Giải thích: Đọc trực tiếp ký hiệu $$p(x, \xi)$$ của một tầng FNO điều biến không gian
 
 Xét một tầng học toán tử 1D đơn giản kết hợp hai nhánh không gian–tần số:
 $$(Tu)(x) = a_1(x)\,\mathcal{F}^{-1}\!\left(\frac{1}{1 + \xi^2}\widehat{u}(\xi)\right)(x) + a_2(x)\,\mathcal{F}^{-1}\!\left(\frac{i\xi}{1 + \xi^2}\widehat{u}(\xi)\right)(x).$$
 1. **Ký hiệu tương đương của tầng mạng**:
    $$p(x, \xi) = \frac{a_1(x) + i\xi\,a_2(x)}{1 + \xi^2}.$$
-2. **Xác định bậc ký hiệu khi $|\xi| \to \infty$**:
-   - Nhánh 1 suy giảm như $O(|\xi|^{-2}) \in S^{-2}$ (tăng 2 bậc trơn).
-   - Nhánh 2 suy giảm như $O(|\xi|^{-1}) \in S^{-1}$ (tăng 1 bậc trơn).
-   - Toàn tầng là một $\Psi$DO bậc $m = \mathbf{-1}$, nên nó ánh xạ liên tục từ $L^2(\mathbb{R})$ vào $H^1(\mathbb{R})$—giải thích chính xác bằng ngôn ngữ $\Psi$DO tại sao tầng FNO tự động tạo ra đầu ra mượt mà!
+2. **Xác định bậc ký hiệu khi $$\vert \xi\vert  \to \infty$$**:
+   - Nhánh 1 suy giảm như $$O(\vert \xi\vert ^{-2}) \in S^{-2}$$ (tăng 2 bậc trơn).
+   - Nhánh 2 suy giảm như $$O(\vert \xi\vert ^{-1}) \in S^{-1}$$ (tăng 1 bậc trơn).
+   - Toàn tầng là một $$\Psi$$DO bậc $$m = \mathbf{-1}$$, nên nó ánh xạ liên tục từ $$L^2(\mathbb{R})$$ vào $$H^1(\mathbb{R})$$—giải thích chính xác bằng ngôn ngữ $$\Psi$$DO tại sao tầng FNO tự động tạo ra đầu ra mượt mà!
 ## Khái niệm then chốt
 
 ### Ký hiệu và bộ nhân học được
 
-Toán tử $$Au=\mathcal{F}^{-1}\bigl(a(\xi)\hat u(\xi)\bigr)$$ là trường hợp hệ số hằng của một ΨDO cấp $$m$$ khi $$a\in S^m$$. Một lớp FNO cắt cụt $$a$$ trên một miền tần số thấp và cho phép ký hiệu phụ thuộc theo kênh. Việc huấn luyện $$a$$ trên các cặp dữ liệu $$(u,Au)$$ chính là bài toán nhận dạng ký hiệu. Nếu toán tử mục tiêu là $$(-\Delta+1)^{-1}$$, ký hiệu học được cần có dạng xấp xỉ $$(|\xi|^2+1)^{-1}$$ trên dải tần đã phân giải và không được tăng như một lũy thừa dương của $$|\xi|$$.
+Toán tử $$Au=\mathcal{F}^{-1}\bigl(a(\xi)\hat u(\xi)\bigr)$$ là trường hợp hệ số hằng của một ΨDO cấp $$m$$ khi $$a\in S^m$$. Một lớp FNO cắt cụt $$a$$ trên một miền tần số thấp và cho phép ký hiệu phụ thuộc theo kênh. Việc huấn luyện $$a$$ trên các cặp dữ liệu $$(u,Au)$$ chính là bài toán nhận dạng ký hiệu. Nếu toán tử mục tiêu là $$(-\Delta+1)^{-1}$$, ký hiệu học được cần có dạng xấp xỉ $$(\vert \xi\vert ^2+1)^{-1}$$ trên dải tần đã phân giải và không được tăng như một lũy thừa dương của $$\vert \xi\vert $$.
 
 ### Phép hợp thành và xếp chồng các lớp
 
@@ -88,7 +88,7 @@ Các kiến trúc như Geo-FNO và convolutional neural operator đều nhằm k
 
 ### Ví dụ 1: Ký hiệu thế Bessel
 
-Toán tử $$(I-\Delta)^{-s/2}$$ có ký hiệu $$(1+|\xi|^2)^{-s/2}\in S^{-s}$$. Một lớp phổ tuyến tính được huấn luyện trên ánh xạ này cần tái tạo được dạng hàm hướng kính đó. Việc vẽ đồ thị $$|R_\xi|$$ theo $$|\xi|$$ trên thang log-log là một cách kiểm chứng trực quan thuộc bài tập về lớp ký hiệu.
+Toán tử $$(I-\Delta)^{-s/2}$$ có ký hiệu $$(1+\vert \xi\vert ^2)^{-s/2}\in S^{-s}$$. Một lớp phổ tuyến tính được huấn luyện trên ánh xạ này cần tái tạo được dạng hàm hướng kính đó. Việc vẽ đồ thị $$\vert R_\xi\vert $$ theo $$\vert \xi\vert $$ trên thang log-log là một cách kiểm chứng trực quan thuộc bài tập về lớp ký hiệu.
 
 ### Ví dụ 2: Hạn chế trên hệ số không trơn
 
@@ -129,7 +129,7 @@ Câu hỏi suy ngẫm: nếu hai ký hiệu học được trùng khớp ở t�
 
 ## Bài tập
 
-1. **Cấp của bộ nhân.** Chứng minh $$a(\xi)=(1+|\xi|^2)^{m/2}$$ thuộc lớp $$S^{m}$$. Từ đó suy ra toán tử nghịch đảo học được của $$I-\Delta$$ phải có cấp bao nhiêu?
+1. **Cấp của bộ nhân.** Chứng minh $$a(\xi)=(1+\vert \xi\vert ^2)^{m/2}$$ thuộc lớp $$S^{m}$$. Từ đó suy ra toán tử nghịch đảo học được của $$I-\Delta$$ phải có cấp bao nhiêu?
 
 2. **Phần dư hợp thành.** Với hai ký hiệu không phụ thuộc $$x$$ (chẳng hạn ký hiệu hướng kính) $$a,b$$, tích $$ab$$ là ký hiệu chính xác của phép hợp thành. Làm thế nào để kiểm nghiệm tính chất này trên một mô hình FNO tuyến tính hai lớp?
 

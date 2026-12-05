@@ -23,12 +23,12 @@ Traditional finite-difference wave simulations must run millions of times during
 
 ### Worked example: Diagnosing Cycle Skipping and Computing the Travel-Time Sensitivity of $$ c(x) $$
 
-**Problem:** A 1D seismic pulse of frequency $$ f = 10\text{ Hz} $$ travels from a surface source $$ x = 0 $$ to a reflector at depth $$ L = 1000\text{ m} $$ and back (total path $$ 2L = 2000\text{ m} $$). The true rock wave speed is $$ c_{\text{true}} = 2000\text{ m/s} $$, while our initial guess is $$ c_0 = 2500\text{ m/s} $$. Compute the travel-time error $$ \Delta t $$, check whether $$ |\Delta t| $$ exceeds the half-period cycle-skipping limit $$ \frac{1}{2f} $$, and find the maximum safe starting frequency $$ f_{\text{safe}} $$!
+**Problem:** A 1D seismic pulse of frequency $$ f = 10\text{ Hz} $$ travels from a surface source $$ x = 0 $$ to a reflector at depth $$ L = 1000\text{ m} $$ and back (total path $$ 2L = 2000\text{ m} $$). The true rock wave speed is $$ c_{\text{true}} = 2000\text{ m/s} $$, while our initial guess is $$ c_0 = 2500\text{ m/s} $$. Compute the travel-time error $$ \Delta t $$, check whether $$ \vert \Delta t\vert  $$ exceeds the half-period cycle-skipping limit $$ \frac{1}{2f} $$, and find the maximum safe starting frequency $$ f_{\text{safe}} $$!
 
 1. **Compute true and predicted two-way travel times:**
    - True arrival time: $$ t_{\text{true}} = \frac{2L}{c_{\text{true}}} = \frac{2000}{2000} = 1.00\text{ s} $$.
    - Initial model arrival time: $$ t_0 = \frac{2L}{c_0} = \frac{2000}{2500} = 0.80\text{ s} $$.
-   - Travel-time mismatch: $$ |\Delta t| = |t_0 - t_{\text{true}}| = 0.20\text{ s} $$.
+   - Travel-time mismatch: $$ \vert \Delta t\vert  = \vert t_0 - t_{\text{true}}\vert  = 0.20\text{ s} $$.
 2. **Test the half-cycle criterion at $$ f = 10\text{ Hz} $$:**
    - Wave period: $$ T = \frac{1}{f} = 0.10\text{ s} $$.
    - Half-period cycle-skipping threshold: $$ \frac{T}{2} = 0.05\text{ s} $$.
@@ -91,7 +91,7 @@ A wave-aware learning pipeline:
 
 ### Example 1: Superluminal leakage
 
-Initialize $$u(x,0)=\exp(-x^2/\varepsilon^2)$$, $$u_t=0$$, on a large interval and evaluate a learned solver at a point with $$|x|>cT+\sqrt{\varepsilon}$$. A nonzero value is a light-cone violation. The test costs one forward pass and uses nothing beyond this chapter.
+Initialize $$u(x,0)=\exp(-x^2/\varepsilon^2)$$, $$u_t=0$$, on a large interval and evaluate a learned solver at a point with $$\vert x\vert >cT+\sqrt{\varepsilon}$$. A nonzero value is a light-cone violation. The test costs one forward pass and uses nothing beyond this chapter.
 
 ### Example 2: Energy drift of a PINN
 
@@ -134,7 +134,7 @@ A question to keep: if a network conserves energy but moves singularities at the
 
 ## Exercises
 
-1. **Light cone.** From d’Alembert, prove that compactly supported initial data remain inside $$|x|\le R+ct$$. Design a numerical test for a learned solver.
+1. **Light cone.** From d’Alembert, prove that compactly supported initial data remain inside $$\vert x\vert \le R+ct$$. Design a numerical test for a learned solver.
 
 2. **Energy of a mode.** Compute the energy of $$u=\sin(nx)\cos(nct)$$ on $$[0,\pi]$$. How would you turn the identity into a training constraint without destroying superposition?
 

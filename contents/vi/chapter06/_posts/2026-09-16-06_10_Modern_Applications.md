@@ -17,13 +17,13 @@ lesson_type: optional
 ![Hàm Đặc biệt (Bessel / Legendre) trong Vật lý Tính toán]({{ site.imgurl }}/chapter_img/modern_apps/ma_06_special_functions_ai.svg)
 
 1. **Hội tụ phổ (Spectral Convergence)**:
-   Trong khi sai phân hữu hạn bậc 2 giảm sai số theo lũy thừa $O(N^{-2})$, khai triển theo đa thức trực giao (Legendre/Chebyshev) cho hàm trơn giảm sai số theo **hàm mũ $O(e^{-\alpha N})$**!
+   Trong khi sai phân hữu hạn bậc 2 giảm sai số theo lũy thừa $$O(N^{-2})$$, khai triển theo đa thức trực giao (Legendre/Chebyshev) cho hàm trơn giảm sai số theo **hàm mũ $$O(e^{-\alpha N})$$**!
 2. **Chiếu Galerkin & Điểm nút Gauss–Lobatto**:
-   Chiếu phương trình vi phân lên không gian con hữu hạn sinh bởi $\{P_0, \dots, P_N\}$ biến PTVP thành hệ ma trận thưa/băng giải cực nhanh, không gặp hiện tượng dao động biên Runge.
+   Chiếu phương trình vi phân lên không gian con hữu hạn sinh bởi $$\{P_0, \dots, P_N\}$$ biến PTVP thành hệ ma trận thưa/băng giải cực nhanh, không gặp hiện tượng dao động biên Runge.
 3. **Học Toán tử (Neural Operators — DeepONet, Spectral Neural Operators)**:
-   Thay vì giải lại PTVP từ đầu mỗi khi đổi điều kiện đầu $u_0(x)$, mạng học trực tiếp ánh xạ vô hạn chiều $\mathcal{G}: u_0 \mapsto u(\cdot, T)$ bằng cách học các hệ số trong cơ sở phổ!
+   Thay vì giải lại PTVP từ đầu mỗi khi đổi điều kiện đầu $$u_0(x)$$, mạng học trực tiếp ánh xạ vô hạn chiều $$\mathcal{G}: u_0 \mapsto u(\cdot, T)$$ bằng cách học các hệ số trong cơ sở phổ!
 4. **Cầu điều hòa (Spherical Harmonics) trong AI khí hậu & Hóa học lượng tử**:
-   Tổ hợp đa thức Legendre liên kết $P_\ell^m(\cos\theta)e^{im\phi}$ là cơ sở tự nhiên trên mặt cầu dùng trong mô hình dự báo thời tiết AI toàn cầu (SFNO/FourCastNet) và mạng nơ-ron phân tử đẳng biến $E(3)$.
+   Tổ hợp đa thức Legendre liên kết $$P_\ell^m(\cos\theta)e^{im\phi}$$ là cơ sở tự nhiên trên mặt cầu dùng trong mô hình dự báo thời tiết AI toàn cầu (SFNO/FourCastNet) và mạng nơ-ron phân tử đẳng biến $$E(3)$$.
 
 ## Mục tiêu
 
@@ -45,13 +45,13 @@ Nghiệm chuỗi thực chất là phép khai triển hàm ẩn trong một cơ 
 
 Ở nhánh PINN, Wang, Sankaran, Wang và Perdikaris tổng hợp các hướng dẫn thực hành về kiến trúc và phổ trong bài viết “An expert’s guide to training physics-informed neural networks” ([arXiv:2308.08468](https://arxiv.org/abs/2308.08468), 2023). Hao và cộng sự (*PINNacle*, NeurIPS 2024; [arXiv:2306.08827](https://arxiv.org/abs/2306.08827)) cũng cho thấy thiên kiến phổ, cấu trúc đa thang và hình học miền vẫn là những thách thức hàng đầu trên hơn hai mươi bài toán PDE chuẩn. Đây chính là lý do chương này dành nhiều thời lượng cho hàm đặc biệt: chúng là những hệ cơ sở chéo hóa sẵn các toán tử vi phân quan trọng.
 
-### Giải thích: So sánh tốc độ hội tụ giữa Sai phân hữu hạn $O(N^{-2})$ và Cơ sở Phổ $O(e^{-N})$ bằng con số
+### Giải thích: So sánh tốc độ hội tụ giữa Sai phân hữu hạn $$O(N^{-2})$$ và Cơ sở Phổ $$O(e^{-N})$$ bằng con số
 
-Giả sử bạn cần xấp xỉ nghiệm trơn của một PTVP với sai số mục tiêu $\varepsilon = 10^{-8}$:
-- **Sai phân hữu hạn bậc 2** (sai số $\approx 1/N^2$): Cần $1/N^2 \le 10^{-8} \implies N \ge \mathbf{10.000\text{ điểm lưới}}$!
-- **Cơ sở phổ Legendre/Chebyshev** (sai số $\approx e^{-N}$): Cần $e^{-N} \le 10^{-8} \implies N \ge \ln(10^8) \approx \mathbf{19\text{ hàm cơ sở}}$!
+Giả sử bạn cần xấp xỉ nghiệm trơn của một PTVP với sai số mục tiêu $$\varepsilon = 10^{-8}$$:
+- **Sai phân hữu hạn bậc 2** (sai số $$\approx 1/N^2$$): Cần $$1/N^2 \le 10^{-8} \implies N \ge \mathbf{10.000\text{ điểm lưới}}$$!
+- **Cơ sở phổ Legendre/Chebyshev** (sai số $$\approx e^{-N}$$): Cần $$e^{-N} \le 10^{-8} \implies N \ge \ln(10^8) \approx \mathbf{19\text{ hàm cơ sở}}$$!
 
-Chỉ với **19 hệ số phổ** thay vì **10.000 điểm lưới** (nén bậc tự do hơn **$500\times$**!), phương pháp phổ và các mạng Neural Operator dựa trên cơ sở phổ đạt cùng độ chính xác $10^{-8}$ với chi phí tính toán nhỏ hơn hàng bậc độ lớn.
+Chỉ với **19 hệ số phổ** thay vì **10.000 điểm lưới** (nén bậc tự do hơn **$$500\times$$**!), phương pháp phổ và các mạng Neural Operator dựa trên cơ sở phổ đạt cùng độ chính xác $10^{-8}$ với chi phí tính toán nhỏ hơn hàng bậc độ lớn.
 
 ## Khái niệm then chốt
 

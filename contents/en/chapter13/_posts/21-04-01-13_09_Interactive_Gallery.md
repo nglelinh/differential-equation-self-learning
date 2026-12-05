@@ -28,10 +28,10 @@ The page is also useful as a review sheet before students move from ODE solvers 
 
 Keep four diagnostic signatures in mind as you manipulate the interactive controls:
 
-1. **Stability Regions in the Complex $z = h\lambda$ Plane:** Oscillatory systems place $z$ on the imaginary axis ($z = i\omega h$), while dissipative systems place $z$ on the negative real axis; a method's shaded stability region immediately tells you which physics it can handle.
+1. **Stability Regions in the Complex $$z = h\lambda$$ Plane:** Oscillatory systems place $$z$$ on the imaginary axis ($$z = i\omega h$$), while dissipative systems place $$z$$ on the negative real axis; a method's shaded stability region immediately tells you which physics it can handle.
 2. **Phase Error vs. Amplitude Error (Dispersion vs. Dissipation):** On wave and oscillator widgets, notice whether the numerical curve shrinks/grows in height (amplitude error) or drifts ahead/behind the exact wave (phase dispersion).
 3. **CFL Cone Violation:** When a hyperbolic Courant number exceeds $1$, watch how high-frequency grid-scale zigzags erupt first—because the stencil cannot "see" the physical information arriving from upstream.
-4. **Ensemble Mean vs. Sample Path Noise in SDEs:** Increasing the number of Monte Carlo trajectories shrinks the sampling error of the mean like $1/\sqrt{M}$, while each individual trajectory retains its full Brownian roughness.
+4. **Ensemble Mean vs. Sample Path Noise in SDEs:** Increasing the number of Monte Carlo trajectories shrinks the sampling error of the mean like $$1/\sqrt{M}$$, while each individual trajectory retains its full Brownian roughness.
 
 ## Embedded Interactive Gallery
 
@@ -42,19 +42,19 @@ Keep four diagnostic signatures in mind as you manipulate the interactive contro
   height="980px"
 %}
 
-### Worked example: Testing Energy Conservation on the Imaginary Axis ($z = i\omega h$)
+### Worked example: Testing Energy Conservation on the Imaginary Axis ($$z = i\omega h$$)
 
-Before experimenting with the oscillator widget, test three classic integrators on the undamped rotation $y' = i\omega y$ (whose exact solution $|y(t)| = |y_0|$ conserves energy forever) by computing $|R(i\theta)|$ where $\theta = \omega h > 0$.
+Before experimenting with the oscillator widget, test three classic integrators on the undamped rotation $$y' = i\omega y$$ (whose exact solution $$\vert y(t)\vert  = \vert y_0\vert $$ conserves energy forever) by computing $$\vert R(i\theta)\vert $$ where $$\theta = \omega h > 0$$.
 
-1. **Forward Euler ($R(z) = 1 + z$):**
+1. **Forward Euler ($$R(z) = 1 + z$$):**
    $$|R(i\theta)| = |1 + i\theta| = \sqrt{1 + \theta^2} > 1 \quad \text{for every } \theta > 0.$$
-   No matter how tiny $h$ is, forward Euler spirals **outward**, pumping artificial energy into the oscillator!
-2. **Backward Euler ($R(z) = \frac{1}{1 - z}$):**
+   No matter how tiny $$h$$ is, forward Euler spirals **outward**, pumping artificial energy into the oscillator!
+2. **Backward Euler ($$R(z) = \frac{1}{1 - z}$$):**
    $$|R(i\theta)| = \frac{1}{|1 - i\theta|} = \frac{1}{\sqrt{1 + \theta^2}} < 1 \quad \text{for every } \theta > 0.$$
    Backward Euler is unconditionally stable, yet it spirals **inward**, artificially damping a frictionless oscillator.
-3. **Crank–Nicolson / Trapezoidal Rule ($R(z) = \frac{1 + z/2}{1 - z/2}$):**
+3. **Crank–Nicolson / Trapezoidal Rule ($$R(z) = \frac{1 + z/2}{1 - z/2}$$):**
    $$|R(i\theta)| = \frac{|1 + i\theta/2|}{|1 - i\theta/2|} = \frac{\sqrt{1 + \theta^2/4}}{\sqrt{1 + \theta^2/4}} = 1 \quad \text{for every } \theta > 0.$$
-   Crank–Nicolson preserves $|y_n| = |y_0|$ **identically** at every step—which is why you will see its phase-space orbit stay locked on the exact unit circle in the interactive gallery!
+   Crank–Nicolson preserves $$|y_n| = |y_0|$$ **identically** at every step—which is why you will see its phase-space orbit stay locked on the exact unit circle in the interactive gallery!
 
 ## Suggested Study Prompts
 

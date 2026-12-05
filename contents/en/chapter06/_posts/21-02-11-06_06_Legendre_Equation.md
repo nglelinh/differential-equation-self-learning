@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-In 1782, Adrien-Marie Legendre wanted to calculate the gravitational pull of a slightly flattened oblate planet—a problem that refused to yield to elementary geometry. When he expanded the inverse distance $$ |\mathbf{r} - \mathbf{r}'|^{-1} $$ in powers of $$ r'/r $$, the coefficients of $$ \cos\theta $$ turned out to be a remarkable sequence of polynomials $$ P_0(x), P_1(x), P_2(x), \dots $$ satisfying $$ (1 - x^2) y'' - 2x y' + n(n+1) y = 0 $$.
+In 1782, Adrien-Marie Legendre wanted to calculate the gravitational pull of a slightly flattened oblate planet—a problem that refused to yield to elementary geometry. When he expanded the inverse distance $$ \vert \mathbf{r} - \mathbf{r}'\vert ^{-1} $$ in powers of $$ r'/r $$, the coefficients of $$ \cos\theta $$ turned out to be a remarkable sequence of polynomials $$ P_0(x), P_1(x), P_2(x), \dots $$ satisfying $$ (1 - x^2) y'' - 2x y' + n(n+1) y = 0 $$.
 
 Why does the eigenvalue parameter take the exact quantized form $$ \lambda = n(n+1) $$? Because $$ x = \pm 1 $$ (the North and South Poles of a sphere!) are regular singular points: for any non-integer $$ \nu $$, *every* series solution blows up logarithmically at the poles. Only when $$ \lambda = n(n+1) $$ does the infinite series truncate into a finite polynomial $$ P_n(x) $$ that stays smooth everywhere on the sphere.
 

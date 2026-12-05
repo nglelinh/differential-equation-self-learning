@@ -20,12 +20,12 @@ Mọi bài toán thuận từ Chương 1 đến Chương 14 đều đi theo chi�
    Một bài toán đặt chỉnh theo Hadamard cần tồn tại, duy nhất và ổn định. Bài toán ngược thường vi phạm nặng nề điều kiện thứ ba: nhiễu đo $10^{-4}$ trên dữ liệu có thể thổi phồng thành sai số khổng lồ trong nghiệm phục hồi!
 2. **Ba bài toán ngược kinh điển trong khoa học & y học**:
    - *Chụp cắt lớp X-quang (Biến đổi Radon)*: tính không ổn định nhẹ (mất $1/2$ bậc đạo hàm—giải được bằng chiếu ngược lọc FBP).
-   - *Bài toán Calderón (Chụp ảnh trở kháng điện EIT)*: khôi phục độ dẫn điện $\sigma(x)$ từ ánh xạ Dirichlet-to-Neumann—chỉ đạt **ổn định logarit** cực yếu!
-   - *Tán xạ ngược & Địa chấn (FWI)*: khôi phục tốc độ sóng $c(x)$ từ sóng phản xạ.
+   - *Bài toán Calderón (Chụp ảnh trở kháng điện EIT)*: khôi phục độ dẫn điện $$\sigma(x)$$ từ ánh xạ Dirichlet-to-Neumann—chỉ đạt **ổn định logarit** cực yếu!
+   - *Tán xạ ngược & Địa chấn (FWI)*: khôi phục tốc độ sóng $$c(x)$$ từ sóng phản xạ.
 3. **Điều chuẩn hóa (Regularization — Tikhonov, Total Variation & Prior Bayes)**:
-   Thay vì giải trực tiếp $A u = y^\delta$ (nổ nhiễu), ta giải bài toán tối ưu $\min_u \|Au - y^\delta\|^2 + \alpha \mathcal{R}(u)$: tham số $\alpha > 0$ cân bằng giữa độ khớp dữ liệu và độ mượt/thưa của nghiệm!
+   Thay vì giải trực tiếp $$A u = y^\delta$$ (nổ nhiễu), ta giải bài toán tối ưu $$\min_u \|Au - y^\delta\|^2 + \alpha \mathcal{R}(u)$$: tham số $$\alpha > 0$$ cân bằng giữa độ khớp dữ liệu và độ mượt/thưa của nghiệm!
 4. **Sức mạnh của Phân tích Vi địa phương trong Bài toán Ngược**:
-   Dù bài toán ngược phi tuyến toàn cục rất khó, công cụ $\operatorname{WF}$ và FIO chỉ ra chính xác phần ranh giới (kỳ dị) nào của vật thể bên trong có thể phục hồi ổn định từ dữ liệu biên!
+   Dù bài toán ngược phi tuyến toàn cục rất khó, công cụ $$\operatorname{WF}$$ và FIO chỉ ra chính xác phần ranh giới (kỳ dị) nào của vật thể bên trong có thể phục hồi ổn định từ dữ liệu biên!
 
 ## Mục tiêu
 
@@ -48,10 +48,10 @@ Thách thức lớn nhất của bài toán ngược là tính không ổn đị
 
 ### Giải thích: Tận mắt thấy sự khuếch đại nhiễu khủng khiếp trong bài toán ngược truyền nhiệt
 
-Xét bài toán ngược của phương trình nhiệt 1D $u_t = u_{xx}$ trên $(0, \pi)$ với $u(0,t)=u(\pi,t)=0$: ta đo được nhiệt độ $u(x, T)$ tại $T = 0{,}1\text{ s}$ và muốn suy ngược lại nhiệt độ ban đầu $u_0(x) = u(x, 0)$!
-1. **Chiều thuận (làm trơn mũ)**: Mỗi mode $\sin(nx)$ bị suy giảm bởi thừa số $e^{-n^2 T}$:
+Xét bài toán ngược của phương trình nhiệt 1D $$u_t = u_{xx}$$ trên $$(0, \pi)$$ với $$u(0,t)=u(\pi,t)=0$$: ta đo được nhiệt độ $$u(x, T)$$ tại $$T = 0{,}1\text{ s}$$ và muốn suy ngược lại nhiệt độ ban đầu $$u_0(x) = u(x, 0)$$!
+1. **Chiều thuận (làm trơn mũ)**: Mỗi mode $$\sin(nx)$$ bị suy giảm bởi thừa số $$e^{-n^2 T}$$:
    $$u_0(x) = \sin(nx) \xrightarrow{\text{thuận}} u(x, 0{,}1) = e^{-0{,}1 n^2}\sin(nx).$$
-2. **Chiều ngược (khuếch đại nhiễu nổ tung!)**: Giả sử cảm biến tại $T = 0{,}1$ có một nhiễu đo siêu nhỏ $\delta u(x, 0{,}1) = 10^{-4}\sin(10x)$ (chỉ $0{,}01\%$ ở mode $n = 10$). Khi đảo ngược về $t = 0$:
+2. **Chiều ngược (khuếch đại nhiễu nổ tung!)**: Giả sử cảm biến tại $$T = 0{,}1$$ có một nhiễu đo siêu nhỏ $$\delta u(x, 0{,}1) = 10^{-4}\sin(10x)$$ (chỉ $$0{,}01\%$$ ở mode $$n = 10$$). Khi đảo ngược về $$t = 0$$:
    $$\delta u_0(x) = e^{+0{,}1 \times 10^2} \cdot 10^{-4}\sin(10x) = e^{10} \cdot 10^{-4}\sin(10x) \approx 22.026 \times 10^{-4}\sin(10x) \approx \mathbf{2{,}20\,\sin(10x)}!$$
    Nhiễu $0{,}0001$ bị thổi phồng gấp **$22.026$ lần** thành sai số $2{,}20$—chứng minh bằng con số vì sao bài toán ngược bắt buộc phải có **điều chuẩn hóa (regularization)**!
 ## Khái niệm theo ba cách
