@@ -77,7 +77,7 @@ $$
 \frac{da}{dt}=-a^\top D_h f_\theta(t,h),\qquad a(T)=\nabla_{h(T)}\mathcal{L}
 $$
 
-và tích lũy gradient theo tham số dọc theo quỹ đạo ngược. Đây chính là phương trình độ nhạy khi lấy đạo hàm nghiệm của bài toán giá trị đầu theo tham số, áp dụng ở quy mô mạng nơ-ron. Kidger (2022) cùng tài liệu `torchdiffeq` ([https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq)) lưu ý rằng độ chính xác của phương pháp liên hợp phụ thuộc chặt vào sai số tích phân thuận và ngược; nếu đặt dung sai quá lỏng, gradient thu được có thể sai lệch.
+và tích lũy gradient theo tham số dọc theo quỹ đạo ngược. Đây chính là phương trình độ nhạy khi lấy đạo hàm nghiệm của bài toán giá trị đầu theo tham số, áp dụng ở quy mô mạng nơ-ron. Kidger (2022) cùng tài liệu `torchdiffeq` lưu ý rằng độ chính xác của phương pháp liên hợp phụ thuộc chặt vào sai số tích phân thuận và ngược; nếu đặt dung sai quá lỏng, gradient thu được có thể sai lệch.
 
 ### Neural CDE
 
@@ -176,4 +176,4 @@ Một câu hỏi mở đáng suy nghĩ: những tính chất giải tích nào c
 - Chen, R. T. Q., và cộng sự. “Neural ordinary differential equations.” *NeurIPS* 2018. [arXiv:1806.07366](https://arxiv.org/abs/1806.07366).
 - Kidger, P. *On Neural Differential Equations*. Oxford, 2022. [arXiv:2202.02435](https://arxiv.org/abs/2202.02435).
 - Kidger, P., Morrill, J., Foster, J., và Lyons, T. “Neural controlled differential equations for irregular time series.” *ICLR* 2021. [arXiv:2005.08926](https://arxiv.org/abs/2005.08926).
-- `torchdiffeq`: [https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq). Diffrax: [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/).
+- `torchdiffeq`: Diffrax: [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/).

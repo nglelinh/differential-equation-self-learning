@@ -72,7 +72,7 @@ $$
 \frac{da}{dt}=-a^\top D_h f_\theta(t,h),\qquad a(T)=\nabla_{h(T)}\mathcal{L}
 $$
 
-backwards and accumulates the parameter gradient along that reverse trajectory. The construction is the same sensitivity equation that appears when one differentiates an IVP with respect to a parameter, now used at the scale of a deep network. Kidger (2022) and the `torchdiffeq` documentation ([https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq)) emphasize that the adjoint is only as accurate as the forward and reverse solvers; inconsistent tolerances produce inconsistent gradients.
+backwards and accumulates the parameter gradient along that reverse trajectory. The construction is the same sensitivity equation that appears when one differentiates an IVP with respect to a parameter, now used at the scale of a deep network. Kidger (2022) and the `torchdiffeq` documentation emphasize that the adjoint is only as accurate as the forward and reverse solvers; inconsistent tolerances produce inconsistent gradients.
 
 ### Neural controlled differential equations
 
@@ -171,4 +171,4 @@ A good question to carry forward is: which properties of $$f$$ (Lipschitz consta
 - Chen, R. T. Q., Rubanova, Y., Bettencourt, J., and Duvenaud, D. “Neural ordinary differential equations.” *NeurIPS* 2018. [arXiv:1806.07366](https://arxiv.org/abs/1806.07366).
 - Kidger, P. *On Neural Differential Equations*. University of Oxford, 2022. [arXiv:2202.02435](https://arxiv.org/abs/2202.02435).
 - Kidger, P., Morrill, J., Foster, J., and Lyons, T. “Neural controlled differential equations for irregular time series.” *ICLR* 2021. [arXiv:2005.08926](https://arxiv.org/abs/2005.08926).
-- Chen, R. T. Q., et al. `torchdiffeq` documentation. [https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq). Kidger, P. Diffrax documentation. [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/).
+- Chen, R. T. Q., et al. `torchdiffeq` documentation. . Kidger, P. Diffrax documentation. [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/).

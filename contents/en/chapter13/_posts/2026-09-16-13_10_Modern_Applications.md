@@ -31,7 +31,7 @@ Four foundational concepts power modern differentiable solvers and Neural SDEs:
 
 ## Introduction
 
-A numerical method is a map from a vector field and a step size to a discrete trajectory. If that map is differentiable, it can sit inside a learning loop: parameters of the field, of a controller, or of a closure can be trained by gradient descent. Chen et al. (NeurIPS 2018) popularized the adjoint method for neural ODEs. Kidger’s 2022 thesis ([arXiv:2202.02435](https://arxiv.org/abs/2202.02435)) and the Diffrax library ([https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)) turned the entire catalog of this chapter—explicit and implicit ODE solvers, CDEs, SDEs, adaptive stepping—into JAX primitives. `torchdiffeq` ([https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq)) did the same in PyTorch.
+A numerical method is a map from a vector field and a step size to a discrete trajectory. If that map is differentiable, it can sit inside a learning loop: parameters of the field, of a controller, or of a closure can be trained by gradient descent. Chen et al. (NeurIPS 2018) popularized the adjoint method for neural ODEs. Kidger’s 2022 thesis ([arXiv:2202.02435](https://arxiv.org/abs/2202.02435)) and the Diffrax library ([https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)) turned the entire catalog of this chapter—explicit and implicit ODE solvers, CDEs, SDEs, adaptive stepping—into JAX primitives. `torchdiffeq` did the same in PyTorch.
 
 On the stochastic side, Kidger, Foster, Li, and Lyons (*Neural SDEs as Infinite-Dimensional GANs*, ICML 2021; *Efficient and Accurate Gradients for Neural SDEs*, NeurIPS 2021) showed how to backpropagate through SDE solvers. Song et al. (ICLR 2021) used diffusion SDEs as generative models. The numerical questions are the ones already studied here: strong versus weak error, stiffness, and the stability of Euler–Maruyama.
 
@@ -149,4 +149,4 @@ A question: if the continuous adjoint and the discrete adjoint disagree by $$10\
 - Song, Y., et al. “Score-based generative modeling through stochastic differential equations.” *ICLR* 2021. [arXiv:2011.13456](https://arxiv.org/abs/2011.13456).
 - Brandstetter, J., Worrall, D., and Welling, M. “Message passing neural PDE solvers.” *ICLR* 2022. [arXiv:2202.03376](https://arxiv.org/abs/2202.03376).
 - Takamoto, M., et al. “PDEBench: an extensive benchmark for scientific machine learning.” *NeurIPS* 2022. [arXiv:2210.07182](https://arxiv.org/abs/2210.07182).
-- Chen, R. T. Q., et al. `torchdiffeq`. [https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq).
+- Chen, R. T. Q., et al. `torchdiffeq`.

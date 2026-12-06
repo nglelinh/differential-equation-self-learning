@@ -153,4 +153,4 @@ A useful prompt: if two latent systems share eigenvalues but not eigenvectors, w
 - Rubanova, Y., Chen, R. T. Q., and Duvenaud, D. “Latent ordinary differential equations for irregularly-sampled time series.” *NeurIPS* 2019. [arXiv:1907.03907](https://arxiv.org/abs/1907.03907).
 - Kidger, P., Morrill, J., Foster, J., and Lyons, T. “Neural controlled differential equations for irregular time series.” *ICLR* 2021. [arXiv:2005.08926](https://arxiv.org/abs/2005.08926).
 - Kidger, P. *On Neural Differential Equations*. University of Oxford, 2022. [arXiv:2202.02435](https://arxiv.org/abs/2202.02435).
-- Chen, R. T. Q., et al. `torchdiffeq`. [https://github.com/rtqichen/torchdiffeq](https://github.com/rtqichen/torchdiffeq). Kidger, P. Diffrax. [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/).
+- Chen, R. T. Q., et al. `torchdiffeq`. . Kidger, P. Diffrax. [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/).
