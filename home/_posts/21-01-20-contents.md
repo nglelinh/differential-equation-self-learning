@@ -3,7 +3,6 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: Nguyen Le Linh
 ---
 
 # Phương trình vi phân tự học

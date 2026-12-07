@@ -407,7 +407,6 @@ t:
 # About/contact
 author:
   name: Your Name
-  email: your.email@example.com
 
 # Gems
 plugins:
