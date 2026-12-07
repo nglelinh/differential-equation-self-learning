@@ -1,52 +1,18 @@
 ---
 layout: post
 title: introduction
-order: 3
 chapter: home
-owner: Your Name
+order: 3
+owner: Nguyen Le Linh
 ---
 
-# Welcome to [Your Course Name]
+## Cách học
 
-This course provides comprehensive coverage of [your subject area]. Whether you're a beginner or looking to deepen your knowledge, this course will guide you through the essential concepts and practical applications.
+1. Học Chương 1 đến Chương 5 theo thứ tự: đây là phần phương trình vi phân thường.
+2. Chương 6 đến Chương 11 là chuỗi, bài toán biên và PDE cổ điển. Chương 12 đến Chương 15 dành cho người muốn đi sâu vào lý thuyết.
+3. Sau phần lý thuyết, mở bộ minh họa tương tác của chương, đổi tham số và quan sát nghiệm thay đổi.
+4. Bài lịch sử và bài ứng dụng hiện đại ở cuối mỗi chương là phần đọc thêm.
 
-## What You'll Learn
+## Cần biết trước
 
-Throughout this course, you will:
-
-- Gain a solid understanding of fundamental concepts in [your subject]
-- Learn practical techniques and methodologies
-- Apply theoretical knowledge to real-world problems
-- Develop critical thinking and problem-solving skills
-
-## Course Structure
-
-The course is organized into chapters, each focusing on a specific topic. You can navigate through the content using the sidebar menu. Each chapter includes:
-
-- **Theoretical explanations** with clear examples
-- **Mathematical formulations** (where applicable)
-- **Practical exercises** to reinforce learning
-- **Real-world applications** and case studies
-
-## Prerequisites
-
-To get the most out of this course, you should have:
-
-- Basic knowledge of [prerequisite 1]
-- Familiarity with [prerequisite 2]
-- [Any other prerequisites]
-
-## How to Use This Course
-
-1. Start with Chapter 0 for an overview
-2. Progress through chapters sequentially or jump to topics of interest
-3. Complete exercises to test your understanding
-4. Refer to the reference materials for deeper exploration
-
-## Support and Feedback
-
-If you have questions or feedback, please:
-- Contact the instructor (see Authors page)
-- Join our community discussions
-
-Let's begin your learning journey!
+Giải tích một biến và nhiều biến, đại số tuyến tính cơ bản (ma trận, trị riêng). Chương 0 ôn lại những phần cần dùng.
