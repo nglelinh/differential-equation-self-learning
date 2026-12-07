@@ -82,23 +82,6 @@ layout: default
   {% for post in post_list %}
     <li style="text-align:left; vertical-align: middle; margin-top: 8px;">
       <a href="{{ post.url | absolute_url }}">{{ post.order }}. {{ post.title }}</a>
-      {% if post.lesson_type %}
-        {% if post.lesson_type == 'required' %}
-          <span class="lesson-badge required">{% t required %}</span>
-        {% elsif post.lesson_type == 'optional' %}
-          <span class="lesson-badge optional">{% t optional %}</span>
-        {% endif %}
-      {% endif %}
-    </li>
-  {% endfor %}
-  </ul>
-
-  <h2>{% if current_lang == "vi" %}Danh Sách URL Các Bài{% else %}Lesson URLs{% endif %}</h2>
-  <ul style="list-style: none; padding-left: 0;">
-  {% for post in post_list %}
-    <li style="margin-top: 10px;">
-      <a href="{{ post.url | absolute_url }}">{{ post.title }}</a><br>
-      <code>{{ post.url | absolute_url }}</code>
     </li>
   {% endfor %}
   </ul>

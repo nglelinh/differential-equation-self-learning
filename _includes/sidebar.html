@@ -74,11 +74,6 @@
               {% for post in chapter_posts %}
                 <a class="sidebar-submenu-item sidebar-submenu-lesson{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}">
                   {{ post.order }}. {{ post.title }}
-                  {% if post.lesson_type == 'required' %}
-                    <span class="lesson-badge required small">{% t required %}</span>
-                  {% elsif post.lesson_type == 'optional' %}
-                    <span class="lesson-badge optional small">{% t optional %}</span>
-                  {% endif %}
                 </a>
               {% endfor %}
             </div>
