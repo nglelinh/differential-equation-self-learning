@@ -226,7 +226,7 @@ $$
 - Diễn giải: Hằng số thời gian $$ RC $$ đo độ trễ đáp ứng của mạch—giá trị lớn hơn lọc nhiễu mạnh hơn nhưng làm chậm phản hồi.
 
 #### Điều khiển hành trình đơn giản
-- Bài toán: Ô tô chạy trên đường bằng với lực kéo động cơ không đổi và lực cản tỉ lệ với vận tốc.
+- Bài toán: Ô tô chạy trên đường bằng với lực kéo động cơ không đổi và lực cản tỷ lệ với vận tốc.
 - Mô hình:
 
 $$

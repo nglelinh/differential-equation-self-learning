@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Trái tim của bạn đập đều đặn khoảng 70 nhịp/phút; đồng hồ thạch anh dao động với biên độ không đổi; mạch điện tử Van der Pol tự duy trì sóng đều dù ban đầu điện áp nhỏ li ti hay quá lớn. Hệ tuyến tính không bao giờ làm được điều kỳ diệu đó (dao động tuyến tính phụ thuộc hoàn toàn vào biên độ ban đầu). Chỉ **hệ phi tuyến** mới sinh ra **Chu trình giới hạn (Limit Cycle)**—những quỹ đạo đóng cô lập tự hút hoặc tự đẩy mọi quỹ đạo lân cận!
+Trái tim của bạn đập đều đặn khoảng 70 nhịp/phút; đồng hồ thạch anh dao động với biên độ không đổi; mạch điện tử Van der Pol tự duy trì sóng đều dù ban đầu điện áp nhỏ li ti hay quá lớn. Hệ tuyến tính không thể tạo ra hành vi tự duy trì biên độ đó (dao động tuyến tính phụ thuộc hoàn toàn vào biên độ ban đầu). Chỉ **hệ phi tuyến** mới sinh ra **Chu trình giới hạn (Limit Cycle)**—những quỹ đạo đóng cô lập tự hút hoặc tự đẩy mọi quỹ đạo lân cận!
 
 ## Kiến thức cần nhớ: Bốn công cụ phân tích Chu trình Giới hạn
 
@@ -19,7 +19,7 @@ Trái tim của bạn đập đều đặn khoảng 70 nhịp/phút; đồng h�
 2. **Tọa độ cực $$(r, \theta)$$**:
    Chuyển sang $$r\dot{r} = x\dot{x} + y\dot{y}$$ thường tách ngay phương trình bán kính $$\dot{r} = g(r)$$: các nghiệm $$r^* > 0$$ của $$g(r^*) = 0$$ chính là bán kính của các chu trình giới hạn tròn!
 3. **Định lý Poincaré–Bendixson (Chứng minh TỒN TẠI)**:
-   Trong mặt phẳng 2D, nếu một miền đóng, bị chặn $$R$$ là **miền bẫy** (trường vectơ trên biên hướng vào trong) và **không chứa điểm cân bằng nào**, thì $$R$$ chắc chắn chứa ít nhất một chu trình giới hạn!
+   Trong mặt phẳng 2D, nếu một miền đóng, bị chặn $$R$$ là **miền bẫy** (trường vector trên biên hướng vào trong) và **không chứa điểm cân bằng nào**, thì $$R$$ chắc chắn chứa ít nhất một chu trình giới hạn!
 4. **Tiêu chuẩn Bendixson–Dulac (Chứng minh KHÔNG TỒN TẠI)**:
    Nếu $$\operatorname{div}(\mathbf{f}) = \frac{\partial f}{\partial x} + \frac{\partial g}{\partial y}$$ không đổi dấu (luôn $> 0$ hoặc luôn $< 0$) trên miền đơn liên, thì không thể tồn tại quỹ đạo đóng nào trong miền đó!
 

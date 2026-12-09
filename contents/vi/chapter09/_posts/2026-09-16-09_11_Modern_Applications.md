@@ -57,7 +57,7 @@ $$p_t(x) = \frac{1}{\sqrt{2\pi \sigma_t^2}} \exp\!\left(-\frac{(x - 5)^2}{2\sigm
 3. **Kiểm tra trực giác khử nhiễu**:
    - Nếu điểm nhiễu đang ở $$x = 8$$ (lệch phải): $$s(8, t) = -\frac{3}{\sigma_t^2} < 0$$ → **mũi tên đẩy sang trái** về $5$!
    - Nếu điểm nhiễu đang ở $$x = 1$$ (lệch trái): $$s(1, t) = +\frac{4}{\sigma_t^2} > 0$$ → **mũi tên kéo sang phải** về $5$!
-   Mạng nơ-ron trong Stable Diffusion thực chất chỉ đang học trường vectơ mũi tên chỉ hướng ngược về vùng ảnh thật này!
+   Mạng nơ-ron trong Stable Diffusion thực chất chỉ đang học trường vector mũi tên chỉ hướng ngược về vùng ảnh thật này!
 
 ## Khái niệm then chốt
 

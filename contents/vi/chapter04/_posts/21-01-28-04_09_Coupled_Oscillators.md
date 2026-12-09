@@ -17,7 +17,7 @@ Gắn hai con lắc với nhau bằng một lò xo nhỏ rồi kéo lệch một
 
 1. **Hệ cấp hai dạng ma trận ($$M\mathbf{x}'' = -K\mathbf{x}$$ hay $$\mathbf{x}'' = A\mathbf{x}$$)**:
    Thay vì hạ bậc sang hệ $$4\times 4$$ cồng kềnh, thử trực tiếp $$\mathbf{x}(t) = \mathbf{v}\cos(\omega t)$$ biến ngay bài toán thành **bài toán trị riêng $$2\times 2$$**: $$A\mathbf{v} = -\omega^2 \mathbf{v}$$!
-2. **Tần số chuẩn ($$\omega_k$$) & Vectơ chế độ chuẩn ($$\mathbf{v}_k$$)**:
+2. **Tần số chuẩn ($$\omega_k$$) & Vector chế độ chuẩn ($$\mathbf{v}_k$$)**:
    Vì $$M^{-1}K$$ có các trị riêng dương $$\omega_k^2 > 0$$, mỗi chế độ chuẩn là một nhịp rung đồng bộ nơi **mọi khối lượng dao động cùng một tần số $$\omega_k$$** với tỷ lệ biên độ cố định theo $$\mathbf{v}_k$$.
 3. **Chế độ đối xứng (cùng pha) vs. Phản đối xứng (ngược pha)**:
    Với hai vật giống hệt nhau nối lò xo: chế độ cùng pha có tần số **thấp hơn** (lò xo giữa không bị nén giãn), còn chế độ ngược pha có tần số **cao hơn** (lò xo giữa bị nén giãn gấp đôi!).
@@ -54,7 +54,7 @@ Cân bằng lực Hooke cho hai độ lệch $$x_1, x_2$$:
 Viết gọn: $$\mathbf{x}'' = \begin{pmatrix} -2 & 1 \\ 1 & -2 \end{pmatrix}\mathbf{x} = A\mathbf{x}$$.
 1. **Tìm trị riêng $$\lambda = -\omega^2$$ của $$A$$**:
    $$(-2 - \lambda)^2 - 1 = 0 \implies \lambda_1 = \mathbf{-1}$$ ($$\omega_1 = \mathbf{1}$$) và $$\lambda_2 = \mathbf{-3}$$ ($$\omega_2 = \mathbf{\sqrt{3}}$$).
-2. **Tìm vectơ chế độ chuẩn**:
+2. **Tìm vector chế độ chuẩn**:
    - Với $$\omega_1 = 1$$ ($$\lambda_1 = -1$$): $$\mathbf{v}_1 = \begin{pmatrix} 1 \\ 1 \end{pmatrix}$$ — **chế độ cùng pha** (hai vật đi sang trái/phải cùng nhau, lò xo giữa giữ nguyên chiều dài!).
    - Với $$\omega_2 = \sqrt{3}$$ ($$\lambda_2 = -3$$): $$\mathbf{v}_2 = \begin{pmatrix} 1 \\ -1 \end{pmatrix}$$ — **chế độ ngược pha** (hai vật tiến vào–tách ra đối xứng, tần số cao gấp $$\sqrt{3} \approx 1{,}73$$ lần!).
 3. **Nghiệm tổng quát**: $$\mathbf{x}(t) = \big(a_1\cos t + b_1\sin t\big)\begin{pmatrix} 1 \\ 1 \end{pmatrix} + \big(a_2\cos\sqrt{3}t + b_2\sin\sqrt{3}t\big)\begin{pmatrix} 1 \\ -1 \end{pmatrix}$$.

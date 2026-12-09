@@ -18,7 +18,7 @@ Một lò xo rung lên xuống hoàn toàn thực trong phòng thí nghiệm, v�
 ![Số phức và Hàm mũ Phức]({{ site.imgurl }}/chapter_img/chapter00/04_00_complex_numbers_and_exponentials.svg)
 
 1. **Dạng đại số & Dạng cực ($$z = a + bi = r e^{i\theta}$$)**:
-   Phép cộng là tịnh tiến vectơ trên mặt phẳng Argand, còn phép nhân $$z_1 z_2 = r_1 r_2 e^{i(\theta_1 + \theta_2)}$$ là **co giãn theo môđun $$r$$ kết hợp quay theo góc pha $$\theta$$**.
+   Phép cộng là tịnh tiến vector trên mặt phẳng Argand, còn phép nhân $$z_1 z_2 = r_1 r_2 e^{i(\theta_1 + \theta_2)}$$ là **co giãn theo môđun $$r$$ kết hợp quay theo góc pha $$\theta$$**.
 2. **Công thức Euler ($$e^{i\theta} = \cos\theta + i\sin\theta$$)**:
    Cầu nối vàng giữa hàm mũ và hàm lượng giác: $$\cos\theta = \frac{e^{i\theta}+e^{-i\theta}}{2}$$ và $$\sin\theta = \frac{e^{i\theta}-e^{-i\theta}}{2i}$$.
 3. **Hàm mũ phức $$e^{(\alpha + i\beta)t} = e^{\alpha t}(\cos\beta t + i\sin\beta t)$$**:

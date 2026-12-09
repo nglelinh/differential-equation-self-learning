@@ -261,7 +261,7 @@ $$
 - Diễn giải: Phép thế $$ u=1/y $$ bộc lộ cấu trúc tuyến tính ẩn sau số hạng phi tuyến bậc hai.
 
 #### Mô hình phụ thuộc tỉ số trong kinh tế
-- Bài toán: Tốc độ thay đổi sản lượng chỉ phụ thuộc vào tỉ lệ giữa tích lũy và thời gian thay vì từng giá trị riêng lẻ.
+- Bài toán: Tốc độ thay đổi sản lượng chỉ phụ thuộc vào tỷ lệ giữa tích lũy và thời gian thay vì từng giá trị riêng lẻ.
 - Mô hình thuần nhất cấp một:
 
 $$

@@ -90,7 +90,7 @@ và hệ số truyền qua là
 
 $$ T=\frac{2Z_2}{Z_1+Z_2}. $$
 
-(Lưu ý: nếu viết cho độ lệch ngang trên sợi dây có cùng lực căng, dấu của $$ R $$ đảo lại thành $$ (Z_1-Z_2)/(Z_1+Z_2) $$ và $$ T=2Z_1/(Z_1+Z_2) $$, nhưng tỉ lệ năng lượng phản xạ $$ R^2 $$ là như nhau.)
+(Lưu ý: nếu viết cho độ lệch ngang trên sợi dây có cùng lực căng, dấu của $$ R $$ đảo lại thành $$ (Z_1-Z_2)/(Z_1+Z_2) $$ và $$ T=2Z_1/(Z_1+Z_2) $$, nhưng tỷ lệ năng lượng phản xạ $$ R^2 $$ là như nhau.)
 
 ## Những ngộ nhận thường gặp
 

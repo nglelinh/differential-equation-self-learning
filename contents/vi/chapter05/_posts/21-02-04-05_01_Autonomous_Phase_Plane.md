@@ -16,10 +16,10 @@ Hầu hết các phương trình vi phân phi tuyến trong tự nhiên—từ c
 
 1. **Hệ tự trị (Autonomous System)**:
    Hệ $$\dot{x} = f(x, y),\; \dot{y} = g(x, y)$$ không chứa biến thời gian $$t$$ tường minh ở vế phải; quy luật vận tốc tại mỗi điểm $$(x, y)$$ là bất biến theo thời gian.
-2. **Trường vectơ (Vector Field) & Đường quỹ đạo (Trajectories)**:
-   Tại mỗi điểm $$(x, y)$$, vectơ $$(f(x, y), g(x, y))$$ chỉ hướng tiếp tuyến và tốc độ di chuyển. Theo định lý tồn tại–duy nhất, **hai quỹ đạo khác nhau của hệ tự trị trơn không bao giờ cắt nhau** trên mặt phẳng pha!
+2. **Trường vector (Vector Field) & Đường quỹ đạo (Trajectories)**:
+   Tại mỗi điểm $$(x, y)$$, vector $$(f(x, y), g(x, y))$$ chỉ hướng tiếp tuyến và tốc độ di chuyển. Theo định lý tồn tại–duy nhất, **hai quỹ đạo khác nhau của hệ tự trị trơn không bao giờ cắt nhau** trên mặt phẳng pha!
 3. **Đường đẳng khuynh không (Nullclines)**:
-   Đường $$x$$-nullcline ($$f(x, y) = 0$$) có trường vectơ thẳng đứng; đường $$y$$-nullcline ($$g(x, y) = 0$$) có trường vectơ nằm ngang. Giao điểm của chúng chính là các **điểm cân bằng (equilibria)**.
+   Đường $$x$$-nullcline ($$f(x, y) = 0$$) có trường vector thẳng đứng; đường $$y$$-nullcline ($$g(x, y) = 0$$) có trường vector nằm ngang. Giao điểm của chúng chính là các **điểm cân bằng (equilibria)**.
 4. **Bức chân dung pha (Phase Portrait)**:
    Bản đồ hình học tổng hợp các điểm cân bằng, nullclines và quỹ đạo đại diện cho phép dự đoán hành vi dài hạn của mọi điều kiện ban đầu.
 

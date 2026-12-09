@@ -176,7 +176,7 @@ Chẳng hạn, hàm hằng $$ 1 $$ có giá là toàn bộ $$ \mathbb{R}^n $$ nh
 
 Giá kỳ dị tuy hữu ích nhưng vẫn chưa đủ cho PDE hiện đại, vì hai phân phối có cùng giá kỳ dị vẫn có thể hành xử rất khác nhau dưới quá trình lan truyền, phản xạ hay tái tạo ảnh.
 
-Ví dụ tiêu biểu là $$ u(x_1,x_2)=H(x_1) $$. Giá kỳ dị của nó là đường thẳng đứng $$ x_1=0 $$, nhưng sự không trơn không giống nhau theo mọi hướng: dọc theo hướng tiếp tuyến với đường thẳng này, hàm hoàn toàn không đổi; bước nhảy chỉ xuất hiện khi đi cắt qua theo hướng pháp tuyến. Trong ngôn ngữ không gian pha, kỳ dị gắn với các đồng vectơ (covector) pháp tuyến với mặt phân cách.
+Ví dụ tiêu biểu là $$ u(x_1,x_2)=H(x_1) $$. Giá kỳ dị của nó là đường thẳng đứng $$ x_1=0 $$, nhưng sự không trơn không giống nhau theo mọi hướng: dọc theo hướng tiếp tuyến với đường thẳng này, hàm hoàn toàn không đổi; bước nhảy chỉ xuất hiện khi đi cắt qua theo hướng pháp tuyến. Trong ngôn ngữ không gian pha, kỳ dị gắn với các đồng vector (covector) pháp tuyến với mặt phân cách.
 
 Trực giác hình học cốt lõi của chương có thể tóm gọn như sau:
 

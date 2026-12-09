@@ -16,7 +16,7 @@ Hãy tưởng tượng bạn đang đi bộ trên một sườn núi có độ c
 ## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Toàn phần
 
 1. **Dạng vi phân $$M(x, y)\,dx + N(x, y)\,dy = 0$$**:
-   Xem $$x$$ và $$y$$ bình đẳng nhau; nghiệm tổng quát là họ các đường mức $$F(x, y) = C$$ của một hàm thế $$F$$.
+   Xem $$x$$ và $$y$$ bình đẳng nhau; nghiệm tổng quát là họ các đường đồng mức $$F(x, y) = C$$ của một hàm thế $$F$$.
 2. **Tiêu chuẩn toàn phần ($$M_y = N_x$$)**:
    Trên miền đơn liên, điều kiện cần và đủ để tồn tại hàm thế $$F$$ sao cho $$F_x = M$$ và $$F_y = N$$ chính là tính đối xứng đạo hàm hỗn hợp $$M_y = N_x$$ (định lý Clairaut–Schwarz).
 3. **Quy trình dựng hàm thế $$F(x, y)$$**:
@@ -51,11 +51,11 @@ Thay vì tìm cách giải trực tiếp $$ y(t) $$, ta đặt câu hỏi: biể
 
 ### Giải thích: Dựng hàm thế $$F(x, y)$$ bằng tay cho $$(2xy + 3)\,dx + (x^2 - 1)\,dy = 0$$
 
-#### Video ngắn: Phương Trình Toàn Phần & Họ Đường Mức F(x, y) = C
+#### Video ngắn: Phương Trình Toàn Phần & Họ Đường đồng mức F(x, y) = C
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0104-exact-level-curves.mp4"></video>
 
-Video dài khoảng 20 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quét họ đường mức F(x, y) = x²y + 3x - y = C trực giao với trường gradient ∇F.
+Video dài khoảng 20 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quét họ đường đồng mức F(x, y) = x²y + 3x - y = C trực giao với trường gradient ∇F.
 
 1. **Kiểm tra điều kiện toàn phần**:
    - $$M(x, y) = 2xy + 3 \implies M_y = 2x$$.
@@ -71,7 +71,7 @@ Video dài khoảng 20 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 ## Khái niệm theo ba cách
 
 ### Cách nhìn trực quan
-Hãy hình dung bạn di chuyển trên một bề mặt địa hình có độ cao mô tả bởi hàm thế $$ F(t,y) $$. Nếu sự thay đổi vi phân dọc theo hướng đi luôn bằng $$ 0 $$, bạn đang đi dọc theo một đường đồng mức giữ nguyên độ cao. Phương trình toàn phần vận hành theo đúng nguyên tắc đó: mọi đường cong nghiệm đều là các đường mức của hàm thế $$ F $$.
+Hãy hình dung bạn di chuyển trên một bề mặt địa hình có độ cao mô tả bởi hàm thế $$ F(t,y) $$. Nếu sự thay đổi vi phân dọc theo hướng đi luôn bằng $$ 0 $$, bạn đang đi dọc theo một đường đồng mức giữ nguyên độ cao. Phương trình toàn phần vận hành theo đúng nguyên tắc đó: mọi đường cong nghiệm đều là các đường đồng mức của hàm thế $$ F $$.
 
 ### Cách nhìn hình ảnh
 Nếu tồn tại hàm $$ F(t,y) $$ sao cho $$ F_t=M $$ và $$ F_y=N $$, thì họ nghiệm của ODE chính là họ đường đồng mức $$ F(t,y)=C $$ trên mặt phẳng $$ \left(t,y\right) $$. Cách nhìn hình học này giải thích vì sao nghiệm của phương trình toàn phần thường xuất hiện tự nhiên ở dạng ẩn.
@@ -102,7 +102,7 @@ Về bản chất, ta đang kiểm tra xem trường vector $$ \left(M,N\right) 
 - "Cứ viết được dưới dạng $$ Mdt+Ndy=0 $$ thì là phương trình toàn phần." Sai. Mọi ODE cấp một đều có thể viết lại dưới dạng vi phân, nhưng chỉ những phương trình thỏa mãn tồn tại hàm thế mới là toàn phần.
 - "Chỉ cần kiểm tra $$ M_y=N_t $$ là đủ trên mọi miền." Chưa chặt chẽ. Điều kiện đủ còn đòi hỏi tính đơn liên của miền xét.
 - "Tích phân $$ M $$ theo $$ t $$ xong là tìm được $$ F(t,y) $$." Sai. Khi tích phân theo $$ t $$ (coi $$ y $$ như hằng số), phần hằng số tích phân thực chất có thể là một hàm $$ \phi(y) $$, cần xác định tiếp bằng điều kiện $$ F_y=N $$.
-- "Nghiệm ở dạng ẩn $$ F(t,y)=C $$ là chưa giải xong." Sai. Với phương trình toàn phần, nghiệm ẩn theo đường mức chính là dạng chuẩn và tự nhiên nhất.
+- "Nghiệm ở dạng ẩn $$ F(t,y)=C $$ là chưa giải xong." Sai. Với phương trình toàn phần, nghiệm ẩn theo đường đồng mức chính là dạng chuẩn và tự nhiên nhất.
 
 ## Tiến trình học tập đề xuất
 
@@ -118,7 +118,7 @@ Tích phân $$ M $$ theo $$ t $$ (thêm hàm phụ $$ \phi(y) $$), hoặc tích 
 ### Bước 4: Khớp đạo hàm riêng còn lại
 Lấy đạo hàm theo biến còn lại rồi đối chiếu với hệ số tương ứng để xác định hàm phụ.
 
-### Bước 5: Viết họ nghiệm đường mức
+### Bước 5: Viết họ nghiệm đường đồng mức
 Kết luận nghiệm tổng quát $$ F(t,y)=C $$ và áp dụng điều kiện đầu (nếu có) để tìm $$ C $$.
 
 ### Các checkpoint
@@ -197,18 +197,18 @@ $$
 Ta có $$ M_y=t+1 $$ nhưng $$ N_t=1 $$. Vì $$ M_y\neq N_t $$, phương trình không toàn phần ở dạng hiện tại. Việc nhận ra phương trình không toàn phần giúp ta dừng đúng lúc và chuyển sang phương pháp khác (như tách biến hoặc tìm nhân tử tích phân) thay vì áp dụng nhầm quy trình.
 
 ## Câu hỏi khái niệm
-1. Vì sao nghiệm của phương trình toàn phần thường biểu diễn dưới dạng đường mức của một hàm thế?
+1. Vì sao nghiệm của phương trình toàn phần thường biểu diễn dưới dạng đường đồng mức của một hàm thế?
 2. Vì sao sau khi tích phân $$ M(t,y) $$ theo $$ t $$, phần dư lại có thể là một hàm $$ \phi(y) $$ chứ không chỉ là một hằng số?
 3. Trong mô hình hóa, sự tồn tại của hàm thế nói lên điều gì về tính bảo toàn của hệ?
 
 ## Bài toán ứng dụng
-1. Trong cơ học, khi tổng năng lượng được bảo toàn, vì sao các quỹ đạo pha nằm trên các đường mức của hàm năng lượng?
+1. Trong cơ học, khi tổng năng lượng được bảo toàn, vì sao các quỹ đạo pha nằm trên các đường đồng mức của hàm năng lượng?
 2. Trong nhiệt động lực học, việc một biểu thức vi phân là vi phân toàn phần mang ý nghĩa vật lý gì đối với đại lượng trạng thái?
 3. Nếu một trường lực không phải là gradient của thế năng, công của lực đó khi dịch chuyển giữa hai điểm có tính chất gì?
 
 ## Chiến lược giảng dạy tương tác
 - Cho sinh viên dự đoán nhanh phương trình nào toàn phần trước khi tính $$ M_y $$ và $$ N_t $$ để kiểm chứng trực giác.
-- Minh họa một số họ đường mức đơn giản như $$ F(t,y)=t^2+y^2 $$ để sinh viên quen với góc nhìn hình học của nghiệm ẩn.
+- Minh họa một số họ đường đồng mức đơn giản như $$ F(t,y)=t^2+y^2 $$ để sinh viên quen với góc nhìn hình học của nghiệm ẩn.
 - Cho các nhóm dựng hàm thế theo cả hai cách (tích phân $$ M $$ theo $$ t $$ hoặc tích phân $$ N $$ theo $$ y $$) rồi đối chiếu kết quả.
 - Nhấn mạnh thường xuyên câu hỏi: "Phần thêm vào sau tích phân riêng là hằng số hay hàm của biến còn lại?"
 
@@ -221,7 +221,7 @@ Sử dụng mẫu quy trình cố định năm bước: xác định $$ M, N $$,
 Khảo sát điều kiện hình học của miền để $$ M_y=N_t $$ thực sự đủ cho tính toàn phần, và liên hệ với trường bảo toàn trong giải tích vector (xem phản ví dụ miền có lỗ thủng tại gốc tọa độ).
 
 ## Tóm tắt dễ nhớ
-Phương trình toàn phần là bài toán tìm hàm thế ẩn $$ F(t,y) $$ sao cho $$ Mdt+Ndy=dF $$, từ đó thu ngay họ nghiệm đường mức $$ F(t,y)=C $$. Khi giải cần luôn kiểm tra $$ M_y=N_t $$, xác định cẩn thận hàm phụ $$ \phi(y) $$ (hoặc $$ \psi(t) $$) và xem nghiệm ẩn là dạng biểu diễn chuẩn.
+Phương trình toàn phần là bài toán tìm hàm thế ẩn $$ F(t,y) $$ sao cho $$ Mdt+Ndy=dF $$, từ đó thu ngay họ nghiệm đường đồng mức $$ F(t,y)=C $$. Khi giải cần luôn kiểm tra $$ M_y=N_t $$, xác định cẩn thận hàm phụ $$ \phi(y) $$ (hoặc $$ \psi(t) $$) và xem nghiệm ẩn là dạng biểu diễn chuẩn.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -237,7 +237,7 @@ $$
 
 là một phương trình toàn phần.
 - Giả thiết và giới hạn: Giả sử hệ bảo toàn năng lượng và không có lực ma sát hay ngoại lực không thế; sự có mặt của ma sát sẽ phá vỡ tính toàn phần này.
-- Diễn giải: Quỹ đạo nghiệm nằm trên các đường mức $$ F(t,y)=C $$, gắn trực tiếp hình học nghiệm với hàm năng lượng.
+- Diễn giải: Quỹ đạo nghiệm nằm trên các đường đồng mức $$ F(t,y)=C $$, gắn trực tiếp hình học nghiệm với hàm năng lượng.
 
 #### Vi phân hàm trạng thái trong nhiệt động lực học
 - Bài toán: Phân biệt đại lượng chỉ phụ thuộc trạng thái (như nội năng, entropy) với đại lượng phụ thuộc đường quá trình (như công, nhiệt).
@@ -287,7 +287,7 @@ plt.grid(alpha=0.2)
 plt.show()
 ```
 
-Mỗi đường mức trên hình tương ứng với một đường cong nghiệm của phương trình toàn phần $$ dF=0 $$, mang lại trực giác hình học rõ ràng cho nghiệm dạng ẩn.
+Mỗi đường đồng mức trên hình tương ứng với một đường cong nghiệm của phương trình toàn phần $$ dF=0 $$, mang lại trực giác hình học rõ ràng cho nghiệm dạng ẩn.
 
 ### 4. Gợi ý tìm thêm mô phỏng
 
@@ -303,11 +303,11 @@ $$
 \left(2ty+y^2\right)dt+\left(t^2+2ty\right)dy=0.
 $$
 
-Vì $$ M_y=N_t=2t+2y $$, phương trình là toàn phần với hàm thế $$ F(t,y)=t^2y+ty^2 $$, cho họ nghiệm đường mức $$ t^2y+ty^2=C $$. Trong ứng dụng, giá trị $$ C $$ xác định từ trạng thái ban đầu đóng vai trò như mức năng lượng hay đại lượng bảo toàn của quỹ đạo.
+Vì $$ M_y=N_t=2t+2y $$, phương trình là toàn phần với hàm thế $$ F(t,y)=t^2y+ty^2 $$, cho họ nghiệm đường đồng mức $$ t^2y+ty^2=C $$. Trong ứng dụng, giá trị $$ C $$ xác định từ trạng thái ban đầu đóng vai trò như mức năng lượng hay đại lượng bảo toàn của quỹ đạo.
 
 ### 6. Phân tầng độ khó
 
-**Bậc đại học.** Thành thạo kiểm tra tính toàn phần, dựng hàm thế và diễn giải nghiệm ẩn theo đường mức.
+**Bậc đại học.** Thành thạo kiểm tra tính toàn phần, dựng hàm thế và diễn giải nghiệm ẩn theo đường đồng mức.
 
 **Bậc sau đại học.** Kết nối với 1-dạng vi phân đóng và khớp (closed vs. exact 1-forms), miền đơn liên, tích phân đường và kỹ thuật tìm nhân tử tích phân cho phương trình chưa toàn phần.
 

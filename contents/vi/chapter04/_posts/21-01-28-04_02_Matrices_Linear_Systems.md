@@ -16,9 +16,9 @@ Viết từng dòng $$x_1' = a_{11}x_1 + a_{12}x_2 + \dots$$ không chỉ dài d
 ## Kiến thức cần nhớ: Bốn trụ cột của Ma trận & Hệ Tuyến tính
 
 1. **Nguyên lý Chồng chất cho Hệ thuần nhất $$\mathbf{x}' = A(t)\mathbf{x}$$**:
-   Tập nghiệm tạo thành không gian vectơ đúng $$n$$ chiều; nếu $$\mathbf{x}^{(1)}, \dots, \mathbf{x}^{(n)}$$ là $$n$$ nghiệm độc lập tuyến tính thì mọi nghiệm đều viết được dưới dạng $$\mathbf{x}(t) = \Phi(t)\mathbf{c}$$.
+   Tập nghiệm tạo thành không gian vector đúng $$n$$ chiều; nếu $$\mathbf{x}^{(1)}, \dots, \mathbf{x}^{(n)}$$ là $$n$$ nghiệm độc lập tuyến tính thì mọi nghiệm đều viết được dưới dạng $$\mathbf{x}(t) = \Phi(t)\mathbf{c}$$.
 2. **Ma trận Cơ bản $$\Phi(t)$$ & Wronskian Hệ ($$W(t) = \det\Phi(t)$$)**:
-   Xếp $$n$$ nghiệm vectơ thành $$n$$ cột của ma trận $$\Phi(t)$$ cỡ $$n \times n$$; $$\Phi(t)$$ là ma trận cơ bản khi và chỉ khi $$\det\Phi(t) \ne 0$$.
+   Xếp $$n$$ nghiệm vector thành $$n$$ cột của ma trận $$\Phi(t)$$ cỡ $$n \times n$$; $$\Phi(t)$$ là ma trận cơ bản khi và chỉ khi $$\det\Phi(t) \ne 0$$.
 3. **Định lý Liouville–Abel ($$\det\Phi(t) = \det\Phi(t_0)\exp\int_{t_0}^t \operatorname{tr}A(s)\,ds$$)**:
    Phiên bản nhiều chiều của định lý Abel: vết $$\operatorname{tr}A(t)$$ chính là **tốc độ giãn/nén thể tích** trong không gian pha! Nếu $$\operatorname{tr}A \equiv 0$$, dòng chảy bảo toàn thể tích!
 4. **Cấu trúc nghiệm Hệ không thuần nhất ($$\mathbf{x} = \mathbf{x}_h + \mathbf{x}_p$$)**:

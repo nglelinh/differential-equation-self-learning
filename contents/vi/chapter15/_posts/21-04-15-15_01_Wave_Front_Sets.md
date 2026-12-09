@@ -205,7 +205,7 @@ Xét ảnh nhị phân có nửa trái màu đen, nửa phải màu trắng vớ
 ### Hỗ trợ sinh viên gặp khó khăn
 
 - Tập trung trước vào hai ví dụ mẫu: hàm trơn và delta Dirac.
-- Sử dụng nhiều hình vẽ minh họa về biên cạnh và vectơ pháp tuyến.
+- Sử dụng nhiều hình vẽ minh họa về biên cạnh và vector pháp tuyến.
 - Chưa đi sâu vào cấu trúc hình thức của nón đối ngẫu ở lượt học đầu tiên.
 
 ### Thử thách cho sinh viên khá giỏi
@@ -525,7 +525,7 @@ plt.show()
 
 Cho hàm bậc thang
 $$ u(x_1,x_2)=H(x_1). $$
-Kỳ dị nằm trên đường thẳng $$ x_1=0 $$ nhưng chỉ xuất hiện theo các hướng pháp tuyến với đường nhảy, tức các vectơ $$ \xi $$ song song với trục $$ x_1 $$. Như vậy $$ WF(u) $$ không chỉ xác định trục tung là tập kỳ dị mà còn chỉ rõ hướng pháp tuyến gắn với biên.
+Kỳ dị nằm trên đường thẳng $$ x_1=0 $$ nhưng chỉ xuất hiện theo các hướng pháp tuyến với đường nhảy, tức các vector $$ \xi $$ song song với trục $$ x_1 $$. Như vậy $$ WF(u) $$ không chỉ xác định trục tung là tập kỳ dị mà còn chỉ rõ hướng pháp tuyến gắn với biên.
 
 ### 6. Phân tầng độ khó
 

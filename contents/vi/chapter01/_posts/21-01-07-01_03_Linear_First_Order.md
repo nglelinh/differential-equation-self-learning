@@ -33,7 +33,7 @@ Sinh viên cần nắm vững quy tắc đạo hàm của tích, nguyên hàm c�
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 01-03 Phương trình Tuyến tính Cấp Một]({{ site.imgurl }}/chapter_img/chapter01/01_03_linear_first_order.svg)
 
-Trong nhiều hệ thực tế, tốc độ biến thiên của đại lượng cần tìm gồm hai phần: một phần tỉ lệ với chính đại lượng đó và một phần do tác động bên ngoài. Nhiệt độ của vật tiến dần về nhiệt độ môi trường; dòng điện trong mạch RL tiến về trạng thái ổn định dưới điện áp nguồn; lượng muối trong bể trộn vừa giảm do dòng chảy ra vừa tăng do dòng chảy vào. Tất cả các mô hình này đều có chung một cấu trúc tuyến tính cấp một.
+Trong nhiều hệ thực tế, tốc độ biến thiên của đại lượng cần tìm gồm hai phần: một phần tỷ lệ với chính đại lượng đó và một phần do tác động bên ngoài. Nhiệt độ của vật tiến dần về nhiệt độ môi trường; dòng điện trong mạch RL tiến về trạng thái ổn định dưới điện áp nguồn; lượng muối trong bể trộn vừa giảm do dòng chảy ra vừa tăng do dòng chảy vào. Tất cả các mô hình này đều có chung một cấu trúc tuyến tính cấp một.
 
 Thay vì ghi nhớ công thức nhân tử tích phân một cách máy móc, bài học tập trung giải thích ý tưởng cốt lõi: tìm hệ số nhân để gom vế trái thành đạo hàm của một tích, từ đó lấy tích phân trực tiếp để tìm nghiệm.
 

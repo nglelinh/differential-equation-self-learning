@@ -118,7 +118,7 @@ Mọi bộ lan truyền sóng một chiều học được cần vượt qua ph�
 
 Nghịch đảo toàn dạng sóng địa chấn (full-waveform inversion), kiểm tra không phá hủy bằng siêu âm, âm học phòng và mô phỏng điện từ miền thời gian đều đòi hỏi giải bài toán sóng thuận lặp đi lặp lại nhiều lần. Các mô hình thay thế đáng tin cậy giúp tăng tốc thiết kế tương tác và đóng vai trò phân bố tiên nghiệm cho bài toán tạo ảnh. Tạo ảnh quang–âm y sinh và âm học đại dương cũng chịu các ràng buộc đặc trưng tương tự. Các công trình về PINN cho bài toán ngược địa chấn (JGR 2022) và toán tử ngược nơ-ron (2023) cho thấy lý thuyết phương trình sóng hiện có những ứng dụng học máy cụ thể và thực chất.
 
-Âm học và hệ phương trình Maxwell (được trình bày trong bài ứng dụng tùy chọn của chương) cũng mang cùng cấu trúc bảo toàn năng lượng và tốc độ lan truyền hữu hạn: một bộ giải Maxwell học được nếu vi phạm đồng nhất thức Poynting rời rạc chính là phiên bản vectơ của hiện tượng trôi năng lượng.
+Âm học và hệ phương trình Maxwell (được trình bày trong bài ứng dụng tùy chọn của chương) cũng mang cùng cấu trúc bảo toàn năng lượng và tốc độ lan truyền hữu hạn: một bộ giải Maxwell học được nếu vi phạm đồng nhất thức Poynting rời rạc chính là phiên bản vector của hiện tượng trôi năng lượng.
 
 ## Thách thức và hướng mở rộng
 

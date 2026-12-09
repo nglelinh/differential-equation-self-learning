@@ -33,7 +33,7 @@ Sinh viên cần nắm vững đạo hàm, tích phân, ý nghĩa hình học c�
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 01-01 Giới thiệu Phương trình Vi phân]({{ site.imgurl }}/chapter_img/chapter01/01_01_introduction_to_des.svg)
 
-Khi một cốc cà phê nguội dần, điều quyết định quá trình không chỉ là nhiệt độ tại một thời điểm mà là tốc độ nguội đi tỉ lệ với chênh lệch nhiệt độ so với môi trường. Khi một quần thể vi khuẩn sinh trưởng, ta quan tâm tốc độ tăng số lượng ở mỗi thời điểm. Khi một tài khoản ngân hàng sinh lãi liên tục, quỹ đạo số dư được chi phối bởi tốc độ tăng tỉ lệ với chính số dư hiện có. Các tình huống này đều dẫn đến một câu hỏi chung: đại lượng cần tìm biến thiên theo quy luật nào?
+Khi một cốc cà phê nguội dần, điều quyết định quá trình không chỉ là nhiệt độ tại một thời điểm mà là tốc độ nguội đi tỷ lệ với chênh lệch nhiệt độ so với môi trường. Khi một quần thể vi khuẩn sinh trưởng, ta quan tâm tốc độ tăng số lượng ở mỗi thời điểm. Khi một tài khoản ngân hàng sinh lãi liên tục, quỹ đạo số dư được chi phối bởi tốc độ tăng tỷ lệ với chính số dư hiện có. Các tình huống này đều dẫn đến một câu hỏi chung: đại lượng cần tìm biến thiên theo quy luật nào?
 
 Phương trình vi phân là ngôn ngữ toán học trả lời câu hỏi đó. Thay vì cho trực tiếp giá trị của hàm số, nó đưa ra mối liên hệ giữa hàm số và đạo hàm của nó. Vì vậy, giải một ODE không chỉ là thao tác biến đổi ký hiệu mà là quá trình tái dựng quỹ đạo, sự tích lũy hoặc cơ chế phản hồi từ thông tin về tốc độ biến thiên.
 
@@ -114,7 +114,7 @@ Từ họ nghiệm tổng quát, sử dụng dữ kiện ban đầu để xác �
 Xét phương trình $$ \frac{dy}{dt}=2t $$ và hàm thử $$ y=t^2+3 $$. Lấy đạo hàm ta được $$ \frac{dy}{dt}=2t $$, nên hàm này là một nghiệm của phương trình. Nếu đi kèm điều kiện đầu $$ y(0)=3 $$ thì nghiệm thỏa mãn; nhưng nếu điều kiện đầu là $$ y(0)=1 $$ thì không thỏa mãn, dù vẫn là nghiệm của ODE. Ví dụ này nhấn mạnh sự khác biệt giữa phương trình vi phân và bài toán giá trị đầu.
 
 ### Ví dụ 2: Từ quy luật tăng trưởng đến họ nghiệm
-Xét phương trình $$ \frac{dy}{dt}=ky $$. Vì hàm mũ có đạo hàm tỉ lệ với chính nó, ta thử dạng $$ y=Ce^{kt} $$. Lấy đạo hàm ta thu được $$ \frac{dy}{dt}=kCe^{kt}=ky $$, nên họ nghiệm tổng quát là $$ y(t)=Ce^{kt} $$. Nếu $$ k>0 $$, nghiệm tăng theo hàm mũ; nếu $$ k<0 $$, nghiệm suy giảm dần về $$ 0 $$. Cùng một cấu trúc công thức nhưng dấu của tham số quyết định hành vi định tính hoàn toàn khác nhau.
+Xét phương trình $$ \frac{dy}{dt}=ky $$. Vì hàm mũ có đạo hàm tỷ lệ với chính nó, ta thử dạng $$ y=Ce^{kt} $$. Lấy đạo hàm ta thu được $$ \frac{dy}{dt}=kCe^{kt}=ky $$, nên họ nghiệm tổng quát là $$ y(t)=Ce^{kt} $$. Nếu $$ k>0 $$, nghiệm tăng theo hàm mũ; nếu $$ k<0 $$, nghiệm suy giảm dần về $$ 0 $$. Cùng một cấu trúc công thức nhưng dấu của tham số quyết định hành vi định tính hoàn toàn khác nhau.
 
 ### Ví dụ 3: Phân loại phương trình
 Xét ba phương trình:
@@ -134,8 +134,8 @@ Với phương trình $$ \frac{dy}{dt}=t-y $$, hệ số góc tại $$ \left(0,0
 3. Điều kiện đầu ảnh hưởng như thế nào đến ý nghĩa thực tế của cùng một phương trình vi phân?
 
 ## Bài toán ứng dụng
-1. Nhiệt độ của một vật giảm với tốc độ tỉ lệ với hiệu nhiệt độ giữa vật và môi trường. Hãy giải thích bằng lời vì sao hiện tượng này dẫn đến một ODE cấp một.
-2. Một tài khoản đầu tư sinh lãi liên tục với lãi suất không đổi. Hãy giải thích vì sao tốc độ tăng số dư phải tỉ lệ với số dư hiện tại.
+1. Nhiệt độ của một vật giảm với tốc độ tỷ lệ với hiệu nhiệt độ giữa vật và môi trường. Hãy giải thích bằng lời vì sao hiện tượng này dẫn đến một ODE cấp một.
+2. Một tài khoản đầu tư sinh lãi liên tục với lãi suất không đổi. Hãy giải thích vì sao tốc độ tăng số dư phải tỷ lệ với số dư hiện tại.
 3. Một quần thể vi khuẩn nuôi trong bình kín ban đầu tăng nhanh nhưng về sau chậm dần. Hãy nhận xét vì sao mô hình $$ \frac{dP}{dt}=kP $$ không còn phù hợp ở giai đoạn sau.
 
 ## Chiến lược giảng dạy tương tác
@@ -179,7 +179,7 @@ $$
 $$
 
 trong đó $$ C(t) $$ là nồng độ thuốc, $$ u(t) $$ là tốc độ truyền và $$ V $$ là thể tích phân bố hiệu dụng.
-- Giả thiết và giới hạn: Giả sử thuốc phân bố đều tức thì trong một ngăn duy nhất và tốc độ đào thải tỉ lệ bậc nhất với nồng độ. Với thuốc phân bố nhiều mô hoặc chuyển hóa bão hòa, cần mô hình nhiều ngăn hoặc phi tuyến.
+- Giả thiết và giới hạn: Giả sử thuốc phân bố đều tức thì trong một ngăn duy nhất và tốc độ đào thải tỷ lệ bậc nhất với nồng độ. Với thuốc phân bố nhiều mô hoặc chuyển hóa bão hòa, cần mô hình nhiều ngăn hoặc phi tuyến.
 - Diễn giải: Nghiệm phản ánh sự cân bằng giữa cấp thuốc và đào thải, làm cơ sở xác định liều nạp và liều duy trì.
 
 #### Tài khoản đầu tư có nạp tiền đều

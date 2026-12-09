@@ -60,7 +60,7 @@ Kiến thức của Chương 08 giúp đọc hiểu trực tiếp các công tr�
 
 ### Biểu tượng phổ học được
 
-Một nhân tử tuần hoàn vô hướng được xác định bởi dãy $$m_n$$. Trong lớp FNO, dãy này được thay bằng biểu tượng phổ dạng ma trận $$R_n$$ tác động lên vectơ kênh. Sinh viên đã quen với chuỗi phức $$u=\sum c_n e^{inx}$$ đã nắm rõ cả ánh xạ thuận và ngược. Điểm mới là các ma trận $$R_n$$ được huấn luyện từ các cặp hàm đầu vào–đầu ra, giúp lớp mạng xấp xỉ toàn bộ toán tử nghiệm thay vì chỉ một PDE tuyến tính riêng lẻ.
+Một nhân tử tuần hoàn vô hướng được xác định bởi dãy $$m_n$$. Trong lớp FNO, dãy này được thay bằng biểu tượng phổ dạng ma trận $$R_n$$ tác động lên vector kênh. Sinh viên đã quen với chuỗi phức $$u=\sum c_n e^{inx}$$ đã nắm rõ cả ánh xạ thuận và ngược. Điểm mới là các ma trận $$R_n$$ được huấn luyện từ các cặp hàm đầu vào–đầu ra, giúp lớp mạng xấp xỉ toàn bộ toán tử nghiệm thay vì chỉ một PDE tuyến tính riêng lẻ.
 
 ### Định lý Parseval và năng lượng mode
 

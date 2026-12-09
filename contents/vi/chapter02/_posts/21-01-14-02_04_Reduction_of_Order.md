@@ -162,13 +162,13 @@ Hạ bậc chuyển thông tin từ một nghiệm đã biết thành toàn bộ
 ### 1. Ứng dụng thực tế
 
 #### Phương trình Euler-Cauchy trong cơ học vật liệu
-- Bài toán: Một số bài toán đàn hồi hoặc ổn định dẫn tới phương trình hệ số biến thiên, trong đó có thể đoán được một nghiệm cơ sở nhờ tính đối xứng tỉ lệ.
+- Bài toán: Một số bài toán đàn hồi hoặc ổn định dẫn tới phương trình hệ số biến thiên, trong đó có thể đoán được một nghiệm cơ sở nhờ tính đối xứng tỷ lệ.
 - Mô hình: $$ y''+p(t)y'+q(t)y=0 $$ với một nghiệm đã biết $$ y_1(t) $$.
 - Giả thiết và giới hạn: Cần biết trước một nghiệm không tầm thường, điều không phải lúc nào cũng tìm ra dễ dàng.
 - Diễn giải: Hạ bậc tận dụng trực tiếp thông tin sẵn có để sinh ra nghiệm độc lập còn lại.
 
 #### Bài toán hình học hoặc đối xứng
-- Bài toán: Một nghiệm xuất hiện từ điều kiện đối xứng, định luật bảo toàn hoặc phép biến đổi tỉ lệ.
+- Bài toán: Một nghiệm xuất hiện từ điều kiện đối xứng, định luật bảo toàn hoặc phép biến đổi tỷ lệ.
 - Mô hình: $$ y_2=v(t)y_1(t) $$.
 - Giả thiết và giới hạn: Phương pháp có thể dẫn tới tích phân phức tạp, nên đúng về cấu trúc không đồng nghĩa luôn có biểu thức sơ cấp gọn.
 - Diễn giải: Hàm $$ v(t) $$ bù phần tự do còn thiếu để tạo ra hướng nghiệm độc lập thứ hai.

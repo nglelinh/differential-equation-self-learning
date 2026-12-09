@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Với phương trình vô hướng $$x' = ax$$, nghiệm đẹp nhất đời là $$x(t) = e^{at}x_0$$. Khi nâng lên hệ nhiều chiều $$\mathbf{x}' = A\mathbf{x}$$, ta có thể viết hệt như vậy: **$$\mathbf{x}(t) = e^{At}\mathbf{x}_0$$**, trong đó **Ma trận mũ** được định nghĩa bằng chuỗi lũy thừa $$e^{At} = I + At + \frac{t^2}{2!}A^2 + \dots$$! Điều tinh tế cần cảnh giác: khác với số thực, $$e^{(A+B)t} = e^{At}e^{Bt}$$ **chỉ đúng khi $$AB = BA$$**—một chi tiết nhỏ nhưng cực kỳ quan trọng trong vật lý lượng tử và robot học!
+Với phương trình vô hướng $$x' = ax$$, nghiệm đẹp nhất đời là $$x(t) = e^{at}x_0$$. Khi nâng lên hệ nhiều chiều $$\mathbf{x}' = A\mathbf{x}$$, ta có thể viết hệt như vậy: **$$\mathbf{x}(t) = e^{At}\mathbf{x}_0$$**, trong đó **Ma trận mũ** được định nghĩa bằng chuỗi lũy thừa $$e^{At} = I + At + \frac{t^2}{2!}A^2 + \dots$$! Điểm quan trọng cần cảnh giác: khác với số thực, $$e^{(A+B)t} = e^{At}e^{Bt}$$ **chỉ đúng khi $$AB = BA$$**—một chi tiết nhỏ nhưng cực kỳ quan trọng trong vật lý lượng tử và robot học!
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Ma trận Mũ $$e^{At}$$
 
@@ -39,7 +39,7 @@ Sinh viên cần nắm chuỗi Taylor của hàm mũ thông thường, trị ri�
 
 ![Ma trận mũ như dòng chảy của hệ tuyến tính]({{ site.imgurl }}/chapter_img/chapter04/06_matrix_exponentials.svg)
 
-Trong ODE một ẩn, hàm mũ $$ e^{at} $$ là nghiệm cơ bản vì đạo hàm của nó tỉ lệ với chính nó. Với hệ tuyến tính $$ \mathbf{x}'=A\mathbf{x} $$, đối tượng tương ứng là ma trận mũ $$ e^{At} $$, cho phép viết nghiệm của mọi bài toán giá trị đầu hệ số hằng trong một công thức duy nhất.
+Trong ODE một ẩn, hàm mũ $$ e^{at} $$ là nghiệm cơ bản vì đạo hàm của nó tỷ lệ với chính nó. Với hệ tuyến tính $$ \mathbf{x}'=A\mathbf{x} $$, đối tượng tương ứng là ma trận mũ $$ e^{At} $$, cho phép viết nghiệm của mọi bài toán giá trị đầu hệ số hằng trong một công thức duy nhất.
 
 Giá trị lớn nhất của ma trận mũ là tính thống nhất: trị riêng thực phân biệt, trị riêng phức, trị riêng lặp và vector riêng suy rộng đều có thể xem là các phương pháp khác nhau để tính hoặc diễn giải cùng một đối tượng $$ e^{At} $$.
 

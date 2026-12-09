@@ -146,7 +146,7 @@ Với phương trình $$ -\Delta u=f $$, nếu $$ f $$ trơn cục bộ thì ngh
 
 ### Ví dụ 4: Hình học Hamilton
 
-Với ký hiệu chính $$ p(x,\xi) $$, trường vectơ Hamilton $$ H_p $$ mô tả sự tiến hóa đồng thời của cả vị trí và tần số — phiên bản tổng quát của tia sáng trong quang học hình học. Đây chính là cấu trúc hình học trung tâm của định lý lan truyền.
+Với ký hiệu chính $$ p(x,\xi) $$, trường vector Hamilton $$ H_p $$ mô tả sự tiến hóa đồng thời của cả vị trí và tần số — phiên bản tổng quát của tia sáng trong quang học hình học. Đây chính là cấu trúc hình học trung tâm của định lý lan truyền.
 
 ### Ví dụ 5: Phương trình nhiệt như phản ví dụ
 
@@ -194,7 +194,7 @@ Với phương trình nhiệt, dữ liệu ban đầu có điểm gãy hay bư�
 
 ### Thử thách cho sinh viên khá giỏi
 
-- Viết tường minh trường vectơ Hamilton từ ký hiệu chính.
+- Viết tường minh trường vector Hamilton từ ký hiệu chính.
 - Liên hệ đường song đặc trưng với dòng trắc địa (geodesic flow) trên đa tạp Riemann.
 - Đọc phát biểu đầy đủ của định lý Hörmander về lan truyền kỳ dị.
 
@@ -522,7 +522,7 @@ Mặt nhảy ban đầu tại $$ x=0 $$ dịch chuyển thành mặt nhảy tạ
 
 **Bậc đại học.** Theo dõi chuyển động kỳ dị bằng đường đặc trưng trong các bài toán một chiều.
 
-**Bậc sau đại học.** Kết nối với trường vectơ Hamilton, toán tử kiểu chính thực và định lý lan truyền kỳ dị của Hörmander.
+**Bậc sau đại học.** Kết nối với trường vector Hamilton, toán tử kiểu chính thực và định lý lan truyền kỳ dị của Hörmander.
 
 ## Video tham khảo
 

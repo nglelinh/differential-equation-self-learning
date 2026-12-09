@@ -17,10 +17,10 @@ Với hệ tuyến tính hai chiều $$\mathbf{x}' = A\mathbf{x}$$, toàn bộ v
 
 1. **Mặt phẳng Vết–Định thức ($$\tau = \operatorname{tr} A,\; \Delta = \det A$$)**:
    Parabol $$\tau^2 - 4\Delta = 0$$ phân chia thế giới nghiệm thực (dưới parabol) và thế giới xoáy ốc phức (trên parabol); trục $$\Delta = 0$$ phân tách điểm yên ngựa ($$\Delta < 0$$) khỏi nút và xoáy ốc ($$\Delta > 0$$).
-2. **Hai đường thẳng bất biến của Vectơ riêng**:
-   Khi $$A$$ có hai trị riêng thực $$\lambda_1, \lambda_2$$, mọi quỹ đạo đều bị dẫn hướng bởi hai trục vectơ riêng $$\mathbf{v}_1, \mathbf{v}_2$$—tiếp tuyến với trục chậm khi tiến về gốc và song song với trục nhanh khi rời xa!
+2. **Hai đường thẳng bất biến của Vector riêng**:
+   Khi $$A$$ có hai trị riêng thực $$\lambda_1, \lambda_2$$, mọi quỹ đạo đều bị dẫn hướng bởi hai trục vector riêng $$\mathbf{v}_1, \mathbf{v}_2$$—tiếp tuyến với trục chậm khi tiến về gốc và song song với trục nhanh khi rời xa!
 3. **Hướng quay của Xoáy ốc & Tâm**:
-   Chỉ cần kiểm tra một vectơ vận tốc duy nhất tại điểm $(1, 0)$ (tức cột 1 của ma trận $$A$$: $$(a_{11}, a_{21})$$) là biết ngay quỹ đạo quay cùng hay ngược chiều kim đồng hồ!
+   Chỉ cần kiểm tra một vector vận tốc duy nhất tại điểm $(1, 0)$ (tức cột 1 của ma trận $$A$$: $$(a_{11}, a_{21})$$) là biết ngay quỹ đạo quay cùng hay ngược chiều kim đồng hồ!
 4. **Chế độ chuẩn (Normal Modes) của Dao động liên kết**:
    Hai vật nối lò xo có vẻ rung hỗn loạn, nhưng thực chất là chồng chất của đúng 2 chế độ chuẩn cực kỳ đơn giản: cùng pha (tần số thấp) và ngược pha (tần số cao).
 

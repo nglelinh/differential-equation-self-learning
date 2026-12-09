@@ -251,7 +251,7 @@ plt.show()
 
 ## Trực quan hóa bằng JavaScript
 
-Có thể dùng `Plotly.js` để vẽ song song hai mặt mức của $$ \lvert \xi\rvert^2 $$ và $$ \lvert \xi_1\rvert $$, giúp quan sát ngay ở trường hợp thứ hai ký hiệu triệt tiêu trên cả một họ hướng tần số.
+Có thể dùng `Plotly.js` để vẽ song song hai mặt đồng mức của $$ \lvert \xi\rvert^2 $$ và $$ \lvert \xi_1\rvert $$, giúp quan sát ngay ở trường hợp thứ hai ký hiệu triệt tiêu trên cả một họ hướng tần số.
 
 ## Gợi ý tài nguyên ngoài
 

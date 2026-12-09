@@ -88,7 +88,7 @@ Nhận diện mẫu bậc nhất, mẫu bậc hai bất khả quy hay tích củ
 Tách biểu thức về tổng các phân thức chuẩn khớp với bảng.
 
 ### Bước 3: Áp dụng bảng biến đổi ngược cho từng số hạng
-Thực hiện cẩn thận các hệ số tỉ lệ.
+Thực hiện cẩn thận các hệ số tỷ lệ.
 
 ### Bước 4: Kiểm tra lại bằng biến đổi xuôi nếu cần
 Đây là cách tự kiểm chứng nhanh và tin cậy.
@@ -183,7 +183,7 @@ Biến đổi Laplace ngược khôi phục hàm thời gian từ biểu thức 
 - Bài toán: Phân thức bậc hai trong miền $$ s $$ cần được chuyển về dao động hoặc đáp ứng quá độ trong thời gian.
 - Mô hình: $$ \frac{s}{s^2+\omega^2} $$ và $$ \frac{\omega}{s^2+\omega^2} $$.
 - Giả thiết và giới hạn: Xét trước trường hợp mẫu bậc hai chuẩn chưa dịch chuyển.
-- Diễn giải: Tử số xác định tỉ lệ giữa thành phần cos và sin.
+- Diễn giải: Tử số xác định tỷ lệ giữa thành phần cos và sin.
 
 ### 2. Trực giác bổ sung và các kết nối
 

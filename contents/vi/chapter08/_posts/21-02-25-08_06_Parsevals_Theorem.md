@@ -12,7 +12,7 @@ lesson_type: required
 
 ![21 02 25 08 06 Parsevals Theorem]({{ site.imgurl }}/chapter_img/chapter08/06_parsevals_theorem.svg)
 
-Trong không gian Euclid 3 chiều, định lý Pythagoras nói rằng bình phương độ dài vectơ bằng tổng bình phương ba tọa độ trực giao: $$\|\mathbf{v}\|^2 = v_x^2 + v_y^2 + v_z^2$$. **Định lý Parseval** chính là **Định lý Pythagoras trong không gian hàm vô hạn chiều**: tổng năng lượng trung bình của tín hiệu trong miền thời gian bằng **đúng** tổng năng lượng các thành phần tần số trong miền Fourier!
+Trong không gian Euclid 3 chiều, định lý Pythagoras nói rằng bình phương độ dài vector bằng tổng bình phương ba tọa độ trực giao: $$\|\mathbf{v}\|^2 = v_x^2 + v_y^2 + v_z^2$$. **Định lý Parseval** chính là **Định lý Pythagoras trong không gian hàm vô hạn chiều**: tổng năng lượng trung bình của tín hiệu trong miền thời gian bằng **đúng** tổng năng lượng các thành phần tần số trong miền Fourier!
 
 ## Kiến thức cần nhớ: Bốn ý nghĩa sâu sắc của Định lý Parseval
 

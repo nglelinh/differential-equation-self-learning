@@ -328,6 +328,6 @@ $$ N(\lambda)\sim \frac{\sqrt{\lambda}}{\pi}. $$
 
 ## Khai triển Tiệm cận Nhân Nhiệt (Heat Kernel) và Hàm Zeta Phổ
 
-Từ *CMSA Lecture Notes* (Daniel Freed): Với toán tử elliptic tự liên hợp cấp hai không âm $$\Delta$$ tác động lên phân thớ vectơ $$E \to X$$ (đa tạp Riemann đóng chiều $$n$$), toán tử truyền nhiệt $$H_t = e^{-t\Delta}$$ ($$t > 0$$) có nhân mượt $$h_t(x, y)$$. Khi $$t \to 0^+$$, trên đường chéo $$x = y$$ tồn tại **khai triển tiệm cận Minakshisundaram–Pleijel / Seeley**:
+Từ *CMSA Lecture Notes* (Daniel Freed): Với toán tử elliptic tự liên hợp cấp hai không âm $$\Delta$$ tác động lên phân thớ vector $$E \to X$$ (đa tạp Riemann đóng chiều $$n$$), toán tử truyền nhiệt $$H_t = e^{-t\Delta}$$ ($$t > 0$$) có nhân mượt $$h_t(x, y)$$. Khi $$t \to 0^+$$, trên đường chéo $$x = y$$ tồn tại **khai triển tiệm cận Minakshisundaram–Pleijel / Seeley**:
 $$h_t(x, x) \sim t^{-n/2} \sum_{k=0}^\infty A_k(x)\, t^k,$$
 trong đó các hệ số $$A_k(x)$$ là bất biến địa phương của mêtric và độ cong! Khai triển này liên kết trực tiếp với hàm zeta phổ $$\zeta_\Delta(s) = \operatorname{Tr}(\Delta^{-s})$$ qua biến đổi Mellin, cho phép tính thể tích, tổng độ cong vô hướng và chỉ số tôpô từ phổ của phương trình vi phân.

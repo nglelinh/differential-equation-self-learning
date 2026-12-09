@@ -63,7 +63,7 @@ Hãy xét một tấm kim loại đã đạt trạng thái nhiệt ổn định,
 
 ### Cách nhìn hình ảnh
 
-Đồ thị của một hàm điều hòa khác hằng không thể tạo ra đỉnh nhọn hay đáy hõm cục bộ nằm hoàn toàn bên trong miền; thay vào đó, hình dạng của nó bị chi phối bởi giá trị trên biên. Khi vẽ các đường mức của điện thế hay nhiệt độ ổn định, ta thấy chúng được định hình chủ yếu bởi dữ liệu biên chứ không bởi một cơ chế phát sinh nào bên trong miền.
+Đồ thị của một hàm điều hòa khác hằng không thể tạo ra đỉnh nhọn hay đáy hõm cục bộ nằm hoàn toàn bên trong miền; thay vào đó, hình dạng của nó bị chi phối bởi giá trị trên biên. Khi vẽ các đường đồng mức của điện thế hay nhiệt độ ổn định, ta thấy chúng được định hình chủ yếu bởi dữ liệu biên chứ không bởi một cơ chế phát sinh nào bên trong miền.
 
 ### Cách nhìn hình thức
 

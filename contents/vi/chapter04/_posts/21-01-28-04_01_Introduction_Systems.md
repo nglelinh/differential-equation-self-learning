@@ -11,16 +11,16 @@ lesson_type: required
 ---
 
 
-Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô lập: số lượng thỏ ảnh hưởng đến số lượng cáo, dòng điện ở nhánh mạch này cảm ứng sang nhánh kia, và chuyển động của con lắc kéo theo phản lực lên điểm treo. **Hệ phương trình vi phân thường** gom tất cả những mối tương tác đan xen đó vào một vectơ trạng thái duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$—và đáng kinh ngạc hơn nữa, **mọi** phương trình vi phân bậc $$n$$ bất kỳ đều quy đổi tương đương hoàn toàn về một hệ bậc một!
+Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô lập: số lượng thỏ ảnh hưởng đến số lượng cáo, dòng điện ở nhánh mạch này cảm ứng sang nhánh kia, và chuyển động của con lắc kéo theo phản lực lên điểm treo. **Hệ phương trình vi phân thường** gom tất cả những mối tương tác đan xen đó vào một vector trạng thái duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$—và đáng kinh ngạc hơn nữa, **mọi** phương trình vi phân bậc $$n$$ bất kỳ đều quy đổi tương đương hoàn toàn về một hệ bậc một!
 
 ## Kiến thức cần nhớ: Bốn viên gạch đầu tiên của Hệ PTVP
 
 1. **Chuyển đổi PTVP bậc $$n$$ thành Hệ bậc một**:
    Đặt $$x_1 = y,\; x_2 = y', \dots, x_n = y^{(n-1)}$$—mọi bộ giải số máy tính (như `scipy.integrate.solve_ivp`) thực chất chỉ cần một thuật toán duy nhất cho hệ bậc một $$\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$$!
-2. **Không gian trạng thái (Phase Space) & Quỹ đạo vectơ**:
-   Thay vì $$n$$ đồ thị rời rạc theo $$t$$, trạng thái tức thời của toàn hệ là **một điểm duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$** chuyển động theo trường vectơ vận tốc $$\mathbf{f}(t, \mathbf{x})$$.
+2. **Không gian trạng thái (Phase Space) & Quỹ đạo vector**:
+   Thay vì $$n$$ đồ thị rời rạc theo $$t$$, trạng thái tức thời của toàn hệ là **một điểm duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$** chuyển động theo trường vector vận tốc $$\mathbf{f}(t, \mathbf{x})$$.
 3. **Phân loại Tuyến tính vs. Phi tuyến & Tự trị vs. Không tự trị**:
-   Hệ tuyến tính có dạng $$\mathbf{x}' = A(t)\mathbf{x} + \mathbf{g}(t)$$; hệ tự trị không chứa $$t$$ tường minh ở vế phải nên trường vectơ cố định theo thời gian.
+   Hệ tuyến tính có dạng $$\mathbf{x}' = A(t)\mathbf{x} + \mathbf{g}(t)$$; hệ tự trị không chứa $$t$$ tường minh ở vế phải nên trường vector cố định theo thời gian.
 4. **Định lý Tồn tại & Duy nhất cho Hệ**:
    Với hệ tuyến tính $$\mathbf{x}' = A(t)\mathbf{x} + \mathbf{g}(t)$$, nếu mọi phần tử của $$A(t)$$ và $$\mathbf{g}(t)$$ liên tục trên $$I \ni t_0$$, thì bài toán giá trị đầu $$\mathbf{x}(t_0) = \mathbf{x}_0$$ có **duy nhất một nghiệm** trên toàn $$I$$.
 
@@ -56,7 +56,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
    - $$x_3' = y''' = x_1 - 5x_2 + 2x_3 + \sin t$$
 3. **Đóng gói thành phương trình ma trận $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$**:
    $$\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}' = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & -5 & 2 \end{pmatrix}\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} + \begin{pmatrix} 0 \\ 0 \\ \sin t \end{pmatrix}.$$
-   Nếu điều kiện đầu là $$y(0) = 2,\; y'(0) = -1,\; y''(0) = 0$$, thì vectơ đầu vào chỉ đơn giản là $$\mathbf{x}(0) = (2, -1, 0)^\top$$!
+   Nếu điều kiện đầu là $$y(0) = 2,\; y'(0) = -1,\; y''(0) = 0$$, thì vector đầu vào chỉ đơn giản là $$\mathbf{x}(0) = (2, -1, 0)^\top$$!
 
 ## Khái niệm theo ba cách
 

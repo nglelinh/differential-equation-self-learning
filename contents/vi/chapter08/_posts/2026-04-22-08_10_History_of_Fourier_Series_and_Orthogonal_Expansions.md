@@ -88,7 +88,7 @@ Lịch sử cũng giải thích vì sao phương pháp Fourier giữ vai trò ch
 ## Gợi ý trả lời câu hỏi thảo luận
 1. Khẳng định của Fourier gây tranh luận mạnh mẽ vì ông không chỉ xét các hàm trơn có biểu thức giải tích duy nhất, mà mở rộng sang những hàm tổng quát hơn, kể cả hàm có điểm gãy hoặc điểm gián đoạn. Điều này buộc toán học phải mở rộng khái niệm hàm số và chấp nhận rằng sự biểu diễn bằng chuỗi có thể đúng theo những nghĩa hội tụ tinh tế hơn trực giác ban đầu.
 2. Lý thuyết hội tụ gắn chặt với khái niệm "hàm số" vì ngay khi cho phép các hàm đầu vào tổng quát hơn, toán học phải xác định rõ chuỗi hội tụ tại đâu, theo chuẩn nào và có khôi phục được hàm ban đầu hay không. Quá trình làm rõ sự hội tụ thực chất đi đôi với việc chuẩn hóa định nghĩa của một hàm số.
-3. Tính trực giao trở thành khái niệm hình học khi các nhà toán học nhận ra các tích phân dạng Fourier vận hành tương tự tích vô hướng giữa các vectơ. Từ những đẳng thức lượng giác ban đầu, ý tưởng này phát triển thành lý thuyết không gian hàm, khai triển trực chuẩn và sau đó là không gian Hilbert.
+3. Tính trực giao trở thành khái niệm hình học khi các nhà toán học nhận ra các tích phân dạng Fourier vận hành tương tự tích vô hướng giữa các vector. Từ những đẳng thức lượng giác ban đầu, ý tưởng này phát triển thành lý thuyết không gian hàm, khai triển trực chuẩn và sau đó là không gian Hilbert.
 
 ## Tóm tắt kiến thức toán học
 - Chuỗi Fourier ra đời từ nhu cầu phân rã dao động và quá trình truyền nhiệt thành các mode điều hòa cơ bản.

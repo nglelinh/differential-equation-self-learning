@@ -150,7 +150,7 @@ $$ \xi=1-4r\sin^2\left(\frac{\theta}{2}\right). $$
 
 $$ r\le \frac12. $$
 
-Kết quả này cho thấy bước thời gian $$ \Delta t $$ không thể chọn tùy ý mà phải giảm tỉ lệ với $$ (\Delta x)^2 $$ khi làm mịn lưới không gian.
+Kết quả này cho thấy bước thời gian $$ \Delta t $$ không thể chọn tùy ý mà phải giảm tỷ lệ với $$ (\Delta x)^2 $$ khi làm mịn lưới không gian.
 
 ### Ví dụ 3: Sơ đồ ẩn (implicit)
 

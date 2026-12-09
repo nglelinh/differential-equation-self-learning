@@ -59,7 +59,7 @@ Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nghiệm thuần nhất cung cấp hai thành phần chuyển động cơ bản của hệ. Khi không có ngoại lực, trọng số của hai thành phần này là hằng số. Khi có ngoại lực, hệ vẫn biểu diễn được qua hai thành phần đó nhưng các trọng số thay đổi theo thời gian — chính là hai hàm $$ u_1(t) $$ và $$ u_2(t) $$.
 
 ### Cách nhìn hình ảnh
-Nếu nghiệm thuần nhất sinh ra một họ quỹ đạo cơ sở, thì nghiệm không thuần nhất có thể xem là quỹ đạo liên tục điều chỉnh tỉ lệ pha trộn giữa hai hướng cơ sở ấy để đáp ứng với ngoại lực.
+Nếu nghiệm thuần nhất sinh ra một họ quỹ đạo cơ sở, thì nghiệm không thuần nhất có thể xem là quỹ đạo liên tục điều chỉnh tỷ lệ pha trộn giữa hai hướng cơ sở ấy để đáp ứng với ngoại lực.
 
 ### Cách nhìn hình thức
 Xét phương trình đã chuẩn hóa
@@ -167,7 +167,7 @@ $$ y''+p(t)y'+q(t)y=g(t). $$
 - Diễn giải: Biến thiên hằng số tổng quát hơn hệ số bất định vì không đòi hỏi vế phải thuộc họ đóng dưới phép đạo hàm.
 
 #### Điều khiển tuyến tính với hai chế độ cơ bản
-- Bài toán: Hệ có hai chế độ riêng và ngoại lực làm thay đổi tỉ lệ pha trộn giữa chúng theo thời gian.
+- Bài toán: Hệ có hai chế độ riêng và ngoại lực làm thay đổi tỷ lệ pha trộn giữa chúng theo thời gian.
 - Mô hình:
 $$ y_p=u_1(t)y_1(t)+u_2(t)y_2(t). $$
 - Giả thiết và giới hạn: Tích phân thu được có thể phức tạp, nhưng về nguyên lý phương pháp luôn áp dụng cho ODE tuyến tính cấp hai.

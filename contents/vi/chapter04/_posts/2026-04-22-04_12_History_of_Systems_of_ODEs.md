@@ -19,7 +19,7 @@ Khi Newton và Lagrange nghiên cứu chuyển động đồng thời của Mặ
 2. **Cayley & Sylvester (1850s) — Ngôn ngữ Ma trận**:
    Đưa ra ký hiệu ma trận và định lý Cayley–Hamilton, cho phép viết gọn hệ $$n$$ phương trình vi phân thành một dòng duy nhất $$\mathbf{x}' = A\mathbf{x}$$.
 3. **Camille Jordan (1870) — Dạng chuẩn tắc Jordan**:
-   Giải quyết triệt để trường hợp "cứng đầu" nhất khi ma trận có trị riêng bội nhưng thiếu vectơ riêng (defective matrix), đưa ra chuỗi vectơ riêng suy rộng sinh ra các số hạng $$t^k e^{\lambda t}$$.
+   Giải quyết triệt để trường hợp "cứng đầu" nhất khi ma trận có trị riêng bội nhưng thiếu vector riêng (defective matrix), đưa ra chuỗi vector riêng suy rộng sinh ra các số hạng $$t^k e^{\lambda t}$$.
 4. **Giuseppe Peano (1887) & Henri Poincaré — Ma trận mũ & Chân dung pha**:
    Peano định nghĩa chặt chẽ chuỗi ma trận mũ $$e^{At} = \sum \frac{t^k}{k!}A^k$$, còn Poincaré phân loại hình học các điểm kỳ dị (nút, yên ngựa, tiêu điểm, tâm), mở đường sang Chương 05.
 
@@ -42,7 +42,7 @@ Bước ngoặt đến khi nhiều biến được gom thành một vector trạ
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chuyển y'' + 3y' + 2y = 0 thành quỹ đạo pha (y, y') mở đường cho Lý thuyết Định tính.
 
-1. **Đặt vectơ trạng thái** $$\mathbf{x} = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \begin{pmatrix} y \\ y' \end{pmatrix}$$:
+1. **Đặt vector trạng thái** $$\mathbf{x} = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \begin{pmatrix} y \\ y' \end{pmatrix}$$:
    - $$x_1' = y' = x_2$$
    - $$x_2' = y'' = -2y - 3y' = -2x_1 - 3x_2$$
 2. **Viết dưới dạng ma trận $$\mathbf{x}' = A\mathbf{x}$$**:

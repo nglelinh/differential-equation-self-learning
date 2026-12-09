@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Trong đại số tuyến tính, ma trận đối xứng thực $$A = A^T$$ sở hữu những tính chất đẹp như mơ: mọi trị riêng đều thực, các vectơ riêng ứng với trị riêng khác nhau thì vuông góc với nhau, và chúng lập thành cơ sở cho toàn không gian. **Lý thuyết Sturm–Liouville** nâng toàn bộ định lý phổ tuyệt đẹp đó lên **không gian hàm vô hạn chiều** cho toán tử vi phân tự liên hợp $$L[y] = -\frac{d}{dx}[p(x)y'] + q(x)y = \lambda w(x)y$$!
+Trong đại số tuyến tính, ma trận đối xứng thực $$A = A^T$$ sở hữu những tính chất đẹp như mơ: mọi trị riêng đều thực, các vector riêng ứng với trị riêng khác nhau thì vuông góc với nhau, và chúng lập thành cơ sở cho toàn không gian. **Lý thuyết Sturm–Liouville** nâng toàn bộ định lý phổ tuyệt đẹp đó lên **không gian hàm vô hạn chiều** cho toán tử vi phân tự liên hợp $$L[y] = -\frac{d}{dx}[p(x)y'] + q(x)y = \lambda w(x)y$$!
 
 ## Kiến thức cần nhớ: Bốn định lý vàng của Lý thuyết Sturm–Liouville Chính quy
 

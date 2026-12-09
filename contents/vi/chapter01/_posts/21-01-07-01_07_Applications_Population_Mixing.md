@@ -85,7 +85,7 @@ Bước đầu tiên và quan trọng nhất là chọn đúng biến trạng th
 
 ## Những ngộ nhận thường gặp
 - "Dân số luôn tăng theo hàm mũ." Sai. Mô hình mũ chỉ phù hợp ở giai đoạn đầu hoặc khi tài nguyên chưa bị giới hạn.
-- "Trong bài toán bể trộn, tốc độ chất tan chảy ra là hằng số." Sai. Tốc độ chảy ra tỉ lệ với nồng độ tức thời trong bể nên thay đổi theo thời gian.
+- "Trong bài toán bể trộn, tốc độ chất tan chảy ra là hằng số." Sai. Tốc độ chảy ra tỷ lệ với nồng độ tức thời trong bể nên thay đổi theo thời gian.
 - "Giải ra công thức đẹp nghĩa là mô hình chính xác." Sai. Độ tin cậy của dự báo phụ thuộc trực tiếp vào mức độ hợp lý của các giả thiết đặt ra.
 - "Điểm cân bằng chỉ là nghiệm đặc biệt về mặt đại số." Sai. Trong ứng dụng, điểm cân bằng ổn định thường chính là trạng thái dài hạn mà hệ tiến tới.
 
@@ -167,7 +167,7 @@ Lượng muối tăng dần từ $$ 0 $$ lên $$ 20\text{ kg} $$, trong đó ả
 
 ## Bài toán ứng dụng
 1. Một đàn hươu trong khu bảo tồn tăng nhanh trong vài năm đầu rồi chậm lại. Trong giai đoạn nào nên dùng mô hình mũ và khi nào cần chuyển sang mô hình logistic?
-2. Một bệnh nhân được truyền thuốc với tốc độ không đổi trong khi cơ thể đào thải tỉ lệ với lượng thuốc hiện có. Hãy chỉ ra sự tương đồng cấu trúc với bài toán bể trộn.
+2. Một bệnh nhân được truyền thuốc với tốc độ không đổi trong khi cơ thể đào thải tỷ lệ với lượng thuốc hiện có. Hãy chỉ ra sự tương đồng cấu trúc với bài toán bể trộn.
 3. Một hồ chứa chất ô nhiễm có dòng thải chảy vào và dòng nước chảy ra. Cần những giả thiết nào để áp dụng mô hình bể trộn đều?
 
 ## Chiến lược giảng dạy tương tác
@@ -214,7 +214,7 @@ $$
 - Diễn giải: Minh họa trực tiếp nguyên lý cân bằng khối lượng trong kỹ thuật môi trường.
 
 #### Dược động học một ngăn với truyền liên tục
-- Bài toán: Truyền thuốc tĩnh mạch với tốc độ không đổi trong khi cơ thể đào thải tỉ lệ bậc nhất với nồng độ thuốc.
+- Bài toán: Truyền thuốc tĩnh mạch với tốc độ không đổi trong khi cơ thể đào thải tỷ lệ bậc nhất với nồng độ thuốc.
 - Mô hình:
 
 $$

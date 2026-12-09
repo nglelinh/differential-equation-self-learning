@@ -11,18 +11,18 @@ lesson_type: required
 ---
 
 
-Trong không gian một chiều, đạo hàm chỉ là độ dốc của một đường tiếp tuyến; nhưng thế giới thực của phương trình vi phân là không gian nhiều biến—nơi nhiệt độ thay đổi theo cả vị trí lẫn thời gian, và hệ động lực có hàng chục trạng thái tương tác lẫn nhau. Khi bước lên nhiều chiều, đạo hàm biến hóa thành **ma trận Jacobi**, **vectơ gradient** và **vi phân toàn phần**—chiếc kính hiển vi tuyến tính hóa cục bộ mọi hiện tượng phi tuyến.
+Trong không gian một chiều, đạo hàm chỉ là độ dốc của một đường tiếp tuyến; nhưng thế giới thực của phương trình vi phân là không gian nhiều biến—nơi nhiệt độ thay đổi theo cả vị trí lẫn thời gian, và hệ động lực có hàng chục trạng thái tương tác lẫn nhau. Khi bước lên nhiều chiều, đạo hàm biến hóa thành **ma trận Jacobi**, **vector gradient** và **vi phân toàn phần**—chiếc kính hiển vi tuyến tính hóa cục bộ mọi hiện tượng phi tuyến.
 
 ## Kiến thức cần nhớ: Bốn công cụ cốt lõi của Giải tích Đa biến
 
 ![Đạo hàm và Giải tích Nhiều biến]({{ site.imgurl }}/chapter_img/chapter00/01_02_derivatives_and_multivariable_calculus.svg)
 
 1. **Đạo hàm riêng & Gradient ($$\nabla f$$)**:
-   Đạo hàm riêng đo tốc độ biến thiên dọc từng trục tọa độ; vectơ $$\nabla f$$ chỉ hướng tăng nhanh nhất của hàm vô hướng và vuông góc với mọi đường mức $$f(x, y) = C$$.
+   Đạo hàm riêng đo tốc độ biến thiên dọc từng trục tọa độ; vector $$\nabla f$$ chỉ hướng tăng nhanh nhất của hàm vô hướng và vuông góc với mọi đường đồng mức $$f(x, y) = C$$.
 2. **Vi phân toàn phần & Xấp xỉ tuyến tính ($$df = \nabla f \cdot d\mathbf{x}$$)**:
    Thay mặt cong phức tạp quanh một điểm bằng mặt phẳng tiếp xúc—chìa khóa để nhận diện phương trình vi phân toàn phần ở Chương 01.
 3. **Ma trận Jacobi ($$J_{\mathbf{F}}$$) & Quy tắc dây chuyền đa biến**:
-   Với ánh xạ vectơ $$\mathbf{F}: \mathbb{R}^n \to \mathbb{R}^m$$, ma trận Jacobi gom toàn bộ đạo hàm riêng cấp một và quyết định tính ổn định cục bộ của hệ phi tuyến ở Chương 05.
+   Với ánh xạ vector $$\mathbf{F}: \mathbb{R}^n \to \mathbb{R}^m$$, ma trận Jacobi gom toàn bộ đạo hàm riêng cấp một và quyết định tính ổn định cục bộ của hệ phi tuyến ở Chương 05.
 4. **Định lý Clairaut–Schwarz ($$f_{xy} = f_{yx}$$)**:
    Khi đạo hàm riêng cấp hai liên tục, thứ tự lấy đạo hàm giao hoán—đây chính là tiêu chuẩn kiểm tra $$M_y = N_x$$ cho phương trình vi phân toàn phần và điều kiện trường bảo toàn.
 
@@ -61,12 +61,12 @@ Hãy hình dung bạn đang đứng trên một sườn núi mô tả bởi mặ
 Đạo hàm một biến $$ f'(a) $$ là hệ số góc của tiếp tuyến tại điểm $$ \left(a, f(a)\right) $$, cho xấp xỉ tuyến tính $$ f(a + h) \approx f(a) + f'(a)h $$. Với hàm hai biến, đạo hàm riêng $$ \partial f/\partial x(a,b) $$ là hệ số góc khi cố định $$ y = b $$ và chỉ thay đổi $$ x $$. Kết hợp các đạo hàm riêng lại, ta thu được vector gradient $$ \nabla f $$, từ đó xây dựng được mặt phẳng tiếp xúc của đồ thị tại điểm đang xét.
 
 ### Cách nhìn hình ảnh
-Xét mặt paraboloid $$ z = x^2 + y^2 $$. Tại điểm $$ \left(1,1,2\right) $$, gradient trong mặt phẳng $$ Oxy $$ là $$ \nabla f(1,1) = (2x, 2y)\big|_{(1,1)} = (2,2) $$, hướng theo đường phân giác góc $$ 45^\circ $$ và vuông góc với đường mức $$ x^2 + y^2 = 2 $$. Mặt phẳng tiếp xúc với mặt cong tại điểm này có phương trình $$ z = 2 + 2(x-1) + 2(y-1) $$, với vector pháp tuyến là $$ (2, 2, -1) $$; mọi vector tiếp tuyến với mặt cong tại $$ (1,1,2) $$ đều nằm trong mặt phẳng này.
+Xét mặt paraboloid $$ z = x^2 + y^2 $$. Tại điểm $$ \left(1,1,2\right) $$, gradient trong mặt phẳng $$ Oxy $$ là $$ \nabla f(1,1) = (2x, 2y)\big|_{(1,1)} = (2,2) $$, hướng theo đường phân giác góc $$ 45^\circ $$ và vuông góc với đường đồng mức $$ x^2 + y^2 = 2 $$. Mặt phẳng tiếp xúc với mặt cong tại điểm này có phương trình $$ z = 2 + 2(x-1) + 2(y-1) $$, với vector pháp tuyến là $$ (2, 2, -1) $$; mọi vector tiếp tuyến với mặt cong tại $$ (1,1,2) $$ đều nằm trong mặt phẳng này.
 
 ### Cách nhìn hình thức
 **Đạo hàm riêng**: $$\frac{\partial f}{\partial x}(a,b) = \lim_{h \to 0} \frac{f(a+h,b) - f(a,b)}{h}$$, trong đó các biến khác được giữ cố định.
 
-**Gradient**: $$\nabla f = \left(\frac{\partial f}{\partial x_1}, \frac{\partial f}{\partial x_2}, \ldots, \frac{\partial f}{\partial x_n}\right)$$. Vector gradient chỉ hướng tăng nhanh nhất của hàm và vuông góc với các đường mức (hoặc mặt mức).
+**Gradient**: $$\nabla f = \left(\frac{\partial f}{\partial x_1}, \frac{\partial f}{\partial x_2}, \ldots, \frac{\partial f}{\partial x_n}\right)$$. Vector gradient chỉ hướng tăng nhanh nhất của hàm và vuông góc với các đường đồng mức (hoặc mặt đồng mức).
 
 **Ma trận Jacobi (Jacobian)**: Với ánh xạ $$ F:\mathbb{R}^n \to \mathbb{R}^m $$, ma trận Jacobi $$ DF $$ có các phần tử $$ \left(DF\right)_{ij} = \partial f_i/\partial x_j $$. Đây là ánh xạ tuyến tính xấp xỉ tốt nhất cho $$ F $$ trong lân cận mỗi điểm.
 
@@ -98,7 +98,7 @@ $$
 Xem đạo hàm riêng như đạo hàm một biến thông thường khi ta chỉ cho một tọa độ thay đổi và giữ cố định các tọa độ còn lại. Quan sát đồ thị mặt cong để thấy ý nghĩa hình học của từng lát cắt.
 
 ### Bước 2: Hiểu gradient như một vector
-Nhìn nhận gradient không chỉ là danh sách các đạo hàm riêng mà là một đối tượng hình học: nó chỉ hướng tăng nhanh nhất, vuông góc với đường mức, và điều kiện $$ \nabla f = 0 $$ xác định các điểm dừng (có thể là cực trị hoặc điểm yên ngựa).
+Nhìn nhận gradient không chỉ là danh sách các đạo hàm riêng mà là một đối tượng hình học: nó chỉ hướng tăng nhanh nhất, vuông góc với đường đồng mức, và điều kiện $$ \nabla f = 0 $$ xác định các điểm dừng (có thể là cực trị hoặc điểm yên ngựa).
 
 ### Bước 3: Quy tắc dây chuyền và định lý hàm ẩn
 Nắm vững hai công cụ trung tâm này: quy tắc dây chuyền cho phép tính đạo hàm dọc theo đường cong (hoặc quỹ đạo nghiệm ODE), còn định lý hàm ẩn cho phép tính đạo hàm của hàm xác định bởi phương trình ẩn mà không cần giải tường minh $$ y $$ theo $$ x $$.
@@ -110,8 +110,8 @@ Nắm vững hai công cụ trung tâm này: quy tắc dây chuyền cho phép t
 
 ## Ví dụ được giải chi tiết
 
-### Ví dụ 1: Tính gradient và phương trình tiếp tuyến đường mức
-Cho $$ f(x,y) = x^2 + xy + y^2 $$. Ta có $$ \partial f/\partial x = 2x + y $$ và $$ \partial f/\partial y = x + 2y $$. Tại điểm $$ \left(1,2\right) $$, gradient là $$ \nabla f(1,2) = (4,5) $$, chỉ hướng tăng nhanh nhất của hàm số. Đường mức $$ f(x,y) = 7 $$ đi qua $$ \left(1,2\right) $$ có vector pháp tuyến là $$ \left(4,5\right) $$, nên tiếp tuyến của đường mức tại điểm này có phương trình $$ 4(x-1) + 5(y-2) = 0 $$.
+### Ví dụ 1: Tính gradient và phương trình tiếp tuyến đường đồng mức
+Cho $$ f(x,y) = x^2 + xy + y^2 $$. Ta có $$ \partial f/\partial x = 2x + y $$ và $$ \partial f/\partial y = x + 2y $$. Tại điểm $$ \left(1,2\right) $$, gradient là $$ \nabla f(1,2) = (4,5) $$, chỉ hướng tăng nhanh nhất của hàm số. Đường đồng mức $$ f(x,y) = 7 $$ đi qua $$ \left(1,2\right) $$ có vector pháp tuyến là $$ \left(4,5\right) $$, nên tiếp tuyến của đường đồng mức tại điểm này có phương trình $$ 4(x-1) + 5(y-2) = 0 $$.
 
 ### Ví dụ 2: Quy tắc dây chuyền
 Cho $$ z = f(x,y) = x^2 + y^2 $$ với $$ x = t^3 $$ và $$ y = t^2 $$. Theo quy tắc dây chuyền,
@@ -156,17 +156,17 @@ Tại $$ \left(1,1\right) $$, ma trận Jacobi là $$\begin{pmatrix}2 & 1 \\ 1 &
 Xét phương trình $$ \frac{dy}{dx} = g(x)h(y) $$ với $$ h(y) \neq 0 $$. Khi tách biến thành $$ \frac{1}{h(y)}\,dy = g(x)\,dx $$ và lấy nguyên hàm hai vế, ta thu được nghiệm ở dạng ẩn $$ H(y) - G(x) = C $$, trong đó $$ H'(y) = 1/h(y) $$ và $$ G'(x) = g(x) $$. Đặt $$ F(x,y) = H(y) - G(x) - C $$; theo quy tắc dây chuyền và định lý hàm ẩn, điều kiện $$ \frac{\partial F}{\partial x} + \frac{\partial F}{\partial y}\frac{dy}{dx} = 0 $$ khôi phục đúng phương trình vi phân ban đầu.
 
 ## Câu hỏi khái niệm
-1. Vì sao gradient luôn vuông góc với đường mức? Ý nghĩa hình học của tính chất này là gì?
+1. Vì sao gradient luôn vuông góc với đường đồng mức? Ý nghĩa hình học của tính chất này là gì?
 2. Định lý hàm ẩn đảm bảo điều gì, và vì sao điều kiện $$ \partial F/\partial y \neq 0 $$ lại cần thiết?
 3. Ma trận Jacobi tổng quát hóa đạo hàm một biến như thế nào, và nó đóng vai trò gì trong nghiên cứu hệ ODE?
 
 ## Bài toán ứng dụng
-1. **Vật lý**: Cho trường nhiệt độ $$ T(x,y,z,t) $$. Vector $$ -\nabla T $$ tỉ lệ với dòng nhiệt. Hãy giải thích ý nghĩa vật lý của dấu trừ và từng thành phần của vector này.
+1. **Vật lý**: Cho trường nhiệt độ $$ T(x,y,z,t) $$. Vector $$ -\nabla T $$ tỷ lệ với dòng nhiệt. Hãy giải thích ý nghĩa vật lý của dấu trừ và từng thành phần của vector này.
 2. **Kinh tế**: Xét hàm sản xuất Cobb–Douglas $$ Y(L,K) = AL^\alpha K^\beta $$. Hãy tính $$ \partial Y/\partial L $$, $$ \partial Y/\partial K $$ và giải thích ý nghĩa kinh tế của chúng.
 3. **Sinh học**: Xét mô hình Lotka–Volterra $$ dP/dt = \alpha P - \beta PQ $$, $$ dQ/dt = \delta PQ - \gamma Q $$. Hãy viết hệ dưới dạng vector và tính ma trận Jacobi tại các điểm cân bằng.
 
 ## Chiến lược giảng dạy tương tác
-- **Hoạt động "Vẽ gradient"**: Cho sinh viên vẽ đường mức của các hàm hai biến đơn giản như $$ x^2+y^2 $$, $$ xy $$, $$ x^2-y^2 $$ rồi vẽ vector gradient tại một số điểm.
+- **Hoạt động "Vẽ gradient"**: Cho sinh viên vẽ đường đồng mức của các hàm hai biến đơn giản như $$ x^2+y^2 $$, $$ xy $$, $$ x^2-y^2 $$ rồi vẽ vector gradient tại một số điểm.
 - **Thảo luận nhóm**: Giao cho mỗi nhóm một phương trình ẩn $$ F(x,y)=0 $$ để kiểm tra điều kiện áp dụng định lý hàm ẩn và tính $$ f'(x) $$, sau đó trình bày trước lớp.
 - **Câu hỏi nhanh**: "Gradient của $$ f(x,y) = x^2 - y^2 $$ tại $$ \left(1,1\right) $$ hướng về đâu, và tại $$ \left(0,0\right) $$ đó là loại điểm gì?"
 
@@ -174,7 +174,7 @@ Xét phương trình $$ \frac{dy}{dx} = g(x)h(y) $$ với $$ h(y) \neq 0 $$. Khi
 
 ### Hỗ trợ sinh viên còn gặp khó khăn
 - Bắt đầu từ đạo hàm một biến quen thuộc trước khi mở rộng sang hàm hai biến.
-- Sử dụng hình vẽ hoặc phần mềm vẽ đồ thị 3D và đường mức để tạo trực giác hình học.
+- Sử dụng hình vẽ hoặc phần mềm vẽ đồ thị 3D và đường đồng mức để tạo trực giác hình học.
 - Luyện tập trên các hàm đơn giản như $$ x+y $$, $$ xy $$, $$ x^2+y^2 $$ trước khi sang các biểu thức phức tạp hơn.
 
 ### Thử thách cho sinh viên khá giỏi
@@ -183,7 +183,7 @@ Xét phương trình $$ \frac{dy}{dx} = g(x)h(y) $$ với $$ h(y) \neq 0 $$. Khi
 - Tìm hiểu ma trận Hessian và vai trò của nó trong phân loại cực trị cũng như phân tích ổn định của hệ ODE.
 
 ## Tóm tắt dễ nhớ
-- **Gradient $$ \nabla f $$**: Chỉ hướng tăng nhanh nhất và vuông góc với đường mức.
+- **Gradient $$ \nabla f $$**: Chỉ hướng tăng nhanh nhất và vuông góc với đường đồng mức.
 - **Quy tắc dây chuyền**: $$ dz/dt = \nabla f \cdot r'(t) $$.
 - **Định lý hàm ẩn**: $$ f'(x) = -F_x/F_y $$ khi $$ F_y \neq 0 $$.
 - **Ma trận Jacobi**: Tổng quát hóa khái niệm đạo hàm cho ánh xạ nhiều biến.

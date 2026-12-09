@@ -39,7 +39,7 @@ Sinh viên cần nắm vững khái niệm điểm cân bằng, đạo hàm theo
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0504-lyapunov-energy.mp4"></video>
 
-Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quỹ đạo trượt xuống đáy các đường mức năng lượng V(x, y) = c khi V'(t) < 0.
+Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quỹ đạo trượt xuống đáy các đường đồng mức năng lượng V(x, y) = c khi V'(t) < 0.
 
 ![Hàm Lyapunov như năng lượng suy giảm]({{ site.imgurl }}/chapter_img/chapter05/04_lyapunov_stability.svg)
 

@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Hãy hình dung bạn ấn nhẹ ngón tay vào một điểm duy nhất $$\xi$$ trên một cây cầu treo và ghi lại hình dáng độ võng $$G(x, \xi)$$ dọc toàn bộ cây cầu. Nhờ tính tuyến tính, khi có hàng trăm chiếc xe phân bố thành tải trọng bất kỳ $$f(x)$$ chạy qua, tổng độ võng chỉ đơn giản là **tích phân chồng chất** $$y(x) = \int_a^b G(x, \xi) f(\xi)\,d\xi$$! Hàm $$G(x, \xi)$$ kỳ diệu đó chính là **Hàm Green**—toán tử nghịch đảo $$L^{-1}$$ của toán tử vi phân!
+Hãy hình dung bạn ấn nhẹ ngón tay vào một điểm duy nhất $$\xi$$ trên một cây cầu treo và ghi lại hình dáng độ võng $$G(x, \xi)$$ dọc toàn bộ cây cầu. Nhờ tính tuyến tính, khi có hàng trăm chiếc xe phân bố thành tải trọng bất kỳ $$f(x)$$ chạy qua, tổng độ võng chỉ đơn giản là **tích phân chồng chất** $$y(x) = \int_a^b G(x, \xi) f(\xi)\,d\xi$$! Hàm $$G(x, \xi)$$ chính là **Hàm Green**—toán tử nghịch đảo $$L^{-1}$$ của toán tử vi phân!
 
 ## Kiến thức cần nhớ: Bốn tính chất đặc trưng của Hàm Green $$G(x, \xi)$$
 

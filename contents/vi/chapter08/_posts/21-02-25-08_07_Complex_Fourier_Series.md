@@ -55,11 +55,11 @@ Kiểm tra nhanh đối xứng liên hợp cho hàm thực $$e^x$$: thay $$n \to
 
 ### Cách nhìn trực quan
 
-Nếu dạng thực tách tín hiệu thành thành phần cos và thành phần sin riêng rẽ, thì dạng phức gộp cả hai thông tin đó vào một vectơ quay duy nhất. Số phức cho phép biểu diễn đồng thời cả biên độ và pha của từng mode.
+Nếu dạng thực tách tín hiệu thành thành phần cos và thành phần sin riêng rẽ, thì dạng phức gộp cả hai thông tin đó vào một vector quay duy nhất. Số phức cho phép biểu diễn đồng thời cả biên độ và pha của từng mode.
 
 ### Cách nhìn hình ảnh
 
-Hàm $$ e^{inx} $$ có thể được hình dung như một vectơ quay đều trên mặt phẳng phức. Khi cộng nhiều vectơ quay với các tốc độ góc khác nhau, ta tái tạo lại tín hiệu ban đầu. Hình ảnh này hỗ trợ trực tiếp cho việc hiểu pha và sự giao thoa giữa các mode.
+Hàm $$ e^{inx} $$ có thể được hình dung như một vector quay đều trên mặt phẳng phức. Khi cộng nhiều vector quay với các tốc độ góc khác nhau, ta tái tạo lại tín hiệu ban đầu. Hình ảnh này hỗ trợ trực tiếp cho việc hiểu pha và sự giao thoa giữa các mode.
 
 ### Cách nhìn hình thức
 
@@ -185,7 +185,7 @@ Kết quả cho thấy các mode chẵn đều triệt tiêu, chỉ còn lại c
 
 - Cho sinh viên tự viết lại $$ \cos x,\ \sin x $$ theo hàm mũ phức trước khi trình bày công thức tổng quát.
 - Đặt câu hỏi cho cả lớp: "Ngoài việc viết ngắn gọn hơn, dạng phức mang lại lợi thế nào so với dạng thực?"
-- Sử dụng hình ảnh vectơ quay trên mặt phẳng phức để minh họa hàm $$ e^{inx} $$.
+- Sử dụng hình ảnh vector quay trên mặt phẳng phức để minh họa hàm $$ e^{inx} $$.
 - Tổ chức bài tập chuyển đổi hai chiều giữa dạng thực và dạng phức để sinh viên kiểm chứng tính tương đương.
 
 ## Phân hóa học tập

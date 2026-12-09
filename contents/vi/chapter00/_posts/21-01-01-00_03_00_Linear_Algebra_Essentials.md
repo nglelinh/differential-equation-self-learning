@@ -11,20 +11,20 @@ lesson_type: required
 ---
 
 
-Nếu bạn từng ngạc nhiên khi thấy không gian nghiệm của phương trình vi phân tuyến tính bậc $$n$$ giống hệt không gian vectơ $$\mathbb{R}^n$$, thì đó không hề là sự trùng hợp! Đại số tuyến tính không chỉ là công cụ tính định thức—nó chính là **bộ khung kiến trúc** của mọi phương trình vi phân tuyến tính, từ nguyên lý chồng chất đến phương pháp trị riêng–vectơ riêng giải hệ phương trình.
+Nếu bạn từng ngạc nhiên khi thấy không gian nghiệm của phương trình vi phân tuyến tính bậc $$n$$ giống hệt không gian vector $$\mathbb{R}^n$$, thì đó không hề là sự trùng hợp! Đại số tuyến tính không chỉ là công cụ tính định thức—nó chính là **bộ khung kiến trúc** của mọi phương trình vi phân tuyến tính, từ nguyên lý chồng chất đến phương pháp trị riêng–vector riêng giải hệ phương trình.
 
 ## Kiến thức cần nhớ: Bốn trụ cột Đại số Tuyến tính trong PTVP
 
 ![Đại số Tuyến tính Cốt lõi]({{ site.imgurl }}/chapter_img/chapter00/03_00_linear_algebra_essentials.svg)
 
-1. **Không gian vectơ, Độc lập tuyến tính & Cơ sở**:
-   Tập nghiệm của PTVP tuyến tính thuần nhất cấp $$n$$ là một không gian vectơ $$n$$ chiều; tìm nghiệm tổng quát thực chất là tìm một **cơ sở gồm $$n$$ nghiệm độc lập tuyến tính**.
+1. **Không gian vector, Độc lập tuyến tính & Cơ sở**:
+   Tập nghiệm của PTVP tuyến tính thuần nhất cấp $$n$$ là một không gian vector $$n$$ chiều; tìm nghiệm tổng quát thực chất là tìm một **cơ sở gồm $$n$$ nghiệm độc lập tuyến tính**.
 2. **Ánh xạ tuyến tính, Hạt nhân (Kernel) & Nguyên lý chồng chất**:
    Toán tử vi phân $$L(y) = y'' + p y' + q y$$ là ánh xạ tuyến tính: nghiệm thuần nhất tạo thành $$\ker(L)$$, còn nghiệm tổng quát không thuần nhất có dạng $$y = y_p + \ker(L)$$.
 3. **Định thức & Khả nghịch**:
    Định thức khác $0$ đảm bảo hệ phương trình đại số xác định hằng số $$c_1, \dots, c_n$$ từ điều kiện ban đầu luôn có nghiệm duy nhất (và trong PTVP, định thức đó mang tên **Wronskian**).
-4. **Trị riêng, Vectơ riêng & Chéo hóa ($$A = PDP^{-1}$$)**:
-   Dọc theo hướng vectơ riêng $$\mathbf{v}$$, tác động phức tạp của ma trận $$A$$ thu gọn thành phép nhân vô hướng đơn giản $$A\mathbf{v} = \lambda \mathbf{v}$$, giúp giải tách biến hệ $$\mathbf{x}' = A\mathbf{x}$$ ngay lập tức.
+4. **Trị riêng, Vector riêng & Chéo hóa ($$A = PDP^{-1}$$)**:
+   Dọc theo hướng vector riêng $$\mathbf{v}$$, tác động phức tạp của ma trận $$A$$ thu gọn thành phép nhân vô hướng đơn giản $$A\mathbf{v} = \lambda \mathbf{v}$$, giúp giải tách biến hệ $$\mathbf{x}' = A\mathbf{x}$$ ngay lập tức.
 
 ## Mục tiêu
 Bài học này giúp sinh viên củng cố các kiến thức cốt lõi của đại số tuyến tính gồm trị riêng, vector riêng, phép chéo hóa và dạng toàn phương. Qua đó, sinh viên hiểu cách đại số tuyến tính cung cấp ngôn ngữ để giải và phân tích hệ phương trình vi phân tuyến tính, cũng như đánh giá tính ổn định của hệ thông qua phổ của ma trận hệ số.
@@ -46,7 +46,7 @@ Có thể hình dung hệ hai phương trình như sự chuyển động đồng
 1. **Tìm đa thức đặc trưng**:
    $$\det(A - \lambda I) = (4 - \lambda)(3 - \lambda) - 2 = \lambda^2 - 7\lambda + 10 = (\lambda - 5)(\lambda - 2) = 0.$$
    Vậy hai trị riêng là $$\lambda_1 = \mathbf{5}$$ và $$\lambda_2 = \mathbf{2}$$ (kiểm tra nhanh: vết $$\text{tr}(A) = 4+3 = 7 = 5+2$$, định thức $$\det(A) = 12-2 = 10 = 5\cdot 2$$).
-2. **Tìm vectơ riêng tương ứng**:
+2. **Tìm vector riêng tương ứng**:
    - Với $$\lambda_1 = 5$$: $$(A - 5I)\mathbf{v} = \begin{pmatrix}-1 & 1\\ 2 & -2\end{pmatrix}\mathbf{v} = \mathbf{0} \implies \mathbf{v}_1 = \begin{pmatrix}1\\ 1\end{pmatrix}$$.
    - Với $$\lambda_2 = 2$$: $$(A - 2I)\mathbf{v} = \begin{pmatrix}2 & 1\\ 2 & 1\end{pmatrix}\mathbf{v} = \mathbf{0} \implies \mathbf{v}_2 = \begin{pmatrix}1\\ -2\end{pmatrix}$$.
 3. **Ý nghĩa cho PTVP $$\mathbf{x}' = A\mathbf{x}$$**:

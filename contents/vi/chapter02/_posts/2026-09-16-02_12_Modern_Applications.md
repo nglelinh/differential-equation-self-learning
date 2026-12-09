@@ -62,7 +62,7 @@ Xuất phát từ $$(q_0, p_0) = (1, 0)$$ (năng lượng ban đầu $$H_0 = 0{,
 
 ### Từ nghiệm đặc trưng đến chế độ dao động học được
 
-Phương trình hệ số hằng $$y''+a y'+b y=0$$ có không gian nghiệm hai chiều sinh bởi các thành phần cơ bản do nghiệm đặc trưng quyết định. Nếu dữ liệu gần tuyến tính, một mô hình cấp hai học từ dữ liệu cần khôi phục được bức tranh dao động chiều thấp này. Khi dữ liệu phi tuyến nhưng vẫn bảo toàn năng lượng, hàm Hamiltonian thay thế vai trò của đa thức đặc trưng: mô hình học $$H_\theta$$ để hình học các đường mức tổ chức quỹ đạo chuyển động. Zhong, Dey và Chakraborty (*Symplectic ODE-Net*, ICLR 2020) đi xa hơn khi kết hợp trường động lực học được với bộ tích phân symplectic.
+Phương trình hệ số hằng $$y''+a y'+b y=0$$ có không gian nghiệm hai chiều sinh bởi các thành phần cơ bản do nghiệm đặc trưng quyết định. Nếu dữ liệu gần tuyến tính, một mô hình cấp hai học từ dữ liệu cần khôi phục được bức tranh dao động chiều thấp này. Khi dữ liệu phi tuyến nhưng vẫn bảo toàn năng lượng, hàm Hamiltonian thay thế vai trò của đa thức đặc trưng: mô hình học $$H_\theta$$ để hình học các đường đồng mức tổ chức quỹ đạo chuyển động. Zhong, Dey và Chakraborty (*Symplectic ODE-Net*, ICLR 2020) đi xa hơn khi kết hợp trường động lực học được với bộ tích phân symplectic.
 
 ### Năng lượng như công cụ chẩn đoán kiểu Lyapunov
 
@@ -90,7 +90,7 @@ Phương pháp biến thiên hằng số cũng có dạng tương ứng trong h�
 
 ### Ví dụ 1: Khớp dao động điều hòa có nhiễu
 
-Dữ liệu lấy mẫu từ $$y=\cos(\omega t)$$ kèm nhiễu nhỏ có thể được khớp bằng một neural ODE không có cấu trúc, nhưng chu kỳ dự đoán thường bị trôi dần. Ngược lại, mạng Hamiltonian với $$H_\theta=\tfrac12 p^2+V_\theta(q)$$ giữ được chu kỳ ổn định vì các đường mức của $$H_\theta$$ là đường cong đóng. Đây chính là ý nghĩa hình học của cặp nghiệm đặc trưng phức được đưa vào kiến trúc mạng.
+Dữ liệu lấy mẫu từ $$y=\cos(\omega t)$$ kèm nhiễu nhỏ có thể được khớp bằng một neural ODE không có cấu trúc, nhưng chu kỳ dự đoán thường bị trôi dần. Ngược lại, mạng Hamiltonian với $$H_\theta=\tfrac12 p^2+V_\theta(q)$$ giữ được chu kỳ ổn định vì các đường đồng mức của $$H_\theta$$ là đường cong đóng. Đây chính là ý nghĩa hình học của cặp nghiệm đặc trưng phức được đưa vào kiến trúc mạng.
 
 ### Ví dụ 2: Cộng hưởng và hạn chế khi học trên cửa sổ ngắn
 

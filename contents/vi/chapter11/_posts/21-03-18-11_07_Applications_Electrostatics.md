@@ -39,7 +39,7 @@ Sinh viên cần nắm phương trình Laplace, phương trình Poisson, toán t
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1107-electrostatics-apps.mp4"></video>
 
-Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): liên hệ đường đẳng thế và vectơ điện trường E = -∇Φ.
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): liên hệ đường đẳng thế và vector điện trường E = -∇Φ.
 
 Trong tĩnh điện học, ta không quan sát trực tiếp điện trường bằng mắt thường, nhưng tác dụng của nó thể hiện rõ qua lực tương tác, điện thế và năng lượng tích trữ trong phân bố điện tích. Toàn bộ cấu trúc đó được mô tả gọn bằng một PDE elliptic: trong vùng không có điện tích, điện thế là hàm điều hòa; trong vùng có điện tích, điện thế thỏa mãn phương trình Poisson.
 

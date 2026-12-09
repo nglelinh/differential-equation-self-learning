@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Mỗi khi bạn xoay núm dò đài radio hoặc khi điện thoại lọc lấy đúng băng tần Wi-Fi giữa hàng trăm tín hiệu nhiễu trong không khí, bên trong thiết bị là một **mạch điện RLC** đang thực hiện phép cộng hưởng tần số! Kỳ diệu hơn nữa, phương trình Kirchhoff của mạch RLC giống hệt từng ký tự với phương trình lò xo–vật nặng—biến mọi trực giác cơ học của bạn thành hiểu biết sâu sắc về kỹ thuật điện tử.
+Mỗi khi bạn xoay núm dò đài radio hoặc khi điện thoại lọc lấy đúng băng tần Wi-Fi giữa hàng trăm tín hiệu nhiễu trong không khí, bên trong thiết bị là một **mạch điện RLC** đang thực hiện phép cộng hưởng tần số! Hơn thế nữa, phương trình Kirchhoff của mạch RLC giống hệt từng ký tự với phương trình lò xo–vật nặng—biến mọi trực giác cơ học của bạn thành hiểu biết sâu sắc về kỹ thuật điện tử.
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Mạch điện RLC nối tiếp
 

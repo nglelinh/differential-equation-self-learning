@@ -65,7 +65,7 @@ Câu chuyện bắt đầu từ chuỗi lũy thừa (power series) — một cô
 ## Những bước ngoặt của câu chuyện
 1. **Ôn tập chuỗi lũy thừa.** Khai triển nhị thức tổng quát của Newton và định lý Taylor đưa chuỗi vô hạn thành công cụ trung tâm của giải tích; Euler sau đó vận dụng chúng rộng rãi trong nhiều bài toán phân tích.
 2. **Nghiệm chuỗi quanh điểm thường.** Khi khái niệm tính giải tích được làm rõ, việc giải phương trình vi phân bằng cách đồng nhất hệ số trở thành một phương pháp chặt chẽ thay vì thủ thuật rời rạc.
-3. **Phương trình Euler.** Phương trình Cauchy–Euler phản ánh tính bất biến tỉ lệ và xuất hiện tự nhiên trong các bài toán có nghiệm dạng lũy thừa, đóng vai trò cầu nối giữa phương pháp đại số và cấu trúc giải tích.
+3. **Phương trình Euler.** Phương trình Cauchy–Euler phản ánh tính bất biến tỷ lệ và xuất hiện tự nhiên trong các bài toán có nghiệm dạng lũy thừa, đóng vai trò cầu nối giữa phương pháp đại số và cấu trúc giải tích.
 4. **Phương pháp Frobenius.** Ferdinand Frobenius hệ thống hóa cách xử lý điểm kỳ dị chính quy, chứng minh rằng ngay cả khi chuỗi lũy thừa thông thường thất bại, chuỗi tổng quát có nhân tử lũy thừa vẫn cho nghiệm hợp lệ.
 5. **Phương trình Bessel.** Nghiên cứu của Friedrich Bessel trong thiên văn học và tính toán quỹ đạo dẫn đến các hàm sau này xuất hiện phổ biến trong bài toán sóng có đối xứng tròn và trụ.
 6. **Phương trình Legendre.** Đa thức Legendre nảy sinh từ lý thuyết thế năng và cơ học thiên thể, đặc biệt trong tọa độ cầu. Tính trực giao của chúng về sau giữ vai trò trung tâm trong phương trình đạo hàm riêng và khai triển phổ.

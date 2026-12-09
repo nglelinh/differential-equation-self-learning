@@ -202,7 +202,7 @@ $$
 và khả nghịch với mọi $$ \xi\neq 0 $$. Do đó $$ D $$ là toán tử elliptic bậc nhất.
 
 ### Chứng minh
-Quan hệ Clifford trên đồng vectơ $$\xi$$ cho
+Quan hệ Clifford trên đồng vector $$\xi$$ cho
 $$
 c(\xi)^2=-|\xi|^2\operatorname{Id}.
 $$

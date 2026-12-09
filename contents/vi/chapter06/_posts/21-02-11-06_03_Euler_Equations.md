@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Trước khi chinh phục điểm kỳ dị tổng quát bằng phương pháp Frobenius, ta có một "phòng tập" hoàn hảo giải được bằng công thức đóng: **Phương trình Cauchy–Euler** $$x^2 y'' + \alpha x y' + \beta y = 0$$. Điểm kỳ dị tại $$x = 0$$ trông có vẻ đáng sợ, nhưng chỉ cần đặt nghiệm thử $$y = x^r$$ (hoặc đổi biến $$x = e^t$$), phương trình biến đổi kỳ diệu thành một phương trình đặc trưng bậc hai quen thuộc!
+Trước khi chinh phục điểm kỳ dị tổng quát bằng phương pháp Frobenius, ta có một "phòng tập" hoàn hảo giải được bằng công thức đóng: **Phương trình Cauchy–Euler** $$x^2 y'' + \alpha x y' + \beta y = 0$$. Điểm kỳ dị tại $$x = 0$$ trông có vẻ đáng sợ, nhưng chỉ cần đặt nghiệm thử $$y = x^r$$ (hoặc đổi biến $$x = e^t$$), phương trình rút gọn thẳng về một phương trình đặc trưng bậc hai quen thuộc!
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Cauchy–Euler
 
@@ -61,7 +61,7 @@ Qua đó, sinh viên thấy rằng việc chọn dạng nghiệm thử không ph
 
 ### Cách nhìn trực quan
 
-Nếu một bài toán giữ nguyên cấu trúc khi ta co giãn trục tọa độ theo tỉ lệ, nghiệm của nó cũng thường biến đổi theo quy luật tỉ lệ. Hàm lũy thừa $$ y=x^r $$ đáp ứng chính xác đặc tính này: khi thay $$ x $$ bởi $$ cx $$, hàm chỉ nhân thêm hằng số $$ c^r $$.
+Nếu một bài toán giữ nguyên cấu trúc khi ta co giãn trục tọa độ theo tỷ lệ, nghiệm của nó cũng thường biến đổi theo quy luật tỷ lệ. Hàm lũy thừa $$ y=x^r $$ đáp ứng chính xác đặc tính này: khi thay $$ x $$ bởi $$ cx $$, hàm chỉ nhân thêm hằng số $$ c^r $$.
 
 ### Cách nhìn hình ảnh
 
@@ -242,14 +242,14 @@ Phương trình Euler bất biến dưới phép co giãn nên nghiệm dạng l
 ### 1. Ứng dụng thực tế
 
 #### Truyền nhiệt hoặc thế năng trong hình học tự đồng dạng
-- Bài toán: Các bài toán vật lý có tính đối xứng co giãn theo tỉ lệ thường dẫn đến phương trình Euler–Cauchy.
+- Bài toán: Các bài toán vật lý có tính đối xứng co giãn theo tỷ lệ thường dẫn đến phương trình Euler–Cauchy.
 - Mô hình:
 $$ x^2 y''+a x y'+b y=0. $$
 - Giả thiết và giới hạn: Xét trên miền $$ x>0 $$ với cấu trúc bất biến theo phép co giãn.
 - Diễn giải: Nghiệm dạng $$ x^r $$ phản ánh trực tiếp bản chất quy luật lũy thừa của hệ.
 
 #### Mô hình kinh tế có độ co giãn không đổi
-- Bài toán: Khảo sát đại lượng tăng trưởng theo thời gian với các hệ số tỉ lệ nghịch theo $$ t $$.
+- Bài toán: Khảo sát đại lượng tăng trưởng theo thời gian với các hệ số tỷ lệ nghịch theo $$ t $$.
 - Mô hình:
 $$ t^2 K''+\alpha t K'+\beta K=0. $$
 - Giả thiết và giới hạn: Là mô hình lý tưởng hóa cho cấu trúc đồng thứ nguyên theo thang thời gian.

@@ -19,7 +19,7 @@ Phương trình Laplace và Poisson là chương giàu trực giác hình học 
 2. **Suy giảm Phổ trên Hình chữ nhật & Đĩa tròn**:
    Quan sát các mode $$\sinh(n\pi y/a)$$ và $$(r/R)^n$$: dao động biên tần số cao bị xóa sạch ngay khi bước vào trong vài phần trăm kích thước miền.
 3. **Hàm Green và Nguồn Ảnh Đối xứng**:
-   Nhìn đỉnh logarit sắc nhọn tại vị trí đặt nguồn điểm $$y$$ và cách nguồn ảnh ảo ngoài biên kéo toàn bộ đường mức trên $$\partial\Omega$$ về đúng cao độ $0$.
+   Nhìn đỉnh logarit sắc nhọn tại vị trí đặt nguồn điểm $$y$$ và cách nguồn ảnh ảo ngoài biên kéo toàn bộ đường đồng mức trên $$\partial\Omega$$ về đúng cao độ $0$.
 4. **Lưới Trực giao của Thế vận tốc / Điện thế và Đường dòng / Đường sức**:
    Các đường $$\phi = \text{const}$$ và $$\psi = \text{const}$$ tạo thành mạng lưới các ô vuông nhỏ vô cùng ở mọi nơi (trừ điểm đình trệ)—dấu hiệu thị giác đặc trưng của hàm điều hòa 2D.
 

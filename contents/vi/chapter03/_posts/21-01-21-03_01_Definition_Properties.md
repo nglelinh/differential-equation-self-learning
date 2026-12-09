@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Giống như logarit biến phép nhân rắc rối thành phép cộng đơn giản, **Biến đổi Laplace** $$\mathcal{L}\{f\}(s) = \int_0^\infty e^{-st}f(t)\,dt$$ là một "cây cầu toán tử" biến phép **lấy đạo hàm** thành phép **nhân đại số với $$s$$**! Điều kỳ diệu hơn nữa là các điều kiện ban đầu $$y(0), y'(0)$$ tự động chui ngay vào phương trình đại số mà không cần bước tìm hằng số riêng lẻ ở cuối bài.
+Giống như logarit biến phép nhân rắc rối thành phép cộng đơn giản, **Biến đổi Laplace** $$\mathcal{L}\{f\}(s) = \int_0^\infty e^{-st}f(t)\,dt$$ là một "cây cầu toán tử" biến phép **lấy đạo hàm** thành phép **nhân đại số với $$s$$**! Điểm thuận lợi nữa là các điều kiện ban đầu $$y(0), y'(0)$$ tự động chui ngay vào phương trình đại số mà không cần bước tìm hằng số riêng lẻ ở cuối bài.
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Định nghĩa & Tính chất Biến đổi Laplace
 

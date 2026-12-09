@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Khi ma trận thực $$A$$ không có hướng thẳng nào giữ nguyên mà xoay toàn bộ mặt phẳng, phương trình đặc trưng của nó sẽ trả về một cặp **trị riêng phức liên hợp** $$\lambda = \alpha \pm i\beta$$! Thay vì phải tính cả hai cặp phức, bạn chỉ cần làm việc với **duy nhất một trị riêng $$\lambda = \alpha + i\beta$$** và một vectơ riêng phức $$\mathbf{v} = \mathbf{a} + i\mathbf{b}$$: tách phần thực và phần ảo của $$e^{(\alpha + i\beta)t}(\mathbf{a} + i\mathbf{b})$$ sẽ trao ngay cho bạn trọn bộ hai nghiệm thực độc lập!
+Khi ma trận thực $$A$$ không có hướng thẳng nào giữ nguyên mà xoay toàn bộ mặt phẳng, phương trình đặc trưng của nó sẽ trả về một cặp **trị riêng phức liên hợp** $$\lambda = \alpha \pm i\beta$$! Thay vì phải tính cả hai cặp phức, bạn chỉ cần làm việc với **duy nhất một trị riêng $$\lambda = \alpha + i\beta$$** và một vector riêng phức $$\mathbf{v} = \mathbf{a} + i\mathbf{b}$$: tách phần thực và phần ảo của $$e^{(\alpha + i\beta)t}(\mathbf{a} + i\mathbf{b})$$ sẽ trao ngay cho bạn trọn bộ hai nghiệm thực độc lập!
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Trị riêng Phức
 
@@ -41,7 +41,7 @@ Sinh viên cần nắm kiến thức cơ bản về số phức, công thức Eu
 
 Ở phương trình một ẩn, nghiệm đặc trưng phức dẫn đến dao động. Trong hệ tuyến tính, ý nghĩa hình học còn trực quan hơn: khi ma trận có cặp trị riêng phức liên hợp, quỹ đạo trên mặt phẳng pha quay quanh gốc tọa độ; nếu phần thực khác 0, quỹ đạo vừa quay vừa co lại hoặc giãn ra tạo thành đường xoắn ốc.
 
-Chỉ từ cặp trị riêng $$ \alpha\pm i\beta $$, ta xác định được ngay ba đặc tính: hệ có quay quanh gốc, tần số góc tỉ lệ với $$ \beta $$, và biên độ co lại hay giãn ra tùy dấu của $$ \alpha $$.
+Chỉ từ cặp trị riêng $$ \alpha\pm i\beta $$, ta xác định được ngay ba đặc tính: hệ có quay quanh gốc, tần số góc tỷ lệ với $$ \beta $$, và biên độ co lại hay giãn ra tùy dấu của $$ \alpha $$.
 
 ### Giải thích: Giải hệ $$\mathbf{x}' = \begin{pmatrix} -1 & -2 \\ 2 & -1 \end{pmatrix}\mathbf{x}$$ bằng cách tách phần thực và phần ảo
 
@@ -53,7 +53,7 @@ Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 1. **Tìm trị riêng**:
    $$\det(A - \lambda I) = (-1 - \lambda)^2 + 4 = 0 \implies \lambda = \mathbf{-1 \pm 2i}$$ ($$\alpha = -1,\; \beta = 2$$).
-2. **Tìm 1 vectơ riêng phức cho $$\lambda = -1 + 2i$$**:
+2. **Tìm 1 vector riêng phức cho $$\lambda = -1 + 2i$$**:
    $$(A - (-1 + 2i)I)\mathbf{v} = \begin{pmatrix} -2i & -2 \\ 2 & -2i \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies -2i v_1 - 2v_2 = 0 \implies v_2 = -i v_1$$.
    Chọn $$v_1 = 1 \implies \mathbf{v} = \begin{pmatrix} 1 \\ -i \end{pmatrix} = \underbrace{\begin{pmatrix} 1 \\ 0 \end{pmatrix}}_{\mathbf{a}} + i\underbrace{\begin{pmatrix} 0 \\ -1 \end{pmatrix}}_{\mathbf{b}}$$.
 3. **Khai triển $$e^{(-1+2i)t}\mathbf{v}$$**:

@@ -11,11 +11,11 @@ lesson_type: required
 ---
 
 
-Nhiệt chảy từ nơi nóng sang nơi lạnh, chất lỏng xoáy quanh trụ cầu, còn điện trường tỏa ra từ điện tích—mọi định luật bảo toàn của vật lý đều được viết bằng ngôn ngữ của **giải tích vectơ**. Nắm vững bộ ba toán tử $$\nabla$$ (Gradient, Divergence, Curl) cùng hai định lý Gauss và Stokes chính là chiếc cầu trực tiếp biến định luật bảo toàn vật lý thành phương trình đạo hàm riêng (PDE) ở các chương cuối.
+Nhiệt chảy từ nơi nóng sang nơi lạnh, chất lỏng xoáy quanh trụ cầu, còn điện trường tỏa ra từ điện tích—mọi định luật bảo toàn của vật lý đều được viết bằng ngôn ngữ của **giải tích vector**. Nắm vững bộ ba toán tử $$\nabla$$ (Gradient, Divergence, Curl) cùng hai định lý Gauss và Stokes chính là chiếc cầu trực tiếp biến định luật bảo toàn vật lý thành phương trình đạo hàm riêng (PDE) ở các chương cuối.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Giải tích Vectơ
+## Kiến thức cần nhớ: Bốn trụ cột của Giải tích Vector
 
-![Giải tích Vectơ]({{ site.imgurl }}/chapter_img/chapter00/10_00_vector_calculus.svg)
+![Giải tích Vector]({{ site.imgurl }}/chapter_img/chapter00/10_00_vector_calculus.svg)
 
 1. **Bộ ba toán tử vi phân ($$\nabla f$$, $$\nabla \cdot \mathbf{F}$$, $$\nabla \times \mathbf{F}$$)**:
    Gradient đo độ dốc cực đại của trường vô hướng; Divergence đo mật độ "nguồn phát / hút" cục bộ của dòng chảy; Curl đo độ xoáy cục bộ quanh từng điểm.
@@ -24,7 +24,7 @@ Nhiệt chảy từ nơi nóng sang nơi lạnh, chất lỏng xoáy quanh trụ
 3. **Định lý Phân kỳ Gauss ($$\iiint_V (\nabla \cdot \mathbf{F})\,dV = \iint_{\partial V} \mathbf{F} \cdot \mathbf{n}\,dS$$)**:
    Liên hệ tổng nguồn sinh ra bên trong thể tích $$V$$ với tổng thông lượng chảy qua mặt biên $$\partial V$$—cách chuẩn mực nhất để suy ra phương trình truyền nhiệt $$u_t = \alpha \Delta u$$.
 4. **Định lý Green & Stokes ($$\iint_S (\nabla \times \mathbf{F}) \cdot d\mathbf{S} = \oint_{\partial S} \mathbf{F} \cdot d\mathbf{r}$$)**:
-   Liên hệ độ xoáy trên mặt với lưu số dọc biên; khi $$\nabla \times \mathbf{F} = \mathbf{0}$$ trên miền đơn liên, trường vectơ là trường bảo toàn ($$\mathbf{F} = \nabla \phi$$)—tương ứng trực tiếp với phương trình vi phân toàn phần.
+   Liên hệ độ xoáy trên mặt với lưu số dọc biên; khi $$\nabla \times \mathbf{F} = \mathbf{0}$$ trên miền đơn liên, trường vector là trường bảo toàn ($$\mathbf{F} = \nabla \phi$$)—tương ứng trực tiếp với phương trình vi phân toàn phần.
 
 ## Mục tiêu
 Bài học này giúp sinh viên nắm vững ba phép toán vi phân cơ bản trên trường vô hướng và trường vector (gradient, divergence, curl), hiểu **ba định lý tích phân (Green, Stokes, Gauss)** cùng mối liên hệ giữa chúng, và vận dụng các công cụ này vào việc mô hình hóa các hiện tượng vật lý. Đây là nền tảng trực tiếp cho phương trình đạo hàm riêng (PDE) và các phương pháp giải PDE.
@@ -32,7 +32,7 @@ Bài học này giúp sinh viên nắm vững ba phép toán vi phân cơ bản 
 ## Kiến thức nền
 Sinh viên cần nắm vững đạo hàm riêng và gradient từ các bài trước, hiểu khái niệm tích phân đường, tích phân mặt, tích phân bội và có kiến thức cơ bản về hình học không gian (mặt phẳng, mặt cong).
 
-### Video ngắn: Giải Tích Vectơ & Định Lý Phân Kỳ Gauss
+### Video ngắn: Giải Tích Vector & Định Lý Phân Kỳ Gauss
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0010-gauss-divergence-flux.mp4"></video>
 
@@ -48,7 +48,7 @@ Hãy hình dung một dòng sông. Gradient của độ cao mặt nước cho bi
    Tích phân trên hình cầu bán kính $$R = 2$$ (thể tích $$V = \frac{4}{3}\pi R^3 = \frac{32\pi}{3}$$):
    $$\iiint_V 3\,dV = 3 \cdot \frac{32\pi}{3} = \mathbf{32\pi}.$$
 2. **Vế phải (Tích phân mặt thông lượng qua mặt cầu $$x^2 + y^2 + z^2 = 4$$)**:
-   Pháp vectơ đơn vị hướng ra ngoài tại $$(x, y, z)$$ là $$\mathbf{n} = \frac{(x, y, z)}{R} = \frac{(x, y, z)}{2}$$.
+   Pháp vector đơn vị hướng ra ngoài tại $$(x, y, z)$$ là $$\mathbf{n} = \frac{(x, y, z)}{R} = \frac{(x, y, z)}{2}$$.
    Tích vô hướng trên mặt cầu: $$\mathbf{F} \cdot \mathbf{n} = \frac{x^2 + y^2 + z^2}{2} = \frac{4}{2} = 2$$.
    Diện tích mặt cầu bán kính $$R = 2$$ là $$4\pi R^2 = 16\pi$$, nên:
    $$\iint_{\partial V} \mathbf{F} \cdot \mathbf{n}\,dS = 2 \cdot 16\pi = \mathbf{32\pi}.$$
@@ -59,7 +59,7 @@ Hãy hình dung một dòng sông. Gradient của độ cao mặt nước cho bi
 ### Cách nhìn trực quan
 - **Gradient $$ \nabla f $$**: Tương tự la bàn chỉ hướng leo dốc nhanh nhất trên một sườn núi. Gradient cung cấp hai thông tin: **(1)** hướng tăng nhanh nhất của hàm vô hướng $$ f $$; **(2)** độ lớn $$ \|\nabla f\| $$ cho biết tốc độ tăng theo hướng đó. Vector gradient luôn vuông góc với đường đồng mức (level curves) hoặc mặt đồng mức.
 
-- **Divergence $$ \nabla \cdot F $$**: Đo lưu lượng ròng chảy ra từ một điểm. Nếu divergence dương, điểm đó đóng vai trò như **nguồn** (source) có dòng chảy tỏa ra; nếu divergence âm, điểm đó đóng vai trò như **bể** (sink) có dòng chảy hội tụ vào. Trong điện từ học, divergence của điện trường $$ E $$ tỉ lệ với mật độ điện tích theo định luật Gauss: $$ \nabla \cdot E = \rho / \varepsilon_0 $$.
+- **Divergence $$ \nabla \cdot F $$**: Đo lưu lượng ròng chảy ra từ một điểm. Nếu divergence dương, điểm đó đóng vai trò như **nguồn** (source) có dòng chảy tỏa ra; nếu divergence âm, điểm đó đóng vai trò như **bể** (sink) có dòng chảy hội tụ vào. Trong điện từ học, divergence của điện trường $$ E $$ tỷ lệ với mật độ điện tích theo định luật Gauss: $$ \nabla \cdot E = \rho / \varepsilon_0 $$.
 
 - **Curl $$ \nabla \times F $$**: Tương tự chuyển động quay của một chong chóng nhỏ đặt trong dòng chảy. Nếu dòng nước có xoáy, chong chóng sẽ quay: **(1)** phương của vector curl là trục quay (theo quy tắc bàn tay phải); **(2)** độ lớn của curl đo cường độ xoáy tại điểm đó. Khi curl khác vector không, trường có **xoáy** (circulation).
 
@@ -228,7 +228,7 @@ Hàm điều hòa thỏa mãn phương trình Laplace $$ \nabla^2 f = 0 $$, tron
 - Tìm hiểu phương trình Navier–Stokes và vai trò của divergence, curl trong cơ học chất lưu.
 
 ## Tóm tắt dễ nhớ
-- **Gradient $$ \nabla f $$**: Vector chỉ hướng tăng nhanh nhất của hàm vô hướng, vuông góc với đường mức.
+- **Gradient $$ \nabla f $$**: Vector chỉ hướng tăng nhanh nhất của hàm vô hướng, vuông góc với đường đồng mức.
 - **Divergence $$ \nabla \cdot F $$**: Đại lượng vô hướng đo nguồn hoặc bể.
 - **Curl $$ \nabla \times F $$**: Vector đo độ xoáy của trường.
 - **Green**: $$\oint_C P\,dx + Q\,dy = \iint_D \left(\partial Q/\partial x - \partial P/\partial y\right)\,dA$$.

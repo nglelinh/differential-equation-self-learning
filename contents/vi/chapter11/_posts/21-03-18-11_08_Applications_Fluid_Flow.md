@@ -67,7 +67,7 @@ Nếu chất lỏng chuyển động không có xoáy cục bộ, ta có thể h
 
 ### Cách nhìn hình ảnh
 
-Trong hai chiều, đường dòng của chất lỏng uốn quanh vật cản trùng với các đường mức của hàm dòng, còn thế vận tốc mô tả cấu trúc trường vận tốc vuông góc với các đường đẳng thế. Kết hợp hai hàm này giúp hình dung rõ quỹ đạo của dòng chảy lý tưởng quanh vật cản.
+Trong hai chiều, đường dòng của chất lỏng uốn quanh vật cản trùng với các đường đồng mức của hàm dòng, còn thế vận tốc mô tả cấu trúc trường vận tốc vuông góc với các đường đẳng thế. Kết hợp hai hàm này giúp hình dung rõ quỹ đạo của dòng chảy lý tưởng quanh vật cản.
 
 ### Cách nhìn hình thức
 
@@ -75,7 +75,7 @@ Nếu tồn tại thế vận tốc $$ \phi $$ sao cho $$ \mathbf v=\nabla \phi 
 
 $$ \nabla\cdot\mathbf v=0, $$
 
-thì $$ \Delta\phi=0 $$. Trong hai chiều, ta còn có hàm dòng $$ \psi $$ mà các đường mức của nó là đường dòng. Trong nhiều bài toán dòng chảy thế, cả $$ \phi $$ và $$ \psi $$ đều gắn chặt với cấu trúc hàm điều hòa.
+thì $$ \Delta\phi=0 $$. Trong hai chiều, ta còn có hàm dòng $$ \psi $$ mà các đường đồng mức của nó là đường dòng. Trong nhiều bài toán dòng chảy thế, cả $$ \phi $$ và $$ \psi $$ đều gắn chặt với cấu trúc hàm điều hòa.
 
 ## Những ngộ nhận thường gặp
 
@@ -128,7 +128,7 @@ Ví dụ này cho thấy nghiệm điều hòa mô tả trực tiếp hình họ
 
 ### Ví dụ 4: Vai trò của hàm dòng
 
-Trong hai chiều, các đường mức của $$ \psi $$ chính là các đường dòng. Nhờ đó, nghiệm elliptic không chỉ cung cấp giá trị trường vô hướng mà còn cho thấy trực tiếp quỹ đạo chuyển động của chất lỏng.
+Trong hai chiều, các đường đồng mức của $$ \psi $$ chính là các đường dòng. Nhờ đó, nghiệm elliptic không chỉ cung cấp giá trị trường vô hướng mà còn cho thấy trực tiếp quỹ đạo chuyển động của chất lỏng.
 
 ## Câu hỏi khái niệm
 
@@ -140,7 +140,7 @@ Trong hai chiều, các đường mức của $$ \psi $$ chính là các đườ
 
 1. Vì sao dòng chảy đều quanh một vật cản có thể được xây dựng bằng cách chồng chất các nghiệm điều hòa thích hợp?
 2. Trong khí động học, vì sao mô hình dòng chảy thế vẫn hữu ích dù không mô tả được lực cản nhớt?
-3. Trong dòng chảy hai chiều, vì sao vẽ các đường mức của hàm dòng là cách trực quan để khảo sát quỹ đạo chất lỏng?
+3. Trong dòng chảy hai chiều, vì sao vẽ các đường đồng mức của hàm dòng là cách trực quan để khảo sát quỹ đạo chất lỏng?
 
 ## Chiến lược giảng dạy tương tác
 

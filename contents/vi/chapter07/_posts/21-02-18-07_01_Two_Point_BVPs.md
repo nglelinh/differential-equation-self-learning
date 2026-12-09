@@ -174,7 +174,7 @@ $$ y(0)=0,
 \qquad
 y'(1)+h y(1)=0. $$
 
-Điều kiện tại đầu phải mô tả định luật làm nguội Newton: dòng nhiệt thoát ra tại biên tỉ lệ thuận với chênh lệch nhiệt độ giữa đầu thanh và môi trường. Qua đó thấy điều kiện Robin xuất phát trực tiếp từ cơ chế trao đổi nhiệt thực tế.
+Điều kiện tại đầu phải mô tả định luật làm nguội Newton: dòng nhiệt thoát ra tại biên tỷ lệ thuận với chênh lệch nhiệt độ giữa đầu thanh và môi trường. Qua đó thấy điều kiện Robin xuất phát trực tiếp từ cơ chế trao đổi nhiệt thực tế.
 
 ## Câu hỏi khái niệm
 

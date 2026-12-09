@@ -11,18 +11,18 @@ lesson_type: optional
 ---
 
 
-Định nghĩa $$\varepsilon\text{--}\delta$$, hội tụ đều, hình cầu đơn vị của chuẩn $$\ell^p$$ hay phép chiếu trực giao sẽ mất đi một nửa sức sống nếu chỉ nằm yên trong các dòng bất đẳng thức. Bộ minh họa tương tác của Chương 00 cho phép bạn chạm tay trực tiếp vào những đối tượng giải tích nền tảng này: kéo thanh trượt $$\varepsilon$$ để thấy $$\delta$$ co lại, xoay vectơ riêng của ma trận $$2\times 2$$, và nhìn tận mắt sự khác biệt giữa chuẩn $$\ell^1$$, $$\ell^2$$ và $$\ell^\infty$$.
+Định nghĩa $$\varepsilon\text{--}\delta$$, hội tụ đều, hình cầu đơn vị của chuẩn $$\ell^p$$ hay phép chiếu trực giao sẽ mất đi một nửa sức sống nếu chỉ nằm yên trong các dòng bất đẳng thức. Bộ minh họa tương tác của Chương 00 cho phép bạn chạm tay trực tiếp vào những đối tượng giải tích nền tảng này: kéo thanh trượt $$\varepsilon$$ để thấy $$\delta$$ co lại, xoay vector riêng của ma trận $$2\times 2$$, và nhìn tận mắt sự khác biệt giữa chuẩn $$\ell^1$$, $$\ell^2$$ và $$\ell^\infty$$.
 
 ## Kiến thức cần nhớ: Bốn trực giác hình học cần nắm trong Bộ Minh họa Chương 00
 
 1. **Dải $$\varepsilon\text{--}\delta$$ & Tính liên tục đều**:
    Quan sát khi nào một độ rộng $$\delta$$ cố định giữ được đồ thị nằm gọn trong dải ngang $$\pm\varepsilon$$ trên toàn miền, và khi nào độ dốc lớn phá vỡ điều đó.
-2. **Biến đổi tuyến tính & Hướng bất biến (Vectơ riêng)**:
-   Khi ma trận $$A$$ tác động lên lưới tọa độ, hầu hết các vectơ bị xoay hướng; chỉ đúng các vectơ riêng nằm yên trên đường thẳng ban đầu và chỉ bị kéo giãn theo hệ số $$\lambda$$.
+2. **Biến đổi tuyến tính & Hướng bất biến (Vector riêng)**:
+   Khi ma trận $$A$$ tác động lên lưới tọa độ, hầu hết các vector bị xoay hướng; chỉ đúng các vector riêng nằm yên trên đường thẳng ban đầu và chỉ bị kéo giãn theo hệ số $$\lambda$$.
 3. **Hình học quả cầu đơn vị trong các chuẩn $$\ell^p$$**:
    Hình thoi ($$\ell^1$$), hình tròn ($$\ell^2$$) và hình vuông ($$\ell^\infty$$) cho thấy trực quan cách chọn chuẩn làm thay đổi khái niệm "gần" và "tối ưu".
-4. **Trường vectơ, Gradient & Đường mức**:
-   Thấy ngay vectơ $$\nabla f$$ luôn vuông góc với các đường đồng mức $$f(x, y) = C$$ và mật độ đường mức càng dày thì độ lớn $$\|\nabla f\|$$ càng lớn.
+4. **Trường vector, Gradient & Đường đồng mức**:
+   Thấy ngay vector $$\nabla f$$ luôn vuông góc với các đường đồng mức $$f(x, y) = C$$ và mật độ đường đồng mức càng dày thì độ lớn $$\|\nabla f\|$$ càng lớn.
 
 ## Mục Đích Của Bài Hỗ Trợ
 

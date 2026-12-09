@@ -159,7 +159,7 @@ Trong bài toán điều kiện biên Neumann thuần nhất ở hai đầu (Ví
 
 ### Ví dụ 4: Từ trị riêng đến tần số tự nhiên
 
-Trong mô hình dây đàn, tần số dao động theo thời gian tỉ lệ thuận với $$ \sqrt{\lambda_n} $$. Do đó trị riêng không chỉ là đại lượng toán học trừu tượng mà gắn trực tiếp với các tần số cộng hưởng đo được trong thực nghiệm.
+Trong mô hình dây đàn, tần số dao động theo thời gian tỷ lệ thuận với $$ \sqrt{\lambda_n} $$. Do đó trị riêng không chỉ là đại lượng toán học trừu tượng mà gắn trực tiếp với các tần số cộng hưởng đo được trong thực nghiệm.
 
 ## Câu hỏi khái niệm
 

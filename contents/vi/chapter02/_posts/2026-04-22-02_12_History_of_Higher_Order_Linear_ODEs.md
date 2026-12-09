@@ -21,7 +21,7 @@ categories:
 3. **Joseph-Louis Lagrange (1774) — Biến thiên hằng số**:
    Xuất phát từ bài toán nhiễu loạn quỹ đạo hành tinh, Lagrange cho hằng số $$c_1, c_2$$ biến thiên thành hàm $$u_1(t), u_2(t)$$—tạo ra công thức giải mọi phương trình không thuần nhất.
 4. **Józef Hoene-Wroński & Abel (Thế kỷ XIX) — Cấu trúc không gian nghiệm**:
-   Định thức Wronskian và đẳng thức Abel biến lý thuyết PTVP bậc cao thành lý thuyết **không gian vectơ nghiệm $$n$$ chiều** chặt chẽ.
+   Định thức Wronskian và đẳng thức Abel biến lý thuyết PTVP bậc cao thành lý thuyết **không gian vector nghiệm $$n$$ chiều** chặt chẽ.
 
 ## Mục tiêu
 Bài học này lần theo lịch sử phát triển của phương trình vi phân thường (ODE) tuyến tính bậc cao từ cơ học, lý thuyết dao động và khoa học điện. Sinh viên sẽ thấy Chương 02 hình thành từ nhu cầu mô tả rung động, cộng hưởng, lực cưỡng bức và nguyên lý chồng chất tuyến tính.

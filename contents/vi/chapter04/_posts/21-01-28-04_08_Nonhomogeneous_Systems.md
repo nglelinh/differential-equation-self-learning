@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Trong thực tế kỹ thuật, hệ mạch điện nhiều nhánh hay chuỗi ngăn chứa hóa chất luôn chịu nguồn bơm, điện áp xoay chiều hoặc nhiễu ngoại lai $$\mathbf{g}(t)$$ tác động liên tục—dẫn đến **hệ không thuần nhất** $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$. Điều tuyệt vời là ta có tới **ba vũ khí sắc bén** để giải quyết hệ này: **Chéo hóa tách biến** (đưa về $$n$$ phương trình cấp một độc lập), **Biến thiên hằng số vectơ** (công thức Duhamel vạn năng), và **Hệ số bất định vectơ**!
+Trong thực tế kỹ thuật, hệ mạch điện nhiều nhánh hay chuỗi ngăn chứa hóa chất luôn chịu nguồn bơm, điện áp xoay chiều hoặc nhiễu ngoại lai $$\mathbf{g}(t)$$ tác động liên tục—dẫn đến **hệ không thuần nhất** $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$. Điều tuyệt vời là ta có tới **ba vũ khí sắc bén** để giải quyết hệ này: **Chéo hóa tách biến** (đưa về $$n$$ phương trình cấp một độc lập), **Biến thiên hằng số vector** (công thức Duhamel vạn năng), và **Hệ số bất định vector**!
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Hệ Tuyến tính Không thuần nhất
 
@@ -19,11 +19,11 @@ Trong thực tế kỹ thuật, hệ mạch điện nhiều nhánh hay chuỗi n
    Mọi nghiệm là tổng của nghiệm thuần nhất $$\mathbf{x}_h$$ và một nghiệm riêng $$\mathbf{x}_p$$.
 2. **Phương pháp Chéo hóa ($$\mathbf{x} = P\mathbf{y}$$)**:
    Khi $$A = PDP^{-1}$$, đổi biến sang $$\mathbf{y} = P^{-1}\mathbf{x}$$ biến hệ ghép nối thành $$n$$ phương trình cấp một **hoàn toàn độc lập** $$y_i' = \lambda_i y_i + h_i(t)$$ (với $$\mathbf{h} = P^{-1}\mathbf{g}$$), giải từng dòng bằng thừa số tích phân Chương 01!
-3. **Biến thiên hằng số vectơ (Công thức Duhamel)**:
+3. **Biến thiên hằng số vector (Công thức Duhamel)**:
    Đặt $$\mathbf{x}_p(t) = \Phi(t)\mathbf{u}(t)$$ dẫn đến $$\Phi(t)\mathbf{u}'(t) = \mathbf{g}(t)$$, cho công thức tổng quát dùng được cho **mọi** $$A(t)$$ và **mọi** $$\mathbf{g}(t)$$:
    $$\mathbf{x}_p(t) = \Phi(t)\int \Phi(s)^{-1}\mathbf{g}(s)\,ds.$$
    Đặc biệt với $$A$$ hằng số: $$\mathbf{x}(t) = e^{At}\mathbf{x}_0 + \int_0^t e^{A(t-s)}\mathbf{g}(s)\,ds$$.
-4. **Cảnh báo quan trọng với Hệ số bất định vectơ**:
+4. **Cảnh báo quan trọng với Hệ số bất định vector**:
    Khi vế phải $$e^{\lambda t}\mathbf{b}$$ trùng trị riêng $$\lambda$$ của $$A$$, dạng thử phải giữ **cả hai số hạng** $$\mathbf{x}_p = t e^{\lambda t}\mathbf{a} + e^{\lambda t}\mathbf{c}$$ (không được bỏ $$e^{\lambda t}\mathbf{c}$$ như ở phương trình vô hướng!).
 
 ## Mục tiêu

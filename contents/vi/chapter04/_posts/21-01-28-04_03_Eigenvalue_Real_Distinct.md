@@ -11,14 +11,14 @@ lesson_type: required
 ---
 
 
-Muốn giải hệ tuyến tính hệ số hằng $$\mathbf{x}' = A\mathbf{x}$$, hãy thử đoán nghiệm có dạng $$\mathbf{x}(t) = e^{\lambda t}\mathbf{v}$$ (mọi thành phần cùng lớn lên hay co lại theo một nhịp mũ $$e^{\lambda t}$$ dọc theo hướng cố định $$\mathbf{v}$$). Khi thay vào hệ, đạo hàm biến mất và ta rơi thẳng vào phương trình đẹp nhất đại số tuyến tính: **$$A\mathbf{v} = \lambda\mathbf{v}$$**! Mỗi cặp trị riêng–vectơ riêng thực phân biệt trao ngay cho ta một nghiệm đường thẳng độc lập.
+Muốn giải hệ tuyến tính hệ số hằng $$\mathbf{x}' = A\mathbf{x}$$, hãy thử đoán nghiệm có dạng $$\mathbf{x}(t) = e^{\lambda t}\mathbf{v}$$ (mọi thành phần cùng lớn lên hay co lại theo một nhịp mũ $$e^{\lambda t}$$ dọc theo hướng cố định $$\mathbf{v}$$). Khi thay vào hệ, đạo hàm biến mất và ta rơi thẳng vào phương trình đẹp nhất đại số tuyến tính: **$$A\mathbf{v} = \lambda\mathbf{v}$$**! Mỗi cặp trị riêng–vector riêng thực phân biệt trao ngay cho ta một nghiệm đường thẳng độc lập.
 
 ## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Trị riêng Thực Phân biệt
 
 1. **Từ hệ PTVP sang bài toán Trị riêng ($$A\mathbf{v} = \lambda\mathbf{v}$$)**:
-   Giải phương trình đặc trưng $$\det(A - \lambda I) = 0$$ để tìm $$n$$ trị riêng thực phân biệt $$\lambda_1, \dots, \lambda_n$$; với mỗi $$\lambda_k$$, giải hệ thuần nhất $$(A - \lambda_k I)\mathbf{v}_k = \mathbf{0}$$ tìm vectơ riêng khác $$\mathbf{0}$$.
+   Giải phương trình đặc trưng $$\det(A - \lambda I) = 0$$ để tìm $$n$$ trị riêng thực phân biệt $$\lambda_1, \dots, \lambda_n$$; với mỗi $$\lambda_k$$, giải hệ thuần nhất $$(A - \lambda_k I)\mathbf{v}_k = \mathbf{0}$$ tìm vector riêng khác $$\mathbf{0}$$.
 2. **Độc lập tuyến tính tự động**:
-   Các vectơ riêng ứng với các trị riêng phân biệt **luôn độc lập tuyến tính**, nên $$\mathbf{x}(t) = c_1 e^{\lambda_1 t}\mathbf{v}_1 + \dots + c_n e^{\lambda_n t}\mathbf{v}_n$$ chắc chắn là nghiệm tổng quát!
+   Các vector riêng ứng với các trị riêng phân biệt **luôn độc lập tuyến tính**, nên $$\mathbf{x}(t) = c_1 e^{\lambda_1 t}\mathbf{v}_1 + \dots + c_n e^{\lambda_n t}\mathbf{v}_n$$ chắc chắn là nghiệm tổng quát!
 3. **Chế độ trội (Dominant Mode) khi $$t \to +\infty$$**:
    Khi $$t$$ lớn, số hạng ứng với trị riêng lớn nhất $$\lambda_{\max}$$ áp đảo các số hạng còn lại—nên hầu hết quỹ đạo tiến tiệm cận song song với hướng $$\mathbf{v}_{\max}$$ (hoặc chạm gốc dọc theo hướng của trị riêng âm gần $0$ nhất!).
 4. **Ba dáng hình học 2D theo dấu $$(\lambda_1, \lambda_2)$$**:
@@ -48,11 +48,11 @@ Khi ma trận có đủ các trị riêng thực phân biệt, toàn bộ hệ t
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0403-eigen-real-saddle.mp4"></video>
 
-Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai phương vectơ riêng (λ₁=+3 đẩy, λ₂=-1 hút) định hình các quỹ đạo hyperbol quanh gốc.
+Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai phương vector riêng (λ₁=+3 đẩy, λ₂=-1 hút) định hình các quỹ đạo hyperbol quanh gốc.
 
 1. **Tìm trị riêng**:
    $$\det(A - \lambda I) = (1 - \lambda)^2 - 4 = \lambda^2 - 2\lambda - 3 = (\lambda - 3)(\lambda + 1) = 0 \implies \lambda_1 = \mathbf{3},\; \lambda_2 = \mathbf{-1}$$ (dấu trái ngược $$\implies$$ điểm yên ngựa!).
-2. **Tìm vectơ riêng**:
+2. **Tìm vector riêng**:
    - $$\lambda_1 = 3$$: $$\begin{pmatrix} -2 & 2 \\ 2 & -2 \end{pmatrix}\mathbf{v}_1 = \mathbf{0} \implies \mathbf{v}_1 = \begin{pmatrix} 1 \\ 1 \end{pmatrix}$$.
    - $$\lambda_2 = -1$$: $$\begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}\mathbf{v}_2 = \mathbf{0} \implies \mathbf{v}_2 = \begin{pmatrix} 1 \\ -1 \end{pmatrix}$$.
 3. **Nghiệm tổng quát**: $$\mathbf{x}(t) = c_1 e^{3t}\begin{pmatrix} 1 \\ 1 \end{pmatrix} + c_2 e^{-t}\begin{pmatrix} 1 \\ -1 \end{pmatrix}$$.

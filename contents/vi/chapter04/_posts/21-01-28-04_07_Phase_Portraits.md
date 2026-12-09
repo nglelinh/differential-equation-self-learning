@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Đứng trước một hệ hai phương trình vi phân tuyến tính $$\mathbf{x}' = A\mathbf{x}$$, bạn không cần máy tính hay hàng trang giấy tính toán để biết toàn bộ bức tranh vận động của nó. Chỉ cần liếc qua hai con số—vết $$\tau = a + d$$ và định thức $$\Delta = ad - bc$$—kèm hướng của hai vectơ riêng (nếu thực), bạn có thể phác thảo bằng tay **chân dung pha (phase portrait)** chính xác gần như tuyệt đối trong vòng một phút!
+Đứng trước một hệ hai phương trình vi phân tuyến tính $$\mathbf{x}' = A\mathbf{x}$$, bạn không cần máy tính hay hàng trang giấy tính toán để biết toàn bộ bức tranh vận động của nó. Chỉ cần liếc qua hai con số—vết $$\tau = a + d$$ và định thức $$\Delta = ad - bc$$—kèm hướng của hai vector riêng (nếu thực), bạn có thể phác thảo bằng tay **chân dung pha (phase portrait)** chính xác gần như tuyệt đối trong vòng một phút!
 
 ## Kiến thức cần nhớ: Bốn chìa khóa đọc & vẽ Chân dung Pha 2D
 

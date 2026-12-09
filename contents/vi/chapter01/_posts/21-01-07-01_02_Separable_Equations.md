@@ -195,7 +195,7 @@ Ta không cần giải công thức bậc ba để cô lập $$ y $$ mới coi l
 3. Trong ứng dụng thực tế, miền tồn tại của nghiệm cung cấp thông tin gì ngoài bản thân công thức nghiệm?
 
 ## Bài toán ứng dụng
-1. Một phản ứng hóa học có tốc độ thay đổi nồng độ tỉ lệ với tích của nồng độ hiện tại và một hàm cho trước theo thời gian. Hãy giải thích vì sao mô hình này thuộc dạng tách biến.
+1. Một phản ứng hóa học có tốc độ thay đổi nồng độ tỷ lệ với tích của nồng độ hiện tại và một hàm cho trước theo thời gian. Hãy giải thích vì sao mô hình này thuộc dạng tách biến.
 2. Trong mô hình quần thể cá tăng trưởng logistic, hai nghiệm cân bằng có ý nghĩa sinh thái gì?
 3. Nếu một mô hình dân số đơn giản cho nghiệm dạng $$ \frac{1}{1-t} $$, hiện tượng bùng nổ tại thời điểm hữu hạn $$ t=1 $$ cảnh báo điều gì về phạm vi áp dụng của mô hình?
 
@@ -229,7 +229,7 @@ $$
 $$
 
 - Giả thiết và giới hạn: Giả sử mỗi hạt nhân phân rã độc lập với xác suất không đổi theo thời gian; mô hình chưa xét chuỗi phân rã nối tiếp hay ảnh hưởng ngoại cảnh.
-- Diễn giải: Nghiệm $$ N(t)=N_0e^{-\lambda t} $$ giải thích trực tiếp khái niệm chu kỳ bán rã và cho thấy tỉ lệ giảm theo thời gian là hằng số trong khi lượng giảm tuyệt đối nhỏ dần.
+- Diễn giải: Nghiệm $$ N(t)=N_0e^{-\lambda t} $$ giải thích trực tiếp khái niệm chu kỳ bán rã và cho thấy tỷ lệ giảm theo thời gian là hằng số trong khi lượng giảm tuyệt đối nhỏ dần.
 
 #### Tăng trưởng logistic trong sinh thái
 - Bài toán: Một quần thể cá trong hồ ban đầu tăng nhanh nhưng chậm dần khi mật độ tiến gần giới hạn tài nguyên của hồ.
@@ -250,7 +250,7 @@ $$
 \frac{dv}{dt}=g-kv^2.
 $$
 
-- Giả thiết và giới hạn: Giả sử rơi thẳng đứng, khối lượng không đổi và lực cản tỉ lệ với bình phương vận tốc; mô hình chưa xét giai đoạn mở dù hoặc thay đổi tư thế.
+- Giả thiết và giới hạn: Giả sử rơi thẳng đứng, khối lượng không đổi và lực cản tỷ lệ với bình phương vận tốc; mô hình chưa xét giai đoạn mở dù hoặc thay đổi tư thế.
 - Diễn giải: Nhờ tính tách biến, ta thấy trực tiếp vận tốc không tăng vô hạn mà bị chặn bởi vận tốc giới hạn $$ \sqrt{g/k} $$.
 
 ### 2. Trực giác bổ sung và các kết nối

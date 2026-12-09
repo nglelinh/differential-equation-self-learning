@@ -129,7 +129,7 @@ Từ các phương trình Maxwell trong chân không, ta suy ra trực tiếp đ
 
 ## Bài toán ứng dụng
 
-1. Vì sao một căn phòng có tỉ lệ hình học không hợp lý dễ khiến một số tần số âm bị cộng hưởng quá mức?
+1. Vì sao một căn phòng có tỷ lệ hình học không hợp lý dễ khiến một số tần số âm bị cộng hưởng quá mức?
 2. Trong ống dẫn sóng điện từ, vì sao tồn tại tần số cắt mà dưới ngưỡng đó sóng không truyền đi được?
 3. Trong thiết kế thiết bị quang học hoặc vô tuyến, vì sao kiểm soát các mode truyền sóng là bài toán trọng tâm?
 
