@@ -2,46 +2,87 @@
 layout: post
 title: contents
 chapter: home
-order: 1
+order: 2
 ---
 
-# Phương trình vi phân tự học
+# Tổng quan 16 chương (193 bài học)
 
-Khóa tự học phương trình vi phân, đi từ phương trình vi phân thường (ODE) đến phương trình đạo hàm riêng (PDE) và một số chủ đề của giải tích hiện đại. Mỗi chương có lý thuyết, ví dụ tính tay, một bài về lịch sử và một bài về ứng dụng hiện đại trong học máy khoa học. Mỗi chương có một bộ minh họa tương tác chạy trên trình duyệt, và nhiều bài có video ngắn giải thích bằng hình động.
+Khóa học bao quát cả Phương trình Vi phân Thường (ODE) lẫn Phương trình Đạo hàm Riêng (PDE) từ nền tảng đến nghiên cứu hiện đại.
 
-## Mục tiêu
+---
 
-- Giải được các phương trình vi phân cấp một và phương trình tuyến tính bậc cao thường gặp, kể cả bằng biến đổi Laplace và nghiệm chuỗi.
-- Phân tích hệ phương trình vi phân và hệ phi tuyến: điểm cân bằng, ổn định, mặt phẳng pha.
-- Giải phương trình truyền nhiệt, phương trình sóng và phương trình Laplace bằng tách biến và chuỗi Fourier.
-- Nắm nền tảng giải tích hàm cho PDE và các phương pháp số cơ bản.
+## Phần I. Nền tảng, ODE Tuyến tính và Biến đổi Laplace (Chương 00–04)
 
-## Các chương
+### [Chương 00: Các khái niệm toán học cơ bản]({{ site.baseurl }}/contents/vi/chapter00/) (14 bài)
+Ôn tập giải tích thực, số phức, đại số tuyến tính, không gian metric, không gian định chuẩn và giải tích vector làm nền cho ODE/PDE.
 
-- **Chương 0.** [Kiến thức nền tảng]({{ site.baseurl }}/contents/vi/chapter00/): ôn giải tích thực, đại số tuyến tính, số phức và hàm mũ.
-- **Chương 1.** [Phương trình vi phân cấp một]({{ site.baseurl }}/contents/vi/chapter01/): phương trình tách biến, tuyến tính, toàn phần, định lý tồn tại và duy nhất, mô hình dân số và pha trộn, đường pha.
-- **Chương 2.** [Phương trình vi phân bậc cao]({{ site.baseurl }}/contents/vi/chapter02/): phương trình tuyến tính hệ số hằng, hệ số bất định, biến thiên hằng số, dao động cơ học, mạch RLC.
-- **Chương 3.** [Biến đổi Laplace]({{ site.baseurl }}/contents/vi/chapter03/): biến đổi và biến đổi ngược, giải bài toán giá trị đầu, hàm bước, hàm xung, tích chập, hàm truyền.
-- **Chương 4.** [Hệ phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter04/): hệ tuyến tính, phương pháp trị riêng, ma trận mũ, chân dung pha, dao động liên kết.
-- **Chương 5.** [Động lực học phi tuyến và ổn định]({{ site.baseurl }}/contents/vi/chapter05/): mặt phẳng pha, điểm cân bằng, tuyến tính hóa, ổn định Lyapunov, chu trình giới hạn, phân nhánh, hỗn loạn, mô hình SIR.
-- **Chương 6.** [Nghiệm chuỗi và hàm đặc biệt]({{ site.baseurl }}/contents/vi/chapter06/): nghiệm chuỗi lũy thừa gần điểm thường và điểm kỳ dị chính quy, phương trình Bessel và Legendre.
-- **Chương 7.** [Bài toán biên và lý thuyết Sturm–Liouville]({{ site.baseurl }}/contents/vi/chapter07/): bài toán biên hai điểm, bài toán trị riêng, khai triển theo hàm riêng, hàm Green.
-- **Chương 8.** [Chuỗi Fourier và khai triển trực giao]({{ site.baseurl }}/contents/vi/chapter08/): hệ số Fourier, sự hội tụ, khai triển nửa khoảng, định lý Parseval, biến đổi Fourier.
-- **Chương 9.** [Phương trình truyền nhiệt]({{ site.baseurl }}/contents/vi/chapter09/): suy ra phương trình, tách biến, miền vô hạn, nghiệm cơ bản, nguyên lý cực đại.
-- **Chương 10.** [Phương trình sóng]({{ site.baseurl }}/contents/vi/chapter10/): suy ra phương trình, nghiệm d’Alembert, tách biến, năng lượng, phản xạ và tán sắc.
-- **Chương 11.** [Phương trình Laplace và Poisson]({{ site.baseurl }}/contents/vi/chapter11/): tách biến trong hình chữ nhật và tọa độ cực, tính chất trung bình, hàm Green, tĩnh điện.
-- **Chương 12.** [Giải tích hàm cho PDE]({{ site.baseurl }}/contents/vi/chapter12/): không gian Lp, đạo hàm yếu, không gian Sobolev, nghiệm yếu, định lý Lax–Milgram.
-- **Chương 13.** [Phương pháp số cho phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter13/): Euler, Runge–Kutta, phương pháp đa bước, phương trình cứng, sai phân hữu hạn, điều kiện CFL, phần tử hữu hạn.
-- **Chương 14.** [Giới thiệu toán tử giả vi phân]({{ site.baseurl }}/contents/vi/chapter14/): biến đổi Fourier và ký hiệu (symbol), các lớp ký hiệu, toán tử elliptic và parametrix.
-- **Chương 15.** [Chủ đề nâng cao và phân tích vi địa phương]({{ site.baseurl }}/contents/vi/chapter15/): tập mặt sóng, lan truyền kỳ dị, toán tử tích phân Fourier, giải tích bán cổ điển.
+### [Chương 01: Phương trình vi phân cấp một]({{ site.baseurl }}/contents/vi/chapter01/) (12 bài)
+Trường hướng, phương trình tách biến, phương trình tuyến tính, phương trình chính xác, nhân tử tích phân, định lý tồn tại–duy nhất Picard–Lindelöf và Neural ODE.
 
-## Tài liệu
+### [Chương 02: Phương trình vi phân bậc cao]({{ site.baseurl }}/contents/vi/chapter02/) (13 bài)
+Nguyên lý chồng chất, định thức Wronskian và định lý Abel, phương trình hệ số hằng, dao động tự do – cưỡng bức, hiện tượng cộng hưởng và mạch RLC.
+
+### [Chương 03: Biến đổi Laplace]({{ site.baseurl }}/contents/vi/chapter03/) (11 bài)
+Chuyển phương trình vi phân thành phương trình đại số; hàm bước Heaviside, hàm xung Dirac $$\delta(t)$$, tích chập và Laplace Neural Operator.
+
+### [Chương 04: Hệ phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter04/) (13 bài)
+Hệ tuyến tính $$\mathbf{x}' = A\mathbf{x}$$, trị riêng thực/phức/bội, hàm mũ ma trận $$e^{At}$$, phân loại chân dung pha và hệ tuyến tính hóa.
+
+---
+
+## Phần II. Động lực học Phi tuyến, Chuỗi và Lý thuyết Fourier (Chương 05–08)
+
+### [Chương 05: Động lực học phi tuyến và ổn định]({{ site.baseurl }}/contents/vi/chapter05/) (13 bài)
+Điểm cân bằng, định lý Hartman–Grobman, hàm ổn định Lyapunov, chu trình giới hạn (Poincaré–Bendixson), phân nhánh (*bifurcation*) và hệ hỗn loạn Lorenz.
+
+### [Chương 06: Nghiệm chuỗi và hàm đặc biệt]({{ site.baseurl }}/contents/vi/chapter06/) (11 bài)
+Nghiệm chuỗi lũy thừa tại điểm thường và điểm kỳ dị chính quy (phương pháp Frobenius), đa thức Legendre và hàm Bessel.
+
+### [Chương 07: Bài toán biên và lý thuyết Sturm–Liouville]({{ site.baseurl }}/contents/vi/chapter07/) (10 bài)
+Bài toán giá trị biên hai đầu mút, tính tự liên hợp của toán tử Sturm–Liouville, tính trực giao hàm riêng và hàm Green.
+
+### [Chương 08: Chuỗi Fourier và khai triển trực giao]({{ site.baseurl }}/contents/vi/chapter08/) (11 bài)
+Chuỗi Fourier lượng giác và phức, khai triển nửa khoảng, hội tụ điểm và hiện tượng Gibbs, đẳng thức Parseval và Fourier Neural Operator.
+
+---
+
+## Phần III. PDE Kinh điển và Giải tích Hàm (Chương 09–12)
+
+### [Chương 09: Phương trình truyền nhiệt]({{ site.baseurl }}/contents/vi/chapter09/) (12 bài)
+Thiết lập phương trình khuếch tán $$u_t = \alpha \Delta u$$, tách biến, nhân nhiệt (*heat kernel*), nguyên lý cực đại và mô hình khuếch tán sinh dữ liệu.
+
+### [Chương 10: Phương trình sóng]({{ site.baseurl }}/contents/vi/chapter10/) (11 bài)
+Công thức d'Alembert, đường đặc trưng và nón ánh sáng, bảo toàn năng lượng, dao động màng rung và lan truyền sóng nơ-ron.
+
+### [Chương 11: Phương trình Laplace và Poisson]({{ site.baseurl }}/contents/vi/chapter11/) (11 bài)
+Hàm điều hòa, tính chất giá trị trung bình, tích phân Poisson trên đĩa tròn, nguyên lý Dirichlet và hàm Green trên miền có biên.
+
+### [Chương 12: Giải tích hàm cho PDE]({{ site.baseurl }}/contents/vi/chapter12/) (13 bài)
+Không gian $$L^p$$, phân bố và đạo hàm yếu, không gian Sobolev $$W^{k,p}$$ và $$H^k$$, định lý nhúng Sobolev, công thức biến phân yếu và định lý Lax–Milgram.
+
+---
+
+## Phần IV. Phương pháp Số và Phân tích Vi địa phương (Chương 13–15)
+
+### [Chương 13: Phương pháp số cho phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter13/) (12 bài)
+Euler, Runge–Kutta, hệ cứng (*stiff*), sai phân hữu hạn cho PDE, điều kiện ổn định Lax–Richtmyer / CFL, phần tử hữu hạn (FEM) và Neural SDE.
+
+### [Chương 14: Giới thiệu về toán tử giả vi phân]({{ site.baseurl }}/contents/vi/chapter14/) (12 bài)
+Biến đổi Fourier đa biến, bộ nhân Fourier, ký hiệu (*symbol*) của toán tử vi phân, giải tích ký hiệu và lý thuyết elliptic vi địa phương.
+
+### [Chương 15: Chủ đề nâng cao và phân tích vi địa phương]({{ site.baseurl }}/contents/vi/chapter15/) (14 bài)
+Phân bố (*distributions*), tập mặt sóng (*wavefront set*), lan truyền kỳ dị dọc tia song đặc trưng (*bicharacteristics*), toán tử tích phân Fourier và toán tử Dirac.
+
+---
+
+## Giáo trình tham khảo kinh điển
 
 - William E. Boyce, Richard C. DiPrima, *Elementary Differential Equations and Boundary Value Problems*, Wiley.
-- Dennis G. Zill, *A First Course in Differential Equations with Modeling Applications*, Cengage.
-- Steven H. Strogatz, *Nonlinear Dynamics and Chaos*, CRC Press.
-- Richard Haberman, *Applied Partial Differential Equations*, Pearson.
-- Lawrence C. Evans, *Partial Differential Equations*, AMS.
-- Lars Hörmander, *The Analysis of Linear Partial Differential Operators*, Springer.
+- Steven H. Strogatz, *Nonlinear Dynamics and Chaos*, Westview Press.
+- Walter A. Strauss, *Partial Differential Equations: An Introduction*, Wiley.
+- Lawrence C. Evans, *Partial Differential Equations*, 2nd ed., AMS.
+- Michael E. Taylor, *Partial Differential Equations I–III*, Springer.
 
-*English: a self-study course in differential equations, from ODEs to PDEs and topics in modern analysis. Lessons come in Vietnamese and English; use the flags at the top of the page to switch language.*
+---
+
+*English summary: **Differential Equations Self-Learning** spans **16 chapters (193 Vietnamese / 187 English lessons)** from first-order ODEs, Laplace transforms, dynamical systems, and Sturm–Liouville theory to the heat, wave, and Laplace PDEs, Sobolev spaces, numerical methods (FEM/FDM), pseudodifferential operators, and modern scientific machine learning (PINNs, Neural ODEs, FNOs). Begin with [Chapter 00 (English)]({{ site.baseurl }}/contents/en/chapter00/) or switch languages from any lesson.*
