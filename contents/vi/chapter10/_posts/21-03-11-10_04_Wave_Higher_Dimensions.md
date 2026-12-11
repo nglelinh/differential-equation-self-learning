@@ -154,6 +154,114 @@ So với sóng một chiều, hình học không gian ba chiều làm xuất hi�
 
 Một mặt trống tròn và một màng hình chữ nhật có cùng diện tích nhưng có phổ tần số riêng khác hẳn nhau (chẳng hạn các tần số riêng của trống tròn không phải bội nguyên của âm cơ bản). Điều này cho thấy hình học miền quan trọng ngang với bản thân phương trình.
 
+## Phương trình sóng 3D không thuần nhất: Kirchhoff kết hợp Duhamel
+
+Công thức Kirchhoff giải bài toán **thuần nhất**. Khi có nguồn ngoài $$F(\mathbf{x},t)$$ (lực cưỡng bức, nguồn âm, dòng điện), ta ghép thêm **nguyên lý Duhamel** — đúng ý tưởng đã dùng cho phương trình nhiệt ở bài 9.6: coi nguồn như một chuỗi các "cú hích" vận tốc tại từng thời điểm $$s$$, rồi cộng dồn các sóng thuần nhất mà chúng sinh ra.
+
+### Trung bình cầu và công thức nghiệm
+
+Với hàm $$f$$ trên $$\mathbb{R}^3$$, ký hiệu **trung bình cầu**
+
+$$
+M_f(\mathbf{x}, r) = \frac{1}{4\pi r^2}\iint_{\lvert \mathbf{y}-\mathbf{x}\rvert = r} f(\mathbf{y})\,dS_{\mathbf{y}} = \frac{1}{4\pi}\iint_{\lvert \boldsymbol{\omega}\rvert = 1} f(\mathbf{x} + r\boldsymbol{\omega})\,dS_{\boldsymbol{\omega}}.
+$$
+
+<div class="textbook-theorem" markdown="1">
+**Định lý (Kirchhoff–Duhamel).** Cho $$g \in C^3(\mathbb{R}^3)$$, $$h \in C^2(\mathbb{R}^3)$$, $$F \in C^2(\mathbb{R}^3\times[0,\infty))$$. Nghiệm cổ điển duy nhất của bài toán Cauchy
+
+$$
+\begin{cases}
+u_{tt} - c^2\Delta u = F(\mathbf{x},t), & \mathbf{x}\in\mathbb{R}^3,\ t > 0,\\
+u(\mathbf{x},0) = g(\mathbf{x}), \quad u_t(\mathbf{x},0) = h(\mathbf{x}), & \mathbf{x}\in\mathbb{R}^3
+\end{cases}
+$$
+
+là
+
+$$
+u(\mathbf{x},t) = \underbrace{\frac{\partial}{\partial t}\Big(t\,M_g(\mathbf{x},ct)\Big) + t\,M_h(\mathbf{x},ct)}_{\text{Kirchhoff (dữ liệu ban đầu)}} \; + \; \underbrace{\int_0^t (t-s)\,M_{F(\cdot,s)}\big(\mathbf{x}, c(t-s)\big)\,ds}_{\text{Duhamel (nguồn)}}.
+$$
+
+Số hạng Duhamel viết gọn được thành **thế trễ** (retarded potential):
+
+$$
+\int_0^t (t-s)\,M_{F(\cdot,s)}\big(\mathbf{x}, c(t-s)\big)\,ds = \frac{1}{4\pi c^2}\iiint_{\lvert \mathbf{y}-\mathbf{x}\rvert \le ct} \frac{F\big(\mathbf{y},\, t - \lvert \mathbf{y}-\mathbf{x}\rvert/c\big)}{\lvert \mathbf{y}-\mathbf{x}\rvert}\,d\mathbf{y}
+$$
+
+(tích phân lấy trên quả cầu đặc tâm $$\mathbf{x}$$, bán kính $$ct$$).
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Phác thảo chứng minh.** Theo tính tuyến tính, tách $$u = u_1 + u_2$$ với $$u_1$$ giải bài toán thuần nhất có dữ liệu $$(g,h)$$ (công thức Kirchhoff) và $$u_2$$ giải bài toán có nguồn với dữ liệu $$0$$. Với mỗi $$s \ge 0$$, gọi $$w(\mathbf{x},t;s)$$ là nghiệm của bài toán thuần nhất $$w_{tt} = c^2\Delta w$$ ($$t > s$$), $$w = 0$$, $$w_t = F(\cdot,s)$$ tại $$t = s$$; theo Kirchhoff, $$w = (t-s)\,M_{F(\cdot,s)}\big(\mathbf{x},c(t-s)\big)$$. Đặt $$u_2(\mathbf{x},t) = \int_0^t w(\mathbf{x},t;s)\,ds$$. Đạo hàm dưới dấu tích phân:
+
+$$
+\partial_t u_2 = w(\mathbf{x},t;t) + \int_0^t \partial_t w\,ds = \int_0^t \partial_t w\,ds, \qquad \partial_t^2 u_2 = \partial_t w(\mathbf{x},t;t) + \int_0^t \partial_t^2 w\,ds = F(\mathbf{x},t) + c^2\Delta u_2.
+$$
+
+Hiển nhiên $$u_2(\cdot,0) = \partial_t u_2(\cdot,0) = 0$$. Đổi biến $$r = c(t-s)$$ và dùng tọa độ cầu quanh $$\mathbf{x}$$ ta được dạng thế trễ. Tính duy nhất suy từ phương pháp năng lượng (bài 10.5).
+</div>
+
+<div class="textbook-statement" markdown="1">
+**Ý nghĩa vật lý.** Giá trị $$u(\mathbf{x},t)$$ chỉ "nghe" thấy nguồn tại điểm $$\mathbf{y}$$ vào **thời điểm trễ** $$t - \lvert\mathbf{y}-\mathbf{x}\rvert/c$$ — thời gian sóng cần để đi từ $$\mathbf{y}$$ tới $$\mathbf{x}$$ — với cường độ suy giảm như $$1/\lvert\mathbf{y}-\mathbf{x}\rvert$$.
+</div>
+
+### Ví dụ: Nguồn lẻ theo $$x$$ và vận tốc ban đầu là hàm đặc trưng của một quả cầu
+
+Xét ($$c = 1$$)
+
+$$
+\begin{cases}
+u_{tt} - \Delta u = F(x,y,z,t), & (x,y,z)\in\mathbb{R}^3,\ t > 0,\\
+u(x,y,z,0) = 0, \quad u_t(x,y,z,0) = \chi_B(x,y,z),
+\end{cases}
+$$
+
+trong đó $$F$$ **lẻ theo $$x$$**: $$F(-x,y,z,t) = -F(x,y,z,t)$$ (chẳng hạn $$F = x\,t\,e^{-(y^2+z^2)}$$), và $$\chi_B$$ là hàm đặc trưng của quả cầu $$B$$ tâm $$C = (0,0,z_0)$$, bán kính $$R$$ (đề bài thường cho $$R = 1$$). Tìm $$u(0,y,0,t)$$.
+
+**Bước 1: Số hạng Duhamel triệt tiêu trên mặt phẳng $$x = 0$$.** Lấy $$P = (0,y,z)$$ bất kỳ trên mặt phẳng $$x = 0$$ và phép đối xứng gương $$\sigma(x,y,z) = (-x,y,z)$$. Vì $$\sigma(P) = P$$ và $$\sigma$$ là phép đẳng cự, $$\sigma$$ biến mặt cầu $$S(P,r)$$ thành chính nó và bảo toàn phần tử diện tích $$dS$$. Do đó, đổi biến $$\mathbf{y} \mapsto \sigma(\mathbf{y})$$,
+
+$$
+M_{F(\cdot,s)}(P,r) = \frac{1}{4\pi r^2}\iint_{S(P,r)} F(\sigma(\mathbf{y}),s)\,dS_{\mathbf{y}} = -\frac{1}{4\pi r^2}\iint_{S(P,r)} F(\mathbf{y},s)\,dS_{\mathbf{y}} = -M_{F(\cdot,s)}(P,r),
+$$
+
+nên $$M_{F(\cdot,s)}(P,r) = 0$$ với mọi $$r$$, $$s$$: các đóng góp của nửa mặt cầu $$x > 0$$ và nửa $$x < 0$$ triệt tiêu từng cặp. Vậy tích phân Duhamel bằng $$0$$ tại mọi điểm của mặt phẳng $$x = 0$$, ở mọi thời điểm. Số hạng chứa $$g$$ cũng bằng $$0$$ vì $$g = 0$$. Ta còn
+
+$$
+u(P,t) = t\,M_{\chi_B}(P,t) = t\cdot\frac{\operatorname{area}\big(S(P,t)\cap B\big)}{4\pi t^2} = \frac{\operatorname{area}\big(S(P,t)\cap B\big)}{4\pi t}.
+$$
+
+**Bước 2: Diện tích chỏm cầu.** Với $$P = (0,y,0)$$, khoảng cách từ $$P$$ tới tâm $$C$$ là $$d = \lvert P - C\rvert = \sqrt{y^2 + z_0^2}$$. Một điểm $$\mathbf{y}\in S(P,t)$$ tạo góc $$\theta$$ với tia $$PC$$; theo định lý cos trong tam giác $$P\,C\,\mathbf{y}$$:
+
+$$
+\lvert \mathbf{y} - C\rvert^2 = t^2 + d^2 - 2td\cos\theta.
+$$
+
+Do đó $$\mathbf{y}\in B \iff \cos\theta > \cos\theta_0$$ với
+
+$$
+\cos\theta_0 = \frac{t^2 + d^2 - R^2}{2td}.
+$$
+
+Tập $$S(P,t)\cap B$$ là một **chỏm cầu** góc mở $$\theta_0$$, có diện tích $$\int_0^{2\pi}\int_0^{\theta_0} t^2\sin\theta\,d\theta\,d\varphi = 2\pi t^2(1-\cos\theta_0)$$. Thay $$\cos\theta_0$$:
+
+$$
+2\pi t^2(1-\cos\theta_0) = 2\pi t^2\cdot\frac{R^2 - (t-d)^2}{2td} = \frac{\pi t}{d}\Big(R^2 - (t-d)^2\Big).
+$$
+
+Chỏm cầu thực sự (khác rỗng và khác cả mặt cầu) khi $$-1 < \cos\theta_0 < 1$$, tức $$\lvert t - d\rvert < R$$ và $$t + d > R$$.
+
+**Bước 3: Kết quả.** Khi $$P$$ nằm ngoài quả cầu ($$d \ge R$$, điều kiện $$t + d > R$$ luôn đúng):
+
+$$
+u(0,y,0,t) = \begin{cases} \dfrac{R^2 - (t-d)^2}{4d}, & \lvert t - d\rvert < R,\\[2mm] 0, & \text{ngược lại}, \end{cases} \qquad d = \sqrt{y^2 + z_0^2}.
+$$
+
+Với $$R = 1$$: $$u(0,y,0,t) = \dfrac{1 - (t-d)^2}{4d}$$ khi $$d - 1 < t < d + 1$$ và bằng $$0$$ ngoài khoảng đó. Nếu $$P$$ nằm trong quả cầu ($$d < R$$) thì thêm giai đoạn đầu $$0 < t \le R - d$$, khi cả mặt cầu $$S(P,t)$$ nằm trong $$B$$: diện tích là $$4\pi t^2$$ và $$u = t$$. Hai công thức khớp nhau tại $$t = R - d$$ vì $$\dfrac{R^2 - (R-2d)^2}{4d} = R - d$$.
+
+<div class="textbook-statement" markdown="1">
+**Đọc kết quả.** Với $$d > R$$, tại $$P$$ sóng bắt đầu tới lúc $$t = d - R$$ (mặt đầu chạm điểm gần nhất của $$B$$), đạt cực đại $$\dfrac{R^2}{4d}$$ lúc $$t = d$$, và **tắt hẳn** từ $$t = d + R$$ (mặt đuôi rời điểm xa nhất của $$B$$) — đúng **nguyên lý Huygens mạnh** trong 3D. Nguồn $$F$$ lẻ theo $$x$$ hoàn toàn "vô hình" trên mặt phẳng đối xứng $$x = 0$$. Vì $$\chi_B$$ không liên tục, $$u$$ ở đây là nghiệm suy rộng; công thức trên vẫn là giới hạn của các nghiệm cổ điển với dữ liệu trơn xấp xỉ $$\chi_B$$. Với vận tốc truyền $$c$$ tổng quát, thay $$t$$ bằng $$ct$$ trong công thức diện tích và nhận được $$u = \dfrac{R^2 - (ct-d)^2}{4cd}$$.
+</div>
+
 ## Câu hỏi khái niệm
 
 1. Vì sao cùng một phương trình sóng nhưng trên các miền khác nhau lại cho phổ dao động khác nhau?

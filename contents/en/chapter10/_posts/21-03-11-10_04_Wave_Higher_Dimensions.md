@@ -127,6 +127,114 @@ In a rectangular membrane, separation of variables in Cartesian coordinates lead
 
 In a disk, polar coordinates reveal radial and angular structure much more naturally than Cartesian coordinates.
 
+## The Nonhomogeneous 3D Wave Equation: Kirchhoff Combined with Duhamel
+
+Kirchhoff's formula solves the **homogeneous** problem. When an external source $$F(\mathbf{x},t)$$ is present (a driving force, an acoustic source, a current), we add **Duhamel's principle** — the same idea used for the heat equation in Lesson 9.6: regard the source as a sequence of velocity "kicks" at each time $$s$$ and superpose the homogeneous waves they generate.
+
+### Spherical means and the solution formula
+
+For a function $$f$$ on $$\mathbb{R}^3$$, define the **spherical mean**
+
+$$
+M_f(\mathbf{x}, r) = \frac{1}{4\pi r^2}\iint_{\lvert \mathbf{y}-\mathbf{x}\rvert = r} f(\mathbf{y})\,dS_{\mathbf{y}} = \frac{1}{4\pi}\iint_{\lvert \boldsymbol{\omega}\rvert = 1} f(\mathbf{x} + r\boldsymbol{\omega})\,dS_{\boldsymbol{\omega}}.
+$$
+
+<div class="textbook-theorem" markdown="1">
+**Theorem (Kirchhoff–Duhamel).** Let $$g \in C^3(\mathbb{R}^3)$$, $$h \in C^2(\mathbb{R}^3)$$, $$F \in C^2(\mathbb{R}^3\times[0,\infty))$$. The unique classical solution of the Cauchy problem
+
+$$
+\begin{cases}
+u_{tt} - c^2\Delta u = F(\mathbf{x},t), & \mathbf{x}\in\mathbb{R}^3,\ t > 0,\\
+u(\mathbf{x},0) = g(\mathbf{x}), \quad u_t(\mathbf{x},0) = h(\mathbf{x}), & \mathbf{x}\in\mathbb{R}^3
+\end{cases}
+$$
+
+is
+
+$$
+u(\mathbf{x},t) = \underbrace{\frac{\partial}{\partial t}\Big(t\,M_g(\mathbf{x},ct)\Big) + t\,M_h(\mathbf{x},ct)}_{\text{Kirchhoff (initial data)}} \; + \; \underbrace{\int_0^t (t-s)\,M_{F(\cdot,s)}\big(\mathbf{x}, c(t-s)\big)\,ds}_{\text{Duhamel (source)}}.
+$$
+
+The Duhamel term can be written compactly as the **retarded potential**:
+
+$$
+\int_0^t (t-s)\,M_{F(\cdot,s)}\big(\mathbf{x}, c(t-s)\big)\,ds = \frac{1}{4\pi c^2}\iiint_{\lvert \mathbf{y}-\mathbf{x}\rvert \le ct} \frac{F\big(\mathbf{y},\, t - \lvert \mathbf{y}-\mathbf{x}\rvert/c\big)}{\lvert \mathbf{y}-\mathbf{x}\rvert}\,d\mathbf{y}
+$$
+
+(the integral is over the solid ball of radius $$ct$$ centered at $$\mathbf{x}$$).
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof sketch.** By linearity write $$u = u_1 + u_2$$, where $$u_1$$ solves the homogeneous problem with data $$(g,h)$$ (Kirchhoff's formula) and $$u_2$$ solves the forced problem with zero data. For each $$s \ge 0$$ let $$w(\mathbf{x},t;s)$$ solve the homogeneous problem $$w_{tt} = c^2\Delta w$$ ($$t > s$$), $$w = 0$$, $$w_t = F(\cdot,s)$$ at $$t = s$$; by Kirchhoff, $$w = (t-s)\,M_{F(\cdot,s)}\big(\mathbf{x},c(t-s)\big)$$. Set $$u_2(\mathbf{x},t) = \int_0^t w(\mathbf{x},t;s)\,ds$$. Differentiating under the integral sign:
+
+$$
+\partial_t u_2 = w(\mathbf{x},t;t) + \int_0^t \partial_t w\,ds = \int_0^t \partial_t w\,ds, \qquad \partial_t^2 u_2 = \partial_t w(\mathbf{x},t;t) + \int_0^t \partial_t^2 w\,ds = F(\mathbf{x},t) + c^2\Delta u_2.
+$$
+
+Clearly $$u_2(\cdot,0) = \partial_t u_2(\cdot,0) = 0$$. The substitution $$r = c(t-s)$$ and spherical coordinates about $$\mathbf{x}$$ give the retarded-potential form. Uniqueness follows from the energy method (Lesson 10.5).
+</div>
+
+<div class="textbook-statement" markdown="1">
+**Physical meaning.** The value $$u(\mathbf{x},t)$$ only "hears" the source at $$\mathbf{y}$$ at the **retarded time** $$t - \lvert\mathbf{y}-\mathbf{x}\rvert/c$$ — the time the wave needs to travel from $$\mathbf{y}$$ to $$\mathbf{x}$$ — with strength decaying like $$1/\lvert\mathbf{y}-\mathbf{x}\rvert$$.
+</div>
+
+### Example: A Source Odd in $$x$$ and Initial Velocity Equal to the Indicator of a Ball
+
+Consider ($$c = 1$$)
+
+$$
+\begin{cases}
+u_{tt} - \Delta u = F(x,y,z,t), & (x,y,z)\in\mathbb{R}^3,\ t > 0,\\
+u(x,y,z,0) = 0, \quad u_t(x,y,z,0) = \chi_B(x,y,z),
+\end{cases}
+$$
+
+where $$F$$ is **odd in $$x$$**: $$F(-x,y,z,t) = -F(x,y,z,t)$$ (for instance $$F = x\,t\,e^{-(y^2+z^2)}$$), and $$\chi_B$$ is the indicator of the ball $$B$$ with center $$C = (0,0,z_0)$$ and radius $$R$$ (exams usually take $$R = 1$$). Find $$u(0,y,0,t)$$.
+
+**Step 1: The Duhamel term vanishes on the plane $$x = 0$$.** Take any $$P = (0,y,z)$$ on the plane $$x = 0$$ and the mirror map $$\sigma(x,y,z) = (-x,y,z)$$. Since $$\sigma(P) = P$$ and $$\sigma$$ is an isometry, $$\sigma$$ maps the sphere $$S(P,r)$$ onto itself and preserves the area element $$dS$$. Hence, substituting $$\mathbf{y} \mapsto \sigma(\mathbf{y})$$,
+
+$$
+M_{F(\cdot,s)}(P,r) = \frac{1}{4\pi r^2}\iint_{S(P,r)} F(\sigma(\mathbf{y}),s)\,dS_{\mathbf{y}} = -\frac{1}{4\pi r^2}\iint_{S(P,r)} F(\mathbf{y},s)\,dS_{\mathbf{y}} = -M_{F(\cdot,s)}(P,r),
+$$
+
+so $$M_{F(\cdot,s)}(P,r) = 0$$ for all $$r$$, $$s$$: contributions from the hemispheres $$x > 0$$ and $$x < 0$$ cancel in pairs. Thus the Duhamel integral vanishes at every point of the plane $$x = 0$$, at every time. The term involving $$g$$ is also zero since $$g = 0$$. We are left with
+
+$$
+u(P,t) = t\,M_{\chi_B}(P,t) = t\cdot\frac{\operatorname{area}\big(S(P,t)\cap B\big)}{4\pi t^2} = \frac{\operatorname{area}\big(S(P,t)\cap B\big)}{4\pi t}.
+$$
+
+**Step 2: Area of the spherical cap.** For $$P = (0,y,0)$$ the distance from $$P$$ to the center $$C$$ is $$d = \lvert P - C\rvert = \sqrt{y^2 + z_0^2}$$. A point $$\mathbf{y}\in S(P,t)$$ makes an angle $$\theta$$ with the ray $$PC$$; the law of cosines in the triangle $$P\,C\,\mathbf{y}$$ gives
+
+$$
+\lvert \mathbf{y} - C\rvert^2 = t^2 + d^2 - 2td\cos\theta.
+$$
+
+Hence $$\mathbf{y}\in B \iff \cos\theta > \cos\theta_0$$ with
+
+$$
+\cos\theta_0 = \frac{t^2 + d^2 - R^2}{2td}.
+$$
+
+The set $$S(P,t)\cap B$$ is a **spherical cap** of angular radius $$\theta_0$$, with area $$\int_0^{2\pi}\int_0^{\theta_0} t^2\sin\theta\,d\theta\,d\varphi = 2\pi t^2(1-\cos\theta_0)$$. Substituting $$\cos\theta_0$$:
+
+$$
+2\pi t^2(1-\cos\theta_0) = 2\pi t^2\cdot\frac{R^2 - (t-d)^2}{2td} = \frac{\pi t}{d}\Big(R^2 - (t-d)^2\Big).
+$$
+
+The cap is a genuine cap (neither empty nor the whole sphere) when $$-1 < \cos\theta_0 < 1$$, i.e. $$\lvert t - d\rvert < R$$ and $$t + d > R$$.
+
+**Step 3: Result.** When $$P$$ lies outside the ball ($$d \ge R$$, so $$t + d > R$$ always holds):
+
+$$
+u(0,y,0,t) = \begin{cases} \dfrac{R^2 - (t-d)^2}{4d}, & \lvert t - d\rvert < R,\\[2mm] 0, & \text{otherwise}, \end{cases} \qquad d = \sqrt{y^2 + z_0^2}.
+$$
+
+For $$R = 1$$: $$u(0,y,0,t) = \dfrac{1 - (t-d)^2}{4d}$$ for $$d - 1 < t < d + 1$$ and $$0$$ outside that interval. If $$P$$ lies inside the ball ($$d < R$$) there is an extra initial phase $$0 < t \le R - d$$ during which the whole sphere $$S(P,t)$$ lies in $$B$$: the area is $$4\pi t^2$$ and $$u = t$$. The two formulas match at $$t = R - d$$ because $$\dfrac{R^2 - (R-2d)^2}{4d} = R - d$$.
+
+<div class="textbook-statement" markdown="1">
+**Reading the result.** For $$d > R$$, the wave reaches $$P$$ at $$t = d - R$$ (the front touches the nearest point of $$B$$), peaks at $$\dfrac{R^2}{4d}$$ at $$t = d$$, and **switches off completely** from $$t = d + R$$ on (the back edge leaves the farthest point of $$B$$) — exactly the **strong Huygens principle** in 3D. The source $$F$$, odd in $$x$$, is completely "invisible" on the symmetry plane $$x = 0$$. Since $$\chi_B$$ is discontinuous, $$u$$ is a generalized solution here; the formula is still the limit of classical solutions with smooth data approximating $$\chi_B$$. For a general speed $$c$$, replace $$t$$ by $$ct$$ in the area formula to obtain $$u = \dfrac{R^2 - (ct-d)^2}{4cd}$$.
+</div>
+
 ## Conceptual Questions
 
 1. Why do wave fronts in higher dimensions depend strongly on geometry?

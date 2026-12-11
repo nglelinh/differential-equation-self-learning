@@ -141,6 +141,194 @@ Theo nguyên lý cực đại, $$ \max_{\overline{\Omega}}w=0 $$ và $$ \min_{\o
 
 Nếu một nghiệm số của bài toán Laplace với dữ liệu biên không âm lại xuất hiện giá trị âm bên trong miền, ta biết ngay phép tính hoặc sơ đồ số có sai sót. Ví dụ này nối trực tiếp lý thuyết định tính với tính toán số.
 
+## Biên chính quy của bài toán Dirichlet
+
+Nguyên lý cực đại cho ta **tính duy nhất** của bài toán Dirichlet
+
+$$
+\Delta u = 0 \ \text{trong } \Omega, \qquad u = g \ \text{trên } \partial\Omega,
+$$
+
+nhưng không nói gì về **sự tồn tại** của nghiệm cổ điển $$u \in C^2(\Omega)\cap C(\bar{\Omega})$$. Câu hỏi "nghiệm có thực sự chạm tới dữ liệu biên hay không?" phụ thuộc vào **hình học của biên** tại từng điểm. Đó là nội dung của khái niệm biên chính quy.
+
+### Hàm rào và điểm biên chính quy
+
+<div class="textbook-definition" markdown="1">
+**Định nghĩa (Hàm rào, điểm biên chính quy).** Cho $$\Omega \subset \mathbb{R}^n$$ là miền bị chặn và $$\xi \in \partial\Omega$$. Một hàm $$w \in C(\bar{\Omega})$$ gọi là **hàm rào** (barrier) tại $$\xi$$ nếu
+
+1. $$w$$ siêu điều hòa trong $$\Omega$$ (chẳng hạn $$w$$ điều hòa, hoặc $$\Delta w \le 0$$);
+2. $$w(\xi) = 0$$ và $$w(x) > 0$$ với mọi $$x \in \bar{\Omega}\setminus\{\xi\}$$.
+
+Điểm $$\xi$$ gọi là **điểm biên chính quy** nếu tồn tại hàm rào tại $$\xi$$. Biên $$\partial\Omega$$ gọi là **biên chính quy** nếu mọi điểm của nó đều chính quy.
+</div>
+
+Trực giác: hàm rào là một "cái phễu" điều hòa chạm đáy đúng tại $$\xi$$. Nhờ nó, ta kẹp được nghiệm Perron giữa $$g(\xi) \pm \big(\varepsilon + k\,w(x)\big)$$, nên nghiệm buộc phải tiến về $$g(\xi)$$ khi $$x \to \xi$$.
+
+<div class="textbook-theorem" markdown="1">
+**Định lý (Perron).** Cho $$\Omega$$ là miền bị chặn. Bài toán Dirichlet $$\Delta u = 0$$ trong $$\Omega$$, $$u = g$$ trên $$\partial\Omega$$ có nghiệm cổ điển $$u \in C^2(\Omega)\cap C(\bar{\Omega})$$ **với mọi** $$g \in C(\partial\Omega)$$ khi và chỉ khi mọi điểm của $$\partial\Omega$$ đều chính quy. Khi đó nghiệm là duy nhất (theo nguyên lý cực đại).
+</div>
+
+Vì vậy, định nghĩa tương đương thường gặp trong đề thi: **biên $$\partial\Omega$$ là chính quy nếu bài toán Dirichlet cho phương trình Laplace có nghiệm cổ điển, liên tục tới biên, với mọi dữ liệu biên liên tục.**
+
+### Hai tiêu chuẩn hình học đủ
+
+<div class="textbook-theorem" markdown="1">
+**Mệnh đề (Tiêu chuẩn hình cầu ngoài).** Nếu tại $$\xi \in \partial\Omega$$ có một hình cầu $$B(y,\rho)$$ với $$\overline{B(y,\rho)} \cap \bar{\Omega} = \{\xi\}$$, thì $$\xi$$ là điểm chính quy. Một hàm rào cụ thể là
+
+$$
+w(x) = \begin{cases} \ln\dfrac{\lvert x - y\rvert}{\rho}, & n = 2,\\[2mm] \rho^{2-n} - \lvert x - y\rvert^{2-n}, & n \ge 3. \end{cases}
+$$
+
+Ở đây $$y$$ là tâm của hình cầu ngoài.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh.** Vì $$y \notin \bar{\Omega}$$ nên $$w$$ là nghiệm cơ bản dịch chuyển, điều hòa trong $$\Omega$$ và liên tục trên $$\bar{\Omega}$$. Hàm $$w$$ tăng ngặt theo $$\lvert x - y\rvert$$ và bằng $$0$$ khi $$\lvert x - y\rvert = \rho$$. Với $$x \in \bar{\Omega}\setminus\{\xi\}$$ ta có $$\lvert x - y\rvert > \rho$$ (do $$\bar{\Omega}$$ chỉ chạm hình cầu đóng tại $$\xi$$), nên $$w(x) > 0$$; còn $$w(\xi) = 0$$.
+</div>
+
+<div class="textbook-theorem" markdown="1">
+**Mệnh đề (Tiêu chuẩn nón ngoài).** Nếu tồn tại một nón tròn hữu hạn $$K$$ đỉnh $$\xi$$ (một nón có góc mở dương, cắt cụt ở độ dài $$h > 0$$) sao cho $$K \cap \Omega = \varnothing$$, thì $$\xi$$ là điểm chính quy. Trong mặt phẳng, điều kiện còn yếu hơn: chỉ cần một **đoạn thẳng** nằm ngoài $$\Omega$$ có một đầu mút tại $$\xi$$.
+</div>
+
+Ví dụ hàm rào cho trường hợp "nón suy biến" trong $$\mathbb{R}^2$$: nếu $$\xi = 0$$ và tia $$\{(x,0): x \le 0\}$$ nằm ngoài $$\Omega$$, thì trong tọa độ cực với $$\theta \in (-\pi,\pi)$$, hàm $$w = \sqrt{r}\,\cos(\theta/2) = \operatorname{Re}\sqrt{z}$$ điều hòa (phần thực của hàm chỉnh hình), dương khi $$r > 0$$ và bằng $$0$$ tại gốc.
+
+<div class="textbook-statement" markdown="1">
+**Nhận xét.** Hình cầu ngoài $$\Rightarrow$$ nón ngoài: một hình cầu tiếp xúc tại $$\xi$$ luôn chứa một nón hẹp, cắt cụt, đỉnh $$\xi$$, trục theo hướng vào tâm. Do đó mọi miền có biên trơn lớp $$C^2$$, mọi miền lồi (dùng siêu phẳng tựa) và mọi đa giác đều có biên chính quy. Điều ngược lại không đúng: góc trong lõm của đa giác không có hình cầu ngoài nhưng vẫn thỏa tiêu chuẩn nón ngoài.
+</div>
+
+### Minh họa trên hình vành khăn
+
+Xét $$R = \{(x,y)\in\mathbb{R}^2 : 1 < x^2 + y^2 < 4\}$$. Biên gồm hai đường tròn $$\lvert x\rvert = 1$$ và $$\lvert x\rvert = 2$$.
+
+1. **Đường tròn ngoài.** Lấy $$\xi$$ với $$\lvert \xi\rvert = 2$$. Chọn tâm $$y = \tfrac{3}{2}\xi$$ (nên $$\lvert y\rvert = 3$$) và bán kính $$\rho = 1$$. Với $$x$$ thuộc hình cầu đóng $$\overline{B(y,1)}$$, bất đẳng thức tam giác cho $$\lvert x\rvert \ge \lvert y\rvert - \lvert x - y\rvert \ge 3 - 1 = 2$$, dấu bằng chỉ khi $$x = \xi$$. Vậy $$\overline{B(y,1)} \cap \bar{R} = \{\xi\}$$: hình tròn này "đặt sát bên ngoài" vành khăn và chỉ hôn biên tại $$\xi$$. Hàm rào: $$w(x) = \ln\lvert x - \tfrac{3}{2}\xi\rvert$$.
+2. **Đường tròn trong.** Lấy $$\xi$$ với $$\lvert\xi\rvert = 1$$. Hình tròn ngoài phải nằm **trong lỗ**: chọn $$y = \tfrac{1}{2}\xi$$, $$\rho = \tfrac{1}{2}$$. Với $$x \in \overline{B(y,\tfrac12)}$$ ta có $$\lvert x\rvert \le \lvert y\rvert + \lvert x - y\rvert \le 1$$, dấu bằng chỉ khi $$x = \xi$$. Vậy $$\overline{B(y,\tfrac12)} \cap \bar{R} = \{\xi\}$$. Hàm rào: $$w(x) = \ln\big(2\lvert x - \tfrac{1}{2}\xi\rvert\big)$$.
+
+Chú ý: không thể chọn cả lỗ $$B(0,1)$$ làm hình cầu ngoài, vì $$\overline{B(0,1)}\cap\bar{R}$$ là **cả đường tròn** chứ không phải một điểm — phải dùng hình tròn nhỏ hơn tiếp xúc trong tại $$\xi$$. Bên trong mỗi hình tròn ngoài nói trên lại chứa một nón hẹp đỉnh $$\xi$$, nên tiêu chuẩn nón ngoài cũng thỏa.
+
+Kết luận: mọi điểm biên của $$R$$ đều chính quy, nên bài toán Dirichlet trên vành khăn giải được với **mọi** dữ liệu liên tục trên hai đường tròn. Chẳng hạn với $$u = 0$$ trên $$r = 1$$ và $$u = 1$$ trên $$r = 2$$, nghiệm là $$u = \dfrac{\ln r}{\ln 2}$$, liên tục tới biên đúng như định lý Perron dự báo.
+
+### Phản ví dụ: điểm biên cô lập không chính quy
+
+Xét đĩa thủng $$\Omega = \{0 < x^2 + y^2 < 1\}$$, biên là $$\{r = 1\}\cup\{0\}$$. Cho $$g = 0$$ trên $$r = 1$$ và $$g(0) = 1$$. Giả sử có nghiệm $$u \in C^2(\Omega)\cap C(\bar{\Omega})$$, khi đó $$u$$ bị chặn, $$\lvert u\rvert \le M$$. Với $$\varepsilon > 0$$ đặt
+
+$$
+w_\varepsilon(x) = u(x) - \varepsilon\ln\frac{1}{\lvert x\rvert}.
+$$
+
+Hàm $$w_\varepsilon$$ điều hòa trong $$\Omega$$, bằng $$0$$ trên $$r = 1$$ và $$w_\varepsilon \to -\infty$$ khi $$x \to 0$$. Áp dụng nguyên lý cực đại trên vành $$\delta < r < 1$$ với $$\delta$$ đủ nhỏ, ta được $$w_\varepsilon \le 0$$, tức $$u(x) \le \varepsilon\ln(1/\lvert x\rvert)$$. Cho $$\varepsilon \to 0$$: $$u \le 0$$. Lập luận tương tự với $$-u$$ cho $$u \ge 0$$. Vậy $$u \equiv 0$$ trong $$\Omega$$, mâu thuẫn với $$u(x) \to 1$$ khi $$x \to 0$$.
+
+<div class="textbook-statement" markdown="1">
+**Kết luận.** Điểm cô lập $$0$$ của biên đĩa thủng **không chính quy**: hàm điều hòa "không nhìn thấy" một điểm đơn lẻ (kỳ dị bỏ được). Tiêu chuẩn nón ngoài cũng thất bại vì không có đoạn thẳng nào nằm ngoài $$\Omega$$ có đầu mút tại $$0$$.
+</div>
+
+Kỹ thuật cộng thêm $$\varepsilon\ln\lvert x - p\rvert$$ trong lập luận trên còn cho một hệ quả hữu ích: **nguyên lý cực đại vẫn đúng cho hàm điều hòa bị chặn khi dữ liệu biên chỉ gián đoạn tại hữu hạn điểm** (trong mặt phẳng). Ta sẽ dùng điều này ngay trong ví dụ tam giác dưới đây.
+
+## Nguyên lý phản xạ Schwarz cho hàm điều hòa
+
+Ở Chương 10 ta đã dùng phản xạ chẵn/lẻ để giải phương trình sóng trên nửa đường thẳng. Với hàm điều hòa, ý tưởng hoàn toàn tương tự: một điều kiện biên thuần nhất trên một **đoạn thẳng** cho phép "soi gương" nghiệm sang phía bên kia mà vẫn giữ tính điều hòa. Ký hiệu $$\Omega^+$$ là một miền nằm trong nửa mặt phẳng $$y > 0$$, có biên chứa đoạn mở $$L$$ trên trục $$y = 0$$; $$\Omega^- = \{(x,-y) : (x,y)\in\Omega^+\}$$ là ảnh gương, và giả sử $$\Omega = \Omega^+\cup L\cup\Omega^-$$ là một miền.
+
+<div class="textbook-theorem" markdown="1">
+**Định lý (Phản xạ Schwarz — điều kiện Dirichlet thuần nhất, phản xạ lẻ).** Nếu $$u \in C^2(\Omega^+)\cap C(\Omega^+\cup L)$$ điều hòa trong $$\Omega^+$$ và $$u = 0$$ trên $$L$$, thì
+
+$$
+\tilde{u}(x,y) = \begin{cases} u(x,y), & y \ge 0,\\ -u(x,-y), & y < 0 \end{cases}
+$$
+
+điều hòa trên toàn $$\Omega$$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh.** Trên $$\Omega^-$$, hàm $$-u(x,-y)$$ điều hòa vì toán tử Laplace bất biến qua phép đối xứng $$y \mapsto -y$$. Hàm $$\tilde{u}$$ liên tục trên $$\Omega$$ (hai vế cùng bằng $$0$$ trên $$L$$). Chỉ còn kiểm tra tại $$p \in L$$. Lấy đĩa $$D = B(p,r) \subset \Omega$$ và gọi $$v$$ là nghiệm Poisson của bài toán Dirichlet trên $$D$$ với dữ liệu $$\tilde{u}$$ trên $$\partial D$$. Dữ liệu này lẻ theo $$y$$, nên $$-v(x,-y)$$ cũng là nghiệm của cùng bài toán; theo tính duy nhất, $$v(x,-y) = -v(x,y)$$, do đó $$v = 0$$ trên $$D\cap L$$. Trên nửa đĩa trên $$D^+$$, hiệu $$v - \tilde{u}$$ điều hòa, liên tục tới biên và bằng $$0$$ trên toàn biên (cung tròn: cùng dữ liệu; đường kính: cùng bằng $$0$$). Theo nguyên lý cực đại $$v = \tilde{u}$$ trên $$D^+$$; tương tự trên $$D^-$$. Vậy $$\tilde{u} = v$$ điều hòa trong $$D$$.
+</div>
+
+<div class="textbook-theorem" markdown="1">
+**Định lý (Phản xạ Schwarz — điều kiện Neumann thuần nhất, phản xạ chẵn).** Nếu $$u \in C^2(\Omega^+)\cap C^1(\Omega^+\cup L)$$ điều hòa trong $$\Omega^+$$ và $$u_y = 0$$ trên $$L$$, thì
+
+$$
+\tilde{u}(x,y) = \begin{cases} u(x,y), & y \ge 0,\\ u(x,-y), & y < 0 \end{cases}
+$$
+
+điều hòa trên toàn $$\Omega$$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh.** Ta quy về trường hợp Dirichlet nhờ hàm liên hợp điều hòa. Lấy đĩa $$D = B(p,r)\subset\Omega$$ với $$p \in L$$. Trên nửa đĩa (đơn liên) $$D^+$$, chọn $$w$$ liên hợp điều hòa của $$u$$: $$w_x = -u_y$$, $$w_y = u_x$$. Vì $$\nabla u$$ liên tục tới $$L$$, $$w$$ thác triển thành hàm $$C^1$$ tới $$D\cap L$$ và $$w_x = -u_y = 0$$ trên đoạn $$D\cap L$$, nên $$w$$ là hằng trên đó; trừ đi hằng số, $$w = 0$$ trên $$D\cap L$$. Theo định lý trước, phản xạ lẻ $$W$$ của $$w$$ điều hòa trên $$D$$. Gọi $$U$$ là hàm thỏa $$U_x = W_y$$, $$U_y = -W_x$$ trên $$D$$ (tồn tại vì $$D$$ đơn liên), chọn hằng số sao cho $$U = u$$ trên $$D^+$$. Với $$y < 0$$ ta có $$W(x,y) = -w(x,-y)$$, nên
+
+$$
+U_x(x,y) = W_y(x,y) = w_y(x,-y) = u_x(x,-y), \qquad U_y(x,y) = -W_x(x,y) = w_x(x,-y) = -u_y(x,-y).
+$$
+
+Đây chính là gradient của $$u(x,-y)$$, nên $$U(x,y) - u(x,-y)$$ là hằng trên $$D^-$$; do tính liên tục qua $$L$$, hằng số đó bằng $$0$$. Vậy $$\tilde{u} = U$$ điều hòa trong $$D$$.
+</div>
+
+<div class="textbook-statement" markdown="1">
+**Quy tắc nhớ.** $$u = 0$$ trên đoạn thẳng $$\Rightarrow$$ phản xạ **lẻ**; $$\partial_\nu u = 0$$ trên đoạn thẳng $$\Rightarrow$$ phản xạ **chẵn**. Phép phản xạ biến bài toán hỗn hợp Dirichlet–Neumann thành bài toán Dirichlet thuần túy trên miền gấp đôi, nơi nguyên lý cực đại và tách biến dùng được trực tiếp.
+</div>
+
+### Ví dụ: Bài toán hỗn hợp trên tam giác
+
+Xét tam giác $$T = \{(x,y) : 0 < y < 1 - \lvert 1 - x\rvert\}$$ với các đỉnh $$(0,0)$$, $$(2,0)$$, $$(1,1)$$, và bài toán
+
+$$
+\begin{cases}
+\Delta u = 0 & \text{trong } T,\\
+u_y(x,0) = 0, & 0 < x < 2,\\
+u(y,y) = y, & 0 \le y < 1 \quad (\text{cạnh trái } y = x),\\
+u(2-y,y) = 0, & 0 \le y < 1 \quad (\text{cạnh phải } y = 2 - x).
+\end{cases}
+$$
+
+Yêu cầu: chứng minh $$0 < u < 1$$ trong $$T$$ và tìm $$u$$.
+
+**Bước 1: Phản xạ chẵn qua $$y = 0$$.** Điều kiện Neumann thuần nhất trên đáy gợi ý phản xạ chẵn $$\tilde{u}(x,y) = u(x,\lvert y\rvert)$$. Theo nguyên lý Schwarz, $$\tilde{u}$$ điều hòa trên hình vuông xoay
+
+$$
+Q = \{(x,y) : \lvert y\rvert < 1 - \lvert 1 - x\rvert\},
+$$
+
+có các đỉnh $$(0,0)$$, $$(1,1)$$, $$(2,0)$$, $$(1,-1)$$. Dữ liệu biên của $$\tilde{u}$$ trên $$\partial Q$$:
+
+- trên hai cạnh trái $$y = \pm x$$, $$0 \le x \le 1$$: $$\tilde{u} = x$$ (vì $$\tilde{u}(x,-x) = u(x,x) = x$$);
+- trên hai cạnh phải $$y = \pm(2 - x)$$: $$\tilde{u} = 0$$.
+
+Ngược lại, bài toán Dirichlet trên $$Q$$ với dữ liệu chẵn này có nghiệm duy nhất $$U$$; vì $$U(x,-y)$$ cũng là nghiệm nên $$U$$ chẵn theo $$y$$, suy ra $$U_y(x,0) = 0$$ và $$U\vert_T$$ chính là nghiệm của bài toán ban đầu. Hai bài toán **tương đương**.
+
+**Bước 2: Nguyên lý cực đại cho $$0 < u < 1$$.** Dữ liệu biên trên $$\partial Q$$ nằm trong $$[0,1]$$ và không là hằng. Dữ liệu chỉ gián đoạn tại hai đỉnh $$(1,\pm 1)$$ (từ $$1$$ nhảy xuống $$0$$), nên theo nhận xét ở cuối mục biên chính quy, nguyên lý cực đại vẫn áp dụng cho nghiệm bị chặn: $$0 \le \tilde{u} \le 1$$ trên $$Q$$. Theo nguyên lý cực đại mạnh ($$Q$$ liên thông, $$\tilde{u}$$ không hằng), các bất đẳng thức là chặt: $$0 < \tilde{u} < 1$$ trong $$Q$$. Vì $$T \subset Q$$ (kể cả các điểm trong của đáy $$0 < x < 2$$, $$y = 0$$), ta được
+
+$$
+0 < u < 1 \quad \text{trong } T.
+$$
+
+Lưu ý: nếu không phản xạ, ta không thể áp dụng trực tiếp nguyên lý cực đại kiểu Dirichlet vì trên đáy không biết giá trị của $$u$$; phản xạ biến đáy thành **điểm trong**, nơi cực trị không thể xảy ra.
+
+**Bước 3: Xoay $$45^\circ$$ về hình vuông đơn vị.** Đặt
+
+$$
+X = \frac{x + y}{2}, \qquad Y = \frac{x - y}{2} \qquad (x = X + Y,\ y = X - Y).
+$$
+
+Phép biến đổi là phép quay $$45^\circ$$ kết hợp co $$1/\sqrt{2}$$, mang $$(0,0)\mapsto(0,0)$$, $$(1,1)\mapsto(1,0)$$, $$(2,0)\mapsto(1,1)$$, $$(1,-1)\mapsto(0,1)$$, tức $$Q \mapsto (0,1)^2$$. Với $$V(X,Y) = \tilde{u}(X+Y, X-Y)$$, quy tắc dây chuyền cho $$V_{XX} + V_{YY} = 2(\tilde{u}_{xx} + \tilde{u}_{yy}) = 0$$, nên $$V$$ vẫn điều hòa. Dữ liệu biên trở thành
+
+$$
+V(X,0) = X, \qquad V(0,Y) = Y, \qquad V(1,Y) = 0, \qquad V(X,1) = 0.
+$$
+
+**Bước 4: Tách biến (như bài 11.2).** Viết $$V = A + B$$, trong đó $$A$$ mang dữ liệu $$X$$ trên cạnh $$Y = 0$$ (ba cạnh còn lại bằng $$0$$) và $$B(X,Y) = A(Y,X)$$ do đối xứng. Tách biến cho
+
+$$
+A(X,Y) = \sum_{n=1}^{\infty} a_n \sin(n\pi X)\,\frac{\sinh\big(n\pi(1-Y)\big)}{\sinh(n\pi)}, \qquad a_n = 2\int_0^1 X\sin(n\pi X)\,dX = \frac{2(-1)^{n+1}}{n\pi}.
+$$
+
+Vậy
+
+$$
+V(X,Y) = \sum_{n=1}^{\infty} \frac{2(-1)^{n+1}}{n\pi\,\sinh(n\pi)}\Big[\sin(n\pi X)\sinh\big(n\pi(1-Y)\big) + \sin(n\pi Y)\sinh\big(n\pi(1-X)\big)\Big],
+$$
+
+và nghiệm của bài toán ban đầu là $$u(x,y) = V\!\left(\dfrac{x+y}{2}, \dfrac{x-y}{2}\right)$$ với $$(x,y)\in T$$.
+
+**Kiểm tra.** Trên đáy $$y = 0$$ ta có $$X = Y$$, và $$u_y = \tfrac{1}{2}(V_X - V_Y) = 0$$ do $$V$$ đối xứng theo $$X \leftrightarrow Y$$ — đúng điều kiện Neumann. Tại tâm hình vuông, $$u(1,0) = V(\tfrac12,\tfrac12) = \tfrac14$$ (tính số từ chuỗi, cũng suy ra được từ tính đối xứng của độ đo điều hòa), nằm đúng trong khoảng $$(0,1)$$.
+
 ## Câu hỏi khái niệm
 
 1. Vì sao tính chất giá trị trung bình phản ánh trực tiếp giả thiết không có nguồn bên trong miền?

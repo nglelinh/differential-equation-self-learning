@@ -127,6 +127,194 @@ A linear harmonic function has no isolated interior maximum, illustrating the ri
 
 If two harmonic functions share the same boundary values, their difference is harmonic with zero boundary data. The maximum principle forces the difference to vanish.
 
+## Regular Boundary Points for the Dirichlet Problem
+
+The maximum principle gives **uniqueness** for the Dirichlet problem
+
+$$
+\Delta u = 0 \ \text{in } \Omega, \qquad u = g \ \text{on } \partial\Omega,
+$$
+
+but says nothing about the **existence** of a classical solution $$u \in C^2(\Omega)\cap C(\bar{\Omega})$$. Whether the solution really attains the boundary data depends on the **geometry of the boundary** at each point. This is what regularity of the boundary measures.
+
+### Barriers and regular boundary points
+
+<div class="textbook-definition" markdown="1">
+**Definition (Barrier, regular boundary point).** Let $$\Omega \subset \mathbb{R}^n$$ be a bounded domain and $$\xi \in \partial\Omega$$. A function $$w \in C(\bar{\Omega})$$ is a **barrier** at $$\xi$$ if
+
+1. $$w$$ is superharmonic in $$\Omega$$ (for instance harmonic, or $$\Delta w \le 0$$);
+2. $$w(\xi) = 0$$ and $$w(x) > 0$$ for every $$x \in \bar{\Omega}\setminus\{\xi\}$$.
+
+The point $$\xi$$ is a **regular boundary point** if a barrier exists at $$\xi$$. The boundary $$\partial\Omega$$ is **regular** if all of its points are regular.
+</div>
+
+Intuition: a barrier is a harmonic "funnel" touching zero exactly at $$\xi$$. It lets us squeeze the Perron solution between $$g(\xi) \pm \big(\varepsilon + k\,w(x)\big)$$, forcing it to tend to $$g(\xi)$$ as $$x \to \xi$$.
+
+<div class="textbook-theorem" markdown="1">
+**Theorem (Perron).** Let $$\Omega$$ be a bounded domain. The Dirichlet problem $$\Delta u = 0$$ in $$\Omega$$, $$u = g$$ on $$\partial\Omega$$ has a classical solution $$u \in C^2(\Omega)\cap C(\bar{\Omega})$$ **for every** $$g \in C(\partial\Omega)$$ if and only if every point of $$\partial\Omega$$ is regular. The solution is then unique (by the maximum principle).
+</div>
+
+Hence the equivalent definition often used in exams: **the boundary $$\partial\Omega$$ is regular if the Dirichlet problem for Laplace's equation has a classical solution, continuous up to the boundary, for every continuous boundary datum.**
+
+### Two sufficient geometric criteria
+
+<div class="textbook-theorem" markdown="1">
+**Proposition (Exterior sphere condition).** If at $$\xi \in \partial\Omega$$ there is a ball $$B(y,\rho)$$ with $$\overline{B(y,\rho)} \cap \bar{\Omega} = \{\xi\}$$, then $$\xi$$ is regular. An explicit barrier is
+
+$$
+w(x) = \begin{cases} \ln\dfrac{\lvert x - y\rvert}{\rho}, & n = 2,\\[2mm] \rho^{2-n} - \lvert x - y\rvert^{2-n}, & n \ge 3. \end{cases}
+$$
+
+Here $$y$$ is the center of the exterior ball.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** Since $$y \notin \bar{\Omega}$$, $$w$$ is a shifted fundamental solution, harmonic in $$\Omega$$ and continuous on $$\bar{\Omega}$$. It is strictly increasing in $$\lvert x - y\rvert$$ and vanishes when $$\lvert x - y\rvert = \rho$$. For $$x \in \bar{\Omega}\setminus\{\xi\}$$ we have $$\lvert x - y\rvert > \rho$$ (the closed ball touches $$\bar{\Omega}$$ only at $$\xi$$), so $$w(x) > 0$$, while $$w(\xi) = 0$$.
+</div>
+
+<div class="textbook-theorem" markdown="1">
+**Proposition (Exterior cone condition).** If there is a finite right circular cone $$K$$ with vertex $$\xi$$ (positive opening angle, truncated at some height $$h > 0$$) such that $$K \cap \Omega = \varnothing$$, then $$\xi$$ is regular. In the plane an even weaker condition suffices: a **line segment** lying outside $$\Omega$$ with one endpoint at $$\xi$$.
+</div>
+
+A barrier for this "degenerate cone" in $$\mathbb{R}^2$$: if $$\xi = 0$$ and the ray $$\{(x,0): x \le 0\}$$ lies outside $$\Omega$$, then in polar coordinates with $$\theta \in (-\pi,\pi)$$ the function $$w = \sqrt{r}\,\cos(\theta/2) = \operatorname{Re}\sqrt{z}$$ is harmonic (real part of a holomorphic function), positive for $$r > 0$$ and zero at the origin.
+
+<div class="textbook-statement" markdown="1">
+**Remark.** Exterior sphere $$\Rightarrow$$ exterior cone: a ball tangent at $$\xi$$ always contains a narrow truncated cone with vertex $$\xi$$ pointing towards its center. Consequently every $$C^2$$ domain, every convex domain (use a supporting hyperplane) and every polygon has a regular boundary. The converse fails: a reentrant corner of a polygon has no exterior ball but still satisfies the exterior cone condition.
+</div>
+
+### Illustration on the annulus
+
+Let $$R = \{(x,y)\in\mathbb{R}^2 : 1 < x^2 + y^2 < 4\}$$. Its boundary consists of the circles $$\lvert x\rvert = 1$$ and $$\lvert x\rvert = 2$$.
+
+1. **Outer circle.** Take $$\xi$$ with $$\lvert \xi\rvert = 2$$. Choose the center $$y = \tfrac{3}{2}\xi$$ (so $$\lvert y\rvert = 3$$) and radius $$\rho = 1$$. For $$x$$ in the closed ball $$\overline{B(y,1)}$$, the triangle inequality gives $$\lvert x\rvert \ge \lvert y\rvert - \lvert x - y\rvert \ge 3 - 1 = 2$$, with equality only at $$x = \xi$$. Thus $$\overline{B(y,1)} \cap \bar{R} = \{\xi\}$$: the disk sits just outside the annulus and kisses it only at $$\xi$$. Barrier: $$w(x) = \ln\lvert x - \tfrac{3}{2}\xi\rvert$$.
+2. **Inner circle.** Take $$\xi$$ with $$\lvert\xi\rvert = 1$$. The exterior disk must lie **inside the hole**: choose $$y = \tfrac{1}{2}\xi$$, $$\rho = \tfrac{1}{2}$$. For $$x \in \overline{B(y,\tfrac12)}$$ we get $$\lvert x\rvert \le \lvert y\rvert + \lvert x - y\rvert \le 1$$, with equality only at $$x = \xi$$. Hence $$\overline{B(y,\tfrac12)} \cap \bar{R} = \{\xi\}$$. Barrier: $$w(x) = \ln\big(2\lvert x - \tfrac{1}{2}\xi\rvert\big)$$.
+
+Note that the whole hole $$B(0,1)$$ cannot serve as the exterior ball, because $$\overline{B(0,1)}\cap\bar{R}$$ is the **entire circle**, not a single point — a smaller disk tangent internally at $$\xi$$ is needed. Each of the exterior disks above also contains a narrow cone with vertex $$\xi$$, so the exterior cone condition holds as well.
+
+Conclusion: every boundary point of $$R$$ is regular, so the Dirichlet problem on the annulus is solvable for **every** continuous datum on the two circles. For example, with $$u = 0$$ on $$r = 1$$ and $$u = 1$$ on $$r = 2$$, the solution $$u = \dfrac{\ln r}{\ln 2}$$ is continuous up to the boundary, as Perron's theorem predicts.
+
+### Counterexample: an isolated boundary point is not regular
+
+Consider the punctured disk $$\Omega = \{0 < x^2 + y^2 < 1\}$$, whose boundary is $$\{r = 1\}\cup\{0\}$$. Let $$g = 0$$ on $$r = 1$$ and $$g(0) = 1$$. Suppose a solution $$u \in C^2(\Omega)\cap C(\bar{\Omega})$$ exists; then $$u$$ is bounded, $$\lvert u\rvert \le M$$. For $$\varepsilon > 0$$ put
+
+$$
+w_\varepsilon(x) = u(x) - \varepsilon\ln\frac{1}{\lvert x\rvert}.
+$$
+
+The function $$w_\varepsilon$$ is harmonic in $$\Omega$$, equals $$0$$ on $$r = 1$$, and $$w_\varepsilon \to -\infty$$ as $$x \to 0$$. The maximum principle on the annulus $$\delta < r < 1$$ with $$\delta$$ small gives $$w_\varepsilon \le 0$$, i.e. $$u(x) \le \varepsilon\ln(1/\lvert x\rvert)$$. Letting $$\varepsilon \to 0$$: $$u \le 0$$. The same argument for $$-u$$ gives $$u \ge 0$$. Hence $$u \equiv 0$$ in $$\Omega$$, contradicting $$u(x) \to 1$$ as $$x \to 0$$.
+
+<div class="textbook-statement" markdown="1">
+**Conclusion.** The isolated point $$0$$ of the boundary of the punctured disk is **not regular**: harmonic functions "do not see" a single point (removable singularity). The exterior cone condition also fails, since no segment outside $$\Omega$$ ends at $$0$$.
+</div>
+
+The trick of adding $$\varepsilon\ln\lvert x - p\rvert$$ also yields a useful fact: **in the plane, the maximum principle still holds for bounded harmonic functions whose boundary data are discontinuous at finitely many points.** We use this in the triangle example below.
+
+## The Schwarz Reflection Principle for Harmonic Functions
+
+In Chapter 10 we used even/odd reflection to solve the wave equation on a half-line. For harmonic functions the idea is the same: a homogeneous boundary condition on a **straight segment** lets us "mirror" the solution to the other side while keeping it harmonic. Let $$\Omega^+$$ be a domain in the half-plane $$y > 0$$ whose boundary contains an open segment $$L$$ of the axis $$y = 0$$; let $$\Omega^- = \{(x,-y) : (x,y)\in\Omega^+\}$$ be its mirror image, and assume $$\Omega = \Omega^+\cup L\cup\Omega^-$$ is a domain.
+
+<div class="textbook-theorem" markdown="1">
+**Theorem (Schwarz reflection — homogeneous Dirichlet condition, odd reflection).** If $$u \in C^2(\Omega^+)\cap C(\Omega^+\cup L)$$ is harmonic in $$\Omega^+$$ and $$u = 0$$ on $$L$$, then
+
+$$
+\tilde{u}(x,y) = \begin{cases} u(x,y), & y \ge 0,\\ -u(x,-y), & y < 0 \end{cases}
+$$
+
+is harmonic in all of $$\Omega$$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** On $$\Omega^-$$ the function $$-u(x,-y)$$ is harmonic because the Laplacian is invariant under $$y \mapsto -y$$. The function $$\tilde{u}$$ is continuous on $$\Omega$$ (both pieces vanish on $$L$$). It remains to check points $$p \in L$$. Take a disk $$D = B(p,r) \subset \Omega$$ and let $$v$$ be the Poisson solution of the Dirichlet problem on $$D$$ with data $$\tilde{u}$$ on $$\partial D$$. These data are odd in $$y$$, so $$-v(x,-y)$$ solves the same problem; by uniqueness $$v(x,-y) = -v(x,y)$$, hence $$v = 0$$ on $$D\cap L$$. On the upper half-disk $$D^+$$ the difference $$v - \tilde{u}$$ is harmonic, continuous up to the boundary and zero on the whole boundary (arc: same data; diameter: both zero). By the maximum principle $$v = \tilde{u}$$ on $$D^+$$, and similarly on $$D^-$$. Thus $$\tilde{u} = v$$ is harmonic in $$D$$.
+</div>
+
+<div class="textbook-theorem" markdown="1">
+**Theorem (Schwarz reflection — homogeneous Neumann condition, even reflection).** If $$u \in C^2(\Omega^+)\cap C^1(\Omega^+\cup L)$$ is harmonic in $$\Omega^+$$ and $$u_y = 0$$ on $$L$$, then
+
+$$
+\tilde{u}(x,y) = \begin{cases} u(x,y), & y \ge 0,\\ u(x,-y), & y < 0 \end{cases}
+$$
+
+is harmonic in all of $$\Omega$$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** We reduce to the Dirichlet case via a harmonic conjugate. Take a disk $$D = B(p,r)\subset\Omega$$ with $$p \in L$$. On the (simply connected) half-disk $$D^+$$ choose a harmonic conjugate $$w$$ of $$u$$: $$w_x = -u_y$$, $$w_y = u_x$$. Since $$\nabla u$$ is continuous up to $$L$$, $$w$$ extends as a $$C^1$$ function up to $$D\cap L$$, and $$w_x = -u_y = 0$$ on the segment $$D\cap L$$, so $$w$$ is constant there; subtracting that constant, $$w = 0$$ on $$D\cap L$$. By the previous theorem the odd reflection $$W$$ of $$w$$ is harmonic in $$D$$. Let $$U$$ satisfy $$U_x = W_y$$, $$U_y = -W_x$$ in $$D$$ (it exists since $$D$$ is simply connected), normalized so that $$U = u$$ on $$D^+$$. For $$y < 0$$ we have $$W(x,y) = -w(x,-y)$$, so
+
+$$
+U_x(x,y) = W_y(x,y) = w_y(x,-y) = u_x(x,-y), \qquad U_y(x,y) = -W_x(x,y) = w_x(x,-y) = -u_y(x,-y).
+$$
+
+This is exactly the gradient of $$u(x,-y)$$, so $$U(x,y) - u(x,-y)$$ is constant on $$D^-$$; by continuity across $$L$$ the constant is $$0$$. Thus $$\tilde{u} = U$$ is harmonic in $$D$$.
+</div>
+
+<div class="textbook-statement" markdown="1">
+**Rule of thumb.** $$u = 0$$ on a straight segment $$\Rightarrow$$ **odd** reflection; $$\partial_\nu u = 0$$ on a straight segment $$\Rightarrow$$ **even** reflection. Reflection turns a mixed Dirichlet–Neumann problem into a pure Dirichlet problem on the doubled domain, where the maximum principle and separation of variables apply directly.
+</div>
+
+### Example: A Mixed Problem on a Triangle
+
+Let $$T = \{(x,y) : 0 < y < 1 - \lvert 1 - x\rvert\}$$, the triangle with vertices $$(0,0)$$, $$(2,0)$$, $$(1,1)$$, and consider
+
+$$
+\begin{cases}
+\Delta u = 0 & \text{in } T,\\
+u_y(x,0) = 0, & 0 < x < 2,\\
+u(y,y) = y, & 0 \le y < 1 \quad (\text{left side } y = x),\\
+u(2-y,y) = 0, & 0 \le y < 1 \quad (\text{right side } y = 2 - x).
+\end{cases}
+$$
+
+Task: prove $$0 < u < 1$$ in $$T$$ and find $$u$$.
+
+**Step 1: Even reflection across $$y = 0$$.** The homogeneous Neumann condition on the base suggests the even reflection $$\tilde{u}(x,y) = u(x,\lvert y\rvert)$$. By the Schwarz principle $$\tilde{u}$$ is harmonic in the rotated square
+
+$$
+Q = \{(x,y) : \lvert y\rvert < 1 - \lvert 1 - x\rvert\},
+$$
+
+with vertices $$(0,0)$$, $$(1,1)$$, $$(2,0)$$, $$(1,-1)$$. Boundary data of $$\tilde{u}$$ on $$\partial Q$$:
+
+- on the two left sides $$y = \pm x$$, $$0 \le x \le 1$$: $$\tilde{u} = x$$ (since $$\tilde{u}(x,-x) = u(x,x) = x$$);
+- on the two right sides $$y = \pm(2 - x)$$: $$\tilde{u} = 0$$.
+
+Conversely, the Dirichlet problem on $$Q$$ with these even data has a unique solution $$U$$; since $$U(x,-y)$$ is also a solution, $$U$$ is even in $$y$$, so $$U_y(x,0) = 0$$ and $$U\vert_T$$ solves the original problem. The two problems are **equivalent**.
+
+**Step 2: The maximum principle gives $$0 < u < 1$$.** The boundary data on $$\partial Q$$ lie in $$[0,1]$$ and are not constant. They are discontinuous only at the two vertices $$(1,\pm 1)$$ (jumping from $$1$$ to $$0$$), so by the remark at the end of the regular-boundary section the maximum principle still applies to the bounded solution: $$0 \le \tilde{u} \le 1$$ on $$Q$$. By the strong maximum principle ($$Q$$ connected, $$\tilde{u}$$ nonconstant) the inequalities are strict: $$0 < \tilde{u} < 1$$ in $$Q$$. Since $$T \subset Q$$ (including the interior points of the base $$0 < x < 2$$, $$y = 0$$), we obtain
+
+$$
+0 < u < 1 \quad \text{in } T.
+$$
+
+Note: without reflection we cannot apply a Dirichlet-type maximum principle directly, since the values of $$u$$ on the base are unknown; reflection turns the base into **interior points**, where extrema cannot occur.
+
+**Step 3: Rotate by $$45^\circ$$ to the unit square.** Put
+
+$$
+X = \frac{x + y}{2}, \qquad Y = \frac{x - y}{2} \qquad (x = X + Y,\ y = X - Y).
+$$
+
+This is a $$45^\circ$$ rotation combined with scaling by $$1/\sqrt{2}$$, sending $$(0,0)\mapsto(0,0)$$, $$(1,1)\mapsto(1,0)$$, $$(2,0)\mapsto(1,1)$$, $$(1,-1)\mapsto(0,1)$$, i.e. $$Q \mapsto (0,1)^2$$. With $$V(X,Y) = \tilde{u}(X+Y, X-Y)$$ the chain rule gives $$V_{XX} + V_{YY} = 2(\tilde{u}_{xx} + \tilde{u}_{yy}) = 0$$, so $$V$$ is still harmonic. The boundary data become
+
+$$
+V(X,0) = X, \qquad V(0,Y) = Y, \qquad V(1,Y) = 0, \qquad V(X,1) = 0.
+$$
+
+**Step 4: Separation of variables (as in Lesson 11.2).** Write $$V = A + B$$, where $$A$$ carries the data $$X$$ on the side $$Y = 0$$ (zero on the other three sides) and $$B(X,Y) = A(Y,X)$$ by symmetry. Separation of variables gives
+
+$$
+A(X,Y) = \sum_{n=1}^{\infty} a_n \sin(n\pi X)\,\frac{\sinh\big(n\pi(1-Y)\big)}{\sinh(n\pi)}, \qquad a_n = 2\int_0^1 X\sin(n\pi X)\,dX = \frac{2(-1)^{n+1}}{n\pi}.
+$$
+
+Therefore
+
+$$
+V(X,Y) = \sum_{n=1}^{\infty} \frac{2(-1)^{n+1}}{n\pi\,\sinh(n\pi)}\Big[\sin(n\pi X)\sinh\big(n\pi(1-Y)\big) + \sin(n\pi Y)\sinh\big(n\pi(1-X)\big)\Big],
+$$
+
+and the solution of the original problem is $$u(x,y) = V\!\left(\dfrac{x+y}{2}, \dfrac{x-y}{2}\right)$$ for $$(x,y)\in T$$.
+
+**Check.** On the base $$y = 0$$ we have $$X = Y$$, and $$u_y = \tfrac{1}{2}(V_X - V_Y) = 0$$ because $$V$$ is symmetric under $$X \leftrightarrow Y$$ — exactly the Neumann condition. At the center of the square, $$u(1,0) = V(\tfrac12,\tfrac12) = \tfrac14$$ (computed numerically from the series, and also obtainable from the symmetry of harmonic measure), well inside $$(0,1)$$.
+
 ## Conceptual Questions
 
 1. Why does the mean value property express local equilibrium?
