@@ -87,7 +87,7 @@ Nghiệm của phương trình $$(1-x^2)y''-2x y'+n(n+1)y=0$$ là các đa thứ
 
 ### Ví dụ 2: Số mũ Frobenius như đặc trưng đầu vào
 
-Gần một điểm kỳ dị chính quy, số mũ đặc trưng đầu $$r$$ mang thông tin đại số phần chính của nghiệm. Một mạng nơ-ron đưa $$\log x$$ hoặc $$x^r$$ làm đặc trưng đầu vào thực chất đang tích hợp sẵn tư tưởng Frobenius. Nếu không có đặc trưng này, mạng phải tiêu tốn nhiều năng lực biểu diễn để cố xấp xỉ điểm rẽ nhánh và thường thất bại. Đây là một dạng thất bại đa thang đã được ghi nhận trong tài liệu PINN giai đoạn 2023–2024 và bộ kiểm chuẩn PINNacle.
+Gần một điểm kỳ dị chính quy, số mũ đặc trưng đầu $$r$$ mang thông tin đại số chính của nghiệm. Một mạng nơ-ron đưa $$\log x$$ hoặc $$x^r$$ làm đặc trưng đầu vào thực chất đang tích hợp sẵn tư tưởng Frobenius. Nếu không có đặc trưng này, mạng phải tiêu tốn nhiều năng lực biểu diễn để cố xấp xỉ điểm rẽ nhánh và thường thất bại. Đây là một dạng thất bại đa thang đã được ghi nhận trong tài liệu PINN giai đoạn 2023–2024 và bộ kiểm chuẩn PINNacle.
 
 ### Ví dụ 3: Kiểm tra sai số xấp xỉ Chebyshev
 

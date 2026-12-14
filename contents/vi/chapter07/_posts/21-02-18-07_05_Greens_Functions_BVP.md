@@ -44,7 +44,7 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Hàm Green như đáp ứng xung của bài toán biên]({{ site.imgurl }}/chapter_img/chapter07/05_greens_functions_bvp.svg)
 
-Nếu biết một hệ tuyến tính phản ứng ra sao trước một nguồn tập trung tại một điểm duy nhất, ta có thể chồng chất các đáp ứng điểm đó để tìm nghiệm cho bất kỳ nguồn phân bố nào. Đó chính là tư tưởng phần chính của **hàm Green**, chuyển việc phải giải lại bài toán cho từng hàm nguồn riêng biệt sang việc xác định một đáp ứng cơ bản duy nhất rồi tích phân.
+Nếu biết một hệ tuyến tính phản ứng ra sao trước một nguồn tập trung tại một điểm duy nhất, ta có thể chồng chất các đáp ứng điểm đó để tìm nghiệm cho bất kỳ nguồn phân bố nào. Đó chính là tư tưởng chính của **hàm Green**, chuyển việc phải giải lại bài toán cho từng hàm nguồn riêng biệt sang việc xác định một đáp ứng cơ bản duy nhất rồi tích phân.
 
 Về mặt vật lý và kỹ thuật, hàm Green tương tự đáp ứng xung của hệ thống; về mặt toán học, nó là hạt nhân tích phân (kernel) của toán tử nghịch đảo.
 

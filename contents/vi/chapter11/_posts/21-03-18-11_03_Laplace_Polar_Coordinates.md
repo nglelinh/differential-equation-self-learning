@@ -64,7 +64,7 @@ $$u(2, \theta) = 10 + 4\cos\theta - 8\sin(2\theta).$$
 
 ### Cách nhìn trực quan
 
-Nếu dữ liệu trên đường tròn biên biến thiên theo góc như một dạng sóng quanh tâm, thì ảnh hưởng của nó vào bên trong miền sẽ phụ thuộc đồng thời vào bậc mode góc và khoảng cách tới tâm. Càng gần tâm, các mode bậc cao suy yếu càng nhanh — đó là trực giác phần chính của nghiệm điều hòa trong đĩa tròn.
+Nếu dữ liệu trên đường tròn biên biến thiên theo góc như một dạng sóng quanh tâm, thì ảnh hưởng của nó vào bên trong miền sẽ phụ thuộc đồng thời vào bậc mode góc và khoảng cách tới tâm. Càng gần tâm, các mode bậc cao suy yếu càng nhanh — đó là trực giác chính của nghiệm điều hòa trong đĩa tròn.
 
 ### Cách nhìn hình ảnh
 

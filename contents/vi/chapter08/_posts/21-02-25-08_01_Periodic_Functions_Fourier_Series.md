@@ -102,7 +102,7 @@ Thay vì chỉ coi sin và cos là các hàm lượng giác quen thuộc, hãy n
 
 ### Bước 4: Kết nối với tính trực giao
 
-Ý tưởng phép chiếu trực giao là bản chất phần chính của bài học.
+Ý tưởng phép chiếu trực giao là bản chất chính của bài học.
 
 ### Các điểm kiểm tra
 

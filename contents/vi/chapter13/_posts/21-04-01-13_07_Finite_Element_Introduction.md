@@ -229,7 +229,7 @@ Trong mô phỏng dòng máu hoặc biến dạng mô mềm, FEM kết hợp v�
 
 ## Trực giác hơn
 
-Điểm khác biệt phần chính của FEM là bắt đầu từ không gian hàm và dạng biến phân thay vì xấp xỉ đạo hàm từng điểm. Vì thế, FEM không phải là "sai phân hữu hạn viết phức tạp hơn" mà là hiện thực hóa trực tiếp lý thuyết nghiệm yếu và định lý Lax–Milgram trong không gian hữu hạn chiều.
+Điểm khác biệt chính của FEM là bắt đầu từ không gian hàm và dạng biến phân thay vì xấp xỉ đạo hàm từng điểm. Vì thế, FEM không phải là "sai phân hữu hạn viết phức tạp hơn" mà là hiện thực hóa trực tiếp lý thuyết nghiệm yếu và định lý Lax–Milgram trong không gian hữu hạn chiều.
 
 ## Trực quan hóa bằng Python
 

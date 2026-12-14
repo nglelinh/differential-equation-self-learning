@@ -32,7 +32,7 @@ Bài học này trình bày hai tính chất định tính quan trọng của h�
 
 ## Kiến thức nền
 
-Sinh viên cần nắm phương trình Laplace, trực giác về trạng thái cân bằng không nguồn và khái niệm bài toán biên. Đây là bài lý thuyết phần chính của chương vì nó mô tả hành vi đặc trưng của hàm điều hòa mà không cần đến công thức nghiệm tường minh.
+Sinh viên cần nắm phương trình Laplace, trực giác về trạng thái cân bằng không nguồn và khái niệm bài toán biên. Đây là bài lý thuyết chính của chương vì nó mô tả hành vi đặc trưng của hàm điều hòa mà không cần đến công thức nghiệm tường minh.
 
 ## Dẫn nhập
 

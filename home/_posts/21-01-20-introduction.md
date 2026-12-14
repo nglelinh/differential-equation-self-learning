@@ -24,7 +24,7 @@ $$\frac{\partial u}{\partial t} = \mathcal{L}u \quad \Longleftrightarrow \quad u
 <figure class="textbook-figure" style="margin: 1.6rem 0; text-align: center;">
   <img src="{{ site.baseurl }}/img/home/intro_concept.svg" alt="Trường hướng mặt phẳng pha ODE với chu trình giới hạn và sự làm trơn phổ Fourier của PDE truyền nhiệt" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
   <figcaption style="margin-top: 0.6rem; font-size: 0.92rem; color: #475569; font-style: italic;">
-    Hai gương mặt phần chính của Phương trình vi phân: (Trái) Trong hệ ODE phi tuyến, trường vector cục bộ dẫn dắt các quỹ đạo trên mặt phẳng pha xoắn hội tụ về một chu trình giới hạn bền vững; (Phải) Trong PDE truyền nhiệt $\partial_t u = \alpha\,\partial_{xx}u$, các thành phần tần số cao $e^{-\alpha n^2 t}\sin(nx)$ tắt rất nhanh, tự động làm trơn mọi góc nhọn ban đầu.
+    Hai gương mặt chính của Phương trình vi phân: (Trái) Trong hệ ODE phi tuyến, trường vector cục bộ dẫn dắt các quỹ đạo trên mặt phẳng pha xoắn hội tụ về một chu trình giới hạn bền vững; (Phải) Trong PDE truyền nhiệt $\partial_t u = \alpha\,\partial_{xx}u$, các thành phần tần số cao $e^{-\alpha n^2 t}\sin(nx)$ tắt rất nhanh, tự động làm trơn mọi góc nhọn ban đầu.
   </figcaption>
 </figure>
 

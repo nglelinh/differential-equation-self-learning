@@ -59,7 +59,7 @@ So sánh hai đa thức bậc hai rất giống nhau trên mặt phẳng $$\math
 
 ### Cách nhìn trực quan
 
-Hãy xét một tấm kim loại đã đạt trạng thái nhiệt ổn định, tức nhiệt độ bên trong không còn thay đổi theo thời gian. Nếu tại một điểm bên trong tấm, nhiệt độ cao hơn hẳn xung quanh, thì cân bằng chưa thực sự đạt được vì nhiệt vẫn tiếp tục truyền đi. Do đó, ở trạng thái cân bằng, giá trị tại mỗi điểm phải cân bằng với các giá trị xung quanh. Đó là trực giác phần chính của hàm điều hòa.
+Hãy xét một tấm kim loại đã đạt trạng thái nhiệt ổn định, tức nhiệt độ bên trong không còn thay đổi theo thời gian. Nếu tại một điểm bên trong tấm, nhiệt độ cao hơn hẳn xung quanh, thì cân bằng chưa thực sự đạt được vì nhiệt vẫn tiếp tục truyền đi. Do đó, ở trạng thái cân bằng, giá trị tại mỗi điểm phải cân bằng với các giá trị xung quanh. Đó là trực giác chính của hàm điều hòa.
 
 ### Cách nhìn hình ảnh
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Giải phương trình đại số trong miền Laplace thường chỉ mất ba mươi giây—thử thách thực sự nằm ở chặng đường quay về miền thời gian: từ một phân thức hữu tỷ $$F(s)$$ tìm lại hàm gốc $$f(t) = \mathcal{L}^{-1}\{F(s)\}$$! May mắn thay, **Định lý Lerch** đảm bảo hàm gốc liên tục là duy nhất, còn bộ ba kỹ thuật **tách phân thức hữu tỷ (partial fractions)**, **bình phương đủ** và **quy tắc che Heaviside** sẽ biến mọi phân thức phức tạp thành tổng các mảnh quen thuộc trong bảng.
 
-## Kiến thức cần nhớ: Bốn kỹ thuật phần chính của Biến đổi Laplace Ngược
+## Kiến thức cần nhớ: Bốn kỹ thuật chính của Biến đổi Laplace Ngược
 
 1. **Tính duy nhất (Định lý Lerch) & Tính tuyến tính**:
    Nếu hai hàm liên tục trên $$[0, \infty)$$ có cùng biến đổi Laplace thì chúng trùng nhau ở mọi nơi; ta luôn tách $$F(s)$$ thành tổng các phân thức đơn giản rồi tra ngược từng số hạng.

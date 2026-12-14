@@ -93,7 +93,7 @@ Theo dõi tiến trình lịch sử cũng giúp người học gắn kết chặ
 
 ## Tóm tắt kiến thức toán học
 - Phương trình sóng xuất phát từ bài toán dao động và truyền tín hiệu trong môi trường đàn hồi.
-- Đặc trưng phần chính của phương trình sóng là sự lan truyền với vận tốc hữu hạn, thể hiện qua tổng các sóng truyền sang trái và sang phải.
+- Đặc trưng chính của phương trình sóng là sự lan truyền với vận tốc hữu hạn, thể hiện qua tổng các sóng truyền sang trái và sang phải.
 - Công thức tiêu biểu $$u(x,t)=F(x-ct)+G(x+ct)$$ cho thấy một xung ban đầu trên dây tách ra và dịch chuyển thay vì suy giảm tắt dần tại chỗ.
 
 ## Tài liệu tham khảo

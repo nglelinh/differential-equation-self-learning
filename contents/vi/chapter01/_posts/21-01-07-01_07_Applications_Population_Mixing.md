@@ -13,7 +13,7 @@ lesson_type: required
 
 Một quần thể vi khuẩn trong đĩa Petri hay nồng độ muối trong bể pha trộn công nghiệp trông có vẻ thuộc hai thế giới khác nhau, nhưng theo cách nhìn phương trình vi phân cấp một, chúng cùng tuân theo một nguyên lý kế toán duy nhất: **Tốc độ thay đổi = Tốc độ vào − Tốc độ ra**. Hiểu cách dịch ngôn ngữ thực tế sang phương trình vi phân sẽ biến toán học trừu tượng thành công cụ dự báo sống động.
 
-## Kiến thức cần nhớ: Bốn mô hình ứng dụng phần chính của PTVP Cấp Một
+## Kiến thức cần nhớ: Bốn mô hình ứng dụng chính của PTVP Cấp Một
 
 1. **Mô hình Malthus ($$P' = rP$$) & Thời gian nhân đôi**:
    Tốc độ tăng trưởng tỷ lệ thuận với dân số hiện tại dẫn đến tăng trưởng hàm mũ $$P(t) = P_0 e^{rt}$$ với chu kỳ nhân đôi $$T_2 = \frac{\ln 2}{r}$$—chính xác trong giai đoạn đầu khi tài nguyên dồi dào.

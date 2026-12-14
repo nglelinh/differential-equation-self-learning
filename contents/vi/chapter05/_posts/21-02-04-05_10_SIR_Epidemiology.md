@@ -41,7 +41,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Mô hình dịch tễ SIR và dòng chuyển giữa các ngăn]({{ site.imgurl }}/chapter_img/chapter05/10_sir_epidemiology.svg)
 
-Một đợt dịch không chỉ là chuỗi số liệu ca mắc theo thời gian, mà là quá trình chuyển dịch dân số giữa các trạng thái: dễ nhiễm (Susceptible), đang nhiễm (Infectious) và hồi phục hoặc miễn dịch (Recovered). Mô hình SIR giữ lại cấu trúc phần chính của quá trình chuyển dịch này dưới dạng một hệ phương trình tương đối gọn.
+Một đợt dịch không chỉ là chuỗi số liệu ca mắc theo thời gian, mà là quá trình chuyển dịch dân số giữa các trạng thái: dễ nhiễm (Susceptible), đang nhiễm (Infectious) và hồi phục hoặc miễn dịch (Recovered). Mô hình SIR giữ lại cấu trúc chính của quá trình chuyển dịch này dưới dạng một hệ phương trình tương đối gọn.
 
 Giá trị lớn của mô hình SIR nằm ở chỗ nó không chỉ mô tả xu hướng tăng giảm của số ca mắc mà còn làm rõ khái niệm **ngưỡng bùng phát**. Dịch không tự bùng lên chỉ vì xuất hiện ca bệnh, mà phụ thuộc vào tỷ lệ giữa tốc độ lây truyền và tốc độ rời khỏi nhóm đang nhiễm. Từ đó xuất hiện hai khái niệm trung tâm: số sinh sản cơ bản và ngưỡng miễn dịch cộng đồng.
 
@@ -171,7 +171,7 @@ Mô hình SIR cơ bản chưa xét đến thời kỳ ủ bệnh, cấu trúc đ
 
 ### Hỗ trợ sinh viên còn gặp khó khăn
 
-Nên hướng dẫn sinh viên bám sát ba bước chính: đọc dòng chuyển giữa các ngăn, kiểm tra bảo toàn tổng dân số và xét dấu của $$ I' $$. Ba bước này đã bao quát phần lớn trực giác phần chính của bài học.
+Nên hướng dẫn sinh viên bám sát ba bước chính: đọc dòng chuyển giữa các ngăn, kiểm tra bảo toàn tổng dân số và xét dấu của $$ I' $$. Ba bước này đã bao quát phần lớn trực giác chính của bài học.
 
 ### Thử thách cho sinh viên khá giỏi
 

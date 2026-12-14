@@ -117,7 +117,7 @@ Ghi nhận rằng toán tử tiến hóa của nhiều phương trình hyperboli
 
 ### Các điểm kiểm tra hiểu bài
 
-- Sinh viên có giải thích được điểm mở rộng phần chính của FIO so với ΨDO hay không?
+- Sinh viên có giải thích được điểm mở rộng chính của FIO so với ΨDO hay không?
 - Sinh viên có thấy hàm pha chi phối hình học của mặt sóng hay không?
 - Sinh viên có liên hệ được FIO với định lý lan truyền kỳ dị hay không?
 

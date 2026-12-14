@@ -91,7 +91,7 @@ Khác với IVP, sự trơn tru của các hệ số và hai điều kiện biê
 
 - "BVP chỉ là IVP đặt điều kiện ở hai điểm khác nhau." Sai. Tính toàn cục của BVP làm thay đổi căn bản điều kiện tồn tại và duy nhất nghiệm.
 - "Phương trình cấp hai kèm hai điều kiện biên thì chắc chắn có nghiệm duy nhất." Sai. Bài toán có thể vô nghiệm hoặc có vô số nghiệm.
-- "Điều kiện biên chỉ là chi tiết kỹ thuật phụ thêm." Sai. Chúng biểu diễn trực tiếp các ràng buộc vật lý phần chính của mô hình.
+- "Điều kiện biên chỉ là chi tiết kỹ thuật phụ thêm." Sai. Chúng biểu diễn trực tiếp các ràng buộc vật lý chính của mô hình.
 - "Điều kiện Dirichlet luôn đơn giản hơn Neumann về mọi mặt." Không hẳn; mỗi loại phản ánh một cơ chế tương tác vật lý riêng ở biên.
 
 ## Tiến trình học tập đề xuất
@@ -207,7 +207,7 @@ Có thể yêu cầu sinh viên liên hệ điều kiện có nghiệm duy nhấ
 
 ## Tóm tắt dễ nhớ
 
-Bài toán giá trị biên hai điểm tìm nghiệm trên một đoạn thỏa mãn ràng buộc tại cả hai đầu biên. Do bản chất toàn cục, BVP có thể có nghiệm duy nhất, vô nghiệm hoặc có vô số nghiệm. Các điều kiện biên (Dirichlet, Neumann, Robin) là thành phần vật lý phần chính của mô hình.
+Bài toán giá trị biên hai điểm tìm nghiệm trên một đoạn thỏa mãn ràng buộc tại cả hai đầu biên. Do bản chất toàn cục, BVP có thể có nghiệm duy nhất, vô nghiệm hoặc có vô số nghiệm. Các điều kiện biên (Dirichlet, Neumann, Robin) là thành phần vật lý chính của mô hình.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

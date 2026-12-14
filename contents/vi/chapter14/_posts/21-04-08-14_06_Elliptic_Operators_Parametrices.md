@@ -194,7 +194,7 @@ Nếu $$ Pu=f $$ và $$ Q $$ là parametrix, thì $$ u=Qf-Ru $$. Trong đó $$ Q
 
 ## Ghi nhớ nhanh
 
-Toán tử elliptic là toán tử không mất khả năng kiểm soát ở tần số cao, do đó tồn tại một parametrix — tức nghịch đảo xấp xỉ có phần dư là toán tử làm trơn. Đây là công cụ phần chính của lý thuyết chính quy elliptic hiện đại.
+Toán tử elliptic là toán tử không mất khả năng kiểm soát ở tần số cao, do đó tồn tại một parametrix — tức nghịch đảo xấp xỉ có phần dư là toán tử làm trơn. Đây là công cụ chính của lý thuyết chính quy elliptic hiện đại.
 
 ---
 

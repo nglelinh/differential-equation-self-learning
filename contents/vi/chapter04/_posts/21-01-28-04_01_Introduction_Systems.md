@@ -241,7 +241,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Chuyển từ một hàm vô hướng sang một vector trạng thái nhiều chiều là thay đổi tư duy phần chính của chương. Mọi ODE bậc cao đều có thể xem như hệ bậc nhất, tạo nền trực tiếp cho việc nghiên cứu phổ ma trận và chân dung pha ở các bài sau. Cần tránh đọc rời rạc từng phương trình thành phần, vì đặc trưng của hệ nằm ở sự liên kết giữa chúng.
+Chuyển từ một hàm vô hướng sang một vector trạng thái nhiều chiều là thay đổi tư duy chính của chương. Mọi ODE bậc cao đều có thể xem như hệ bậc nhất, tạo nền trực tiếp cho việc nghiên cứu phổ ma trận và chân dung pha ở các bài sau. Cần tránh đọc rời rạc từng phương trình thành phần, vì đặc trưng của hệ nằm ở sự liên kết giữa chúng.
 
 ### 3. Trực quan hóa bằng Python
 

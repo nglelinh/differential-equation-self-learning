@@ -10,7 +10,7 @@ categories:
 lesson_type: optional
 ---
 
-Một mạng nơ-ron huấn luyện bằng sai số $$L^2$$ có thể dự đoán trường nhiệt độ sai lệch chưa tới $$1\%$$ về giá trị, nhưng khi kỹ sư lấy đạo hàm để tính **dòng nhiệt** $$-k\nabla u$$ hay **ứng suất cơ học**, kết quả lại rung lắc hỗn loạn và sai hàng trăm phần trăm! Giải pháp của học máy khoa học hiện đại (Sobolev Training & Neural Operators trong $$H^s$$) quay trở về đúng trực giác phần chính của Chương 12: muốn xấp xỉ vật lý trung thực, ta phải đo sai số trong **chuẩn Sobolev $$H^1$$** chứ không chỉ chuẩn $$L^2$$!
+Một mạng nơ-ron huấn luyện bằng sai số $$L^2$$ có thể dự đoán trường nhiệt độ sai lệch chưa tới $$1\%$$ về giá trị, nhưng khi kỹ sư lấy đạo hàm để tính **dòng nhiệt** $$-k\nabla u$$ hay **ứng suất cơ học**, kết quả lại rung lắc hỗn loạn và sai hàng trăm phần trăm! Giải pháp của học máy khoa học hiện đại (Sobolev Training & Neural Operators trong $$H^s$$) quay trở về đúng trực giác chính của Chương 12: muốn xấp xỉ vật lý trung thực, ta phải đo sai số trong **chuẩn Sobolev $$H^1$$** chứ không chỉ chuẩn $$L^2$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Học Toán tử trong Không gian Sobolev
 

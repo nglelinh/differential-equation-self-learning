@@ -31,7 +31,7 @@ Sinh viên cần nắm các nội dung chính của Chương 13: phương pháp 
 ## Câu chuyện mở màn
 Tại St. Petersburg vào thế kỷ XVIII, Leonhard Euler và các nhà tính toán đương thời đối mặt với một thực tế rõ ràng: phần lớn phương trình vi phân không có công thức nghiệm đóng, trong khi thiên văn học, cơ học và kỹ thuật vẫn cần giá trị số cụ thể. Bài toán đặt ra không phải là chọn giữa đúng hay sai, mà là giữa một công thức lý tưởng nhưng không tính được với một quy trình xấp xỉ có thể thực hiện ngay.
 
-Với phương trình $$y' = y$$ và bước lưới $$h=0.1$$, phương pháp Euler cho quy tắc lặp $$y_{n+1}=y_n + 0.1y_n$$. Xuất phát từ $$y_0=1$$, ta thu được $$y_1=1.1$$, $$y_2=1.21$$ và tiếp tục tiến từng bước theo thời gian. Ví dụ đơn giản này thể hiện tinh thần phần chính của Chương 13: thay vì chờ đợi công thức nghiệm tường minh, ta xây dựng thuật toán cập nhật trạng thái theo từng bước rời rạc. Từ đây, lịch sử phương pháp số phát triển thành lịch sử của việc kiểm soát sai số, độ ổn định và cấu trúc xấp xỉ.
+Với phương trình $$y' = y$$ và bước lưới $$h=0.1$$, phương pháp Euler cho quy tắc lặp $$y_{n+1}=y_n + 0.1y_n$$. Xuất phát từ $$y_0=1$$, ta thu được $$y_1=1.1$$, $$y_2=1.21$$ và tiếp tục tiến từng bước theo thời gian. Ví dụ đơn giản này thể hiện tinh thần chính của Chương 13: thay vì chờ đợi công thức nghiệm tường minh, ta xây dựng thuật toán cập nhật trạng thái theo từng bước rời rạc. Từ đây, lịch sử phương pháp số phát triển thành lịch sử của việc kiểm soát sai số, độ ổn định và cấu trúc xấp xỉ.
 
 
 ### Giải thích: So sánh trực tiếp 1 bước Euler (1768) và 1 bước RK4 (1901) bằng phép tính tay

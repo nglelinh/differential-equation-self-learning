@@ -13,7 +13,7 @@ lesson_type: optional
 
 Với hệ tuyến tính hai chiều $$\mathbf{x}' = A\mathbf{x}$$, toàn bộ vũ trụ quỹ đạo có thể xảy ra—nút hút, nút đẩy, điểm yên ngựa, xoáy ốc, tâm dao động—đều được đóng gói gọn gàng trong **đúng một mặt phẳng hai tham số** gọi là **mặt phẳng Vết–Định thức (Trace–Determinant Plane)**! Bộ minh họa tương tác Chương 04 cho phép bạn kéo trực tiếp một điểm $$(\tau, \Delta)$$ trên mặt phẳng này và xem chân dung pha lập tức biến đổi ngoạn mục trước mắt.
 
-## Kiến thức cần nhớ: Bốn hình ảnh trực quan phần chính của Chương 04
+## Kiến thức cần nhớ: Bốn hình ảnh trực quan chính của Chương 04
 
 1. **Mặt phẳng Vết–Định thức ($$\tau = \operatorname{tr} A,\; \Delta = \det A$$)**:
    Parabol $$\tau^2 - 4\Delta = 0$$ phân chia thế giới nghiệm thực (dưới parabol) và thế giới xoáy ốc phức (trên parabol); trục $$\Delta = 0$$ phân tách điểm yên ngựa ($$\Delta < 0$$) khỏi nút và xoáy ốc ($$\Delta > 0$$).

@@ -142,7 +142,7 @@ Với $$ P_h=-h^2\Delta+V(x) $$, ký hiệu trở thành $$ \lvert \xi\rvert^2+V
 
 ### Ví dụ 3: Gói sóng
 
-Một gói sóng hẹp định xứ trong không gian pha sẽ di chuyển bám sát dòng Hamilton của ký hiệu trong một khoảng thời gian thích hợp — đây là trực giác phần chính của nguyên lý tương ứng cổ điển–lượng tử.
+Một gói sóng hẹp định xứ trong không gian pha sẽ di chuyển bám sát dòng Hamilton của ký hiệu trong một khoảng thời gian thích hợp — đây là trực giác chính của nguyên lý tương ứng cổ điển–lượng tử.
 
 ### Ví dụ 4: Phổ năng lượng cao
 

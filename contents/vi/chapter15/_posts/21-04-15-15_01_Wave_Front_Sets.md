@@ -272,7 +272,7 @@ Dưới tác động của một PDE hyperbolic, hai kỳ dị này sẽ lan tru
 
 ## Trực quan hóa bằng Python
 
-Đoạn mã dưới đây minh họa ba ví dụ phần chính của tập mặt sóng: hàm trơn, phân phối delta Dirac và hàm bước. Với mỗi trường hợp, ta tính và hiển thị phổ Fourier sau khi cắt cục bộ để quan sát sự suy giảm theo từng hướng.
+Đoạn mã dưới đây minh họa ba ví dụ chính của tập mặt sóng: hàm trơn, phân phối delta Dirac và hàm bước. Với mỗi trường hợp, ta tính và hiển thị phổ Fourier sau khi cắt cục bộ để quan sát sự suy giảm theo từng hướng.
 
 ```python
 import numpy as np

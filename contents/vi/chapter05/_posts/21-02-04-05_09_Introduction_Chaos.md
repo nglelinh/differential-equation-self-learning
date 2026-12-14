@@ -62,7 +62,7 @@ Giả sử hệ Lorenz có số mũ Lyapunov lớn nhất $$\lambda \approx 0{,}
 
 ### Cách nhìn trực quan
 
-Hãy xét hai trạng thái ban đầu gần như trùng khớp nhau. Nếu động lực học của hệ khuếch đại dần sai lệch nhỏ ban đầu theo thời gian, hai quỹ đạo sẽ nhanh chóng tách xa nhau đến mức không còn tương đồng. Đó là trực giác phần chính của hiện tượng hỗn loạn.
+Hãy xét hai trạng thái ban đầu gần như trùng khớp nhau. Nếu động lực học của hệ khuếch đại dần sai lệch nhỏ ban đầu theo thời gian, hai quỹ đạo sẽ nhanh chóng tách xa nhau đến mức không còn tương đồng. Đó là trực giác chính của hiện tượng hỗn loạn.
 
 ### Cách nhìn hình ảnh
 

@@ -175,7 +175,7 @@ Có thể yêu cầu sinh viên đặt các bài toán vật lý trên vào khu�
 
 ## Tóm tắt dễ nhớ
 
-Mạch tư duy phần chính của chương là: hình học xác định hệ tọa độ, phép tách biến dẫn đến ODE đặc biệt, ODE đặc biệt sinh ra họ hàm riêng và điều kiện biên chọn ra các chế độ vật lý khả dĩ. Các họ Bessel, Legendre, Hermite và Chebyshev đều là biểu hiện cụ thể của cấu trúc hình học và phổ toán tử.
+Mạch tư duy chính của chương là: hình học xác định hệ tọa độ, phép tách biến dẫn đến ODE đặc biệt, ODE đặc biệt sinh ra họ hàm riêng và điều kiện biên chọn ra các chế độ vật lý khả dĩ. Các họ Bessel, Legendre, Hermite và Chebyshev đều là biểu hiện cụ thể của cấu trúc hình học và phổ toán tử.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

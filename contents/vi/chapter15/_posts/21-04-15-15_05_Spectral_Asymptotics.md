@@ -68,7 +68,7 @@ Có thể vẽ đồ thị hàm đếm trị riêng $$ N(\lambda) $$ — số l�
 
 ### Cách hình thức
 
-Nếu $$ N(\lambda) $$ là số trị riêng (kể cả bội) không vượt quá $$ \lambda $$ của một toán tử elliptic bậc $$ m $$ (tự liên hợp, dương), thì trong nhiều bối cảnh chuẩn ta có $$ N(\lambda)\sim C\lambda^{n/m} $$ khi $$ \lambda\to\infty $$, trong đó $$ n $$ là số chiều không gian và $$ C $$ là hằng số hình học gắn với thể tích không gian pha. Đây là nội dung phần chính của định luật Weyl.
+Nếu $$ N(\lambda) $$ là số trị riêng (kể cả bội) không vượt quá $$ \lambda $$ của một toán tử elliptic bậc $$ m $$ (tự liên hợp, dương), thì trong nhiều bối cảnh chuẩn ta có $$ N(\lambda)\sim C\lambda^{n/m} $$ khi $$ \lambda\to\infty $$, trong đó $$ n $$ là số chiều không gian và $$ C $$ là hằng số hình học gắn với thể tích không gian pha. Đây là nội dung chính của định luật Weyl.
 
 ## Ngộ nhận thường gặp
 

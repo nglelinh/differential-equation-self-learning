@@ -27,7 +27,7 @@ Toán tử Giả vi phân nghe có vẻ thuần túy trừu tượng, nhưng tr�
 
 Bài học bổ trợ này tập hợp toàn bộ minh họa của Chương 14 vào một không gian ôn tập trực quan chung. Toán tử giả vi phân thường là giai đoạn người học chuyển từ các kỹ thuật PDE cổ điển sang ngôn ngữ giải tích hiện đại hơn; bộ minh họa giúp quá trình chuyển tiếp đó diễn ra mạch lạc, có cấu trúc thay vì gây cảm giác đột ngột và nặng tính hình thức.
 
-Mạch nội dung phần chính của chương đi từ trực giác Fourier đến phép tính toán tử: ký hiệu (symbol) mã hóa phản ứng theo tần số, các lớp ký hiệu phân loại hành vi tiệm cận, parametrix giải thích cơ chế nghịch đảo xấp xỉ, và phần mở rộng lên đa tạp làm rõ bản chất hình học của toàn bộ lý thuyết. Trang này giúp người học nhìn lại cấu trúc chương như một chỉnh thể thống nhất thay vì chuỗi định nghĩa rời rạc.
+Mạch nội dung chính của chương đi từ trực giác Fourier đến phép tính toán tử: ký hiệu (symbol) mã hóa phản ứng theo tần số, các lớp ký hiệu phân loại hành vi tiệm cận, parametrix giải thích cơ chế nghịch đảo xấp xỉ, và phần mở rộng lên đa tạp làm rõ bản chất hình học của toàn bộ lý thuyết. Trang này giúp người học nhìn lại cấu trúc chương như một chỉnh thể thống nhất thay vì chuỗi định nghĩa rời rạc.
 
 ## Cách Sử Dụng Bài Này
 

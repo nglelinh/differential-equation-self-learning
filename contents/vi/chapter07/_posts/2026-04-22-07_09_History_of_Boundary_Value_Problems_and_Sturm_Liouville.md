@@ -68,7 +68,7 @@ Nhờ vậy, thay vì tìm một công thức nghiệm đơn lẻ cho từng tì
 7. **Truyền nhiệt.** Lý thuyết Fourier kết hợp điều kiện biên, phép tách biến và khai triển theo hàm riêng thành một chương trình phân tích hoàn chỉnh.
 
 ## Những cảnh đáng nhớ
-Lịch sử bài toán biên khởi nguồn từ các tranh luận vật lý thế kỷ XVIII về dây rung, làm rõ rằng không phải mọi hình dạng đều hợp lệ mà chính điều kiện ở hai đầu dây quyết định các nghiệm tồn tại. Chuyên luận năm 1828 của George Green giới thiệu tư tưởng hàm Green — giải bài toán tuyến tính dựa trên đáp ứng đối với nguồn điểm. Tiếp đó, công trình năm 1836 của Sturm và Liouville thiết lập lý thuyết phổ phần chính của chương, gắn kết trị riêng, tính trực giao và thứ tự chế độ trong cùng một hệ thống.
+Lịch sử bài toán biên khởi nguồn từ các tranh luận vật lý thế kỷ XVIII về dây rung, làm rõ rằng không phải mọi hình dạng đều hợp lệ mà chính điều kiện ở hai đầu dây quyết định các nghiệm tồn tại. Chuyên luận năm 1828 của George Green giới thiệu tư tưởng hàm Green — giải bài toán tuyến tính dựa trên đáp ứng đối với nguồn điểm. Tiếp đó, công trình năm 1836 của Sturm và Liouville thiết lập lý thuyết phổ chính của chương, gắn kết trị riêng, tính trực giao và thứ tự chế độ trong cùng một hệ thống.
 
 Trong thực hành, lý thuyết truyền nhiệt của Fourier khẳng định vai trò thiết yếu của khai triển theo hàm riêng, còn khuôn khổ không gian Hilbert về sau cung cấp nền tảng giải tích trừu tượng và chặt chẽ cho toàn bộ lý thuyết phổ này.
 

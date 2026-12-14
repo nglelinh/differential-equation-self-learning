@@ -31,7 +31,7 @@ Sinh viên nên nắm các phương pháp giải chuỗi và các phương trìn
 ## Câu chuyện mở màn
 Tại Königsberg vào đầu thế kỷ XIX, Friedrich Bessel đối mặt với những bài toán mà các hàm sơ cấp không còn đủ khả năng biểu diễn: tính toán quỹ đạo, quang học và các hiện tượng có đối xứng tròn xuất hiện liên tục trong thiên văn học lẫn vật lý. Vấn đề đặt ra rất rõ: ta viết được phương trình vi phân mô tả hiện tượng, nhưng nghiệm của nó không thể biểu diễn bằng đa thức, hàm mũ hay hàm lượng giác quen thuộc.
 
-Lối thoát là xây dựng nghiệm từng hệ số một. Với phương trình dạng $$x^2 y'' + x y' + x^2 y = 0$$, khi giả sử $$y = a_0 + a_1x + a_2x^2 + \cdots$$ rồi thay vào phương trình, các hệ số bị ràng buộc bởi một hệ thức truy hồi có cấu trúc chặt chẽ. Từ đó xuất hiện một họ hàm mới, về sau mang tên hàm Bessel. Ví dụ này thể hiện tư tưởng phần chính của Chương 06: phương trình vi phân không chỉ được giải bằng các hàm sẵn có, mà còn tự sinh ra những lớp hàm mới.
+Lối thoát là xây dựng nghiệm từng hệ số một. Với phương trình dạng $$x^2 y'' + x y' + x^2 y = 0$$, khi giả sử $$y = a_0 + a_1x + a_2x^2 + \cdots$$ rồi thay vào phương trình, các hệ số bị ràng buộc bởi một hệ thức truy hồi có cấu trúc chặt chẽ. Từ đó xuất hiện một họ hàm mới, về sau mang tên hàm Bessel. Ví dụ này thể hiện tư tưởng chính của Chương 06: phương trình vi phân không chỉ được giải bằng các hàm sẵn có, mà còn tự sinh ra những lớp hàm mới.
 
 ### Giải thích: Khai triển làm từng bước đa thức Legendre $$P_0, P_1, P_2$$ từ công thức sinh thế năng hấp dẫn
 
