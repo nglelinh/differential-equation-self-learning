@@ -44,7 +44,7 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Hàm Green như đáp ứng xung của bài toán biên]({{ site.imgurl }}/chapter_img/chapter07/05_greens_functions_bvp.svg)
 
-Nếu biết một hệ tuyến tính phản ứng ra sao trước một nguồn tập trung tại một điểm duy nhất, ta có thể chồng chất các đáp ứng điểm đó để tìm nghiệm cho bất kỳ nguồn phân bố nào. Đó chính là tư tưởng cốt lõi của **hàm Green**, chuyển việc phải giải lại bài toán cho từng hàm nguồn riêng biệt sang việc xác định một đáp ứng cơ bản duy nhất rồi tích phân.
+Nếu biết một hệ tuyến tính phản ứng ra sao trước một nguồn tập trung tại một điểm duy nhất, ta có thể chồng chất các đáp ứng điểm đó để tìm nghiệm cho bất kỳ nguồn phân bố nào. Đó chính là tư tưởng phần chính của **hàm Green**, chuyển việc phải giải lại bài toán cho từng hàm nguồn riêng biệt sang việc xác định một đáp ứng cơ bản duy nhất rồi tích phân.
 
 Về mặt vật lý và kỹ thuật, hàm Green tương tự đáp ứng xung của hệ thống; về mặt toán học, nó là hạt nhân tích phân (kernel) của toán tử nghịch đảo.
 
@@ -84,7 +84,7 @@ $$ G(x,\xi)=G(\xi,x). $$
 ## Những ngộ nhận thường gặp
 
 - "Hàm Green chỉ là một thủ thuật tích phân." Sai. Nó là biểu diễn hạt nhân của toán tử nghịch đảo $$ L^{-1} $$.
-- "Khái niệm nguồn điểm quá trừu tượng nên có thể bỏ qua." Không nên; trực giác đáp ứng xung là chìa khóa để hiểu bản chất hàm Green.
+- "Khái niệm nguồn điểm quá trừu tượng nên có thể bỏ qua." Không nên; trực giác đáp ứng xung là điều quan trọng để hiểu bản chất hàm Green.
 - "Hàm Green phải khả vi trơn tại mọi điểm." Sai. Chính bước nhảy của đạo hàm tại $$ x=\xi $$ mới thể hiện nguồn delta Dirac.
 - "Hàm Green chỉ hữu ích để tính toán nghiệm số." Sai. Nó còn cho biết trực tiếp cơ chế lan truyền ảnh hưởng giữa các điểm trong miền.
 
@@ -236,7 +236,7 @@ $$ -u''=\rho(x),\qquad u(0)=u(L)=0. $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Hàm Green chuyển khái niệm trừu tượng "toán tử nghịch đảo" thành một "hạt nhân tích phân" cụ thể, tạo cầu nối chặt chẽ giữa ODE, PDE và lý thuyết toán tử. Không nên xem hàm Green chỉ là một công thức ghép nhánh đại số: tính liên tục và bước nhảy đạo hàm chính là dấu ấn trực tiếp của nguồn điểm delta.
+Hàm Green chuyển khái niệm trừu tượng "toán tử nghịch đảo" thành một "hạt nhân tích phân" cụ thể, tạo liên kết chặt chẽ giữa ODE, PDE và lý thuyết toán tử. Không nên xem hàm Green chỉ là một công thức ghép nhánh đại số: tính liên tục và bước nhảy đạo hàm chính là dấu ấn trực tiếp của nguồn điểm delta.
 
 ### 3. Trực quan hóa bằng Python
 

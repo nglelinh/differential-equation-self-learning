@@ -13,12 +13,12 @@ lesson_type: required
 
 Tại sao ta có thể yên tâm rằng phương trình vi phân $$y' = f(t, y)$$ thực sự có một nghiệm liên tục thay vì "rơi vào lỗ hổng" trên trục số? Câu trả lời nằm ở tính **đầy đủ (completeness)** của tập số thực $$\mathbb{R}$$—tính chất tinh tế ngăn không cho một dãy xấp xỉ hội tụ tiến tới một điểm... không tồn tại!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Giải tích Thực cho PTVP
+## Kiến thức cần nhớ: Bốn phần chính của Giải tích Thực cho PTVP
 
 ![Ôn tập Giải tích Thực]({{ site.imgurl }}/chapter_img/chapter00/01_00_real_analysis_review.svg)
 
 1. **Tiên đề Cận trên đúng (Supremum) & Tính đầy đủ của $$\mathbb{R}$$**:
-   Mọi tập con khác rỗng bị chặn trên trong $$\mathbb{R}$$ đều có $$\sup$$, và mọi dãy Cauchy trong $$\mathbb{R}$$ đều hội tụ về một số thực—nền móng cho phép lặp Picard và phương pháp Euler.
+   Mọi tập con khác rỗng bị chặn trên trong $$\mathbb{R}$$ đều có $$\sup$$, và mọi dãy Cauchy trong $$\mathbb{R}$$ đều hội tụ về một số thực—cơ sở cho phép lặp Picard và phương pháp Euler.
 2. **Dãy số & Tiêu chuẩn hội tụ**:
    Định lý hội tụ đơn điệu, định lý kẹp và định lý Bolzano–Weierstrass cho phép trích dãy con hội tụ từ các họ nghiệm xấp xỉ bị chặn.
 3. **Hội tụ điểm vs. Hội tụ đều của dãy hàm**:
@@ -52,7 +52,7 @@ Xuất phát từ $$x_0 = 1 \in \mathbb{Q}$$:
    - $$\vert x_2 - x_1 \vert \approx 0{,}0833$$
    - $$\vert x_3 - x_2 \vert \approx 0{,}00245$$
    - Sai số giảm theo bình phương: $$\vert x_{n+1} - \sqrt{2}\vert = \frac{(x_n - \sqrt{2})^2}{2x_n}$$, nên $$(x_n)$$ là dãy Cauchy cực nhanh.
-3. **Điểm mấu chốt**: Mọi $$x_n$$ đều là **số hữu tỷ**, nhưng giới hạn $$\sqrt{2} \notin \mathbb{Q}$$. Nếu làm việc trên $$\mathbb{Q}$$, dãy xấp xỉ này không có đích đến; chỉ trong $$\mathbb{R}$$ đầy đủ thì giới hạn mới tồn tại.
+3. **Điểm chính**: Mọi $$x_n$$ đều là **số hữu tỷ**, nhưng giới hạn $$\sqrt{2} \notin \mathbb{Q}$$. Nếu làm việc trên $$\mathbb{Q}$$, dãy xấp xỉ này không có đích đến; chỉ trong $$\mathbb{R}$$ đầy đủ thì giới hạn mới tồn tại.
 
 ## Khái niệm theo ba cách
 

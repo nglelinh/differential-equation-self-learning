@@ -45,7 +45,7 @@ That tent shape $$ G(x, s) $$ is the **Green's function**—named after the self
 
 ## Learning Objectives
 
-This lesson introduces Green's functions as a powerful method for solving linear nonhomogeneous BVPs. Students should learn to interpret a Green's function as the system's response to a point source, construct it in simple one-dimensional problems, and use the resulting integral formula for solutions.
+This lesson introduces Green's functions as a useful method for solving linear nonhomogeneous BVPs. Students should learn to interpret a Green's function as the system's response to a point source, construct it in simple one-dimensional problems, and use the resulting integral formula for solutions.
 
 ## Prerequisites
 
@@ -196,7 +196,7 @@ $$ -u''=\rho(x),\qquad u(0)=u(L)=0. $$
 
 ### 2. Additional Intuition and Connections
 
-Green's functions turn the inverse of a differential operator into an integral kernel. This is a powerful bridge between ODEs, PDEs, and operator theory. A common pitfall is to view the construction as a purely computational trick. In fact, continuity and the jump in the derivative are the mathematical signature of the point source.
+Green's functions turn the inverse of a differential operator into an integral kernel. This is a powerful link between ODEs, PDEs, and operator theory. A common pitfall is to view the construction as a purely computational trick. In fact, continuity and the jump in the derivative are the mathematical signature of the point source.
 
 ### 3. Python Visualization
 

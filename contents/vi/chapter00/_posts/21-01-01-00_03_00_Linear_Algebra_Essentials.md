@@ -13,9 +13,9 @@ lesson_type: required
 
 Nếu bạn từng ngạc nhiên khi thấy không gian nghiệm của phương trình vi phân tuyến tính bậc $$n$$ giống hệt không gian vector $$\mathbb{R}^n$$, thì đó không hề là sự trùng hợp! Đại số tuyến tính không chỉ là công cụ tính định thức—nó chính là **bộ khung kiến trúc** của mọi phương trình vi phân tuyến tính, từ nguyên lý chồng chất đến phương pháp trị riêng–vector riêng giải hệ phương trình.
 
-## Kiến thức cần nhớ: Bốn trụ cột Đại số Tuyến tính trong PTVP
+## Kiến thức cần nhớ: Bốn phần chính Đại số Tuyến tính trong PTVP
 
-![Đại số Tuyến tính Cốt lõi]({{ site.imgurl }}/chapter_img/chapter00/03_00_linear_algebra_essentials.svg)
+![Đại số Tuyến tính Chính]({{ site.imgurl }}/chapter_img/chapter00/03_00_linear_algebra_essentials.svg)
 
 1. **Không gian vector, Độc lập tuyến tính & Cơ sở**:
    Tập nghiệm của PTVP tuyến tính thuần nhất cấp $$n$$ là một không gian vector $$n$$ chiều; tìm nghiệm tổng quát thực chất là tìm một **cơ sở gồm $$n$$ nghiệm độc lập tuyến tính**.
@@ -27,7 +27,7 @@ Nếu bạn từng ngạc nhiên khi thấy không gian nghiệm của phương 
    Dọc theo hướng vector riêng $$\mathbf{v}$$, tác động phức tạp của ma trận $$A$$ thu gọn thành phép nhân vô hướng đơn giản $$A\mathbf{v} = \lambda \mathbf{v}$$, giúp giải tách biến hệ $$\mathbf{x}' = A\mathbf{x}$$ ngay lập tức.
 
 ## Mục tiêu
-Bài học này giúp sinh viên củng cố các kiến thức cốt lõi của đại số tuyến tính gồm trị riêng, vector riêng, phép chéo hóa và dạng toàn phương. Qua đó, sinh viên hiểu cách đại số tuyến tính cung cấp ngôn ngữ để giải và phân tích hệ phương trình vi phân tuyến tính, cũng như đánh giá tính ổn định của hệ thông qua phổ của ma trận hệ số.
+Bài học này giúp sinh viên củng cố các kiến thức phần chính của đại số tuyến tính gồm trị riêng, vector riêng, phép chéo hóa và dạng toàn phương. Qua đó, sinh viên hiểu cách đại số tuyến tính cung cấp ngôn ngữ để giải và phân tích hệ phương trình vi phân tuyến tính, cũng như đánh giá tính ổn định của hệ thông qua phổ của ma trận hệ số.
 
 ## Kiến thức nền
 Sinh viên cần nắm vững các phép toán ma trận cơ bản (cộng, nhân, tìm ma trận nghịch đảo), khái niệm không gian vector và cơ sở, cùng cách giải hệ phương trình tuyến tính bằng phép khử Gauss. Kiến thức về định thức và hạng ma trận cũng cần thiết.

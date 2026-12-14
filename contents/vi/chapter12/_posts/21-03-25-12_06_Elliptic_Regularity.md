@@ -14,7 +14,7 @@ lesson_type: required
 
 Định lý Lax–Milgram mới chỉ hứa hẹn rằng nghiệm yếu $$u$$ nằm trong $$H^1(\Omega)$$—một không gian vẫn chứa đầy những hàm gãy khúc không có đạo hàm bậc hai! Vậy làm sao ta biết khi nguồn $$f$$ trơn thì nghiệm $$u$$ thực sự là nghiệm cổ điển $$C^2$$, thậm chí trơn vô hạn $$C^\infty$$? Câu trả lời nằm ở phép màu của **Tính Trơn Elliptic (Elliptic Regularity)**: toán tử elliptic bậc hai luôn **tặng thêm đúng 2 bậc đạo hàm** cho nghiệm so với vế phải $$f$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Lý thuyết Tính Trơn Elliptic
+## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Tính Trơn Elliptic
 
 1. **Quy tắc "Tăng 2 bậc đạo hàm" ($$f \in H^k \implies u \in H^{k+2}$$)**:
    Với toán tử elliptic đều bậc hai có hệ số trơn và miền có biên trơn, nếu $$f \in L^2$$ thì $$u \in H^2$$; nếu $$f \in H^k$$ thì $$u \in H^{k+2}$$—và nếu $$f \in C^\infty$$ thì $$u \in C^\infty$$!
@@ -27,7 +27,7 @@ lesson_type: required
 
 ## Mục tiêu
 
-Bài học này giải thích hiện tượng tính chính quy (regularity) của phương trình elliptic: khi dữ liệu và miền đủ tốt, nghiệm yếu thực tế trơn hơn mức dự kiến ban đầu. Sau bài học, sinh viên cần nắm trực giác về tác dụng làm trơn của toán tử elliptic, phân biệt tính chính quy bên trong miền và tính chính quy tới tận biên, và hiểu vì sao tính chính quy là cầu nối từ nghiệm yếu sang nghiệm cổ điển.
+Bài học này giải thích hiện tượng tính chính quy (regularity) của phương trình elliptic: khi dữ liệu và miền đủ tốt, nghiệm yếu thực tế trơn hơn mức dự kiến ban đầu. Sau bài học, sinh viên cần nắm trực giác về tác dụng làm trơn của toán tử elliptic, phân biệt tính chính quy bên trong miền và tính chính quy tới tận biên, và hiểu vì sao tính chính quy nối giữa nghiệm yếu sang nghiệm cổ điển.
 
 ## Kiến thức nền
 

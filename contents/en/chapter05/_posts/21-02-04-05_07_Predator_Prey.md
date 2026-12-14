@@ -14,7 +14,7 @@ During World War I, commercial fishing in the Adriatic Sea collapsed due to nava
 
 ## Key ideas: Four Surprises Inside the Lotka–Volterra Model
 
-Four analytical properties make the classic Lotka–Volterra system $$x' = x(\alpha - \beta y),\; y' = y(-\gamma + \delta x)$$ a cornerstone of nonlinear ODEs:
+Four analytical properties make the classic Lotka–Volterra system $$x' = x(\alpha - \beta y),\; y' = y(-\gamma + \delta x)$$ a basis of nonlinear ODEs:
 
 1. **Two Equilibria (Extinction Saddle vs. Coexistence Center):** The origin $$(0, 0)$$ is a saddle (prey grow exponentially along $$y = 0$$, predators starve along $$x = 0$$), while the interior coexistence point $$(x^*, y^*) = (\gamma/\delta,\; \alpha/\beta)$$ has purely imaginary Jacobian eigenvalues $$\lambda = \pm i\sqrt{\alpha\gamma}$$.
 2. **Exact First Integral (Conserved Quantity $$H(x,y)$$):** Because $$(x^*, y^*)$$ is a non-hyperbolic linear center, linearization alone cannot prove closed orbits! Dividing $$\frac{dy}{dx} = \frac{y(-\gamma + \delta x)}{x(\alpha - \beta y)}$$ separates variables and yields the exact conserved quantity

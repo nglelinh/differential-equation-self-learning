@@ -148,7 +148,7 @@ Giữ cố định chuỗi thao tác: ký hiệu $$ Y(s) $$, thay công thức �
 Yêu cầu sinh viên so sánh khối lượng tính toán đại số giữa Laplace và phương pháp cổ điển trên cùng một bài toán, hoặc thử giải trước một bài có vế phải gián đoạn.
 
 ## Tóm tắt dễ nhớ
-Giải IVP bằng biến đổi Laplace chuyển bài toán vi phân thành phương trình đại số cho $$ Y(s) $$, trong đó đạo hàm thành đa thức theo $$ s $$ gắn sẵn điều kiện đầu. Quy trình cốt lõi: biến đổi hai vế, giải $$ Y(s) $$, tách phân thức đơn và biến đổi ngược.
+Giải IVP bằng biến đổi Laplace chuyển bài toán vi phân thành phương trình đại số cho $$ Y(s) $$, trong đó đạo hàm thành đa thức theo $$ s $$ gắn sẵn điều kiện đầu. Quy trình chính: biến đổi hai vế, giải $$ Y(s) $$, tách phân thức đơn và biến đổi ngược.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

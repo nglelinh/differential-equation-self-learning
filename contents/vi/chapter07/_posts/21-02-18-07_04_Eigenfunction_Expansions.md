@@ -21,7 +21,7 @@ Một khi hệ hàm riêng $$\{\phi_n(x)\}$$ đã lập thành một "hệ trụ
    Vì $$L[\phi_n] = \lambda_n w \phi_n$$, phương trình $$L[y] - \mu w y = f$$ biến thành $$(\lambda_n - \mu) a_n = b_n \implies a_n = \frac{b_n}{\lambda_n - \mu}$$!
 3. **Cộng hưởng & Điều kiện Fredholm Alternative**:
    Khi $$\mu = \lambda_k$$ (trùng trị riêng): nếu $$b_k \neq 0$$ → **vô nghiệm** (cộng hưởng phá hủy); nếu $$b_k = 0$$ (tức $$f \perp \phi_k$$) → **vô số nghiệm**!
-4. **Cầu nối trực tiếp tới Chuỗi Fourier**:
+4. **Liên kết trực tiếp tới Chuỗi Fourier**:
    Chuỗi sin và cosin Fourier ở Chương 8 đơn giản chỉ là trường hợp riêng của khai triển hàm riêng với $$L[y] = -y''$$!
 
 ## Mục tiêu

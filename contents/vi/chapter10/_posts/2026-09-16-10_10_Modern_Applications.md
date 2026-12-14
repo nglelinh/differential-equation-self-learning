@@ -12,7 +12,7 @@ lesson_type: optional
 
 Làm sao các nhà địa chất biết bên dưới lớp đất đá sâu 5 km có túi dầu, mỏ địa nhiệt hay đứt gãy động đất mà không thể đào cả thành phố lên? Họ tạo một xung chấn nhỏ trên mặt đất, ghi lại tiếng vang bằng hàng nghìn cảm biến (*geophones*), rồi giải bài toán ngược **Full Waveform Inversion (FWI)** trên phương trình sóng $$u_{tt} = c(x, z)^2 \nabla^2 u$$—và ngày nay kết hợp với **mạng nơ-ron lan truyền sóng** để dựng bản đồ lòng đất nhanh gấp hàng chục lần!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Ảnh Địa chấn & Lan truyền Sóng Nơ-ron
+## Kiến thức cần nhớ: Bốn phần chính của Ảnh Địa chấn & Lan truyền Sóng Nơ-ron
 
 ![Phương trình Sóng trong Địa chấn, Âm học & PINN]({{ site.imgurl }}/chapter_img/modern_apps/ma_10_wave_pinn.svg)
 
@@ -55,7 +55,7 @@ Giả sử lớp đất mặt có vận tốc sóng $$c_1 = 2.000\text{ m/s}$$. 
   $$d = \frac{c_1 t}{2} = \frac{2.000 \times 1{,}6}{2} = \mathbf{1.600\text{ m}} \quad (1{,}6\text{ km}).$$
 Nếu cảm biến thứ hai đặt cách nguồn $$x = 2.400\text{ m}$$ thu được sóng phản xạ tại $$t_2 = 2{,}0\text{ s}$$, theo Pythagoras $$\sqrt{(x/2)^2 + d^2} = \frac{c_1 t_2}{2} \implies \sqrt{1200^2 + 1600^2} = 2000 = \frac{2000 \times 2{,}0}{2}$$ — cho phép đồng thời ước lượng **cả độ sâu $$d$$ lẫn vận tốc $$c_1$$** mà chưa biết trước!
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Đường đặc trưng và miền phụ thuộc
 

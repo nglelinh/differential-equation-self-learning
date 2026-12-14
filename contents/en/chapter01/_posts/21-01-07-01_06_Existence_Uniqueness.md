@@ -12,7 +12,7 @@ lesson_type: required
 
 Isaac Newton built classical mechanics on a bold philosophical faith: if you know the exact state of a system right now, the laws of physics uniquely determine its entire future. Yet mathematically, that faith can *fail*! The innocent-looking equation $$y' = 3y^{2/3},\; y(0) = 0$$ admits infinitely many distinct futures from the exact same starting point. The Picard–Lindelöf theorem draws the razor-sharp boundary between deterministic predictability and non-uniqueness.
 
-## Key ideas: Four Pillars of Picard–Lindelöf Theory
+## Key ideas: Four Main parts of Picard–Lindelöf Theory
 
 Understanding *why* existence and uniqueness hold requires connecting four analytical concepts:
 
@@ -134,7 +134,7 @@ Consider $$ y'=y^{1/3},\qquad y(0)=0 $$. Here $$ f(y)=y^{1/3} $$ is continuous b
 
 ### Example 3: Why crossing is impossible under uniqueness
 
-Suppose two solutions of the same initial value problem met at one point. Then using that point as a new initial condition would create two distinct solutions through the same starting point, contradicting uniqueness. This geometric argument is simple and very powerful.
+Suppose two solutions of the same initial value problem met at one point. Then using that point as a new initial condition would create two distinct solutions through the same starting point, contradicting uniqueness. This geometric argument is simple and very useful.
 
 ### Example 4: Local versus global existence
 

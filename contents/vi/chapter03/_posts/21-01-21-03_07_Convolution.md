@@ -12,7 +12,7 @@ lesson_type: required
 
 Biến đổi Laplace bảo toàn phép cộng, nhưng **tuyệt đối không** bảo toàn phép nhân thông thường: $$\mathcal{L}\{f \cdot g\} \ne F(s)G(s)$$! Vậy phép toán nào trong miền thời gian tương ứng với phép nhân $$F(s)G(s)$$ trong miền Laplace? Câu trả lời là một phép toán trung tâm của toàn bộ giải tích, xử lý tín hiệu và mạng nơ-ron tích chập (CNN): **phép Tích chập (Convolution)** $$(f * g)(t) = \int_0^t f(\tau)g(t - \tau)\,d\tau$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Định lý Tích chập
+## Kiến thức cần nhớ: Bốn phần chính của Định lý Tích chập
 
 1. **Định nghĩa & Ý nghĩa vật lý ("Bộ nhớ của hệ")**:
    $$(f * g)(t) = \int_0^t f(\tau)g(t - \tau)\,d\tau$$ cộng dồn ảnh hưởng của mọi ngoại lực $$g(\tau)$$ trong quá khứ ($$0 \le \tau \le t$$), mỗi lực được nhân trọng số bởi đáp ứng xung $$f(t - \tau)$$ sau khoảng thời gian trôi qua $$t - \tau$$.
@@ -24,7 +24,7 @@ Biến đổi Laplace bảo toàn phép cộng, nhưng **tuyệt đối không**
    Phương trình dạng $$y(t) + \int_0^t k(t - \tau)y(\tau)\,d\tau = g(t)$$ lập tức trở thành phương trình đại số $$Y(s) + K(s)Y(s) = G(s)$$ trong miền Laplace!
 
 ## Mục tiêu
-Bài học này giúp sinh viên hiểu tích chập như phép cộng dồn đáp ứng của một hệ tuyến tính đối với toàn bộ lịch sử đầu vào, nắm vững và vận dụng định lý $$ \mathcal{L}\{f*g\}=FG $$, đồng thời thấy vai trò cầu nối của tích chập giữa phương trình vi phân, đáp ứng xung và lý thuyết hệ thống.
+Bài học này giúp sinh viên hiểu tích chập như phép cộng dồn đáp ứng của một hệ tuyến tính đối với toàn bộ lịch sử đầu vào, nắm vững và vận dụng định lý $$ \mathcal{L}\{f*g\}=FG $$, đồng thời thấy vai trò liên kết của tích chập giữa phương trình vi phân, đáp ứng xung và lý thuyết hệ thống.
 
 ## Kiến thức nền
 Sinh viên cần nắm biến đổi Laplace, hàm delta, hàm bước Heaviside và ý tưởng đáp ứng xung. Kỹ năng đổi thứ tự tích phân hữu ích khi chứng minh, nhưng bài học có thể tiếp cận tự nhiên từ trực giác hệ thống trước rồi mới đi vào công thức.
@@ -198,7 +198,7 @@ plt.show()
 
 Cho $$ f(t)=1 $$ và $$ g(t)=e^{-t} $$. Tích chập tương ứng là
 $$ (f*g)(t)=\int_0^t e^{-(t-\tau)}\,d\tau=1-e^{-t}. $$
-Theo góc nhìn hệ thống, khi đầu vào là bước đơn vị và đáp ứng xung suy giảm theo hàm mũ, đầu ra không nhảy tức thời lên 1 mà tăng tiệm cận dần về 1.
+Theo cách nhìn hệ thống, khi đầu vào là bước đơn vị và đáp ứng xung suy giảm theo hàm mũ, đầu ra không nhảy tức thời lên 1 mà tăng tiệm cận dần về 1.
 
 ### 6. Phân tầng độ khó
 

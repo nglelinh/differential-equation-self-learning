@@ -108,7 +108,7 @@ Thay vì đưa công thức để học thuộc ngay, hãy dẫn dắt từ ý t
 
 Hàm hằng, hàm lượng giác đơn, hàm lẻ và hàm chẵn là những ví dụ khởi đầu hiệu quả.
 
-### Bước 4: Diễn giải hệ số theo góc nhìn phổ
+### Bước 4: Diễn giải hệ số theo cách nhìn phổ
 
 Đây là bước chuyển từ tính toán thuần túy sang ý nghĩa vật lý và phân tích tín hiệu.
 

@@ -24,7 +24,7 @@ Students should know test functions $$ C_c^\infty(\Omega) $$, weak derivatives, 
 
 ## Key ideas: Laurent Schwartz's Theory of Distributions
 
-Four pillars make distributions the universal language of modern linear PDEs:
+Four main parts make distributions the universal language of modern linear PDEs:
 
 1. **Test Function Space $$\mathcal{D}(\Omega) = C_c^\infty(\Omega)$$:** Equipped with convergence in a fixed compact support (uniform convergence of all derivatives), $$\mathcal{D}(\Omega)$$ serves as the ultra-smooth probe space against which rough objects are measured.
 2. **Distributions $$\mathcal{D}'(\Omega)$$ as Dual Functionals:** A distribution $$T \in \mathcal{D}'(\Omega)$$ is a continuous linear functional $$\varphi \mapsto \langle T, \varphi \rangle$$. Every $$f \in L^1_{\text{loc}}$$ embeds as a regular distribution $$\langle T_f, \varphi \rangle = \int f\varphi$$, alongside singular objects like $$\langle \delta_{x_0}, \varphi \rangle = \varphi(x_0)$$.
@@ -148,7 +148,7 @@ Let $$ H(x) $$ be the Heaviside step function. In the distributional sense, $$ H
 
 ### Example 4: Why distributions extend weak derivatives
 
-If $$ u=\lvert x\rvert $$, then its first distributional derivative is the sign function, which is locally integrable. So in this case the distributional derivative is also a weak derivative. This is the exact bridge between the two notions.
+If $$ u=\lvert x\rvert $$, then its first distributional derivative is the sign function, which is locally integrable. So in this case the distributional derivative is also a weak derivative. This is the exact link between the two notions.
 
 ## Conceptual Questions
 

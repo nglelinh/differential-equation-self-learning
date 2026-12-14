@@ -19,7 +19,7 @@ Four key principles make step-function problems systematic and error-free:
 1. **Heaviside Step & Window Pulses:** Defining $$u_c(t) = 0$$ for $$t < c$$ and $$1$$ for $$t \ge c$$, the difference $$u_a(t) - u_b(t)$$ is an exact rectangular "window" that turns on at $$t = a$$ and off at $$t = b$$, allowing any piecewise function to be written on one line.
 2. **Second Shifting Theorem (Time Delay $$\leftrightarrow$$ Exponential Factor):**
    $$\mathcal{L}\bigl\{u_c(t)\,f(t - c)\bigr\} = e^{-cs}F(s), \qquad \mathcal{L}^{-1}\bigl\{e^{-cs}F(s)\bigr\} = u_c(t)\,f(t - c).$$
-   Crucial alignment rule: before transforming $$u_c(t)\,g(t)$$, you **must** rewrite $$g(t)$$ in terms of $$(t - c)$$ (or use the equivalent form $$\mathcal{L}\{u_c(t)g(t)\} = e^{-cs}\mathcal{L}\{g(t + c)\}$$)!
+   Important alignment rule: before transforming $$u_c(t)\,g(t)$$, you **must** rewrite $$g(t)$$ in terms of $$(t - c)$$ (or use the equivalent form $$\mathcal{L}\{u_c(t)g(t)\} = e^{-cs}\mathcal{L}\{g(t + c)\}$$)!
 3. **Physical Causality:** In the inverse transform $$u_c(t)\,f(t - c)$$, the system feels *zero* effect from the delayed switch before $$t = c$$, and at $$t = c$$ the response starts fresh from elapsed time $$\tau = t - c$$.
 4. **Continuity Across Switches:** For a second-order ODE with a jump discontinuity in $$g(t)$$, the solution $$y(t)$$ and its velocity $$y'(t)$$ remain **continuous** across $$t = c$$; only the acceleration $$y''(t)$$ jumps!
 
@@ -41,7 +41,7 @@ $$y'' + y = u_1(t) - u_4(t), \qquad y(0) = 0, \quad y'(0) = 0.$$
    - For $$0 \le t < 1$$: $$y(t) = 0$$ (at rest before the pulse arrives).
    - For $$1 \le t < 4$$: $$y(t) = 1 - \cos(t - 1)$$ (oscillates between $$0$$ and $$2$$ around the shifted equilibrium $$1$$).
    - For $$t \ge 4$$: $$y(t) = \cos(t - 4) - \cos(t - 1)$$ (the constant $$1$$ cancels and the oscillator rings freely forever!).
-   Check at $$t = 4$$: from the left $$1 - \cos 3$$; from the right $$\cos 0 - \cos 3 = 1 - \cos 3$$—both $$y$$ and $$y'$$ match seamlessly!
+   Check at $$t = 4$$: from the left $$1 - \cos 3$$; from the right $$\cos 0 - \cos 3 = 1 - \cos 3$$—both $$y$$ and $$y'$$ match smoothly!
 
 ## Learning Objectives
 This lesson helps students use the Heaviside step function to model signals that suddenly turn on/off, understand the time-shifting theorem in Laplace, and solve problems with piecewise forcing without manually dividing the solution into intervals.

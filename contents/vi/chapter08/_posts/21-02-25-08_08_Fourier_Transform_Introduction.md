@@ -14,7 +14,7 @@ lesson_type: optional
 
 Chuỗi Fourier chỉ xử lý được các hàm **tuần hoàn** trên đoạn hữu hạn $$[-L, L]$$, nơi phổ tần số rời rạc thành từng vạch $$\omega_n = n\pi/L$$. Nhưng thế giới thực đầy rẫy những tín hiệu **không tuần hoàn**—một tiếng vỗ tay, một xung ánh sáng laser, hay nhiệt độ trên một thanh dài vô hạn $$(-\infty, +\infty)$$. Khi cho chu kỳ $$L \to \infty$$, khoảng cách giữa các vạch phổ $$\Delta\omega = \pi/L \to 0$$, tổng rời rạc biến thành tích phân liên tục—và **Biến đổi Fourier (Fourier Transform)** ra đời!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Biến đổi Fourier
+## Kiến thức cần nhớ: Bốn phần chính của Biến đổi Fourier
 
 1. **Cặp Biến đổi Fourier thuận và ngược**:
    $$\hat{f}(\omega) = \int_{-\infty}^{\infty} f(t) e^{-i\omega t}\,dt, \qquad f(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty} \hat{f}(\omega) e^{i\omega t}\,d\omega.$$
@@ -94,7 +94,7 @@ Nhắc lại phổ rời rạc và hệ mode $$ e^{inx} $$.
 
 ### Bước 2: Hình dung quá trình chu kỳ tiến ra vô hạn
 
-Đây là trực giác cốt lõi giải thích bước chuyển từ tổng rời rạc sang tích phân.
+Đây là trực giác chính giải thích bước chuyển từ tổng rời rạc sang tích phân.
 
 ### Bước 3: Nắm các tính chất cơ bản
 
@@ -170,7 +170,7 @@ Tính chất này giữ vai trò nền tảng trong lọc tín hiệu và trong 
 
 ### Hỗ trợ sinh viên còn gặp khó khăn
 
-Nên tập trung vào trực giác phổ liên tục và hai tính chất cốt lõi: đạo hàm trở thành phép nhân, tích chập trở thành tích. Không cần đi quá sâu vào các điều kiện tồn tại kỹ thuật ở bước tiếp cận đầu tiên.
+Nên tập trung vào trực giác phổ liên tục và hai tính chất chính: đạo hàm trở thành phép nhân, tích chập trở thành tích. Không cần đi quá sâu vào các điều kiện tồn tại kỹ thuật ở bước tiếp cận đầu tiên.
 
 ### Thử thách cho sinh viên khá giỏi
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Bạn không bao giờ cần tính lại tích phân $$\int_0^\infty e^{-st}f(t)\,dt$$ từ đầu mỗi khi giải bài toán thực tế—cũng như bạn không chứng minh lại bảng cửu chương mỗi khi nhân hai số! Chỉ cần nắm chắc **6 công thức hạt giống** ($$1, t^n, e^{at}, \cos\omega t, \sin\omega t, \cosh/\sinh$$) kết hợp với hai quy tắc dịch chuyển và đạo hàm theo $$s$$, bạn có thể đọc ngay biến đổi Laplace của hàng trăm tổ hợp hàm sơ cấp trong tích tắc.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bảng Biến đổi Hàm Sơ cấp
+## Kiến thức cần nhớ: Bốn phần chính của Bảng Biến đổi Hàm Sơ cấp
 
 1. **Họ lũy thừa $$t^n$$ & Hàm Gamma**:
    $$\mathcal{L}\{t^n\} = \frac{n!}{s^{n+1}}$$ ($$s > 0$$); với số mũ thực $$p > -1$$, công thức tổng quát dùng hàm Gamma: $$\mathcal{L}\{t^p\} = \frac{\Gamma(p+1)}{s^{p+1}}$$.
@@ -140,7 +140,7 @@ Cung cấp bảng tóm tắt ba cột gồm "hàm gốc", "công thức" và "qu
 Yêu cầu sinh viên chứng minh công thức của $$ t^n $$ bằng quy nạp hoặc dùng phép lấy đạo hàm theo tham số từ $$ \mathcal{L}\{1\} $$ để suy ra các công thức mới.
 
 ## Tóm tắt dễ nhớ
-Thay vì học thuộc rời rạc, hãy nhớ ba quy luật cốt lõi: hằng và đa thức cho lũy thừa của $$ 1/s $$, hàm mũ làm dịch chuyển biến $$ s $$, còn sin-cos tạo ra mẫu bậc hai $$ s^2+b^2 $$.
+Thay vì học thuộc rời rạc, hãy nhớ ba quy luật chính: hằng và đa thức cho lũy thừa của $$ 1/s $$, hàm mũ làm dịch chuyển biến $$ s $$, còn sin-cos tạo ra mẫu bậc hai $$ s^2+b^2 $$.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

@@ -53,7 +53,7 @@ Given a symbol $$ a(x,\xi) $$, the associated pseudo-differential operator is fo
 
 ## Why the Definition Matters
 
-This definition is the bridge between phase-space description and operator action. Everything that follows in the chapter depends on understanding this construction.
+This definition is the link between phase-space description and operator action. Everything that follows in the chapter depends on understanding this construction.
 
 It also explains why pseudo-differential operators are often nonlocal in physical space, even though they remain highly structured in frequency space.
 

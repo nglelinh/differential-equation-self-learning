@@ -20,18 +20,18 @@ Khi các nhà toán học thế kỷ 18–19 giải bài toán dao động màng
 3. **Bessel (1824) & Thiên văn học / Hình học trụ**:
    Xuất phát từ bài toán quỹ đạo hành tinh Kepler rồi tỏa sáng trong bài toán dẫn nhiệt và màng trống hình trụ, hàm Bessel $$J_\nu(x)$$ là "hàm sin/cosin của tọa độ trụ".
 4. **Fuchs & Frobenius (1873) — Lý thuyết điểm kỳ dị chính quy**:
-   Đặt nền móng chặt chẽ phân biệt điểm thường, điểm kỳ dị chính quy và điểm kỳ dị bất thường trên mặt phẳng phức, thống nhất toàn bộ kho tàng hàm đặc biệt vào một phương pháp duy nhất.
+   Xây dựng cơ sở chặt chẽ phân biệt điểm thường, điểm kỳ dị chính quy và điểm kỳ dị bất thường trên mặt phẳng phức, thống nhất toàn bộ kho tàng hàm đặc biệt vào một phương pháp duy nhất.
 
 ## Mục tiêu
 Bài học này trình bày lịch sử hình thành của phương pháp chuỗi lũy thừa, phương pháp Frobenius và các hàm đặc biệt cổ điển. Qua đó, sinh viên thấy Chương 06 là giai đoạn phương trình vi phân bắt đầu tự định nghĩa những họ hàm mới cho riêng mình.
 
 ## Kiến thức nền
-Sinh viên nên nắm các phương pháp giải chuỗi và các phương trình tiêu biểu của Chương 06. Góc nhìn lịch sử ở đây giúp giải thích vì sao các hàm Bessel, Legendre, Hermite, Laguerre và những họ liên quan lại trở thành công cụ quen thuộc của vật lý toán.
+Sinh viên nên nắm các phương pháp giải chuỗi và các phương trình tiêu biểu của Chương 06. Cách nhìn lịch sử ở đây giúp giải thích vì sao các hàm Bessel, Legendre, Hermite, Laguerre và những họ liên quan lại trở thành công cụ quen thuộc của vật lý toán.
 
 ## Câu chuyện mở màn
 Tại Königsberg vào đầu thế kỷ XIX, Friedrich Bessel đối mặt với những bài toán mà các hàm sơ cấp không còn đủ khả năng biểu diễn: tính toán quỹ đạo, quang học và các hiện tượng có đối xứng tròn xuất hiện liên tục trong thiên văn học lẫn vật lý. Vấn đề đặt ra rất rõ: ta viết được phương trình vi phân mô tả hiện tượng, nhưng nghiệm của nó không thể biểu diễn bằng đa thức, hàm mũ hay hàm lượng giác quen thuộc.
 
-Lối thoát là xây dựng nghiệm từng hệ số một. Với phương trình dạng $$x^2 y'' + x y' + x^2 y = 0$$, khi giả sử $$y = a_0 + a_1x + a_2x^2 + \cdots$$ rồi thay vào phương trình, các hệ số bị ràng buộc bởi một hệ thức truy hồi có cấu trúc chặt chẽ. Từ đó xuất hiện một họ hàm mới, về sau mang tên hàm Bessel. Ví dụ này thể hiện tư tưởng cốt lõi của Chương 06: phương trình vi phân không chỉ được giải bằng các hàm sẵn có, mà còn tự sinh ra những lớp hàm mới.
+Lối thoát là xây dựng nghiệm từng hệ số một. Với phương trình dạng $$x^2 y'' + x y' + x^2 y = 0$$, khi giả sử $$y = a_0 + a_1x + a_2x^2 + \cdots$$ rồi thay vào phương trình, các hệ số bị ràng buộc bởi một hệ thức truy hồi có cấu trúc chặt chẽ. Từ đó xuất hiện một họ hàm mới, về sau mang tên hàm Bessel. Ví dụ này thể hiện tư tưởng phần chính của Chương 06: phương trình vi phân không chỉ được giải bằng các hàm sẵn có, mà còn tự sinh ra những lớp hàm mới.
 
 ### Giải thích: Khai triển làm từng bước đa thức Legendre $$P_0, P_1, P_2$$ từ công thức sinh thế năng hấp dẫn
 
@@ -65,7 +65,7 @@ Câu chuyện bắt đầu từ chuỗi lũy thừa (power series) — một cô
 ## Những bước ngoặt của câu chuyện
 1. **Ôn tập chuỗi lũy thừa.** Khai triển nhị thức tổng quát của Newton và định lý Taylor đưa chuỗi vô hạn thành công cụ trung tâm của giải tích; Euler sau đó vận dụng chúng rộng rãi trong nhiều bài toán phân tích.
 2. **Nghiệm chuỗi quanh điểm thường.** Khi khái niệm tính giải tích được làm rõ, việc giải phương trình vi phân bằng cách đồng nhất hệ số trở thành một phương pháp chặt chẽ thay vì thủ thuật rời rạc.
-3. **Phương trình Euler.** Phương trình Cauchy–Euler phản ánh tính bất biến tỷ lệ và xuất hiện tự nhiên trong các bài toán có nghiệm dạng lũy thừa, đóng vai trò cầu nối giữa phương pháp đại số và cấu trúc giải tích.
+3. **Phương trình Euler.** Phương trình Cauchy–Euler phản ánh tính bất biến tỷ lệ và xuất hiện tự nhiên trong các bài toán có nghiệm dạng lũy thừa, nối giữa phương pháp đại số và cấu trúc giải tích.
 4. **Phương pháp Frobenius.** Ferdinand Frobenius hệ thống hóa cách xử lý điểm kỳ dị chính quy, chứng minh rằng ngay cả khi chuỗi lũy thừa thông thường thất bại, chuỗi tổng quát có nhân tử lũy thừa vẫn cho nghiệm hợp lệ.
 5. **Phương trình Bessel.** Nghiên cứu của Friedrich Bessel trong thiên văn học và tính toán quỹ đạo dẫn đến các hàm sau này xuất hiện phổ biến trong bài toán sóng có đối xứng tròn và trụ.
 6. **Phương trình Legendre.** Đa thức Legendre nảy sinh từ lý thuyết thế năng và cơ học thiên thể, đặc biệt trong tọa độ cầu. Tính trực giao của chúng về sau giữ vai trò trung tâm trong phương trình đạo hàm riêng và khai triển phổ.
@@ -73,7 +73,7 @@ Câu chuyện bắt đầu từ chuỗi lũy thừa (power series) — một cô
 8. **Ứng dụng vật lý.** Helmholtz, Maxwell, Rayleigh và Schrödinger đều nghiên cứu các bài toán mà hàm đặc biệt là ngôn ngữ tự nhiên của phương pháp tách biến. Các ứng dụng vật lý đã củng cố vững chắc vị trí chuẩn mực của những họ hàm này.
 
 ## Những cảnh đáng nhớ
-Lịch sử nghiệm chuỗi khởi nguồn từ rất sớm. Newton và Taylor đặt nền móng cho khai triển chuỗi trong giải tích, còn Euler mở rộng mạnh mẽ các thao tác chuỗi suốt thế kỷ XVIII. Khi nghiệm đóng không tồn tại, nhà toán học vẫn nắm được hệ thức truy hồi, dãy hệ số và bán kính hội tụ. Công trình năm 1873 của Frobenius về điểm kỳ dị chính quy hoàn thiện khung lý thuyết cổ điển của chương: ngay cả tại nơi chuỗi lũy thừa thông thường không áp dụng được, chuỗi Frobenius vẫn xây dựng được nghiệm.
+Lịch sử nghiệm chuỗi khởi nguồn từ rất sớm. Newton và Taylor làm cơ sở cho khai triển chuỗi trong giải tích, còn Euler mở rộng mạnh mẽ các thao tác chuỗi suốt thế kỷ XVIII. Khi nghiệm đóng không tồn tại, nhà toán học vẫn nắm được hệ thức truy hồi, dãy hệ số và bán kính hội tụ. Công trình năm 1873 của Frobenius về điểm kỳ dị chính quy hoàn thiện khung lý thuyết cổ điển của chương: ngay cả tại nơi chuỗi lũy thừa thông thường không áp dụng được, chuỗi Frobenius vẫn xây dựng được nghiệm.
 
 Từ thiên văn học đến cơ học lượng tử, các họ hàm mang tên riêng bước ra trực tiếp từ những khai triển chuỗi ấy. Bessel và Legendre gắn liền với thiên văn học và lý thuyết thế năng, còn cơ học lượng tử thế kỷ XX tiếp tục mở rộng vai trò trung tâm của các hàm đặc biệt.
 

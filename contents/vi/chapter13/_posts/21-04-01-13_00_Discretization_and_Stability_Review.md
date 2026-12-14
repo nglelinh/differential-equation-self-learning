@@ -115,7 +115,7 @@ Bài toán kiểm thử chuẩn là $$ y'=\lambda y $$ với $$ \operatorname{Re
 
 Áp dụng Euler tiến ta được $$ y_{n+1}=(1+h\lambda)y_n $$. Hành vi của dãy số bị chi phối bởi hệ số khuếch đại $$ 1+h\lambda $$: nếu $$ \lvert 1+h\lambda\rvert<1 $$, nghiệm số suy giảm; ngược lại, nghiệm số có thể dao động hoặc bùng nổ dù nghiệm thật suy giảm rất êm.
 
-Từ đây rút ra bài học cốt lõi đầu tiên về ổn định số:
+Từ đây rút ra bài học chính đầu tiên về ổn định số:
 
 > Một phương trình vi phân đặt chỉnh vẫn có thể sinh ra hành vi số sai lệch hoàn toàn về định tính nếu bước thời gian và lược đồ không tương thích.
 
@@ -209,9 +209,9 @@ Một lược đồ có thể xấp xỉ đúng phương trình trên từng bư
 
 ### Xem ổn định chỉ là chi tiết kỹ thuật phụ
 
-Tính ổn định là trụ cột trung tâm của giải tích số, quyết định xem thông tin cục bộ có kết nối thành nghiệm dài hạn đáng tin cậy hay không.
+Tính ổn định là phần chính trung tâm của giải tích số, quyết định xem thông tin cục bộ có kết nối thành nghiệm dài hạn đáng tin cậy hay không.
 
-## 9. Cầu Nối Sang Chương 13 Chính
+## 9. Chuyển Sang Chương 13 Chính
 
 Mạch logic của toàn chương có thể tóm gọn trong 5 ý:
 

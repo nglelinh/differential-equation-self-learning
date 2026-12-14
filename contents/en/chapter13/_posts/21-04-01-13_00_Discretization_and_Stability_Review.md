@@ -30,7 +30,7 @@ The aim of this lesson is to make that shift explicit before students meet the f
 
 Students should know initial value problems for ODEs, Taylor expansions, the geometric meaning of derivatives, and the basic idea that exact solutions of many realistic models are unavailable in closed form. No prior stability theory is assumed.
 
-## Key ideas: The Four Pillars of Numerical Discretization
+## Key ideas: The Four Main parts of Numerical Discretization
 
 Every numerical ODE and PDE solver rests on four interlocking concepts:
 

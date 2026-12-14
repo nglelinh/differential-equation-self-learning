@@ -13,7 +13,7 @@ lesson_type: required
 
 Viết từng dòng $$x_1' = a_{11}x_1 + a_{12}x_2 + \dots$$ không chỉ dài dòng mà còn che lấp hoàn toàn cấu trúc hình học của hệ. Khi đưa vào ngôn ngữ **ma trận và ma trận cơ bản (fundamental matrix) $$\Phi(t)$$**, toàn bộ lý thuyết không gian nghiệm $$n$$ chiều, nguyên lý chồng chất, định thức Wronskian và công thức nghiệm cho mọi điều kiện đầu $$\mathbf{x}(t) = \Phi(t)\Phi(t_0)^{-1}\mathbf{x}_0$$ lập tức hiện ra trong suốt như pha lê!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Ma trận & Hệ Tuyến tính
+## Kiến thức cần nhớ: Bốn phần chính của Ma trận & Hệ Tuyến tính
 
 1. **Nguyên lý Chồng chất cho Hệ thuần nhất $$\mathbf{x}' = A(t)\mathbf{x}$$**:
    Tập nghiệm tạo thành không gian vector đúng $$n$$ chiều; nếu $$\mathbf{x}^{(1)}, \dots, \mathbf{x}^{(n)}$$ là $$n$$ nghiệm độc lập tuyến tính thì mọi nghiệm đều viết được dưới dạng $$\mathbf{x}(t) = \Phi(t)\mathbf{c}$$.
@@ -64,7 +64,7 @@ Ma trận $$ A $$ đóng vai trò "quy luật tương tác" của hệ: tại m�
 
 ### Cách nhìn hình ảnh
 
-Trong hệ hai chiều $$ \mathbf{x}'=A\mathbf{x} $$, ma trận $$ A $$ gán cho mỗi điểm $$ \mathbf{x} $$ trên mặt phẳng một vector tiếp tuyến $$ A\mathbf{x} $$, qua đó tạo nên trường vector trên mặt phẳng trạng thái. Đây là cầu nối trực tiếp từ đại số tuyến tính sang hình học pha.
+Trong hệ hai chiều $$ \mathbf{x}'=A\mathbf{x} $$, ma trận $$ A $$ gán cho mỗi điểm $$ \mathbf{x} $$ trên mặt phẳng một vector tiếp tuyến $$ A\mathbf{x} $$, qua đó tạo nên trường vector trên mặt phẳng trạng thái. Đây là liên kết trực tiếp từ đại số tuyến tính sang hình học pha.
 
 ### Cách nhìn hình thức
 
@@ -106,7 +106,7 @@ Tổ hợp tuyến tính của các nghiệm vector của hệ thuần nhất v�
 
 ### Bước 4: Xây dựng ma trận nghiệm cơ bản
 
-Chuẩn bị công cụ cốt lõi dùng xuyên suốt các bài sau của chương.
+Chuẩn bị công cụ chính dùng xuyên suốt các bài sau của chương.
 
 ### Các checkpoint
 

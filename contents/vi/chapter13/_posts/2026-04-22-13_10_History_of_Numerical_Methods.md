@@ -31,7 +31,7 @@ Sinh viên cần nắm các nội dung chính của Chương 13: phương pháp 
 ## Câu chuyện mở màn
 Tại St. Petersburg vào thế kỷ XVIII, Leonhard Euler và các nhà tính toán đương thời đối mặt với một thực tế rõ ràng: phần lớn phương trình vi phân không có công thức nghiệm đóng, trong khi thiên văn học, cơ học và kỹ thuật vẫn cần giá trị số cụ thể. Bài toán đặt ra không phải là chọn giữa đúng hay sai, mà là giữa một công thức lý tưởng nhưng không tính được với một quy trình xấp xỉ có thể thực hiện ngay.
 
-Với phương trình $$y' = y$$ và bước lưới $$h=0.1$$, phương pháp Euler cho quy tắc lặp $$y_{n+1}=y_n + 0.1y_n$$. Xuất phát từ $$y_0=1$$, ta thu được $$y_1=1.1$$, $$y_2=1.21$$ và tiếp tục tiến từng bước theo thời gian. Ví dụ đơn giản này thể hiện tinh thần cốt lõi của Chương 13: thay vì chờ đợi công thức nghiệm tường minh, ta xây dựng thuật toán cập nhật trạng thái theo từng bước rời rạc. Từ đây, lịch sử phương pháp số phát triển thành lịch sử của việc kiểm soát sai số, độ ổn định và cấu trúc xấp xỉ.
+Với phương trình $$y' = y$$ và bước lưới $$h=0.1$$, phương pháp Euler cho quy tắc lặp $$y_{n+1}=y_n + 0.1y_n$$. Xuất phát từ $$y_0=1$$, ta thu được $$y_1=1.1$$, $$y_2=1.21$$ và tiếp tục tiến từng bước theo thời gian. Ví dụ đơn giản này thể hiện tinh thần phần chính của Chương 13: thay vì chờ đợi công thức nghiệm tường minh, ta xây dựng thuật toán cập nhật trạng thái theo từng bước rời rạc. Từ đây, lịch sử phương pháp số phát triển thành lịch sử của việc kiểm soát sai số, độ ổn định và cấu trúc xấp xỉ.
 
 
 ### Giải thích: So sánh trực tiếp 1 bước Euler (1768) và 1 bước RK4 (1901) bằng phép tính tay
@@ -87,13 +87,13 @@ Lịch sử này cũng nhắc nhở rằng một thuật toán tốt phải tôn
 3. Vì sao phương pháp phần tử hữu hạn không chỉ đơn thuần là "một cách rời rạc hóa khác"?
 
 ## Gợi ý trả lời câu hỏi thảo luận
-1. Phương pháp Euler giữ vai trò quan trọng vì nó là cầu nối trực tiếp đầu tiên từ phương trình vi phân liên tục sang thuật toán lặp rời rạc. Cấu trúc đơn giản của nó giúp người học thấy ngay cách đạo hàm được chuyển thành quy tắc tiến thời gian.
+1. Phương pháp Euler giữ vai trò quan trọng vì nó là liên kết trực tiếp đầu tiên từ phương trình vi phân liên tục sang thuật toán lặp rời rạc. Cấu trúc đơn giản của nó giúp người học thấy ngay cách đạo hàm được chuyển thành quy tắc tiến thời gian.
 2. Lý thuyết ổn định là bước tiến lớn vì nó chứng minh rằng không thể đánh giá một phương pháp số chỉ dựa trên sai số cục bộ. Thuật toán còn phải phản ánh trung thực động lực của bài toán, không khuếch đại nhiễu hay tạo dao động giả.
 3. Phương pháp phần tử hữu hạn gắn trực tiếp với dạng yếu biến phân, hình học của miền và cơ chế lắp ghép các hàm cơ sở địa phương thành nghiệm toàn cục. Sự kết hợp giữa giải tích hàm, đại số tuyến tính và khả năng thích ứng với hình học phức tạp làm cho nó trở thành công cụ chủ lực của PDE tính toán.
 
 ## Tóm tắt kiến thức toán học
 - Phương pháp số ra đời từ nhu cầu tính gần đúng nghiệm khi nghiệm đóng không tồn tại hoặc không thuận tiện để tính toán.
-- Nguyên lý cốt lõi là thay quá trình tiến hóa liên tục bằng quy tắc lặp rời rạc có kiểm soát sai số và tính ổn định.
+- Nguyên lý chính là thay quá trình tiến hóa liên tục bằng quy tắc lặp rời rạc có kiểm soát sai số và tính ổn định.
 - Ví dụ tiêu biểu là phương pháp Euler cho $$y' = y$$ với công thức lặp $$y_{n+1}=y_n + hy_n$$.
 
 ## Tài liệu tham khảo

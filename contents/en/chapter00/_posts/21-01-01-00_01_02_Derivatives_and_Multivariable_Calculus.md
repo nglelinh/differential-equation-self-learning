@@ -110,7 +110,7 @@ $$
 \end{pmatrix}
 $$
 
-The Hessian provides information about the curvature of the function and is crucial for:
+The Hessian provides information about the curvature of the function and is important for:
 - Determining the nature of critical points (minimum, maximum, or saddle point)
 - Second-order optimization methods like Newton's method
 

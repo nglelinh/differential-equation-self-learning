@@ -13,7 +13,7 @@ lesson_type: optional
 
 Nếu bạn huấn luyện một mạng nơ-ron thông thường để dự đoán chuyển động con lắc, chỉ sau vài chục chu kỳ, năng lượng dự đoán sẽ tự phình to hoặc tắt lịm—vì mạng không biết gì về định luật bảo toàn năng lượng! **Hamiltonian Neural Networks (HNN)** và **Lagrangian Neural Networks (LNN)** khắc phục triệt để điều này bằng cách nhúng thẳng cấu trúc phương trình vi phân cấp hai bảo toàn năng lượng vào kiến trúc mạng nơ-ron.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Mạng nơ-ron Cấp Hai & Bảo toàn Vật lý
+## Kiến thức cần nhớ: Bốn phần chính của Mạng nơ-ron Cấp Hai & Bảo toàn Vật lý
 
 ![ODE Bậc 2 & Động lực Học sâu (Momentum / Hamiltonian NN)]({{ site.imgurl }}/chapter_img/modern_apps/ma_02_second_order_flow.svg)
 
@@ -58,7 +58,7 @@ Xuất phát từ $$(q_0, p_0) = (1, 0)$$ (năng lượng ban đầu $$H_0 = 0{,
    - $$p_1 = p_0 - h q_0 = -0{,}5$$, $$\;q_1 = q_0 + h p_1 = 1 + 0{,}5(-0{,}5) = 0{,}75$$.
    - Năng lượng sau 1 bước: $$H_1 = \frac{1}{2}(0{,}75^2 + 0{,}5^2) = \mathbf{0{,}40625}$$—nó **dao động bị chặn** quanh $0{,}5$ chứ không bao giờ phình ra vô hạn! Đây là lý do HNN luôn đi cặp với bộ giải symplectic.
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Từ nghiệm đặc trưng đến chế độ dao động học được
 
@@ -117,7 +117,7 @@ Một mô hình học máy bảo toàn cấu trúc cần giữ độ dao động
 
 ## Ứng dụng
 
-Các mô hình Hamiltonian và Lagrangian học từ dữ liệu được sử dụng trong mô phỏng phân tử, cơ học thiên thể, điều khiển robot và phân tích dao động lưới điện. Vấn đề kỹ thuật cốt lõi là độ ổn định trên khoảng thời gian dài: một bộ điều khiển hoặc mô hình thay thế tự tích lũy thêm năng lượng dần theo thời gian sẽ không an toàn khi vận hành. Bài toán nhận dạng mạch RLC là phiên bản điện học của cùng cách tiếp cận này. Các nghiên cứu giai đoạn 2022–2024 cũng bổ sung cho lĩnh vực học máy khoa học (SciML): giả định cấu trúc cấp hai có thể kết hợp với PINN hoặc toán tử nơ-ron để mô hình liên tục thừa hưởng tính chất bảo toàn ngay từ kiến trúc, thay vì chỉ dựa vào thành phần phạt mềm trong hàm mất mát.
+Các mô hình Hamiltonian và Lagrangian học từ dữ liệu được sử dụng trong mô phỏng phân tử, cơ học thiên thể, điều khiển robot và phân tích dao động lưới điện. Vấn đề kỹ thuật chính là độ ổn định trên khoảng thời gian dài: một bộ điều khiển hoặc mô hình thay thế tự tích lũy thêm năng lượng dần theo thời gian sẽ không an toàn khi vận hành. Bài toán nhận dạng mạch RLC là phiên bản điện học của cùng cách tiếp cận này. Các nghiên cứu giai đoạn 2022–2024 cũng bổ sung cho lĩnh vực học máy khoa học (SciML): giả định cấu trúc cấp hai có thể kết hợp với PINN hoặc toán tử nơ-ron để mô hình liên tục thừa hưởng tính chất bảo toàn ngay từ kiến trúc, thay vì chỉ dựa vào thành phần phạt mềm trong hàm mất mát.
 
 ## Thách thức và hướng mở rộng
 

@@ -28,7 +28,7 @@ Một tấm vật liệu ghép từ hai lớp đồng và sắt có hệ số d�
 
 ## Mục tiêu
 
-Bài học này hướng dẫn cách chuyển một PDE cổ điển sang dạng yếu, giải thích vì sao nghiệm yếu là khuôn khổ phù hợp cho nhiều bài toán elliptic, và làm rõ cầu nối trực tiếp tới các định lý tồn tại như Lax–Milgram. Sau bài học, sinh viên cần tự suy ra được dạng yếu cho các bài toán mẫu.
+Bài học này hướng dẫn cách chuyển một PDE cổ điển sang dạng yếu, giải thích vì sao nghiệm yếu là khuôn khổ phù hợp cho nhiều bài toán elliptic, và làm rõ liên kết trực tiếp tới các định lý tồn tại như Lax–Milgram. Sau bài học, sinh viên cần tự suy ra được dạng yếu cho các bài toán mẫu.
 
 ## Kiến thức nền
 
@@ -237,7 +237,7 @@ $$
 
 ## Ghi nhớ nhanh
 
-Nghiệm yếu viết lại PDE dưới dạng đẳng thức tích phân với hàm thử để bài toán vẫn có nghĩa khi nghiệm không đủ trơn. Đây là cầu nối trực tiếp tới không gian Sobolev, nguyên lý năng lượng và phương pháp phần tử hữu hạn.
+Nghiệm yếu viết lại PDE dưới dạng đẳng thức tích phân với hàm thử để bài toán vẫn có nghĩa khi nghiệm không đủ trơn. Đây là liên kết trực tiếp tới không gian Sobolev, nguyên lý năng lượng và phương pháp phần tử hữu hạn.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

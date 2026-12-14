@@ -22,7 +22,7 @@ Students should know Laplace’s equation, Poisson sources, the mean-value prope
 
 ## Key ideas: Operator Learning for Elliptic PDEs
 
-Bridging classical potential theory with modern scientific machine learning rests on four pillars:
+Bridging classical potential theory with modern scientific machine learning rests on four main parts:
 
 1. **Solution Maps as Compact Linear/Nonlinear Operators:** For $$-\nabla \cdot (a(x)\nabla u) = f$$, the inverse map $$f \mapsto u$$ is a smoothing operator gaining two Sobolev derivatives ($$L^2 \to H^2$$), while the coefficient-to-solution map $$a \mapsto u$$ is nonlinear yet smooth on strictly elliptic coefficient sets.
 2. **Fourier Neural Operators (FNOs) and Spectral Multipliers:** Because constant-coefficient elliptic inverses are diagonal in Fourier space, FNO layers parameterize learnable low-frequency spectral weights $$R_k$$ interleaved with pointwise nonlinearities, achieving resolution invariance across grids.

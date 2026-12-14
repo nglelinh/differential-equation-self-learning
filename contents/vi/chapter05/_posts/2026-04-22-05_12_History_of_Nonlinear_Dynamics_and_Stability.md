@@ -53,7 +53,7 @@ Xét con lắc phi tuyến góc lớn có ma sát $$\dot{x} = y,\; \dot{y} = -\s
 ## Mạch truyện lớn
 Lịch sử của chương thường bắt đầu từ Poincaré và bài toán ba vật thể. Ông chỉ ra một thực tế mang tính nền tảng: tồn tại những hệ hoàn toàn xác định nhưng không thể mô tả trọn vẹn bằng công thức nghiệm đóng. Từ đó, hình học định tính, mặt phẳng pha và quỹ đạo trở thành công cụ nghiên cứu trung tâm.
 
-Tiếp nối hướng đi đó, Lyapunov xây dựng ngôn ngữ toán học cho khái niệm ổn định; Andronov và Hopf cho thấy sự thay đổi tham số có thể làm thay đổi toàn bộ cấu trúc động lực của hệ; còn Lorenz và Smale đưa lý thuyết hỗn loạn vào trọng tâm nghiên cứu của thế kỷ XX. Dưới góc nhìn này, Chương 05 không đơn thuần là phần khó vì thiếu công thức nghiệm, mà là nơi phương trình vi phân phản ánh sát hơn nhiều hiện tượng thực tế so với lớp hệ tuyến tính.
+Tiếp nối hướng đi đó, Lyapunov xây dựng ngôn ngữ toán học cho khái niệm ổn định; Andronov và Hopf cho thấy sự thay đổi tham số có thể làm thay đổi toàn bộ cấu trúc động lực của hệ; còn Lorenz và Smale đưa lý thuyết hỗn loạn vào trọng tâm nghiên cứu của thế kỷ XX. Dưới cách nhìn này, Chương 05 không đơn thuần là phần khó vì thiếu công thức nghiệm, mà là nơi phương trình vi phân phản ánh sát hơn nhiều hiện tượng thực tế so với lớp hệ tuyến tính.
 
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Động lực học phi tuyến phát sinh từ những bài toán mà mô hình tuyến tính không thể mô tả thỏa đáng: bài toán ba vật thể trong thiên văn học, dao động tự duy trì trong mạch điện và cơ học, cạnh tranh sinh học, sự lây lan dịch bệnh và đối lưu khí quyển. Poincaré, Lyapunov, van der Pol, Lotka, Volterra, Lorenz cùng nhiều nhà nghiên cứu khác tiếp cận tính phi tuyến vì chính các hiện tượng tự nhiên có bản chất như vậy.
@@ -90,7 +90,7 @@ Chương 05 đánh dấu bước chuyển quan trọng trong tư duy toán học
 3. Vì sao hiện tượng hỗn loạn lại gây bất ngờ về mặt nhận thức dù các phương trình vẫn hoàn toàn xác định?
 
 ## Gợi ý trả lời câu hỏi thảo luận
-1. Cách tiếp cận định tính của Poincaré quan trọng vì với hệ phi tuyến, công thức nghiệm tường minh thường không tồn tại. Ông cho thấy ta vẫn có thể hiểu sâu sắc hành vi của hệ thông qua hình dạng quỹ đạo, cấu trúc điểm cân bằng, chu trình giới hạn và cách các quỹ đạo liên kết với nhau.
+1. Cách tiếp cận định tính của Poincaré quan trọng vì với hệ phi tuyến, công thức nghiệm tường minh thường không tồn tại. Ông cho thấy ta vẫn có thể hiểu rõ hành vi của hệ thông qua hình dạng quỹ đạo, cấu trúc điểm cân bằng, chu trình giới hạn và cách các quỹ đạo liên kết với nhau.
 2. Phương pháp Lyapunov có sức ảnh hưởng lớn vì cho phép chứng minh tính ổn định mà không cần tìm nghiệm tường minh. Điều này chuyển bài toán ổn định từ chỗ phụ thuộc vào khả năng giải đại số sang một lý thuyết tổng quát, áp dụng được cho cơ học, điều khiển và nhiều hệ phức tạp khác.
 3. Hỗn loạn gây bất ngờ vì nó tách biệt hai khái niệm vốn thường bị đồng nhất: tính xác định và khả năng dự báo. Một hệ có thể tuân theo phương trình hoàn toàn xác định, nhưng sai số rất nhỏ trong điều kiện đầu vẫn đủ khiến dự báo dài hạn mất độ chính xác thực tiễn.
 

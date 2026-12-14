@@ -10,9 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-Một mạng nơ-ron huấn luyện bằng sai số $$L^2$$ có thể dự đoán trường nhiệt độ sai lệch chưa tới $$1\%$$ về giá trị, nhưng khi kỹ sư lấy đạo hàm để tính **dòng nhiệt** $$-k\nabla u$$ hay **ứng suất cơ học**, kết quả lại rung lắc hỗn loạn và sai hàng trăm phần trăm! Giải pháp của học máy khoa học hiện đại (Sobolev Training & Neural Operators trong $$H^s$$) quay trở về đúng trực giác cốt lõi của Chương 12: muốn xấp xỉ vật lý trung thực, ta phải đo sai số trong **chuẩn Sobolev $$H^1$$** chứ không chỉ chuẩn $$L^2$$!
+Một mạng nơ-ron huấn luyện bằng sai số $$L^2$$ có thể dự đoán trường nhiệt độ sai lệch chưa tới $$1\%$$ về giá trị, nhưng khi kỹ sư lấy đạo hàm để tính **dòng nhiệt** $$-k\nabla u$$ hay **ứng suất cơ học**, kết quả lại rung lắc hỗn loạn và sai hàng trăm phần trăm! Giải pháp của học máy khoa học hiện đại (Sobolev Training & Neural Operators trong $$H^s$$) quay trở về đúng trực giác phần chính của Chương 12: muốn xấp xỉ vật lý trung thực, ta phải đo sai số trong **chuẩn Sobolev $$H^1$$** chứ không chỉ chuẩn $$L^2$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Học Toán tử trong Không gian Sobolev
+## Kiến thức cần nhớ: Bốn phần chính của Học Toán tử trong Không gian Sobolev
 
 ![Không gian Sobolev & Hội tụ của Mạng Nơ-ron Vật lý]({{ site.imgurl }}/chapter_img/modern_apps/ma_12_sobolev_pinn.svg)
 
@@ -57,7 +57,7 @@ Giả sử sai số dự đoán của mạng nơ-ron trên $$[0, 2\pi]$$ là m�
 2. **Đo phần đạo hàm $$e'(x) = 1{,}00\cos(100x)$$ trong $$H^1$$**:
    $$\|e'\|_{L^2}^2 = \int_0^{2\pi} \cos^2(100x)\,dx = \pi \approx \mathbf{3{,}1416} \quad (\|e'\|_{L^2} \approx 1{,}772).$$
    Chỉ vì tần số $$k = 100$$, bình phương sai số đạo hàm lớn gấp **$10.000$ lần** bình phương sai số $$L^2$$! Đó là lý do huấn luyện với hàm mất mát Sobolev $$H^1$$ là bắt buộc khi cần dự đoán gradient hay ứng suất.
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Chỉ rõ không gian và chuẩn sai số
 
@@ -118,7 +118,7 @@ Hàm sin tần số cao có giá trị lớn hơn nhiều theo nửa chuẩn $$H
 
 Khi các không gian hàm được chỉ rõ, các kết quả thực nghiệm mới có cơ sở so sánh khoa học. Một mô hình dự báo thời tiết có sai số $$L^2$$ nhỏ về nhiệt độ nhưng sai lệch lớn trong $$H^1$$ sẽ cho ra thông lượng nhiệt không sử dụng được. Một toán tử xử lý ảnh y khoa ánh xạ dữ liệu biên trong $$L^2(\partial\Omega)$$ vào bên trong miền trong $$L^2(\Omega)$$ có thể vô tình làm mờ đúng các điểm kỳ dị mà bác sĩ lâm sàng cần quan sát. Định lượng bất định cho toán tử tuyến tính, như trong công trình của de Hoop và cộng sự (2023), đặt bài toán trong đúng bối cảnh thực nghiệm có nhiễu: ta ước lượng phân bố hậu nghiệm trên không gian Hilbert chứ không chỉ trên một vector nút lưới.
 
-Góc nhìn tương tự cũng giúp đánh giá PINN một cách chặt chẽ: phần dư dạng mạnh nhỏ tại các điểm rời rạc không tự động suy ra phần dư $$H^{-1}$$ nhỏ, và do đó không đảm bảo sai số $$H^1$$ nhỏ thông qua định lý Lax–Milgram. Sinh viên đã nắm chứng minh của định lý này sẽ biết cách đọc các bảng đánh giá PINN một cách thận trọng.
+Cách nhìn tương tự cũng giúp đánh giá PINN một cách chặt chẽ: phần dư dạng mạnh nhỏ tại các điểm rời rạc không tự động suy ra phần dư $$H^{-1}$$ nhỏ, và do đó không đảm bảo sai số $$H^1$$ nhỏ thông qua định lý Lax–Milgram. Sinh viên đã nắm chứng minh của định lý này sẽ biết cách đọc các bảng đánh giá PINN một cách thận trọng.
 
 ## Thách thức và hướng mở rộng
 

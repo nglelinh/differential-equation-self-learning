@@ -13,7 +13,7 @@ lesson_type: optional
 
 Đôi khi bạn không hề cần biết giá trị chính xác của $$y(t)$$ ở giây thứ $3{,}72$—điều bạn thực sự quan tâm là **số phận dài hạn**: quần thể cá có bị tuyệt chủng không nếu tăng hạn mức đánh bắt, hay nhiệt độ lò phản ứng có ổn định không? Với **phương trình tự trị** $$y' = f(y)$$, chỉ cần vẽ duy nhất một trục thẳng gọi là **đường pha (phase line)** là ta đọc trọn vẹn tương lai của mọi điều kiện ban đầu mà không phải tính một phép tích phân nào!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Tự trị & Đường pha
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Tự trị & Đường pha
 
 1. **Tính bất biến theo thời gian ($$y' = f(y)$$)**:
    Vế phải không chứa $$t$$, nên nếu $$y(t)$$ là nghiệm thì mọi bản dịch ngang $$y(t - c)$$ cũng là nghiệm—toàn bộ họ đường cong tích phân chỉ là các bản sao tịnh tiến ngang của nhau.
@@ -28,7 +28,7 @@ lesson_type: optional
    Khi thay đổi một tham số bên ngoài (như tốc độ đánh bắt $$h$$ trong $$P' = rP(1-P/K) - h$$), số lượng điểm cân bằng có thể đột ngột biến mất—dẫn đến sụp đổ hệ sinh thái!
 
 ## Mục tiêu
-Bài học này giúp sinh viên phân tích hành vi định tính của một phương trình vi phân tự trị cấp một mà không cần giải ra công thức nghiệm tường minh. Sau bài học, sinh viên có thể xác định các điểm cân bằng, sử dụng dấu của $$ f(y) $$ để dựng đường pha, phân loại tính ổn định và hiểu vì sao phân tích định tính là công cụ cốt lõi khi nghiệm dạng đóng khó tìm hoặc không cần thiết.
+Bài học này giúp sinh viên phân tích hành vi định tính của một phương trình vi phân tự trị cấp một mà không cần giải ra công thức nghiệm tường minh. Sau bài học, sinh viên có thể xác định các điểm cân bằng, sử dụng dấu của $$ f(y) $$ để dựng đường pha, phân loại tính ổn định và hiểu vì sao phân tích định tính là công cụ chính khi nghiệm dạng đóng khó tìm hoặc không cần thiết.
 
 ## Kiến thức nền
 Sinh viên cần nắm dạng phương trình cấp một tự trị $$ y'=f(y) $$, khái niệm nghiệm cân bằng và kỹ năng xét dấu biểu thức đại số. Nền tảng từ phương trình logistic và tách biến sẽ giúp chuyển tiếp tự nhiên từ "tìm công thức nghiệm" sang "phân tích động lực học".
@@ -84,10 +84,10 @@ giá trị $$ y_* $$ được gọi là điểm cân bằng nếu $$ f(y_*)=0 $$
 - Nếu mũi tên hai phía đều hướng ra khỏi $$ y_* $$, điểm cân bằng không ổn định (đẩy).
 - Nếu một phía hướng vào và phía kia hướng ra, điểm cân bằng bán ổn định.
 
-## Ý nghĩa toán học cốt lõi
+## Ý nghĩa toán học chính
 Phân tích đường pha cho thấy hành vi dài hạn của hệ tự trị một chiều được quyết định bởi các điểm cân bằng và dấu của $$ f(y) $$ trên các khoảng nằm giữa chúng. Ngay cả khi không cần tốc độ hội tụ chi tiết, ta vẫn xác định được trạng thái giới hạn của mọi điều kiện đầu—điều rất hữu ích trong các mô hình sinh học, hóa học và kinh tế.
 
-Đường pha cũng giới thiệu góc nhìn không gian trạng thái: xem nghiệm không chỉ là đồ thị theo thời gian mà là quỹ đạo chuyển động trong không gian trạng thái, mở đường trực tiếp sang chân dung pha của hệ ODE nhiều chiều và phân tích ổn định phi tuyến.
+Đường pha cũng giới thiệu cách nhìn không gian trạng thái: xem nghiệm không chỉ là đồ thị theo thời gian mà là quỹ đạo chuyển động trong không gian trạng thái, mở đường trực tiếp sang chân dung pha của hệ ODE nhiều chiều và phân tích ổn định phi tuyến.
 
 ## Những ngộ nhận thường gặp
 - "Phải giải ra công thức nghiệm rồi mới xét được tính ổn định." Sai. Với phương trình tự trị một chiều, tính ổn định đọc trực tiếp từ dấu của $$ f(y) $$ quanh từng điểm cân bằng.

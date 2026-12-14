@@ -13,7 +13,7 @@ lesson_type: optional
 
 Trong khi Fourier Neural Operator (FNO) tỏa sáng với tín hiệu tuần hoàn, phần lớn hệ thống kỹ thuật ngoài đời thực lại có **đáp ứng tắt dần, tín hiệu quá độ và lực gián đoạn**—những thứ mà biến đổi Fourier khó biểu diễn gọn. **Laplace Neural Operator (LNO)** cùng các mô hình không gian trạng thái sâu hiện đại (S4, Mamba) đã đưa mặt phẳng cực–không $$s$$ của thế kỷ XIX vào thẳng kiến trúc học sâu để học hàm truyền và giải PDE nhanh vượt trội!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Biến đổi Laplace trong AI Khoa học
+## Kiến thức cần nhớ: Bốn phần chính của Biến đổi Laplace trong AI Khoa học
 
 ![Biến đổi Laplace & Mô hình Không gian Trạng thái (S4 / Mamba)]({{ site.imgurl }}/chapter_img/modern_apps/ma_03_laplace_s4.svg)
 
@@ -28,7 +28,7 @@ Trong khi Fourier Neural Operator (FNO) tỏa sáng với tín hiệu tuần ho�
 
 ## Mục tiêu
 
-Bài đọc tùy chọn này cho thấy biến đổi Laplace, tích chập và góc nhìn hàm truyền của Chương 03 xuất hiện trở lại trong các mô hình học toán tử giai đoạn 2023–2024, tiêu biểu là Laplace neural operator (LNO). Sinh viên sẽ đọc hiểu một lớp cực–thặng dư học từ dữ liệu như một hàm truyền dữ liệu hóa, so sánh học toán tử trong miền Laplace và miền Fourier, đồng thời giải thích vì sao đầu vào gián đoạn vẫn là phép kiểm định quan trọng. Bài không lặp lại bảng biến đổi và kỹ thuật biến đổi ngược cổ điển.
+Bài đọc tùy chọn này cho thấy biến đổi Laplace, tích chập và cách nhìn hàm truyền của Chương 03 xuất hiện trở lại trong các mô hình học toán tử giai đoạn 2023–2024, tiêu biểu là Laplace neural operator (LNO). Sinh viên sẽ đọc hiểu một lớp cực–thặng dư học từ dữ liệu như một hàm truyền dữ liệu hóa, so sánh học toán tử trong miền Laplace và miền Fourier, đồng thời giải thích vì sao đầu vào gián đoạn vẫn là phép kiểm định quan trọng. Bài không lặp lại bảng biến đổi và kỹ thuật biến đổi ngược cổ điển.
 
 ## Kiến thức nền
 
@@ -57,7 +57,7 @@ Giả sử một lớp S4/LNO học được hàm truyền 1 cực $$H(s) = \fra
    - Trong miền Laplace (nhân trực tiếp): $$Y(s) = \frac{2}{s+0{,}5}\cdot\frac{1}{s} = \frac{4}{s} - \frac{4}{s+0{,}5} \implies y(t) = \mathbf{4(1 - e^{-0{,}5 t})}$$.
 3. **Đảm bảo ổn định bằng tham số hóa**: Chỉ cần đặt $$p = -e^\alpha < 0$$ với tham số tự do $$\alpha \in \mathbb{R}$$, mọi trọng số mạng học ra đều tự động có cực nằm bên nửa trái mặt phẳng $$s$$!
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Cực, thặng dư và hàm truyền học từ dữ liệu
 

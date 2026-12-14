@@ -27,7 +27,7 @@ Kết thúc một hành trình dài từ phương trình vi phân cấp 1 đến
 
 ## Mục tiêu
 
-Bài học này mở ra cầu nối từ giáo trình sang các hướng nghiên cứu đương đại. Sau bài học, sinh viên cần nhận diện được một số mảng nghiên cứu phát triển từ giải tích vi địa phương, lý thuyết phổ, giải tích bán cổ điển và bài toán ngược; hiểu vì sao các lĩnh vực này tiếp tục được quan tâm; và có một bản đồ khái niệm để tự tìm đọc sâu hơn sau khóa học.
+Bài học này mở ra chuyển từ giáo trình sang các hướng nghiên cứu đương đại. Sau bài học, sinh viên cần nhận diện được một số mảng nghiên cứu phát triển từ giải tích vi địa phương, lý thuyết phổ, giải tích bán cổ điển và bài toán ngược; hiểu vì sao các lĩnh vực này tiếp tục được quan tâm; và có một bản đồ khái niệm để tự tìm đọc sâu hơn sau khóa học.
 
 ## Kiến thức nền
 
@@ -160,7 +160,7 @@ Lộ trình này giúp tránh tình trạng quá tải thuật ngữ khi lần �
 
 ## Bài toán ứng dụng
 
-1. Trong ảnh y học, hướng nghiên cứu nào đóng vai trò then chốt để chuyển dữ liệu đo thô thành ảnh tái tạo tin cậy?
+1. Trong ảnh y học, hướng nghiên cứu nào đóng vai trò quan trọng để chuyển dữ liệu đo thô thành ảnh tái tạo tin cậy?
 2. Trong vật lý lượng tử, tiệm cận phổ và giải tích bán cổ điển hỗ trợ ra sao cho việc phân tích hệ năng lượng cao?
 3. Trong khoa học khí quyển và địa vật lý, sự lan truyền kỳ dị ảnh hưởng thế nào đến thiết kế mạng cảm biến?
 4. Nếu thực hiện một đề tài cuối kỳ từ Chương 15 (như “tập mặt sóng trong CT” hoặc “định luật Weyl trên miền đơn giản”), cần vận dụng những công cụ nào?
@@ -171,7 +171,7 @@ Lộ trình này giúp tránh tình trạng quá tải thuật ngữ khi lần �
 
 - Trong các chủ đề của chương, mảng nào gắn với ứng dụng thực tế rõ nét nhất?
 - Nếu chọn một hướng nghiên cứu tiếp theo — phân tích kỳ dị, phân tích phổ hay bài toán ngược từ dữ liệu đo — bạn sẽ chọn hướng nào và vì sao?
-- Giữa tái tạo ảnh, cơ học lượng tử và hình học, giải tích vi địa phương đóng vai trò cầu nối chung nào?
+- Giữa tái tạo ảnh, cơ học lượng tử và hình học, giải tích vi địa phương đóng vai trò liên kết chung nào?
 
 ### Hoạt động gợi ý
 
@@ -219,7 +219,7 @@ Một nhánh nghiên cứu lớn khảo sát ảnh hưởng của động lực 
 
 Địa vật lý, khí quyển và vật liệu hiện đại đặt ra bài toán truyền sóng trong môi trường dị hướng, ngẫu nhiên hoặc đa thang, đòi hỏi mở rộng các kết quả cổ điển về lan truyền, tán xạ và môi trường hiệu dụng. Ngôn ngữ hình học của Chương 15 vẫn giữ vai trò trung tâm với các lớp ký hiệu và quan hệ chính tắc ngày càng tinh vi hơn.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Nhiều hướng nghiên cứu đương đại cùng xoay quanh một câu hỏi chung: phần thông tin nào còn được bảo toàn sau phép đo, sau quá trình lan truyền hoặc trong giới hạn tần số cao? Đó là lý do cùng một bộ công cụ vi địa phương xuất hiện đồng thời trong hình học, tái tạo ảnh và vật lý.
 

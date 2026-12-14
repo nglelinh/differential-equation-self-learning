@@ -24,7 +24,7 @@ Students should know propagation of singularities, basic elliptic or wave equati
 
 ## Key ideas: Uniqueness, Ill-Posedness, and Regularization in Inverse Problems
 
-Four pillars define the mathematical theory of PDE inverse problems:
+Four main parts define the mathematical theory of PDE inverse problems:
 
 1. **Hadamard Ill-Posedness:** Forward maps $$F: \text{parameters} \to \text{data}$$ are typically compact smoothing operators, so $$F^{-1}$$ is unbounded—arbitrarily tiny data noise $$\delta$$ can produce arbitrarily huge reconstruction errors unless extra prior information is imposed.
 2. **Calderón's Problem and the Dirichlet-to-Neumann Map:** Can you determine interior conductivity $$\gamma(x)$$ in $$\nabla\cdot(\gamma\nabla u) = 0$$ purely from boundary voltage-to-current measurements $$\Lambda_\gamma: u\vert _{\partial\Omega} \mapsto \gamma\partial_n u\vert _{\partial\Omega}$$? Sylvester–Uhlmann (1987) proved uniqueness in $$d \ge 3$$ using Complex Geometric Optics (CGO) solutions.

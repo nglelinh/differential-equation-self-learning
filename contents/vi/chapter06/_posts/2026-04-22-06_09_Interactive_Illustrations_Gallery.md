@@ -33,7 +33,7 @@ Bài học bổ sung này tập hợp toàn bộ các minh họa JavaScript củ
 - Hệ thức truy hồi và nghiệm chuỗi quanh điểm thường
 - Phương trình Euler và phương pháp Frobenius
 - Các họ hàm Bessel, Legendre và các hàm đặc biệt khác
-- Góc nhìn chế độ riêng (mode) và phổ trong các ứng dụng vật lý
+- Cách nhìn chế độ riêng (mode) và phổ trong các ứng dụng vật lý
 
 {% include interactive-frame.html
   title="Bộ minh họa tương tác Chương 06"

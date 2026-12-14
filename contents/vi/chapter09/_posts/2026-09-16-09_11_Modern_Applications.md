@@ -12,7 +12,7 @@ lesson_type: optional
 
 Làm sao các mô hình AI như Stable Diffusion, Midjourney hay Sora có thể biến một bức ảnh toàn nhiễu trắng ngẫu nhiên thành một bức tranh sắc nét như thật? Bí mật nằm ở đúng **Phương trình Nhiệt / Khuếch tán** Chương 9 chạy theo **hai chiều thời gian**: chiều xuôi làm nhòa dữ liệu ảnh thành nhiễu Gaussian thuần túy (phương trình Fokker–Planck), còn chiều ngược dùng mạng nơ-ron học **hàm điểm số (Score Function $$\nabla_x \log p_t(x)$$)** để đảo ngược quá trình khuếch tán!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Mô hình Khuếch tán & Score-Based AI
+## Kiến thức cần nhớ: Bốn phần chính của Mô hình Khuếch tán & Score-Based AI
 
 ![Phương trình Truyền nhiệt & Mô hình Khuếch tán (Diffusion Models)]({{ site.imgurl }}/chapter_img/modern_apps/ma_09_heat_diffusion_ai.svg)
 
@@ -41,7 +41,7 @@ Sinh viên cần nắm cách thiết lập phương trình nhiệt, phương ph�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quá trình xuôi làm nhiễu dữ liệu và quá trình ngược tái tạo ảnh.
 
-Phương trình nhiệt $$u_t=\alpha^2 u_{xx}$$ là mô hình liên tục điển hình của quá trình làm mượt: nhân tích phân của nó là hàm Gaussian trải rộng theo thời gian, còn nguyên lý cực đại loại trừ khả năng tự xuất hiện điểm nóng mới bên trong miền ngoài biên parabolic. Hai tính chất nền tảng này hiện đang đóng vai trò trụ cột trong nhiều phương pháp học máy khoa học.
+Phương trình nhiệt $$u_t=\alpha^2 u_{xx}$$ là mô hình liên tục điển hình của quá trình làm mượt: nhân tích phân của nó là hàm Gaussian trải rộng theo thời gian, còn nguyên lý cực đại loại trừ khả năng tự xuất hiện điểm nóng mới bên trong miền ngoài biên parabolic. Hai tính chất nền tảng này hiện đang đóng vai trò quan trọng trong nhiều phương pháp học máy khoa học.
 
 Trong mảng học máy khoa học (SciML), PINN, DeepONet và Fourier neural operator được huấn luyện làm bộ giải khuếch tán và mô hình thay thế theo tham số cho bài toán dẫn nhiệt, dòng chảy trong môi trường xốp và các PDE parabolic liên quan. Hao và cộng sự (*PINNacle*, NeurIPS 2024) đưa các bài toán dẫn nhiệt vào bộ hơn hai mươi chuẩn đánh giá PDE. Li và cộng sự (PINO, [arXiv:2111.03794](https://arxiv.org/abs/2111.03794)) kết hợp học toán tử với phần dư phương trình vật lý để dữ liệu huấn luyện trên lưới thô vẫn được tinh chỉnh trực tiếp bởi toán tử nhiệt.
 
@@ -59,7 +59,7 @@ $$p_t(x) = \frac{1}{\sqrt{2\pi \sigma_t^2}} \exp\!\left(-\frac{(x - 5)^2}{2\sigm
    - Nếu điểm nhiễu đang ở $$x = 1$$ (lệch trái): $$s(1, t) = +\frac{4}{\sigma_t^2} > 0$$ → **mũi tên kéo sang phải** về $5$!
    Mạng nơ-ron trong Stable Diffusion thực chất chỉ đang học trường vector mũi tên chỉ hướng ngược về vùng ảnh thật này!
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Bộ giải học được cho phương trình nhiệt
 

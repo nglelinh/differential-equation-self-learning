@@ -34,7 +34,7 @@ Vì vậy, bài này không chỉ dùng để xem lại hình vẽ mà còn giú
 
 Bạn nên xem qua bộ minh họa theo đúng thứ tự các bài học và tự đặt câu hỏi mỗi khái niệm nền sẽ xuất hiện lại ở đâu trong khóa học. Giải tích thực quay lại trong các định lý tồn tại và tính compact; giải tích đa biến quay lại trong ma trận Jacobi và phép tuyến tính hóa; đại số tuyến tính quay lại trong hệ ODE và lý thuyết phổ; số phức quay lại trong dao động và nghiệm mũ; còn không gian metric, chuẩn và tích vô hướng mở đường sang giải tích hàm và lý thuyết PDE hiện đại.
 
-Cách tiếp cận này giúp Chương 00 trở thành khung kiến thức cốt lõi xuyên suốt toàn khóa học thay vì một chương ôn tập tách rời.
+Cách tiếp cận này giúp Chương 00 trở thành khung kiến thức chính xuyên suốt toàn khóa học thay vì một chương ôn tập tách rời.
 
 ## Gallery Nhúng Trực Tiếp
 
@@ -56,7 +56,7 @@ Hãy đặt điểm $$P = (0{,}6,\; 0{,}8)$$ lên cả ba "hình tròn đơn v�
 - **Theo chuẩn Manhattan $$\ell^1$$**: $$\vert 0{,}6\vert + \vert 0{,}8\vert = \mathbf{1{,}4} > 1$$ → điểm $$P$$ nằm **hẳn bên ngoài** hình thoi đơn vị!
 - **Theo chuẩn cực đại $$\ell^\infty$$**: $$\max(0{,}6,\; 0{,}8) = \mathbf{0{,}8} < 1$$ → điểm $$P$$ nằm **gọn bên trong** hình vuông đơn vị!
 
-Một điểm duy nhất có thể đồng thời nằm ngoài, trên biên và bên trong quả cầu đơn vị tùy theo thước đo bạn chọn—đó là trực giác cốt lõi nhất khi kéo thanh trượt đổi chuẩn.
+Một điểm duy nhất có thể đồng thời nằm ngoài, trên biên và bên trong quả cầu đơn vị tùy theo thước đo bạn chọn—đó là trực giác chính nhất khi kéo thanh trượt đổi chuẩn.
 
 ## Câu Hỏi Gợi Ý Khi Học
 

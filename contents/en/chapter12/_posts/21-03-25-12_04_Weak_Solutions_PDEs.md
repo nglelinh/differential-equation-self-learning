@@ -24,7 +24,7 @@ Students should know weak derivatives, the spaces $$ H^1 $$ and $$ H^1_0 $$, int
 
 ## Key ideas: From Strong PDEs to Variational Weak Formulations
 
-Reformulating a boundary-value problem in weak form rests on four conceptual pillars:
+Reformulating a boundary-value problem in weak form rests on four conceptual main parts:
 
 1. **Testing and Integrating by Parts:** Multiplying $$-\nabla\cdot(A\nabla u) + cu = f$$ by a test function $$v \in H_0^1(\Omega)$$ and integrating by parts lowers the required regularity from two derivatives on $$u$$ to just one weak derivative on $$u$$ and one on $$v$$: $$\int_\Omega (A\nabla u \cdot \nabla v + cuv)\,dx = \int_\Omega fv\,dx$$.
 2. **Essential vs. Natural Boundary Conditions:** Dirichlet conditions ($$u=0$$ on $$\partial\Omega$$) are built directly into the trial/test space $$H_0^1(\Omega)$$ (*essential*), whereas Neumann conditions ($$\frac{\partial u}{\partial n} = g$$) drop out automatically from the boundary term of integration by parts (*natural*).

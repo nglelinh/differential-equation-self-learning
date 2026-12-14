@@ -27,7 +27,7 @@ Rời khỏi thanh kim loại, cùng một cấu trúc phương trình khuếch 
 
 ## Mục tiêu
 
-Bài học này khép lại chương bằng việc mở rộng góc nhìn: phương trình nhiệt không chỉ mô tả sự truyền nhiệt mà còn là mô hình chung của nhiều quá trình khuếch tán. Sau bài học, sinh viên cần nhận diện được cấu trúc khuếch tán trong sinh học, khoa học vật liệu, lý thuyết xác suất và tài chính, hiểu nguyên lý lan truyền từ nơi có mật độ cao sang nơi có mật độ thấp, đồng thời thấy được giá trị của PDE trong việc thống nhất nhiều hiện tượng khác nhau dưới cùng một cấu trúc toán học.
+Bài học này khép lại chương bằng việc mở rộng cách nhìn: phương trình nhiệt không chỉ mô tả sự truyền nhiệt mà còn là mô hình chung của nhiều quá trình khuếch tán. Sau bài học, sinh viên cần nhận diện được cấu trúc khuếch tán trong sinh học, khoa học vật liệu, lý thuyết xác suất và tài chính, hiểu nguyên lý lan truyền từ nơi có mật độ cao sang nơi có mật độ thấp, đồng thời thấy được giá trị của PDE trong việc thống nhất nhiều hiện tượng khác nhau dưới cùng một cấu trúc toán học.
 
 ## Kiến thức nền
 
@@ -41,7 +41,7 @@ Sinh viên cần nắm bản chất khuếch tán của phương trình nhiệt,
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): từ khuếch tán phân tử đến mô hình định giá quyền chọn tài chính.
 
-Tên gọi "phương trình nhiệt" dễ tạo cảm giác rằng mô hình này chỉ gắn với nhiệt độ. Trên thực tế, yếu tố cốt lõi nằm ở cơ chế toán học chung: một đại lượng được bảo toàn cục bộ và dịch chuyển từ nơi có mật độ cao sang nơi có mật độ thấp. Bất cứ khi nào cơ chế này xuất hiện, một phương trình dạng phương trình nhiệt thường hình thành.
+Tên gọi "phương trình nhiệt" dễ tạo cảm giác rằng mô hình này chỉ gắn với nhiệt độ. Trên thực tế, yếu tố chính nằm ở cơ chế toán học chung: một đại lượng được bảo toàn cục bộ và dịch chuyển từ nơi có mật độ cao sang nơi có mật độ thấp. Bất cứ khi nào cơ chế này xuất hiện, một phương trình dạng phương trình nhiệt thường hình thành.
 
 Việc tiếp cận bài học qua các ví dụ liên ngành giúp sinh viên thấy rằng nghiên cứu PDE không chỉ là học kỹ thuật giải phương trình, mà còn là khả năng nhận diện cùng một mô hình trong nhiều lĩnh vực khác nhau.
 
@@ -128,7 +128,7 @@ sau một phép đổi biến thích hợp có thể quy về phương trình nh
 
 ### Ví dụ 5: Điểm chung của các mô hình
 
-Trong tất cả các ví dụ trên, điểm cốt lõi không nằm ở tên gọi của đại lượng $$ u $$, mà ở cơ chế san bằng chênh lệch không gian theo thời gian — sợi dây xuyên suốt toàn bộ chương.
+Trong tất cả các ví dụ trên, điểm chính không nằm ở tên gọi của đại lượng $$ u $$, mà ở cơ chế san bằng chênh lệch không gian theo thời gian — sợi dây xuyên suốt toàn bộ chương.
 
 ## Câu hỏi khái niệm
 

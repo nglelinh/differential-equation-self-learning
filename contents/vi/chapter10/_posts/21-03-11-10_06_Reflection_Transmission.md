@@ -14,7 +14,7 @@ lesson_type: required
 
 Tại sao bạn nhìn thấy bóng mình phản chiếu qua cửa kính trong khi vẫn nhìn xuyên được ra ngoài phố? Tại sao khi nối hai sợi dây có độ dày khác nhau (hoặc cáp mạng có trở kháng lệch nhau), một phần tín hiệu bị **dội ngược lại** gây nhiễu còn một phần đi tiếp? Mọi hiện tượng **Phản xạ và Truyền qua (Reflection & Transmission)** đều được quyết định chính xác bởi hai điều kiện nối liên tục tại mặt phân cách $$x = 0$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phản xạ & Truyền qua Sóng 1D
+## Kiến thức cần nhớ: Bốn phần chính của Phản xạ & Truyền qua Sóng 1D
 
 1. **Hai điều kiện nối tại điểm ghép $$x = 0$$ (giữa hai dây có tốc độ $$c_1, c_2$$)**:
    - Dây không đứt (liên tục li độ): $$u(0^-, t) = u(0^+, t)$$.
@@ -203,7 +203,7 @@ Khi sóng gặp biên hoặc mặt phân cách, nó thường tách thành sóng
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Phản xạ và truyền qua phát sinh do hai môi trường cản trở chuyển động sóng ở các mức độ khác nhau. Khái niệm trở kháng tạo cầu nối thống nhất giữa cơ học sóng, mạch điện, quang học và địa chấn học.
+Phản xạ và truyền qua phát sinh do hai môi trường cản trở chuyển động sóng ở các mức độ khác nhau. Khái niệm trở kháng tạo liên kết thống nhất giữa cơ học sóng, mạch điện, quang học và địa chấn học.
 
 ### 3. Trực quan hóa bằng Python
 

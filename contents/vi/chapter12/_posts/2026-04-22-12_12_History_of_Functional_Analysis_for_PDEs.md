@@ -67,7 +67,7 @@ Tiến trình phát triển của chủ đề này đi từ phương trình tíc
 5. **Định lý Lax–Milgram.** Kết quả năm 1954 của Lax và Milgram cung cấp định lý tồn tại và duy nhất trừu tượng gọn gàng cho các dạng song tuyến tính cưỡng bức, trở thành công cụ nền tảng của lý thuyết PDE elliptic.
 6. **Tính chính quy elliptic.** Khi đã chứng minh được sự tồn tại của nghiệm yếu, câu hỏi tiếp theo là nghiệm đó trơn đến mức nào — vấn đề được giải quyết qua các đóng góp của Weyl, Schauder, Calderón, Zygmund, Agmon, Douglis và Nirenberg.
 7. **Lý thuyết phổ.** Hilbert, von Neumann, Stone và nhiều nhà toán học khác phát triển bài toán trị riêng thành lý thuyết toán tử trên không gian vô hạn chiều, tổ chức lại nhiều lĩnh vực của vật lý toán.
-8. **Lý thuyết phân bố.** Công trình của Laurent Schwartz vào thập niên 1940 đặt nền móng toán học chặt chẽ cho các đối tượng như nguồn delta Dirac, thay đổi căn bản cách hiểu về đạo hàm và số hạng nguồn.
+8. **Lý thuyết phân bố.** Công trình của Laurent Schwartz vào thập niên 1940 xây dựng cơ sở toán học chặt chẽ cho các đối tượng như nguồn delta Dirac, thay đổi căn bản cách hiểu về đạo hàm và số hạng nguồn.
 9. **Bất đẳng thức Minkowski.** Xuất phát từ hình học lồi và lý thuyết số, bất đẳng thức này trở thành công cụ nền tảng xác lập cấu trúc chuẩn cho các không gian hàm và ước lượng tích phân.
 10. **Lý thuyết Sobolev mở rộng.** Các định lý nhúng, vết biên (trace), tính compact và nội suy được hoàn thiện vào giữa thế kỷ XX, đưa không gian Sobolev thành công cụ không thể thiếu trong PDE.
 11. **Tổng hợp trực quan và khái niệm của chương.** Ngay cả cách minh họa hiện đại về nghiệm yếu và không gian hàm cũng dựa trên bước chuyển lịch sử từ công thức tường minh sang cấu trúc không gian.
@@ -75,10 +75,10 @@ Tiến trình phát triển của chủ đề này đi từ phương trình tíc
 ## Những cảnh đáng nhớ
 Tích phân theo độ đo Lebesgue đã thay đổi khái niệm khả tích: một hàm không còn phải trơn hay liên tục từng khúc theo nghĩa Riemann mới có thể tham gia vào giải tích. Trên nền tảng đó, Fréchet, Hilbert, Riesz và Banach xây dựng ngôn ngữ không gian trừu tượng, đưa chuẩn, tính đầy đủ và toán tử trở thành đối tượng trung tâm thay cho từng phép tính đạo hàm riêng lẻ.
 
-Tiếp đó, các bài toán PDE buộc ngôn ngữ này phải xử lý các nghiệm không trơn. Sobolev và Schwartz định nghĩa lại đạo hàm và số hạng nguồn theo nghĩa yếu, giúp những đối tượng như $$\vert x\vert $$ hay hàm delta Dirac được khảo sát chính thống. Lax và Milgram đưa ra định lý tồn tại trừu tượng ngắn gọn: đặt bài toán vào đúng không gian và kiểm tra tính cưỡng bức, ta thu được nghiệm duy nhất. Lý thuyết chính quy giữa thế kỷ XX hoàn thiện cầu nối từ nghiệm yếu sang nghiệm trơn, khiến nghiệm yếu trở thành điểm khởi đầu chuẩn mực cho phân tích PDE.
+Tiếp đó, các bài toán PDE buộc ngôn ngữ này phải xử lý các nghiệm không trơn. Sobolev và Schwartz định nghĩa lại đạo hàm và số hạng nguồn theo nghĩa yếu, giúp những đối tượng như $$\vert x\vert $$ hay hàm delta Dirac được khảo sát chính thống. Lax và Milgram đưa ra định lý tồn tại trừu tượng ngắn gọn: đặt bài toán vào đúng không gian và kiểm tra tính cưỡng bức, ta thu được nghiệm duy nhất. Lý thuyết chính quy giữa thế kỷ XX hoàn thiện chuyển từ nghiệm yếu sang nghiệm trơn, khiến nghiệm yếu trở thành điểm khởi đầu chuẩn mực cho phân tích PDE.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
-Chương 12 đánh dấu thời điểm lý thuyết PDE bước vào giai đoạn hiện đại, cho thấy việc chọn đúng không gian hàm quan trọng ngang với bản thân phương trình.
+Chương 12 đánh dấu thời điểm lý thuyết PDE bước vào giai đoạn hiện đại, cho thấy việc chọn không gian hàm quan trọng ngang với bản thân phương trình.
 
 Bối cảnh lịch sử này cũng giúp tháo gỡ một hiểu nhầm phổ biến: nghiệm yếu không phải là nghiệm "kém chính xác hơn", mà thường là mức mô tả tự nhiên đầu tiên nơi toán học và vật lý gặp nhau một cách chặt chẽ.
 

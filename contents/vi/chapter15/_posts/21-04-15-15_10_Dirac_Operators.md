@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Toán Tử Dirac: Xuất Phát, Tính Chất, và Các Định Lý Cốt Lõi"
+title: "Toán Tử Dirac: Xuất Phát, Tính Chất, và Các Định Lý Chính"
 chapter: '15'
 order: 10
 owner: Lê Minh Hoàng
@@ -13,7 +13,7 @@ categories:
 
 Năm 1928, Paul Dirac đứng trước một bài toán tưởng chừng bất khả thi: tìm một phương trình lượng tử **bậc nhất theo cả thời gian lẫn không gian** sao cho bình phương của nó khớp chính xác với phương trình sóng tương đối tính Klein–Gordon $$(\partial_t^2 - \Delta + m^2)\psi = 0$$. Không một số thực hay số phức nào thỏa mãn $$(a\partial_x + b\partial_y)^2 = \partial_x^2 + \partial_y^2$$—nhưng nếu $$a, b$$ là các **ma trận phản giao hoán** ($$ab + ba = 0$$) thì điều kỳ diệu xảy ra! Phát minh ấy không chỉ tiên đoán ra **phản vật chất (positron)** và **spin electron**, mà còn trở thành toán tử elliptic trung tâm của hình học vi phân hiện đại!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Toán tử Dirac
+## Kiến thức cần nhớ: Bốn phần chính của Toán tử Dirac
 
 1. **Ý tưởng "Lấy căn bậc hai" của Toán tử Laplace bằng Đại số Clifford**:
    Tìm các ma trận $$\gamma_1, \dots, \gamma_n$$ thỏa mãn quan hệ phản giao hoán $$\gamma_j \gamma_k + \gamma_k \gamma_j = 2\delta_{jk} I$$ (Đại số Clifford). Khi đó toán tử vi phân hệ bậc nhất $$D = -i\sum_{j=1}^n \gamma_j \partial_{x_j}$$ thỏa mãn đúng đẳng thức vàng $$D^2 = -\Delta\, I$$!
@@ -40,7 +40,7 @@ Sinh viên nên nắm toán tử elliptic, ký hiệu chính, tính chính quy v
 
 Các chương trước chủ yếu làm việc với những toán tử bậc hai như toán tử Laplace, toán tử sóng và toán tử Schrödinger. Khi toán học và vật lý đi sâu hơn, một câu hỏi tự nhiên được đặt ra: liệu có thể dựng một toán tử bậc nhất sao cho bình phương của nó là một toán tử kiểu Laplace hay không? Một toán tử như vậy sẽ tinh hơn, nhạy hơn với cấu trúc hình học và giàu đối xứng hơn.
 
-Toán tử Dirac chính là câu trả lời cho câu hỏi đó. Trong vật lý, Dirac tìm một phương trình tương đối tính bậc nhất theo cả thời gian lẫn không gian cho electron thay vì phương trình Klein–Gordon bậc hai. Trong hình học, các toán tử “kiểu Dirac” được xây dựng từ đại số Clifford và liên thông (connection) tương thích, có bình phương bằng toán tử kiểu Laplace cộng thêm các số hạng độ cong. Nhờ đó, toán tử Dirac trở thành cầu nối chặt chẽ giữa giải tích, hình học và tôpô.
+Toán tử Dirac chính là câu trả lời cho câu hỏi đó. Trong vật lý, Dirac tìm một phương trình tương đối tính bậc nhất theo cả thời gian lẫn không gian cho electron thay vì phương trình Klein–Gordon bậc hai. Trong hình học, các toán tử “kiểu Dirac” được xây dựng từ đại số Clifford và liên thông (connection) tương thích, có bình phương bằng toán tử kiểu Laplace cộng thêm các số hạng độ cong. Nhờ đó, toán tử Dirac trở thành liên kết chặt chẽ giữa giải tích, hình học và tôpô.
 
 Trong khóa học PDE nâng cao, toán tử Dirac cho thấy các toán tử elliptic bậc nhất thường bộc lộ những cấu trúc hình học sâu sắc nhất: nếu toán tử Laplace gắn với tính chính quy và phổ, thì toán tử Dirac mang thêm thông tin về cấu trúc spin, độ cong, chỉ số giải tích và bản chất vật lý của hạt spin-$$\frac12$$.
 
@@ -54,7 +54,7 @@ $$
 \left(\partial_t^2-\Delta_x+m^2\right)\psi=0
 $$
 
-là phương trình bậc hai. Dirac tìm kiếm một phương trình bậc nhất theo cả không gian và thời gian để mô tả động học electron một cách nhất quán và tự nhiên bao hàm spin. Ý tưởng cốt lõi là phân tích nhân tử toán tử bậc hai bằng các ma trận thỏa mãn quan hệ phản giao hoán — bước đi mở trực tiếp sang đại số Clifford.
+là phương trình bậc hai. Dirac tìm kiếm một phương trình bậc nhất theo cả không gian và thời gian để mô tả động học electron một cách nhất quán và tự nhiên bao hàm spin. Ý chính là phân tích nhân tử toán tử bậc hai bằng các ma trận thỏa mãn quan hệ phản giao hoán — bước đi mở trực tiếp sang đại số Clifford.
 
 Thứ hai là từ hình học vi phân. Trên các dạng vi phân, toán tử
 
@@ -70,7 +70,7 @@ $$
 
 trong đó $$\Delta_H$$ là toán tử Laplace–Hodge. Khi hình học spin phát triển, mô hình này được tổng quát hóa lên bó spinor với phép nhân Clifford, tạo nên toán tử Dirac hình học của hình học vi phân hiện đại.
 
-Dưới góc nhìn PDE, toán tử Dirac chính là lời giải cho bài toán phân tích nhân tử toán tử bậc hai trong khi vẫn bảo toàn tính elliptic và tích hợp thêm cấu trúc hình học.
+Dưới cách nhìn PDE, toán tử Dirac chính là lời giải cho bài toán phân tích nhân tử toán tử bậc hai trong khi vẫn bảo toàn tính elliptic và tích hợp thêm cấu trúc hình học.
 
 
 ### Giải thích: Tự tay kiểm chứng $$D^2 = -\Delta\,I$$ bằng hai ma trận Pauli $$2 \times 2$$
@@ -126,7 +126,7 @@ $$
 
 theo quy ước hình học.
 
-## Tính chất cốt lõi
+## Tính chất chính
 
 ### Bậc nhất nhưng sở hữu tính chất của toán tử elliptic
 
@@ -288,7 +288,7 @@ Vì các trị riêng của ma trận $$c(k)$$ có môđun bằng $$\vert k\vert
 1. Vì sao trong nhiều bài toán, toán tử bậc nhất như toán tử Dirac lại lưu giữ nhiều thông tin hình học hơn toán tử bậc hai?
 2. Vì sao quan hệ Clifford $$c(\xi)^2=-\vert \xi\vert ^2\operatorname{Id}$$ quyết định trực tiếp tính elliptic của toán tử Dirac?
 3. Việc xuất hiện số hạng độ cong khi bình phương toán tử Dirac cho thấy điều gì về mối liên hệ giữa hình học và giải tích?
-4. Vì sao định lý chỉ số Atiyah–Singer được coi là cầu nối căn bản giữa PDE và tôpô?
+4. Vì sao định lý chỉ số Atiyah–Singer được coi là liên kết căn bản giữa PDE và tôpô?
 
 ## Bài toán ứng dụng
 
@@ -307,7 +307,7 @@ Vì các trị riêng của ma trận $$c(k)$$ có môđun bằng $$\vert k\vert
 ### Hoạt động gợi ý
 
 - Cho sinh viên tự khai triển bình phương của $$D=\sum c(e_j)\partial_{x_j}$$ để quan sát các số hạng chéo triệt tiêu.
-- Chia lớp thành hai nhóm: một nhóm trình bày nguồn gốc vật lý của phương trình Dirac, nhóm kia trình bày góc nhìn hình học qua Hodge–Dirac và spinor.
+- Chia lớp thành hai nhóm: một nhóm trình bày nguồn gốc vật lý của phương trình Dirac, nhóm kia trình bày cách nhìn hình học qua Hodge–Dirac và spinor.
 - Vẽ sơ đồ liên kết $$D$$, $$D^2$$, độ cong, hạt nhân và chỉ số rồi giải thích từng mối nối bằng lời.
 
 ### Cách tăng mức độ tham gia
@@ -336,7 +336,7 @@ Công thức Lichnerowicz biến toán tử Dirac thành công cụ chứng minh
 
 Trong graphene và một số vật liệu tôpô, mô hình hiệu dụng gần điểm Dirac có hệ thức tán sắc tuyến tính thay vì bậc hai, tạo nên “nón Dirac” (Dirac cone) trong không gian xung lượng. Dù không phải toán tử Dirac hình học trên đa tạp cong, mô hình này chia sẻ cùng cấu trúc bậc nhất, giá trị spinor và phổ tuyến tính quanh điểm đặc biệt.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Có thể xem toán tử Laplace đo độ cong bậc hai của trường, còn toán tử Dirac là đạo hàm có hướng gắn với cấu trúc spin. Khi bình phương, nó vừa khôi phục phần khuếch tán kiểu Laplace vừa giữ lại thông tin về liên thông và độ cong. Vì vậy, toán tử Dirac vừa đủ tính giải tích để áp dụng lý thuyết elliptic, vừa đủ tinh để phát hiện các bất biến tôpô.
 

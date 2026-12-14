@@ -9,7 +9,7 @@ categories:
 - chapter07
 ---
 
-Đầu thế kỷ 19, hàng loạt bài toán tưởng chừng không liên quan—dây đàn rung, thanh kim loại truyền nhiệt, màng trống tròn, trường hấp dẫn cầu—đều dẫn tới cùng một câu hỏi bí ẩn: *tại sao các tần số tự nhiên lại rời rạc và các hàm dao động riêng lại trực giao với nhau?* Năm 1836, hai người bạn thân Charles-François Sturm và Joseph Liouville đã khám phá ra một khuôn khổ toán học thống nhất trả lời trọn vẹn bí ẩn đó, đặt nền móng trực tiếp cho giải tích hàm và cơ học lượng tử thế kỷ 20!
+Đầu thế kỷ 19, hàng loạt bài toán tưởng chừng không liên quan—dây đàn rung, thanh kim loại truyền nhiệt, màng trống tròn, trường hấp dẫn cầu—đều dẫn tới cùng một câu hỏi bí ẩn: *tại sao các tần số tự nhiên lại rời rạc và các hàm dao động riêng lại trực giao với nhau?* Năm 1836, hai người bạn thân Charles-François Sturm và Joseph Liouville đã khám phá ra một khuôn khổ toán học thống nhất trả lời trọn vẹn bí ẩn đó, xây dựng cơ sở trực tiếp cho giải tích hàm và cơ học lượng tử thế kỷ 20!
 
 ## Kiến thức cần nhớ: Bốn dấu mốc lịch sử của Lý thuyết Bài toán Biên
 
@@ -18,7 +18,7 @@ categories:
 2. **Sturm & Liouville (1836–1837) — Lý thuyết Phổ cho Toán tử Vi phân**:
    Nhận ra rằng mọi PTVP bậc hai dạng tự liên hợp $$-\frac{d}{dx}[p(x)y'] + q(x)y = \lambda w(x)y$$ đều hoạt động hệt như **ma trận đối xứng thực vô hạn chiều**: mọi trị riêng đều thực, đếm được và hàm riêng trực giao!
 3. **George Green (1828) — Thợ xay bột phát minh ra Hàm Green**:
-   Tự học toán trong cối xay gió gia đình ở Nottingham, Green xuất bản bài luận về điện từ học giới thiệu hàm đáp ứng xung $$G(x, \xi)$$—nay là công cụ xương sống từ kỹ thuật kết cấu đến lý thuyết trường lượng tử!
+   Tự học toán trong cối xay gió gia đình ở Nottingham, Green xuất bản bài luận về điện từ học giới thiệu hàm đáp ứng xung $$G(x, \xi)$$—nay là công cụ chính từ kỹ thuật kết cấu đến lý thuyết trường lượng tử!
 4. **David Hilbert & Cơ học Lượng tử (1900–1930)**:
    Không gian Hilbert $$L^2$$ chuẩn hóa hoàn toàn phép khai triển theo hàm riêng, và Erwin Schrödinger nhận ra phương trình lượng tử chính là một bài toán trị riêng Sturm–Liouville!
 
@@ -26,7 +26,7 @@ categories:
 Bài học này trình bày lịch sử hình thành của bài toán giá trị biên, lý thuyết trị riêng, hàm Green và phân tích Sturm–Liouville. Qua đó, sinh viên thấy Chương 07 là bước ngoặt nối trực tiếp phương trình vi phân với tư duy phổ.
 
 ## Kiến thức nền
-Sinh viên nên nắm vững các khái niệm và kỹ thuật tính toán của Chương 07. Góc nhìn lịch sử ở đây giúp hiểu vì sao các bài toán dây rung, truyền nhiệt và toán tử tự liên hợp đã dẫn toán học tới lý thuyết trị riêng và tính trực giao.
+Sinh viên nên nắm vững các khái niệm và kỹ thuật tính toán của Chương 07. Cách nhìn lịch sử ở đây giúp hiểu vì sao các bài toán dây rung, truyền nhiệt và toán tử tự liên hợp đã dẫn toán học tới lý thuyết trị riêng và tính trực giao.
 
 ## Câu chuyện mở màn
 Tại Paris vào khoảng những năm 1830, Jacques Sturm và Joseph Liouville khảo sát các bài toán truyền nhiệt và dao động mà ràng buộc quyết định không nằm ở thời điểm ban đầu, mà ở hai đầu của miền không gian. Một thanh dẫn nhiệt được giữ cố định nhiệt độ ở hai đầu hay một sợi dây được ghim chặt hai đầu đặt ra một vấn đề hoàn toàn khác với bài toán giá trị đầu: không phải mọi giá trị tham số đều cho nghiệm phù hợp với biên.
@@ -68,14 +68,14 @@ Nhờ vậy, thay vì tìm một công thức nghiệm đơn lẻ cho từng tì
 7. **Truyền nhiệt.** Lý thuyết Fourier kết hợp điều kiện biên, phép tách biến và khai triển theo hàm riêng thành một chương trình phân tích hoàn chỉnh.
 
 ## Những cảnh đáng nhớ
-Lịch sử bài toán biên khởi nguồn từ các tranh luận vật lý thế kỷ XVIII về dây rung, làm rõ rằng không phải mọi hình dạng đều hợp lệ mà chính điều kiện ở hai đầu dây quyết định các nghiệm tồn tại. Chuyên luận năm 1828 của George Green giới thiệu tư tưởng hàm Green — giải bài toán tuyến tính dựa trên đáp ứng đối với nguồn điểm. Tiếp đó, công trình năm 1836 của Sturm và Liouville thiết lập lý thuyết phổ cốt lõi của chương, gắn kết trị riêng, tính trực giao và thứ tự chế độ trong cùng một hệ thống.
+Lịch sử bài toán biên khởi nguồn từ các tranh luận vật lý thế kỷ XVIII về dây rung, làm rõ rằng không phải mọi hình dạng đều hợp lệ mà chính điều kiện ở hai đầu dây quyết định các nghiệm tồn tại. Chuyên luận năm 1828 của George Green giới thiệu tư tưởng hàm Green — giải bài toán tuyến tính dựa trên đáp ứng đối với nguồn điểm. Tiếp đó, công trình năm 1836 của Sturm và Liouville thiết lập lý thuyết phổ phần chính của chương, gắn kết trị riêng, tính trực giao và thứ tự chế độ trong cùng một hệ thống.
 
 Trong thực hành, lý thuyết truyền nhiệt của Fourier khẳng định vai trò thiết yếu của khai triển theo hàm riêng, còn khuôn khổ không gian Hilbert về sau cung cấp nền tảng giải tích trừu tượng và chặt chẽ cho toàn bộ lý thuyết phổ này.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 07 mở rộng cách nhìn về phương trình vi phân: phương trình không đứng tách rời mà kết hợp với điều kiện biên để xác định một phổ trị riêng và một cơ sở các chế độ tự nhiên.
 
-Bước chuyển lịch sử này là cầu nối trực tiếp từ phương trình vi phân thường cổ điển sang phương trình đạo hàm riêng, lý thuyết phổ và cơ học lượng tử.
+Bước chuyển lịch sử này là liên kết trực tiếp từ phương trình vi phân thường cổ điển sang phương trình đạo hàm riêng, lý thuyết phổ và cơ học lượng tử.
 
 ## Câu hỏi thảo luận
 1. Vì sao điều kiện biên lại dẫn đến sự xuất hiện của các trị riêng rời rạc?

@@ -24,7 +24,7 @@ Students should know $$ L^p $$ spaces, weak derivatives, norms, inner products, 
 
 ## Key ideas: Structure of Sobolev Spaces $$W^{k,p}(\Omega)$$ and $$H^k(\Omega)$$
 
-Four structural pillars make Sobolev spaces indispensable across modern analysis and numerical PDEs:
+Four structural main parts make Sobolev spaces indispensable across modern analysis and numerical PDEs:
 
 1. **Combined Derivative Norms and Hilbert Geometry:** The space $$W^{k,p}(\Omega)$$ consists of $$L^p$$ functions whose weak derivatives up to order $$k$$ also lie in $$L^p$$. For $$p=2$$, $$H^k(\Omega) = W^{k,2}(\Omega)$$ is a Hilbert space with inner product $$\langle u,v\rangle_{H^k} = \sum_{\vert \alpha\vert \le k}\int_\Omega D^\alpha u\,D^\alpha v\,dx$$.
 2. **Approximation by Smooth Functions (Meyers–Serrin):** Although Sobolev functions can have kinks or even singularities in higher dimensions, $$C^\infty(\Omega) \cap W^{k,p}(\Omega)$$ is dense in $$W^{k,p}(\Omega)$$, allowing identities proved for smooth functions to pass to limits.

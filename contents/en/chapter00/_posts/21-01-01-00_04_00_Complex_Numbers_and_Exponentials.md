@@ -334,7 +334,7 @@ Groups compute residues and contour integrals:
 
 ## Summary
 
-- Euler's formula: $$ e^{i\theta} = \cos\theta + i\sin\theta $$. Remember it as the bridge between exponentials and trigonometry.
+- Euler's formula: $$ e^{i\theta} = \cos\theta + i\sin\theta $$. Remember it as the link between exponentials and trigonometry.
 - Complex exponential: $$e^{(\alpha + i\beta)t} = e^{\alpha t}(\cos(\beta t) + i\sin(\beta t))$$. The real part controls growth; the imaginary part controls oscillation.
 - Cauchy-Riemann equations: $$ u_x = v_y $$ and $$ u_y = -v_x $$. They are the test for holomorphy.
 - Cauchy's theorem: $$ \oint f(z)\,dz = 0 $$ for holomorphic integrands on suitable domains.

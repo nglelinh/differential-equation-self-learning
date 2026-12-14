@@ -12,7 +12,7 @@ lesson_type: required
 
 Khi bạn gảy một dây đàn guitar dài $$L$$ căng cố định ở hai đầu, sợi dây không dao động theo một hình sin đơn lẻ mà là bản giao hưởng chồng chất của vô hạn **sóng đứng (standing waves)** ở các tần số riêng $$\omega_n = \frac{n\pi c}{L}$$. Phương pháp tách biến nối thẳng Lý thuyết trị riêng Sturm–Liouville sang vật lý âm nhạc!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán Dây đàn rung
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán Dây đàn rung
 
 1. **Phương trình sóng 1D**:
    $$u_{tt} = c^2 u_{xx}$$ với tốc độ truyền sóng $$c = \sqrt{T/\rho}$$ ($$T$$: lực căng dây, $$\rho$$: khối lượng riêng dài).

@@ -12,7 +12,7 @@ lesson_type: required
 
 Khi biệt thức $$\Delta = b^2 - 4ac < 0$$, phương trình bậc hai không có nghiệm thực, nhưng hệ cơ–điện ngoài đời thực lại đang **dao động nhịp nhàng**! Nhờ công thức Euler $$e^{(\alpha + i\beta)t} = e^{\alpha t}(\cos\beta t + i\sin\beta t)$$, ta tách phần thực và phần ảo để thu được ngay hai nghiệm thực thuần túy—đồng thời đọc được tức thì tốc độ tắt dần $$\alpha$$ và tần số dao động $$\beta$$ chỉ từ một cặp số phức liên hợp.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hệ số Hằng Nghiệm Phức
+## Kiến thức cần nhớ: Bốn phần chính của Hệ số Hằng Nghiệm Phức
 
 1. **Cặp nghiệm phức liên hợp $$r = \alpha \pm i\beta$$ ($$\beta > 0$$)**:
    Do các hệ số $$a, b, c$$ đều thực, nghiệm phức luôn đi theo cặp liên hợp $$\alpha = -\frac{b}{2a}$$ và $$\beta = \frac{\sqrt{4ac - b^2}}{2a}$$.

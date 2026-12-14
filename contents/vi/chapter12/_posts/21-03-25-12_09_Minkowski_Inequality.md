@@ -14,7 +14,7 @@ lesson_type: optional
 
 Trong mặt phẳng Euclid, ta thuộc lòng rằng tổng độ dài hai cạnh tam giác luôn lớn hơn hoặc bằng cạnh thứ ba. Khi bước vào thế giới vô hạn chiều của các không gian hàm $$L^p(\Omega)$$, câu hỏi quan trọng lập tức xuất hiện: liệu đại lượng $$\|f\|_{L^p} = (\int \vert f\vert ^p\,dx)^{1/p}$$ có còn tuân theo bất đẳng thức tam giác để thực sự là một **khoảng cách hình học** hợp lệ hay không? **Bất đẳng thức Minkowski** trả lời "CÓ" cho mọi $$1 \le p \le \infty$$—và phiên bản tích phân của nó còn là vũ khí bí mật để ước lượng nghiệm PDE qua phép tích chập!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bất đẳng thức Minkowski
+## Kiến thức cần nhớ: Bốn phần chính của Bất đẳng thức Minkowski
 
 1. **Bất đẳng thức Tam giác cho $$L^p$$ ($$1 \le p \le \infty$$)**:
    $$\|f + g\|_{L^p} \le \|f\|_{L^p} + \|g\|_{L^p}$$. Đây là viên gạch biến $$L^p$$ thành không gian định chuẩn (và chứng minh hình cầu đơn vị $$\{\|f\|_{L^p} \le 1\}$$ là tập lồi!).

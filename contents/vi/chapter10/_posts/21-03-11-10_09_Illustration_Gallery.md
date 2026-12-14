@@ -12,7 +12,7 @@ lesson_type: optional
 
 Khác với phương trình nhiệt nơi mọi hình dạng ban đầu đều tan chảy thành đường cong mượt, thế giới của phương trình sóng trong Chương 10 sống động như một phòng thí nghiệm nhạc cụ và quang học: xung tam giác tách đôi giữ nguyên góc nhọn, sóng gặp đầu cố định lật ngược pha rồi dội về, còn môi trường tán sắc lại kéo giãn một gói sóng thành cầu vồng các tần số chạy nhanh chậm khác nhau.
 
-## Kiến thức cần nhớ: Bốn hiện tượng cốt lõi cần quan sát trong Gallery Chương 10
+## Kiến thức cần nhớ: Bốn hiện tượng chính cần quan sát trong Gallery Chương 10
 
 1. **Tách xung d'Alembert và Nón đặc trưng**:
    Một nhiễu động cục bộ ban đầu không lan tức thì toàn không gian mà tách thành hai nửa chạy theo đúng hai tia $$x \pm ct = \text{const}$$, tạo thành nón ảnh hưởng có biên sắc nét.
@@ -31,7 +31,7 @@ Trong khi các bài chính trình bày công thức và phương pháp giải th
 
 ## Cách Sử Dụng Bài Này
 
-Nên xem bộ minh họa theo đúng thứ tự các bài học trong chương. Sau mỗi hình, hãy đối chiếu lại bài học tương ứng để nhận diện đặc điểm toán học đang được minh họa: cân bằng lực, lan truyền theo đường đặc trưng, cấu trúc mode riêng, sự lan rộng hình học, bảo toàn năng lượng, điều kiện ghép tại mặt phân cách hay ý nghĩa vật lý của nghiệm. Qua đó, trang này đóng vai trò cầu nối giữa công thức giải tích và trực giác sóng.
+Nên xem bộ minh họa theo đúng thứ tự các bài học trong chương. Sau mỗi hình, hãy đối chiếu lại bài học tương ứng để nhận diện đặc điểm toán học đang được minh họa: cân bằng lực, lan truyền theo đường đặc trưng, cấu trúc mode riêng, sự lan rộng hình học, bảo toàn năng lượng, điều kiện ghép tại mặt phân cách hay ý nghĩa vật lý của nghiệm. Qua đó, trang này nối giữa công thức giải tích và trực giác sóng.
 
 Đây cũng là tài liệu ôn tập hữu ích trước khi chuyển sang Chương 11, giúp làm rõ những đặc trưng riêng của bài toán sóng lan truyền so với các bài toán elliptic.
 

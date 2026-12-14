@@ -33,7 +33,7 @@ Trong khi các bài chính của chương xây dựng định nghĩa, mệnh đ�
 
 Nên sử dụng bộ minh họa theo cách đối chiếu song song với bài giảng. Sau khi đọc một khái niệm hình thức như tập mặt sóng hay tính elliptic vi địa phương, hãy quay lại minh họa tương ứng và xác định yếu tố hình học nào đang được thể hiện: cắt cục bộ, tính không trơn theo hướng, dòng Hamilton hay tiệm cận tần số cao. Cách học này giúp các ký hiệu toán học luôn gắn liền với cơ chế trực quan.
 
-Trang này cũng tạo cầu nối giữa bài giảng sau đại học và tài liệu nghiên cứu, nơi góc nhìn hình học trên không gian pha thường được mặc định là đã quen thuộc.
+Trang này cũng tạo liên kết giữa bài giảng sau đại học và tài liệu nghiên cứu, nơi cách nhìn hình học trên không gian pha thường được mặc định là đã quen thuộc.
 
 
 #### Video ngắn: Không Gian Pha (x, ξ) & Gói Sóng Gaussian
@@ -55,7 +55,7 @@ $$u(x) = e^{-50(x - 1)^2}\,e^{i\cdot 20 x}.$$
 
 {% include interactive-frame.html
   title="Bộ Minh Họa Tương Tác Chương 15"
-  description="Không gian trực quan hỗ trợ cho wave front set, propagation of singularities, semiclassical wave packets, Weyl asymptotics và các chủ đề vi địa phương cốt lõi."
+  description="Không gian trực quan hỗ trợ cho wave front set, propagation of singularities, semiclassical wave packets, Weyl asymptotics và các chủ đề vi địa phương chính."
   path="interactives/chapter15/index.html"
   height="980px"
 %}
@@ -64,7 +64,7 @@ $$u(x) = e^{-50(x - 1)^2}\,e^{i\cdot 20 x}.$$
 
 1. Thành phần nào trong bộ minh họa thể hiện sự cục bộ hóa theo vị trí, và thành phần nào thể hiện thông tin theo hướng trong không gian đối tiếp tuyến?
 2. Ở phần nào các hình vẽ gợi ra quy luật lan truyền thay vì chỉ tính trơn tại một điểm cố định?
-3. Bộ minh họa này củng cố sự chuyển góc nhìn từ “giải phương trình” sang “đọc hình học của kỳ dị” như thế nào?
+3. Bộ minh họa này củng cố sự chuyển cách nhìn từ “giải phương trình” sang “đọc hình học của kỳ dị” như thế nào?
 
 ## Liên Kết Tới Các Bài Học Chính
 

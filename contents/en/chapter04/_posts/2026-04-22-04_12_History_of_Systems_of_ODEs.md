@@ -9,7 +9,7 @@ categories:
 - chapter04
 ---
 
-Long before Arthur Cayley even invented the word "matrix" in 1858, Leonhard Euler and Joseph-Louis Lagrange were already solving coupled differential equations of planetary perturbations and vibrating strings—implicitly discovering eigenvalues, orthogonal modes, and secular instabilities by sheer algebraic persistence! Watching how linear systems and matrix theory grew up together explains why Chapter 04 feels like a seamless marriage of calculus and linear algebra.
+Long before Arthur Cayley even invented the word "matrix" in 1858, Leonhard Euler and Joseph-Louis Lagrange were already solving coupled differential equations of planetary perturbations and vibrating strings—implicitly discovering eigenvalues, orthogonal modes, and secular instabilities by sheer algebraic persistence! Watching how linear systems and matrix theory grew up together explains why Chapter 04 feels like a smooth marriage of calculus and linear algebra.
 
 ## Key ideas: Four Historical Turning Points in Linear Systems
 

@@ -87,7 +87,7 @@ This gives the first idea of a parametrix.
 
 ### Step 4: Explain smoothing remainders
 
-This is the crucial analytic consequence.
+This is the important analytic consequence.
 
 ### Checkpoints
 

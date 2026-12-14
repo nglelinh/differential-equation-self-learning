@@ -193,7 +193,7 @@ Mode $$ n=1 $$ là âm cơ bản, còn các mode $$ n\ge 2 $$ là các họa âm
 
 - Mở đầu bằng câu hỏi: "Một sợi dây cố định hai đầu có thể dao động ổn định theo mọi hình dạng hay không?"
 - Vẽ ba mode đầu tiên và yêu cầu sinh viên đếm số nút và số bụng của từng mode.
-- Đặt câu hỏi: "Điểm khác biệt cốt lõi nhất giữa phương pháp tách biến cho phương trình nhiệt và cho phương trình sóng là gì?"
+- Đặt câu hỏi: "Điểm khác biệt chính nhất giữa phương pháp tách biến cho phương trình nhiệt và cho phương trình sóng là gì?"
 - Yêu cầu sinh viên xác định rõ mối liên hệ giữa điều kiện ban đầu với các hệ số $$ A_n $$ và $$ B_n $$.
 
 ## Phân hóa học tập

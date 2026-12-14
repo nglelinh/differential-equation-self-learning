@@ -13,7 +13,7 @@ lesson_type: optional
 
 Dữ liệu y tế trong phòng hồi sức tích cực, cảm biến rung trên tuabin gió hay chuỗi quỹ đạo tài chính thường có hàng chục biến đo không đều theo thời gian và bị thiếu dữ liệu. Các mô hình **Latent ODE**, **Koopman Operator (DMD)** và **State-Space Models (S4/Mamba)** hiện đại giải quyết bài toán này bằng chính ngôn ngữ của Chương 04: chiếu thế giới phức tạp vào một không gian ẩn $$\mathbf{z}(t) \in \mathbb{R}^d$$ nơi động lực vận hành theo một hệ phương trình vi phân gọn gàng $$\mathbf{z}' = A\mathbf{z} + B\mathbf{u}$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hệ PTVP trong AI & Khoa học Dữ liệu
+## Kiến thức cần nhớ: Bốn phần chính của Hệ PTVP trong AI & Khoa học Dữ liệu
 
 ![Hệ Phương trình Vi phân trong Sinh học Hệ thống & Khống chế]({{ site.imgurl }}/chapter_img/modern_apps/ma_04_systems_ecology.svg)
 
@@ -55,7 +55,7 @@ Trong nhiều mạng Neural State-Space, thay vì học ma trận $$A$$ tự do 
    $$\frac{dE}{dt} = \mathbf{x}^\top A \mathbf{x} = -d_1 x_1^2 - \omega x_1 x_2 + \omega x_2 x_1 - d_2 x_2^2 = \mathbf{-d_1 x_1^2 - d_2 x_2^2 \le 0}!$$
    Hai số hạng $$\pm\omega x_1 x_2$$ **triệt tiêu tuyệt đối** nhờ tính phản đối xứng, nên năng lượng chỉ giảm chứ không bao giờ tăng—bảo chứng toán học 100% cho sự ổn định khi huấn luyện!
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Không gian trạng thái ẩn
 
@@ -136,7 +136,7 @@ Một câu hỏi đáng suy nghĩ: nếu hai hệ ẩn có cùng phổ trị ri�
 
 2. **Khả năng quan sát từ đầu ra vô hướng.** Với hệ $$\mathbf{x}'=A\mathbf{x}$$ và đầu ra $$y=c^\top\mathbf{x}$$, giải thích điều kiện để một tín hiệu quan sát vô hướng vẫn khôi phục được phổ của $$A$$, và liên hệ với khái niệm tính quan sát được (observability).
 
-3. **Biến thiên hằng số dưới góc nhìn giải mã.** Viết công thức nghiệm của $$\mathbf{z}'=A\mathbf{z}+B\mathbf{u}(t)$$ và đối chiếu số hạng $$B\mathbf{u}(t)$$ với gia số điều khiển trong Neural CDE. Toán tử $$e^{A(t-s)}$$ đóng vai trò gì?
+3. **Biến thiên hằng số dưới cách nhìn giải mã.** Viết công thức nghiệm của $$\mathbf{z}'=A\mathbf{z}+B\mathbf{u}(t)$$ và đối chiếu số hạng $$B\mathbf{u}(t)$$ với gia số điều khiển trong Neural CDE. Toán tử $$e^{A(t-s)}$$ đóng vai trò gì?
 
 4. **Thử nghiệm tính toán.** Huấn luyện một latent ODE tuyến tính hai chiều trên dữ liệu từ hệ hai bể pha trộn khi chỉ quan sát bể thứ hai. So sánh các trị riêng học được với trị riêng thực qua năm lần khởi tạo ngẫu nhiên khác nhau.
 

@@ -13,7 +13,7 @@ lesson_type: optional
 
 Trong không gian định chuẩn, ta đo được độ dài nhưng chưa có khái niệm "góc vuông". Chỉ khi trang bị thêm **tích vô hướng $$\langle f, g\rangle$$**, toàn bộ hình học Euclid—định lý Pythagoras, phép chiếu vuông góc và trực giao hóa Gram–Schmidt—mới bừng sáng trong không gian hàm vô hạn chiều, mở thẳng cánh cửa tới chuỗi Fourier, đa thức Legendre và lý thuyết Sturm–Liouville!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Không gian Tích vô hướng & Hilbert
+## Kiến thức cần nhớ: Bốn phần chính của Không gian Tích vô hướng & Hilbert
 
 ![Không gian Tích vô hướng]({{ site.imgurl }}/chapter_img/chapter00/08_00_inner_product_spaces.svg)
 
@@ -46,7 +46,7 @@ $$
 
 Không gian định chuẩn cho phép đo độ lớn, nhưng chưa cung cấp khái niệm góc. Trong nhiều bài toán toán học và vật lý, ta không chỉ cần biết một vector hay một hàm lớn bao nhiêu mà còn cần biết hai đối tượng tương quan hay vuông góc với nhau ra sao. Tích vô hướng ra đời để đáp ứng đúng nhu cầu đó.
 
-Trong ODE và PDE, khái niệm trực giao là chìa khóa của chuỗi Fourier, bài toán Sturm–Liouville, khai triển theo hàm riêng (eigenfunctions) và phương pháp bình phương tối thiểu. Bài học này đóng vai trò cầu nối từ hình học tuyến tính sơ cấp sang giải tích hàm và lý thuyết phổ.
+Trong ODE và PDE, khái niệm trực giao là điều quan trọng của chuỗi Fourier, bài toán Sturm–Liouville, khai triển theo hàm riêng (eigenfunctions) và phương pháp bình phương tối thiểu. Bài học này nối giữa hình học tuyến tính sơ cấp sang giải tích hàm và lý thuyết phổ.
 
 ### Giải thích: Trực giao hóa Gram–Schmidt cho $$\{1, x, x^2\}$$ trên $[-1, 1]$ để tự sinh ra đa thức Legendre!
 
@@ -94,7 +94,7 @@ Từ tích vô hướng, ta luôn cảm sinh được một chuẩn: $$ \lVert x
 - "Mọi chuẩn đều sinh ra từ một tích vô hướng." Sai. Nhiều chuẩn (như $$ \lVert \cdot\rVert_1 $$ hay $$ \lVert \cdot\rVert_\infty $$ trên $$ \mathbb{R}^2 $$) không thể cảm sinh từ bất kỳ tích vô hướng nào.
 - "Trực giao chỉ có nghĩa trong hình học hai chiều hoặc ba chiều." Sai. Trực giao định nghĩa hoàn toàn tự nhiên trong không gian hàm thông qua tích phân.
 - "Hai hàm khác hẳn nhau thì không thể trực giao." Sai. $$ \sin x $$ và $$ \cos x $$ trên $$ [0,2\pi] $$ là ví dụ kinh điển của hai hàm khác nhau nhưng trực giao.
-- "Bất đẳng thức Cauchy–Schwarz chỉ là một ước lượng kỹ thuật phụ." Sai. Đây là bất đẳng thức cốt lõi bảo đảm định nghĩa góc hợp lệ, đồng thời là nền tảng cho phép chiếu và các ước lượng năng lượng.
+- "Bất đẳng thức Cauchy–Schwarz chỉ là một ước lượng kỹ thuật phụ." Sai. Đây là bất đẳng thức chính bảo đảm định nghĩa góc hợp lệ, đồng thời là nền tảng cho phép chiếu và các ước lượng năng lượng.
 
 ## Tiến trình học tập đề xuất
 
@@ -108,7 +108,7 @@ Làm quen với tích vô hướng tích phân và cách tính trên các hàm s
 
 ### Bước 3: Nắm vững Cauchy–Schwarz và tính trực giao
 
-Sử dụng hai công cụ này làm trụ cột cho hình học trong không gian tích vô hướng.
+Sử dụng hai công cụ này làm phần chính cho hình học trong không gian tích vô hướng.
 
 ### Bước 4: Tiếp cận phép chiếu trực giao và không gian Hilbert
 

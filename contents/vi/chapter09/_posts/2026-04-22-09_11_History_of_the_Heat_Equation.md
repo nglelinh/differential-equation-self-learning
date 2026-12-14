@@ -17,13 +17,13 @@ Có một phương trình nhỏ bé chỉ gồm hai đạo hàm—$$u_t = \alpha
    Kết hợp bảo toàn năng lượng với định luật thông lượng nhiệt $$q = -k u_x$$ và khai sinh chuỗi Fourier.
 2. **Lord Kelvin (1862) — Tính tuổi Trái Đất bằng Phương trình Nhiệt**:
    Dùng nghiệm hàm sai số ($$\operatorname{erf}$$) ước lượng thời gian nguội của vỏ Trái Đất (mặc dù bị hụt vì thời đó chưa phát hiện nguồn nhiệt phóng xạ trong lòng đất!).
-3. **Einstein (1905) & Bachelier (1900) — Cầu nối với Xác suất**:
+3. **Einstein (1905) & Bachelier (1900) — Liên kết với Xác suất**:
    Chứng minh mật độ xác suất của hạt đi ngẫu nhiên (Brownian motion) thỏa đúng phương trình nhiệt với độ lệch chuẩn lan rộng theo $$\sqrt{2\alpha t}$$!
 4. **Black–Scholes (1973) & AI Diffusion (2020–2026)**:
    Định giá phái sinh tài chính và sinh ảnh/video chất lượng cao đều chia sẻ chung trái tim toán học là phương trình khuếch tán!
 
 ## Mục tiêu
-Bài học này lần theo tiến trình lịch sử của phương trình nhiệt, từ lý thuyết ban đầu của Fourier cho đến khuếch tán vật chất, lý thuyết xác suất và tính toán số. Qua đó, sinh viên thấy được Chương 09 là một trong những nền móng hình thành lý thuyết PDE hiện đại.
+Bài học này lần theo tiến trình lịch sử của phương trình nhiệt, từ lý thuyết ban đầu của Fourier cho đến khuếch tán vật chất, lý thuyết xác suất và tính toán số. Qua đó, sinh viên thấy được Chương 09 là một trong những cơ sở hình thành lý thuyết PDE hiện đại.
 
 ## Kiến thức nền
 Sinh viên nên nắm các công cụ phân tích chính của Chương 09: thiết lập phương trình, phương pháp tách biến, điều kiện biên, nhân nhiệt, nguyên lý cực đại và sơ đồ sai phân hữu hạn.
@@ -31,7 +31,7 @@ Sinh viên nên nắm các công cụ phân tích chính của Chương 09: thi�
 ## Câu chuyện mở màn
 Năm 1807 tại Grenoble, Joseph Fourier — khi đó đang đảm nhiệm chức vụ hành chính của tỉnh nhưng vẫn duy trì nghiên cứu khoa học — trở lại với một bài toán vật lý cụ thể: nhiệt độ phân bố và biến thiên trong một thanh kim loại theo thời gian như thế nào. Thách thức của ông không chỉ nằm ở mô hình vật lý; ông cần một phương trình đủ chính xác để dự đoán phân bố nhiệt, trong khi giải tích đương thời chưa quen với những khai triển lượng giác tổng quát mà ông đề xuất.
 
-Khi hai đầu thanh giữ ở nhiệt độ $$0$$ và phân bố ban đầu trùng với mode cơ bản, Fourier thu được nghiệm dạng $$u(x,t)=e^{-k\pi^2 t/L^2}\sin\left(\frac{\pi x}{L}\right)$$. Công thức ngắn gọn này chứa đựng ý tưởng chủ đạo của cả chương: theo thời gian, thừa số mũ làm biên độ dao động không gian suy giảm dần, nghĩa là quá trình truyền nhiệt san bằng các chênh lệch. Khi Fourier khẳng định rằng các điều kiện ban đầu tổng quát cũng có thể phân rã thành tổng các mode như vậy, ông đã mở ra một hướng đi vừa giàu sức mạnh tính toán vừa gây ra tranh luận sâu rộng, qua đó góp phần định hình lại nền móng của giải tích.
+Khi hai đầu thanh giữ ở nhiệt độ $$0$$ và phân bố ban đầu trùng với mode cơ bản, Fourier thu được nghiệm dạng $$u(x,t)=e^{-k\pi^2 t/L^2}\sin\left(\frac{\pi x}{L}\right)$$. Công thức ngắn gọn này chứa đựng ý tưởng chủ đạo của cả chương: theo thời gian, thừa số mũ làm biên độ dao động không gian suy giảm dần, nghĩa là quá trình truyền nhiệt san bằng các chênh lệch. Khi Fourier khẳng định rằng các điều kiện ban đầu tổng quát cũng có thể phân rã thành tổng các mode như vậy, ông đã mở ra một hướng đi vừa giàu sức mạnh tính toán vừa gây ra tranh luận sâu rộng, qua đó góp phần định hình lại cơ sở của giải tích.
 
 ### Giải thích: Kiểm chứng quy luật căn bậc hai $$x_{\text{rms}} = \sqrt{2\alpha t}$$ của Einstein
 
@@ -50,7 +50,7 @@ Quy luật bình phương khoảng cách $$t \propto L^2$$ này giải thích v�
 ## Mạch truyện lớn
 Lịch sử phương trình nhiệt khởi đầu từ nghiên cứu của Fourier vào đầu thế kỷ XIX. Xuất phát từ bài toán dẫn nhiệt trong vật rắn, ông phát triển chuỗi Fourier, phương pháp tách biến và một cách tiếp cận mới để giải PDE. Sự hoài nghi ban đầu của Biot, Laplace và Poisson có cơ sở rõ ràng: phương pháp của Fourier cho kết quả hiệu quả nhưng khi đó vẫn thiếu nền tảng hội tụ chặt chẽ.
 
-Chính vì hiệu quả rộng lớn đó, câu chuyện không dừng lại ở tranh luận. Fick áp dụng cùng cấu trúc phương trình cho khuếch tán vật chất, Einstein gắn nó với chuyển động Brown, còn thế kỷ XX biến phương trình nhiệt thành cầu nối giữa PDE, lý thuyết xác suất, nhân tích phân tường minh và tính toán số. Vì thế, nội dung Chương 09 vừa mang tính cổ điển vừa gắn chặt với nhiều hướng nghiên cứu hiện đại.
+Chính vì hiệu quả rộng lớn đó, câu chuyện không dừng lại ở tranh luận. Fick áp dụng cùng cấu trúc phương trình cho khuếch tán vật chất, Einstein gắn nó với chuyển động Brown, còn thế kỷ XX biến phương trình nhiệt thành liên kết giữa PDE, lý thuyết xác suất, nhân tích phân tường minh và tính toán số. Vì thế, nội dung Chương 09 vừa mang tính cổ điển vừa gắn chặt với nhiều hướng nghiên cứu hiện đại.
 
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Phương trình nhiệt ra đời từ một hiện tượng thực nghiệm cụ thể: sự dẫn nhiệt trong vật rắn. Fourier nhận thấy nhiệt không truyền nhảy vọt mà khuếch tán liên tục từ vùng nóng sang vùng lạnh theo gradient nhiệt độ, từ đó thiết lập nên một PDE mới.
@@ -66,7 +66,7 @@ Chính vì hiệu quả rộng lớn đó, câu chuyện không dừng lại ở
 4. **Bài toán không thuần nhất.** Việc tách nghiệm thành phần dừng và phần quá độ trở thành thao tác tiêu chuẩn trong vật lý và kỹ thuật, xử lý được ngoại lực và điều kiện biên khác 0 mà vẫn giữ nguyên cấu trúc tuyến tính.
 5. **Phương trình nhiệt trên miền vô hạn.** Khi miền không còn bị chặn, biến đổi Fourier và nhân Gaussian giữ vai trò trung tâm, mở rộng phạm vi lý thuyết vượt khỏi thanh dẫn hữu hạn.
 6. **Nghiệm cơ bản và hàm Green.** Nhân nhiệt trở thành một trong những nhân tích phân tường minh quan trọng nhất của giải tích, thể hiện rõ tính làm trơn, quy luật lan truyền và mối liên hệ xác suất của khuếch tán.
-7. **Nguyên lý cực đại.** Các nguyên lý này diễn đạt chặt chẽ một tính chất vật lý cốt lõi: khuếch tán không tự tạo ra cực trị mới bên trong miền, từ đó trở thành định lý cấu trúc cho lớp PDE parabolic.
+7. **Nguyên lý cực đại.** Các nguyên lý này diễn đạt chặt chẽ một tính chất vật lý chính: khuếch tán không tự tạo ra cực trị mới bên trong miền, từ đó trở thành định lý cấu trúc cho lớp PDE parabolic.
 8. **Phương pháp số.** Các đóng góp của Richardson, điều kiện ổn định CFL và sơ đồ Crank-Nicolson đưa phương trình nhiệt vào tính toán khoa học, nơi tính ổn định giữ vai trò quan trọng ngang với độ chính xác.
 9. **Ứng dụng khuếch tán.** Định luật Fick, lý thuyết chuyển động Brown của Einstein và các mô hình sau này trong sinh học hay tài chính đều diễn giải lại cùng một phương trình trong những ngữ cảnh mới, đưa phương trình nhiệt trở thành mô hình khuếch tán phổ quát.
 

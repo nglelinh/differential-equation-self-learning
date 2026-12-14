@@ -29,7 +29,7 @@ Bài học này giúp sinh viên hiểu phân nhánh như sự thay đổi cấu
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững khái niệm điểm cân bằng, tính ổn định và trực giác mặt phẳng pha. Kiến thức về chu trình giới hạn cũng rất hữu ích vì phân nhánh Hopf là cầu nối giữa điểm cân bằng và dao động tuần hoàn.
+Sinh viên cần nắm vững khái niệm điểm cân bằng, tính ổn định và trực giác mặt phẳng pha. Kiến thức về chu trình giới hạn cũng rất hữu ích vì phân nhánh Hopf nối giữa điểm cân bằng và dao động tuần hoàn.
 
 ## Dẫn nhập
 
@@ -144,7 +144,7 @@ Trong hệ hai chiều, khi tham số biến thiên làm một cặp trị riên
 
 1. Vì sao một thay đổi rất nhỏ của tham số lại có thể dẫn đến biến đổi lớn về cấu trúc động lực học?
 2. Phân nhánh saddle-node và phân nhánh transcritical khác nhau ở điểm bản chất nào?
-3. Vì sao phân nhánh Hopf là cầu nối quan trọng từ trạng thái cân bằng sang trạng thái dao động?
+3. Vì sao phân nhánh Hopf là liên kết quan trọng từ trạng thái cân bằng sang trạng thái dao động?
 
 ## Bài toán ứng dụng
 

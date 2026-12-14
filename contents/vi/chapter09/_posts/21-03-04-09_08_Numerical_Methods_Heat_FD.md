@@ -14,7 +14,7 @@ lesson_type: optional
 
 Khi thanh kim loại có độ dẫn nhiệt thay đổi theo vị trí $$\alpha(x)$$ hoặc hình dạng 2D/3D phức tạp, nghiệm chuỗi Fourier không còn viết nổi bằng tay nữa. Lúc này máy tính vào cuộc bằng **Phương pháp Sai phân Hữu hạn (Finite Difference Method)**: thay không gian liên tục bằng lưới điểm cách đều $$\Delta x$$, thay thời gian bằng bước $$\Delta t$$, và xấp xỉ đạo hàm bằng hiệu chia đơn giản—nhưng chỉ cần chọn bước thời gian $$\Delta t$$ hơi quá tay, nghiệm số sẽ **nổ tung thành dao động vô cùng**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Sai phân Hữu hạn cho Phương trình Nhiệt
+## Kiến thức cần nhớ: Bốn phần chính của Sai phân Hữu hạn cho Phương trình Nhiệt
 
 1. **Sơ đồ Hiện FTCS (Forward-Time Central-Space)**:
    $$u_j^{n+1} = u_j^n + r\,(u_{j+1}^n - 2u_j^n + u_{j-1}^n), \qquad r = \frac{\alpha \Delta t}{(\Delta x)^2}.$$

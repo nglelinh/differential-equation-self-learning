@@ -14,7 +14,7 @@ Design a cantilever bridge beam bending under a heavy truck: Euler–Bernoulli b
 
 ## Key ideas: Scaling Linear ODE Theory from Order 2 to Order $$n$$
 
-Four generalizations extend Chapter 02 seamlessly to $$y^{(n)} + a_{n-1}(t)y^{(n-1)} + \dots + a_0(t)y = g(t)$$:
+Four generalizations extend Chapter 02 smoothly to $$y^{(n)} + a_{n-1}(t)y^{(n-1)} + \dots + a_0(t)y = g(t)$$:
 
 1. **$$n$$-Dimensional Solution Space and $$n\times n$$ Wronskian:** A homogeneous $$n$$th-order linear ODE requires $$n$$ linearly independent solutions $$y_1, \dots, y_n$$ (verified by the $$n\times n$$ Wronskian determinant) and $$n$$ initial conditions $$y(t_0), y'(t_0), \dots, y^{(n-1)}(t_0)$$ to pin down a unique trajectory.
 2. **Factoring the $$n$$th-Degree Characteristic Polynomial:** By the Fundamental Theorem of Algebra, $$P(r)$$ factors over $$\mathbb{R}$$ into linear factors $$(r - r_i)^{m_i}$$ and irreducible quadratic factors $$[(r - \alpha_j)^2 + \beta_j^2]^{k_j}$$.

@@ -17,7 +17,7 @@ Remarkably, separation of variables and d'Alembert's traveling-wave picture are 
 ## Key ideas: Standing Waves, Boundary Conditions, and Normal Modes
 
 1. **Temporal Oscillator vs. Parabolic Decay:** Separating $$ u_{tt} = c^2 u_{xx} $$ gives $$ X'' + \lambda X = 0 $$ and $$ T'' + c^2\lambda T = 0 $$. Unlike the heat equation's decaying exponential $$ e^{-\alpha\lambda t} $$, here $$ T_n(t) = A_n \cos(c\sqrt{\lambda_n} t) + B_n \sin(c\sqrt{\lambda_n} t) $$ oscillates forever with conserved amplitude!
-2. **Two Initial Conditions Require Two Fourier Series:** Because the wave equation is second-order in time, $$ u(x, 0) = f(x) $$ fixes the cosine coefficients $$ A_n $$, while $$ u_t(x, 0) = g(x) $$ fixes the sine coefficients $$ B_n $$ (note the crucial $$ \frac{1}{c\sqrt{\lambda_n}} $$ factor when differentiating $$ \sin(c\sqrt{\lambda_n} t) $$!).
+2. **Two Initial Conditions Require Two Fourier Series:** Because the wave equation is second-order in time, $$ u(x, 0) = f(x) $$ fixes the cosine coefficients $$ A_n $$, while $$ u_t(x, 0) = g(x) $$ fixes the sine coefficients $$ B_n $$ (note the important $$ \frac{1}{c\sqrt{\lambda_n}} $$ factor when differentiating $$ \sin(c\sqrt{\lambda_n} t) $$!).
 3. **Dirichlet vs. Neumann Standing Modes:** Fixed ends ($$ u(0,t)=u(L,t)=0 $$) produce $$ \sin(n\pi x/L) $$ with $$ \omega_n = n\pi c/L $$; free/sliding ends ($$ u_x(0,t)=u_x(L,t)=0 $$) include the rigid-body zero mode $$ \lambda_0 = 0 \implies A_0 + B_0 t $$ (uniform translation/drift!).
 4. **Trigonometric Equivalence to Odd-Periodic d'Alembert:** Using $$ \sin A \cos B = \frac{1}{2}[\sin(A - B) + \sin(A + B)] $$ converts the Fourier sine standing-wave series directly into d'Alembert's formula applied to the odd $$ 2L $$-periodic extensions of $$ f $$ and $$ g $$.
 
@@ -140,7 +140,7 @@ A general bounded-string motion is built as a superposition of standing modes.
 
 1. Why do musical strings have characteristic natural frequencies?
 2. How do higher modes affect the tone quality of an instrument?
-3. Why are standing waves a natural bridge between PDEs and spectral theory?
+3. Why are standing waves a natural link between PDEs and spectral theory?
 
 ## Interactive Teaching Strategies
 

@@ -24,7 +24,7 @@ Students should already know principal symbols of differential or pseudodifferen
 
 ## Key ideas: Conic Inversion and Microlocal Regularity
 
-Four pillars localize Chapter 14's elliptic theory to individual cones in $$T^*\Omega \setminus \{0\}$$:
+Four main parts localize Chapter 14's elliptic theory to individual cones in $$T^*\Omega \setminus \{0\}$$:
 
 1. **Microlocal Elliptic Set $$\operatorname{Ell}(P)$$ vs. Characteristic Set $$\operatorname{Char}(P)$$:** A point $$(x_0, \xi_0)$$ lies in $$\operatorname{Ell}(P)$$ if $$\vert p_m(x,\xi)\vert  \ge c\vert \xi\vert ^m$$ in some conic neighborhood of $$(x_0, \xi_0)$$; its complement is $$\operatorname{Char}(P)$$.
 2. **Microlocal Parametrix Construction:** Choosing a conic cutoff $$a \in S^0$$ supported strictly inside $$\operatorname{Ell}(P)$$, one constructs $$Q \in \Psi^{-m}$$ such that $$QP = A + R$$ with $$R \in \Psi^{-\infty}$$—inverting $$P$$ cleanly inside the elliptic cone without touching $$\operatorname{Char}(P)$$!

@@ -13,7 +13,7 @@ lesson_type: required
 
 Đa số phương trình trong kỹ thuật—từ mạch điện RC chịu nguồn xoay chiều đến bể muối đang xả và bơm đồng thời—đều không tách biến được vì có thêm một "lực cưỡng bức" $$q(t)$$ tác động bên ngoài. May mắn thay, **phương trình tuyến tính cấp một** $$y' + p(t)y = q(t)$$ sở hữu một chiếc chìa khóa vạn năng mang tên **thừa số tích phân** $$\mu(t) = e^{\int p(t)\,dt}$$, giúp giải đóng mọi bài toán chỉ bằng hai phép tích phân!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Tuyến tính Cấp Một
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Tuyến tính Cấp Một
 
 1. **Dạng chuẩn tắc $$y' + p(t)y = q(t)$$**:
    Luôn chia hai vế cho hệ số của $$y'$$ để đưa về hệ số $1$ trước khi tính thừa số tích phân—sai lầm phổ biến nhất là quên chuẩn hóa!
@@ -35,7 +35,7 @@ Sinh viên cần nắm vững quy tắc đạo hàm của tích, nguyên hàm c�
 
 Trong nhiều hệ thực tế, tốc độ biến thiên của đại lượng cần tìm gồm hai phần: một phần tỷ lệ với chính đại lượng đó và một phần do tác động bên ngoài. Nhiệt độ của vật tiến dần về nhiệt độ môi trường; dòng điện trong mạch RL tiến về trạng thái ổn định dưới điện áp nguồn; lượng muối trong bể trộn vừa giảm do dòng chảy ra vừa tăng do dòng chảy vào. Tất cả các mô hình này đều có chung một cấu trúc tuyến tính cấp một.
 
-Thay vì ghi nhớ công thức nhân tử tích phân một cách máy móc, bài học tập trung giải thích ý tưởng cốt lõi: tìm hệ số nhân để gom vế trái thành đạo hàm của một tích, từ đó lấy tích phân trực tiếp để tìm nghiệm.
+Thay vì ghi nhớ công thức nhân tử tích phân một cách máy móc, bài học tập trung giải thích ý chính: tìm hệ số nhân để gom vế trái thành đạo hàm của một tích, từ đó lấy tích phân trực tiếp để tìm nghiệm.
 
 ### Giải thích: Giải từng bước $$t y' + 2y = 4t^2$$ với $$y(1) = 2$$ ($$t > 0$$)
 
@@ -236,7 +236,7 @@ Khối lượng muối tiến dần về 20 kg, khớp đúng với trạng thá
 Chứng minh rằng hiệu của hai nghiệm bất kỳ của cùng một phương trình tuyến tính cấp một luôn là nghiệm của phương trình thuần nhất tương ứng; từ đó viết công thức nghiệm tổng quát bằng tích phân xác định gắn trực tiếp với điều kiện đầu $$ y(t_0)=y_0 $$.
 
 ## Tóm tắt dễ nhớ
-Phương trình tuyến tính cấp một có dạng chuẩn $$ y'+p(t)y=q(t) $$. Ý tưởng cốt lõi là nhân hai vế với nhân tử tích phân $$ \mu(t)=e^{\int p(t)dt} $$ để đưa vế trái về đạo hàm của tích $$ (\mu y)' $$. Luôn đưa phương trình về dạng chuẩn trước khi xác định $$ p(t) $$ và $$ \mu(t) $$.
+Phương trình tuyến tính cấp một có dạng chuẩn $$ y'+p(t)y=q(t) $$. Ý chính là nhân hai vế với nhân tử tích phân $$ \mu(t)=e^{\int p(t)dt} $$ để đưa vế trái về đạo hàm của tích $$ (\mu y)' $$. Luôn đưa phương trình về dạng chuẩn trước khi xác định $$ p(t) $$ và $$ \mu(t) $$.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

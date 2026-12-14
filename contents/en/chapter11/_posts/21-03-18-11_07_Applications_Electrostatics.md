@@ -65,7 +65,7 @@ No. It is deeply rooted in physical models such as electrostatics.
 
 ### "Only the charges matter"
 
-No. Boundary conditions and geometric constraints are also crucial.
+No. Boundary conditions and geometric constraints are also important.
 
 ### "Laplace and Poisson equations arise in electrostatics by coincidence"
 

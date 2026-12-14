@@ -16,7 +16,7 @@ lesson_type: optional
 
 ## Objectives
 
-This optional lesson introduces semiclassical analysis as the bridge between high frequency, PDE, and classical mechanics. After the lesson, students should understand the meaning of a small parameter $$ h $$, why the limit $$ h\to 0 $$ matters, and how classical trajectories, wave packets, and the Schrodinger operator fit into one picture.
+This optional lesson introduces semiclassical analysis as the link between high frequency, PDE, and classical mechanics. After the lesson, students should understand the meaning of a small parameter $$ h $$, why the limit $$ h\to 0 $$ matters, and how classical trajectories, wave packets, and the Schrodinger operator fit into one picture.
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ Students should know the Fourier transform, pseudodifferential operators, basic 
 
 ## Key ideas: Bridging Quantum Waves and Classical Mechanics as $$h \to 0$$
 
-Four pillars organize semiclassical PDE theory:
+Four main parts organize semiclassical PDE theory:
 
 1. **Semiclassical Quantization $$\operatorname{Op}_h(a)$$:** Scaling derivatives by $$h$$ ($$hD_x = -ih\partial_x$$) yields $$\operatorname{Op}_h(a)u(x) = (2\pi h)^{-n}\iint e^{\frac{i}{h}(x-y)\cdot\xi} a(x,\xi)u(y)\,dy\,d\xi$$, putting the small parameter $$h$$ directly in the oscillatory phase.
 2. **WKB Ansatz, Eikonal, and Transport Equations:** Substituting $$u_h(x) = a(x)e^{iS(x)/h}$$ into $$(-h^2\Delta + V(x) - E)u_h = 0$$ splits the PDE by powers of $$h$$: $$O(h^0)$$ gives the classical Hamilton–Jacobi equation $$\vert \nabla S\vert ^2 + V(x) = E$$, while $$O(h^1)$$ gives the amplitude transport law $$\nabla\cdot(a^2 \nabla S) = 0$$.
@@ -97,7 +97,7 @@ This is where classical Hamiltonians enter the discussion.
 
 ### Step 3: Introduce wave packets
 
-Wave packets are the clearest bridge between waves and trajectories.
+Wave packets are the clearest link between waves and trajectories.
 
 ### Step 4: Connect to spectral and quantum problems
 
@@ -149,7 +149,7 @@ Large eigenvalues in a fixed operator problem are often equivalent to keeping en
 
 1. Why does a small parameter naturally encode a high-frequency regime?
 2. Why is the semiclassical symbol also a classical Hamiltonian?
-3. Why are wave packets such an effective bridge between quantum and classical descriptions?
+3. Why are wave packets such an effective link between quantum and classical descriptions?
 
 ## Application Problems
 
@@ -193,7 +193,7 @@ Large eigenvalues in a fixed operator problem are often equivalent to keeping en
 
 ## Quick Summary
 
-Semiclassical analysis studies PDE in the regime of a small parameter $$ h $$, where high-frequency wave behavior begins to reflect classical Hamiltonian dynamics. It is a central bridge between quantum models, geometric optics, and spectral theory.
+Semiclassical analysis studies PDE in the regime of a small parameter $$ h $$, where high-frequency wave behavior begins to reflect classical Hamiltonian dynamics. It is a central link between quantum models, geometric optics, and spectral theory.
 
 ---
 

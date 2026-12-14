@@ -10,11 +10,11 @@ categories:
 lesson_type: required
 ---
 
-![Fourier transform như cầu nối từ đạo hàm sang symbol]({{ site.imgurl }}/chapter_img/chapter14/02_fourier_transform_symbol.svg)
+![Fourier transform như chuyển từ đạo hàm sang symbol]({{ site.imgurl }}/chapter_img/chapter14/02_fourier_transform_symbol.svg)
 
 Một toán tử vi phân hệ số biến thiên như $$P = a(x)(-\partial_x^2) + b(x)(-i\partial_x) + c(x)$$ vừa nhân với hàm theo vị trí $$x$$, vừa lấy đạo hàm tương ứng với tần số $$\xi$$. Làm sao biểu diễn nó qua Biến đổi Fourier khi $$a(x)$$ không còn là hằng số để kéo ra ngoài dấu tích phân? Bí quyết vô cùng thanh lịch: viết $$u(x)$$ thành tổng sóng phẳng $$e^{ix\xi}\widehat{u}(\xi)$$ trước, rồi để $$P$$ tác động trực tiếp lên $$e^{ix\xi}$$—hệ số hiện ra chính là **ký hiệu toàn phần $$p(x, \xi)$$**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Biểu diễn Biến đổi Fourier và Ký hiệu $$p(x, \xi)$$
+## Kiến thức cần nhớ: Bốn phần chính của Biểu diễn Biến đổi Fourier và Ký hiệu $$p(x, \xi)$$
 
 1. **Công thức Tác động qua Ký hiệu Toàn phần**:
    $$\big(P u\big)(x) = \frac{1}{(2\pi)^n}\int_{\mathbb{R}^n} e^{i x \cdot \xi}\, p(x, \xi)\, \widehat{u}(\xi)\,d\xi,$$
@@ -28,7 +28,7 @@ Một toán tử vi phân hệ số biến thiên như $$P = a(x)(-\partial_x^2)
 
 ## Mục tiêu
 
-Bài học này thiết lập cầu nối quan trọng nhất của chương: từ biến đổi Fourier đến khái niệm ký hiệu (symbol) của toán tử. Sau bài học, sinh viên cần nắm rõ cách biến đổi Fourier chuyển đạo hàm thành phép nhân, cách toán tử vi phân được mã hóa bằng ký hiệu, và vì sao ký hiệu chính chi phối hành vi ở tần số cao của toán tử.
+Bài học này thiết lập liên kết quan trọng nhất của chương: từ biến đổi Fourier đến khái niệm ký hiệu (symbol) của toán tử. Sau bài học, sinh viên cần nắm rõ cách biến đổi Fourier chuyển đạo hàm thành phép nhân, cách toán tử vi phân được mã hóa bằng ký hiệu, và vì sao ký hiệu chính chi phối hành vi ở tần số cao của toán tử.
 
 ## Kiến thức nền
 
@@ -216,7 +216,7 @@ Xét toán tử $$ P=a(x)\partial_x $$. Ký hiệu tương ứng là $$ p(x,\xi)
 
 - Làm việc trước với các toán tử hệ số hằng.
 - Sử dụng các ví dụ một chiều quen thuộc như $$ \partial_x $$ và $$ -\partial_x^2 $$.
-- Nhấn mạnh nguyên tắc cốt lõi: lấy đạo hàm tương ứng với nhân theo tần số.
+- Nhấn mạnh nguyên tắc chính: lấy đạo hàm tương ứng với nhân theo tần số.
 
 ### Thử thách cho sinh viên khá giỏi
 
@@ -256,9 +256,9 @@ Trong phương trình sóng hay hệ phương trình Maxwell tuyến tính hóa,
 
 Trong kỹ thuật điện và xử lý âm thanh, phép nhân với một hàm của $$ \xi $$ trong miền Fourier chính là nguyên lý thiết kế bộ lọc thông thấp, thông cao và thông dải. Ngôn ngữ ký hiệu giúp người học thấy rõ sự thống nhất giữa PDE và xử lý tín hiệu số (DSP), dù bộ lọc thực tế còn chịu ràng buộc về lấy mẫu rời rạc và tính nhân quả.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
-Biến đổi Fourier quan trọng không chỉ vì giúp công thức gọn hơn, mà vì nó phân tách tín hiệu thành các dao động cơ bản độc lập, cho phép quan sát trực tiếp cách toán tử tác động lên từng thang tần số. Ký hiệu không đơn thuần là một phép đổi biến thuận tiện, mà là dữ liệu cốt lõi phản ánh động học của toán tử ở miền cao tần.
+Biến đổi Fourier quan trọng không chỉ vì giúp công thức gọn hơn, mà vì nó phân tách tín hiệu thành các dao động cơ bản độc lập, cho phép quan sát trực tiếp cách toán tử tác động lên từng thang tần số. Ký hiệu không đơn thuần là một phép đổi biến thuận tiện, mà là dữ liệu chính phản ánh động học của toán tử ở miền cao tần.
 
 ## Trực quan hóa bằng Python
 

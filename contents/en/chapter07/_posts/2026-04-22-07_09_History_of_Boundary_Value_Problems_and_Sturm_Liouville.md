@@ -13,7 +13,7 @@ Before the 1830s, mathematicians solved vibrating-string, cooling-rod, and buckl
 
 Later, David Hilbert and Hermann Weyl lifted Sturm–Liouville theory into abstract Hilbert spaces, giving twentieth-century quantum mechanics its exact mathematical backbone.
 
-## Key ideas: Historical Pillars of Spectral BVP Theory
+## Key ideas: Historical Main parts of Spectral BVP Theory
 
 1. **Euler's Buckling & Bernoulli's Harmonics (1744–1755):** Euler derived the first critical buckling eigenvalue $$ P_n = n^2 \pi^2 EI / L^2 $$, while Daniel Bernoulli proposed that any string vibration is a superposition of standing eigenmodes—sparking a fierce debate with d'Alembert and Euler over what functions could be expanded in sines.
 2. **George Green's Potential Essay (1828):** Working outside academia in Nottingham, Green invented the impulse-response kernel $$ G(x, s) $$ and integral identities that turned boundary value problems into integral equations, later rediscovered and championed by Lord Kelvin in 1845.

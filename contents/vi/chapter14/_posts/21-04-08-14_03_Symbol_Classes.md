@@ -14,7 +14,7 @@ lesson_type: required
 
 Nếu ta cho phép $$p(x, \xi)$$ là một hàm tùy ý thì tích phân Fourier $$\int e^{ix\xi} p(x, \xi)\widehat{u}(\xi)\,d\xi$$ có thể phân kỳ, và hợp thành hai toán tử sẽ mất sạch cấu trúc đại số! Lars Hörmander đã tìm ra đúng "điều kiện tăng trưởng vàng" để mọi phép tính vi tích phân, hợp thành và đánh giá Sobolev chạy mượt như nhung: **lớp ký hiệu $$S^m(\mathbb{R}^n \times \mathbb{R}^n)$$**—nơi mỗi lần lấy đạo hàm theo $$\xi$$, bậc tăng trưởng phải **rơi xuống đúng 1 nấc**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Các lớp Ký hiệu Hörmander $$S^m_{\rho,\delta}$$
+## Kiến thức cần nhớ: Bốn phần chính của Các lớp Ký hiệu Hörmander $$S^m_{\rho,\delta}$$
 
 1. **Ước lượng Định nghĩa của Lớp chuẩn $$S^m = S^m_{1,0}$$**:
    Hàm trơn $$p \in C^\infty(\mathbb{R}^n \times \mathbb{R}^n)$$ thuộc $$S^m$$ nếu với mọi đa chỉ số $$\alpha, \beta$$:
@@ -236,7 +236,7 @@ $$
 
 Các toán tử dạng $$ \lvert \xi\rvert^s $$ xuất hiện trong khuếch tán dị thường, cơ học chất lưu và học máy trên đồ thị ở giới hạn liên tục. Việc phân loại chúng vào các lớp ký hiệu thích hợp giúp kiểm soát tính chất ánh xạ trên các không gian Sobolev. Điều này cho thấy ký hiệu $$ S^m_{\rho,\delta} $$ không chỉ là quy ước hình thức mà là công cụ quản lý các mô hình đa thang.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Một ký hiệu thuộc lớp tốt không chỉ có độ lớn tăng trưởng có kiểm soát, mà mọi đạo hàm của nó theo $$ x $$ và $$ \xi $$ cũng phải thỏa mãn các ước lượng tương ứng. Nếu thiếu điều kiện trên đạo hàm, phép hợp thành, toán tử liên hợp và việc xây dựng parametrix sẽ mất tính ổn định.
 

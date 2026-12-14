@@ -14,7 +14,7 @@ lesson_type: required
 
 Tưởng tượng một tấm kim loại hình chữ nhật có ba cạnh áp vào nước đá $$0^\circ\text{C}$$, còn cạnh trên cùng được nung theo một phân bố nhiệt độ cho trước $$f(x)$$. Làm sao biết chính xác nhiệt độ tại tâm tấm kim loại? Bí quyết tách biến $$u(x, y) = X(x)Y(y)$$ tách bài toán 2D thành hai ODE 1D với một nét đối lập tuyệt đẹp: **một chiều dao động bằng $$\sin/\cos$$**, còn **chiều vuông góc còn lại bắt buộc phải tăng–giảm đơn điệu bằng $$\sinh/\cosh$$**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Tách biến trên Miền Chữ nhật
+## Kiến thức cần nhớ: Bốn phần chính của Tách biến trên Miền Chữ nhật
 
 1. **Cặp dấu hằng số tách biến trái ngược**:
    Từ $$X''/X = -Y''/Y = -\lambda$$, nếu biên trên trục $$x$$ là thuần nhất ($$u(0, y) = u(a, y) = 0$$), ta buộc phải chọn $$\lambda = (n\pi/a)^2 > 0$$ để $$X_n(x) = \sin(n\pi x/a)$$ có nghiệm không tầm thường.

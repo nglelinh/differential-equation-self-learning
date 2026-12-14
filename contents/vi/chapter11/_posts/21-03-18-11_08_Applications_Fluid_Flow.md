@@ -14,7 +14,7 @@ lesson_type: optional
 
 Làm thế nào các kỹ sư khí động học thời kỳ đầu có thể phác họa chính xác đường dòng không khí lướt quanh thân tàu ngầm hay cánh máy bay mà chưa hề có siêu máy tính CFD? Họ nhận ra một phép màu toán học: với dòng chảy lý tưởng **không nén được** ($$\nabla \cdot \mathbf{v} = 0$$) và **không xoáy** ($$\nabla \times \mathbf{v} = \mathbf{0}$$), vận tốc chất lỏng là gradient của một **thế vận tốc** $$\mathbf{v} = \nabla \phi$$ thỏa mãn đúng phương trình Laplace $$\Delta \phi = 0$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Dòng chảy Thế (Potential Flow)
+## Kiến thức cần nhớ: Bốn phần chính của Dòng chảy Thế (Potential Flow)
 
 1. **Thế vận tốc $$\phi$$ và Phương trình Laplace**:
    Tính không xoáy cho phép viết $$\mathbf{v} = \nabla \phi$$; kết hợp tính không nén được $$\nabla \cdot \mathbf{v} = 0$$ lập tức cho $$\Delta \phi = 0$$.

@@ -26,7 +26,7 @@ Biến đổi Laplace đưa một bài toán vi phân trong miền thời gian $
 
 ## Tổng quan
 
-Bài bổ sung này tập hợp toàn bộ các minh họa tương tác (JavaScript) của Chương 03 vào một trang, hỗ trợ củng cố trực giác về biến đổi Laplace, biến đổi Laplace ngược và góc nhìn hệ thống.
+Bài bổ sung này tập hợp toàn bộ các minh họa tương tác (JavaScript) của Chương 03 vào một trang, hỗ trợ củng cố trực giác về biến đổi Laplace, biến đổi Laplace ngược và cách nhìn hệ thống.
 
 ## Nội dung có trong bộ minh họa
 

@@ -173,7 +173,7 @@ If both modes are excited and the frequencies $$ \omega_1 $$ and $$ \omega_2 $$ 
 
 ## Application Problems
 
-1. In structural engineering, why are mode shapes crucial for understanding how a bridge or building vibrates?
+1. In structural engineering, why are mode shapes important for understanding how a bridge or building vibrates?
 2. In molecular physics, why is the language of coupled oscillators useful for modeling vibrations of atoms in a molecule?
 3. In acoustics, how can two nearby frequencies create an audible beating effect?
 

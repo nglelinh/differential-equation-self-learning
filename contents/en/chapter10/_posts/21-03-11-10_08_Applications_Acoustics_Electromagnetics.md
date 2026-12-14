@@ -110,7 +110,7 @@ Students should appreciate the transferability of the mathematical framework.
 
 - Can students identify the shared mathematical structure across these applications?
 - Do they understand what changes physically when moving from acoustics to electromagnetics?
-- Can they explain why a universal PDE model is so powerful?
+- Can they explain why a universal PDE model is so useful?
 
 ## Worked Examples
 

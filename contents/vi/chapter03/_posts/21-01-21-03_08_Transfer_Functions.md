@@ -12,7 +12,7 @@ lesson_type: optional
 
 Kỹ sư hàng không hay kỹ sư âm thanh thiết kế một bộ lọc phức tạp như thế nào mà không bị chìm nghỉm trong rừng phương trình vi phân ghép nối? Họ đóng gói toàn bộ tính chất nội tại của hệ thống vào một phân thức duy nhất gọi là **Hàm truyền (Transfer Function)** $$H(s) = \frac{Y(s)}{U(s)}$$! Khi đã có $$H(s)$$, mọi hệ nối tiếp chỉ là phép nhân $$H_1(s)H_2(s)$$, hệ song song là phép cộng, còn vòng điều khiển phản hồi âm gọn đẹp thành $$\frac{H}{1 + HK}$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hàm Truyền & Phân tích Hệ thống
+## Kiến thức cần nhớ: Bốn phần chính của Hàm Truyền & Phân tích Hệ thống
 
 1. **Định nghĩa Hàm truyền $$H(s) = \frac{Y(s)}{U(s)}$$ (với điều kiện đầu bằng $0$)**:
    $$H(s)$$ là biến đổi Laplace của đáp ứng xung $$h(t)$$, chỉ phụ thuộc vào cấu tạo bên trong của hệ ($$m, c, k$$ hay $$R, L, C$$), hoàn toàn độc lập với tín hiệu đầu vào $$u(t)$$.

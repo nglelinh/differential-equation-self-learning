@@ -22,7 +22,7 @@ Students should know Poisson's equation, the idea of a point source, and earlier
 
 ## Key ideas: Impulse Response and Integral Representation
 
-Green's functions unify boundary-value problems into a single integral operator built on four pillars:
+Green's functions unify boundary-value problems into a single integral operator built on four main parts:
 
 1. **Fundamental Solution of $$-\Delta$$ on $$\mathbb{R}^n$$:** The free-space response $$\Phi(x-y)$$ satisfies $$-\Delta_x \Phi(x-y) = \delta_y(x)$$, taking the form $$-\frac{1}{2\pi}\ln\vert x-y\vert $$ in $$\mathbb{R}^2$$ and $$\frac{1}{4\pi\vert x-y\vert }$$ in $$\mathbb{R}^3$$.
 2. **Corrector Function and Boundary Cancellation:** On a bounded or half-space domain $$\Omega$$, we write $$G(x,y) = \Phi(x-y) - h_y(x)$$, where the smooth harmonic corrector $$h_y$$ solves $$\Delta_x h_y = 0$$ in $$\Omega$$ with $$h_y(x) = \Phi(x-y)$$ on $$\partial\Omega$$, forcing $$G(\cdot,y) = 0$$ on $$\partial\Omega$$.
@@ -155,7 +155,7 @@ Advanced students can explore symmetry-based image constructions and domain depe
 
 ## Summary
 
-Green's functions convert elliptic problems into integral representations built from point-source responses. They are among the most powerful methods in classical potential theory and provide a conceptual bridge between sources, boundaries, and solutions.
+Green's functions convert elliptic problems into integral representations built from point-source responses. They are among the most useful methods in classical potential theory and provide a conceptual link between sources, boundaries, and solutions.
 
 ## Extended: Applications, Intuition, and Visualization
 

@@ -13,7 +13,7 @@ lesson_type: required
 
 Muốn giải hệ tuyến tính hệ số hằng $$\mathbf{x}' = A\mathbf{x}$$, hãy thử đoán nghiệm có dạng $$\mathbf{x}(t) = e^{\lambda t}\mathbf{v}$$ (mọi thành phần cùng lớn lên hay co lại theo một nhịp mũ $$e^{\lambda t}$$ dọc theo hướng cố định $$\mathbf{v}$$). Khi thay vào hệ, đạo hàm biến mất và ta rơi thẳng vào phương trình đẹp nhất đại số tuyến tính: **$$A\mathbf{v} = \lambda\mathbf{v}$$**! Mỗi cặp trị riêng–vector riêng thực phân biệt trao ngay cho ta một nghiệm đường thẳng độc lập.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Trị riêng Thực Phân biệt
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Trị riêng Thực Phân biệt
 
 1. **Từ hệ PTVP sang bài toán Trị riêng ($$A\mathbf{v} = \lambda\mathbf{v}$$)**:
    Giải phương trình đặc trưng $$\det(A - \lambda I) = 0$$ để tìm $$n$$ trị riêng thực phân biệt $$\lambda_1, \dots, \lambda_n$$; với mỗi $$\lambda_k$$, giải hệ thuần nhất $$(A - \lambda_k I)\mathbf{v}_k = \mathbf{0}$$ tìm vector riêng khác $$\mathbf{0}$$.

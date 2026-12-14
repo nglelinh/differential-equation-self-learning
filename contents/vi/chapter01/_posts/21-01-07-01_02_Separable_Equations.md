@@ -13,14 +13,14 @@ lesson_type: required
 
 Giữa rừng phương trình vi phân cấp một, **phương trình tách biến** là lớp bài toán đầu tiên—và cũng thanh lịch nhất—mà ta có thể giải triệt để bằng phép tích phân trực tiếp. Ý tưởng đơn giản đến bất ngờ: dồn toàn bộ biến phụ thuộc $$y$$ sang vế trái, biến độc lập $$x$$ sang vế phải, rồi tích phân hai vế—nhưng ẩn sau sự đơn giản ấy lại có những cạm bẫy tinh tế như **nghiệm kỳ dị bị mất khi chia** và **nghiệm ẩn không giải tường minh được**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Tách biến
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Tách biến
 
 1. **Cấu trúc nhân tử hóa $$\frac{dy}{dx} = g(x)\,h(y)$$**:
    Nhận diện nhanh khi vế phải tách được thành tích của một hàm chỉ phụ thuộc $$x$$ và một hàm chỉ phụ thuộc $$y$$.
 2. **Bảo toàn nghiệm cân bằng ($$h(y_0) = 0$$)**:
    Trước khi chia hai vế cho $$h(y)$$, **luôn kiểm tra** các giá trị $$y = y_0$$ làm $$h(y_0) = 0$$; chúng là các nghiệm hằng thực thụ dễ bị đánh rơi!
 3. **Nghiệm ẩn vs. Nghiệm tường minh & Miền xác định**:
-   Tích phân $$\int \frac{dy}{h(y)} = \int g(x)\,dx + C$$ thường cho hệ thức ẩn $$H(y) = G(x) + C$$; khi giải ra $$y(x)$$ phải chọn đúng nhánh đi qua $$(x_0, y_0)$$ và xác định rõ khoảng tồn tại cực đại.
+   Tích phân $$\int \frac{dy}{h(y)} = \int g(x)\,dx + C$$ thường cho hệ thức ẩn $$H(y) = G(x) + C$$; khi giải ra $$y(x)$$ phải chọn nhánh đi qua $$(x_0, y_0)$$ và xác định rõ khoảng tồn tại cực đại.
 4. **Bản chất chặt chẽ đằng sau ký hiệu vi phân**:
    Phép tách $$dy, dx$$ không phải "mẹo hủy ký hiệu" tùy tiện mà là hệ quả chặt chẽ của **quy tắc dây chuyền** $$\frac{d}{dx}H(y(x)) = H'(y)y' = g(x)$$.
 

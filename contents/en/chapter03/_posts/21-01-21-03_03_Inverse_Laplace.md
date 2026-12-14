@@ -59,7 +59,7 @@ This is a lesson at the intersection of rational algebra and dynamical meaning.
 
 The Laplace domain is very convenient for calculations, but humans and physical systems live in the time domain. Therefore, after bringing a problem into the $$ s $$ domain, we must return. Without this, the solution remains merely an algebraic expression that hasn't told the physical story of the system. The inverse Laplace transform is precisely that bridge back.
 
-In this course, we don't delve deeply into the Bromwich integral formula in full generality. Instead, we learn a pragmatic and very powerful version: pattern recognition from tables and partial fraction decomposition. This is how most initial engineering problems are handled.
+In this course, we don't look deeply into the Bromwich integral formula in full generality. Instead, we learn a pragmatic and very useful version: pattern recognition from tables and partial fraction decomposition. This is how most initial engineering problems are handled.
 
 ## Three Ways to Understand the Concept
 ### Intuitive View

@@ -12,7 +12,7 @@ lesson_type: optional
 
 Điều gì xảy ra khi ta đặt một bộ giải Runge–Kutta hay Euler–Maruyama *ngay bên trong* đồ thị tính toán của PyTorch/JAX để mạng nơ-ron học trực tiếp trường vector $$f_\theta(y, t)$$ của hệ động lực? Đó chính là cuộc cách mạng **Neural ODE, Neural SDE và Bộ giải Khả vi (Differentiable Solvers)**: thay vì lưu hàng nghìn bước trung gian làm tràn bộ nhớ GPU, ta giải ngược một **phương trình liên hợp (Adjoint ODE)** để tính gradient $$\nabla_\theta \mathcal{L}$$ với bộ nhớ $$O(1)$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bộ giải Khả vi & Neural SDE
+## Kiến thức cần nhớ: Bốn phần chính của Bộ giải Khả vi & Neural SDE
 
 ![Phương trình Vi phân Ngẫu nhiên (SDE) & Tài chính Định lượng]({{ site.imgurl }}/chapter_img/modern_apps/ma_13_sde_score.svg)
 
@@ -27,7 +27,7 @@ lesson_type: optional
 
 ## Mục tiêu
 
-Bài học tùy chọn này đặt các phương pháp Euler, Runge–Kutta, bài toán cứng, điều kiện CFL và lược đồ Euler–Maruyama làm nền tảng số của tính toán khoa học khả vi. Sinh viên cần giải thích được cách lấy đạo hàm lan truyền ngược (reverse-mode) qua một bộ giải, nắm vai trò của `torchdiffeq` và Diffrax, đồng thời kết nối neural SDE với các mô hình khuếch tán dựa trên score phổ biến trong giai đoạn 2021–2024. Lý thuyết nhất quán và ổn định cổ điển của chương vẫn giữ nguyên giá trị cốt lõi.
+Bài học tùy chọn này đặt các phương pháp Euler, Runge–Kutta, bài toán cứng, điều kiện CFL và lược đồ Euler–Maruyama làm nền tảng số của tính toán khoa học khả vi. Sinh viên cần giải thích được cách lấy đạo hàm lan truyền ngược (reverse-mode) qua một bộ giải, nắm vai trò của `torchdiffeq` và Diffrax, đồng thời kết nối neural SDE với các mô hình khuếch tán dựa trên score phổ biến trong giai đoạn 2021–2024. Lý thuyết nhất quán và ổn định cổ điển của chương vẫn giữ nguyên giá trị chính.
 
 ## Kiến thức nền
 
@@ -43,7 +43,7 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Một phương pháp số thực chất là ánh xạ từ trường vector và bước lưới sang quỹ đạo rời rạc. Nếu ánh xạ đó khả vi, ta có thể đặt nó trực tiếp bên trong vòng lặp huấn luyện để tối ưu hóa tham số của trường vector, bộ điều khiển hoặc số hạng đóng (closure) bằng hạ gradient. Chen và cộng sự (NeurIPS 2018) đã phổ biến phương pháp liên hợp (adjoint) cho neural ODE. Luận án năm 2022 của Kidger ([arXiv:2202.02435](https://arxiv.org/abs/2202.02435)) cùng thư viện Diffrax ([https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)) đã đưa toàn bộ hệ thống bộ giải của chương này — ODE hiện và ẩn, CDE, SDE, bước thích nghi — thành các thành phần tính toán gốc trong JAX; `torchdiffeq` thực hiện mục tiêu tương tự trong PyTorch.
 
-Ở nhánh ngẫu nhiên, Kidger, Foster, Li và Lyons (*Neural SDEs as Infinite-Dimensional GANs*, ICML 2021; *Efficient and Accurate Gradients for Neural SDEs*, NeurIPS 2021) chỉ ra cách lan truyền ngược qua bộ giải SDE. Song và cộng sự (ICLR 2021) sử dụng SDE khuếch tán làm mô hình sinh dữ liệu. Các vấn đề giải tích số cốt lõi vẫn giữ nguyên như trong chương: sai số mạnh so với sai số yếu, độ cứng và tính ổn định của lược đồ Euler–Maruyama.
+Ở nhánh ngẫu nhiên, Kidger, Foster, Li và Lyons (*Neural SDEs as Infinite-Dimensional GANs*, ICML 2021; *Efficient and Accurate Gradients for Neural SDEs*, NeurIPS 2021) chỉ ra cách lan truyền ngược qua bộ giải SDE. Song và cộng sự (ICLR 2021) sử dụng SDE khuếch tán làm mô hình sinh dữ liệu. Các vấn đề giải tích số chính vẫn giữ nguyên như trong chương: sai số mạnh so với sai số yếu, độ cứng và tính ổn định của lược đồ Euler–Maruyama.
 
 
 ### Giải thích: Tính tay gradient bằng Phương pháp Liên hợp (Adjoint) mà không cần lưu lịch sử bước
@@ -55,7 +55,7 @@ Xét Neural ODE cực giản $$y'(t) = \theta y(t)$$, $$y(0) = 1$$ trên $[0, 1]
 3. **Tích phân gradient theo tham số $$\theta$$**:
    $$\frac{d\mathcal{L}}{d\theta} = \int_0^1 a(t)\frac{\partial(\theta y)}{\partial \theta}\,dt = \int_0^1 (-1) \cdot 1\,dt = \mathbf{-1}.$$
    Kiểm tra bằng giải tích trực tiếp: $$\mathcal{L}(\theta) = \frac{1}{2}(e^\theta - 2)^2 \implies \mathcal{L}'(0) = (e^0 - 2)e^0 = \mathbf{-1}$$—khớp tuyệt đối!
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Lấy đạo hàm qua ánh xạ một bước
 

@@ -10,7 +10,7 @@ categories:
 lesson_type: optional
 ---
 
-> **Storytelling Hook:** Watch wind glide smoothly around a sleek wing or water part around a smooth river pillar. Away from thin viscous boundary layers, the fluid neither compresses nor spins—and those two physical ideals collapse the notoriously difficult Navier–Stokes equations into the serene linearity of Laplace's equation, $$\Delta \phi = 0$$.
+> **Storytelling Hook:** Watch wind glide smoothly around a sleek wing or water part around a smooth river main part. Away from thin viscous boundary layers, the fluid neither compresses nor spins—and those two physical ideals collapse the notoriously difficult Navier–Stokes equations into the serene linearity of Laplace's equation, $$\Delta \phi = 0$$.
 
 ## Learning Objectives
 
@@ -22,7 +22,7 @@ Students should know Laplace's equation, the idea of a potential function, and t
 
 ## Key ideas: Potential Flow, Complex Potentials, and Aerodynamic Paradoxes
 
-Ideal fluid mechanics connects directly to harmonic analysis through four pillars:
+Ideal fluid mechanics connects directly to harmonic analysis through four main parts:
 
 1. **Incompressibility + Irrotationality $$\implies$$ Harmonic Potential:** Zero vorticity ($$\nabla \times \mathbf{v} = \mathbf{0}$$) implies a velocity potential $$\mathbf{v} = \nabla \phi$$; zero divergence ($$\nabla \cdot \mathbf{v} = 0$$) then forces $$\Delta \phi = 0$$.
 2. **Impermeability as a Neumann Boundary Condition:** Fluid cannot penetrate a solid obstacle, so $$\mathbf{v} \cdot \mathbf{n} = \frac{\partial \phi}{\partial n} = 0$$ along the body's surface, while at infinity $$\nabla \phi \to \mathbf{U}_\infty$$.

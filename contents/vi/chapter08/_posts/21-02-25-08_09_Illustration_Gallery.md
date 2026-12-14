@@ -21,7 +21,7 @@ Chuỗi Fourier là một trong những khái niệm trực quan đẹp nhất t
 
 ## Mục Đích Của Bài Hỗ Trợ
 
-Bài học này tập hợp toàn bộ hình minh họa của Chương 08 vào một không gian trực quan chung, giúp sinh viên liên kết liền mạch giữa lý thuyết Fourier và trực giác hình học. Thay vì xem từng hình rời rạc trong từng bài riêng lẻ, người học có thể quan sát trên cùng một trang các khái niệm cốt lõi: khai triển tuần hoàn, phổ hệ số, sự hội tụ, tính đối xứng, khai triển nửa khoảng, bảo toàn năng lượng theo định lý Parseval, các mode phức và bước chuyển từ chuỗi Fourier sang biến đổi Fourier.
+Bài học này tập hợp toàn bộ hình minh họa của Chương 08 vào một không gian trực quan chung, giúp sinh viên liên kết liền mạch giữa lý thuyết Fourier và trực giác hình học. Thay vì xem từng hình rời rạc trong từng bài riêng lẻ, người học có thể quan sát trên cùng một trang các khái niệm chính: khai triển tuần hoàn, phổ hệ số, sự hội tụ, tính đối xứng, khai triển nửa khoảng, bảo toàn năng lượng theo định lý Parseval, các mode phức và bước chuyển từ chuỗi Fourier sang biến đổi Fourier.
 
 Bài hỗ trợ này không thay thế các bài học chính mà đóng vai trò như một không gian quan sát trực quan cho Chương 08. Nhiều ý tưởng của giải tích Fourier trở nên rõ ràng hơn khi đặt cạnh nhau đồ thị trong miền không gian, phổ trong miền tần số và các tổng riêng ở những bậc xấp xỉ khác nhau.
 
@@ -48,7 +48,7 @@ Khi kéo thanh trượt số hạng $$N$$ trong bộ minh họa sóng vuông $$f
 
 {% include interactive-frame.html
   title="Bộ Minh Họa Chương 08"
-  description="Không gian trực quan hỗ trợ cho chuỗi Fourier, khai triển trực giao, hội tụ, đối xứng, định lý Parseval, và góc nhìn mở đầu về biến đổi Fourier."
+  description="Không gian trực quan hỗ trợ cho chuỗi Fourier, khai triển trực giao, hội tụ, đối xứng, định lý Parseval, và cách nhìn mở đầu về biến đổi Fourier."
   path="interactives/chapter08/index.html"
   height="980px"
 %}

@@ -12,9 +12,9 @@ lesson_type: required
 
 ![Định nghĩa toán tử giả vi phân từ symbol]({{ site.imgurl }}/chapter_img/chapter14/04_pdo_definition.svg)
 
-Đã có lớp ký hiệu $$S^m$$, bước tiếp theo là biến mỗi hàm $$p(x, \xi) \in S^m$$ thành một toán tử tuyến tính $$P = \operatorname{Op}(p)$$ tác động lên hàm số và phân phối—nhưng có một rắc rối kỹ thuật tinh tế: khi bậc $$m \ge 0$$, tích phân $$\int e^{ix\cdot\xi} p(x, \xi)\widehat{u}(\xi)\,d\xi$$ và nhân phân phối $$K(x, y) = \int e^{i(x-y)\cdot\xi} p(x, \xi)\,d\xi$$ không hội tụ tuyệt đối theo nghĩa Lebesgue! Cách vượt qua rắc rối này—**Tích phân Dao động (Oscillatory Integrals)**—chính là trái tim của định nghĩa Toán tử Giả vi phân.
+Đã có lớp ký hiệu $$S^m$$, bước tiếp theo là biến mỗi hàm $$p(x, \xi) \in S^m$$ thành một toán tử tuyến tính $$P = \operatorname{Op}(p)$$ tác động lên hàm số và phân phối—nhưng có một rắc rối kỹ thuật tinh tế: khi bậc $$m \ge 0$$, tích phân $$\int e^{ix\cdot\xi} p(x, \xi)\widehat{u}(\xi)\,d\xi$$ và nhân phân phối $$K(x, y) = \int e^{i(x-y)\cdot\xi} p(x, \xi)\,d\xi$$ không hội tụ tuyệt đối theo nghĩa Lebesgue! Cách vượt qua rắc rối này—**Tích phân Dao động (Oscillatory Integrals)**—chính là phần chính của định nghĩa Toán tử Giả vi phân.
 
-## Kiến thức cần nhớ: Bốn trụ cột trong Định nghĩa Toán tử Giả vi phân $$\Psi^m$$
+## Kiến thức cần nhớ: Bốn phần chính trong Định nghĩa Toán tử Giả vi phân $$\Psi^m$$
 
 1. **Tác động trên Không gian Schwartz $$\mathcal{S}(\mathbb{R}^n)$$ và Mở rộng sang $$\mathcal{S}'$$**:
    Với $$u \in \mathcal{S}(\mathbb{R}^n)$$, $$\widehat{u}$$ tắt siêu nhanh nên $$(Pu)(x) = (2\pi)^{-n}\int e^{ix\cdot\xi} p(x, \xi)\widehat{u}(\xi)\,d\xi$$ hội tụ tuyệt đối và ánh xạ liên tục $$\mathcal{S} \to \mathcal{S}$$; bằng phép đối ngẫu, $$P$$ mở rộng tự nhiên lên phân phối ôn hòa $$\mathcal{S}'$$!
@@ -104,7 +104,7 @@ $$
 
 ### “Định nghĩa chỉ là một tích phân Fourier thông thường”
 
-Không hẳn. Điểm mở rộng cốt lõi là ký hiệu phụ thuộc đồng thời vào cả $$ x $$ và $$ \xi $$.
+Không hẳn. Điểm mở rộng chính là ký hiệu phụ thuộc đồng thời vào cả $$ x $$ và $$ \xi $$.
 
 ### “Toán tử giả vi phân luôn tương đương với phép nhân trực tiếp trong miền Fourier”
 
@@ -126,7 +126,7 @@ Khi ký hiệu chỉ phụ thuộc $$ \xi $$, toán tử quy về phép nhân tr
 
 ### Bước 2: Bổ sung sự phụ thuộc theo vị trí $$ x $$
 
-Đây là bước mở rộng then chốt vượt qua khuôn khổ bộ nhân hằng.
+Đây là bước mở rộng quan trọng vượt qua khuôn khổ bộ nhân hằng.
 
 ### Bước 3: Phân tích công thức lượng tử hóa
 
@@ -242,9 +242,9 @@ Trong âm học và cơ học vật liệu, cùng một mode tần số có th�
 
 Khi cần dựng ứng viên nghịch đảo cho một toán tử elliptic, công thức $$ \operatorname{Op}(a) $$ giúp chuyển ký hiệu nghịch đảo dự đoán thành một toán tử xác định. Đây là bước trung tâm trong quá trình xây dựng parametrix, với giả thiết ký hiệu thuộc một lớp ổn định; trên miền có biên hoặc hình học phức tạp, cần bổ sung thêm cấu trúc kỹ thuật phù hợp.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
-Điểm cốt lõi của định nghĩa không nằm ở hình thức tích phân kép, mà ở quy trình: phân tích tín hiệu thành các dao động, gán trọng số cho từng dao động theo một quy tắc phụ thuộc vị trí và tần số, rồi tổng hợp lại. Chính sự phụ thuộc theo biến $$ x $$ tạo nên khả năng biểu diễn rộng rãi của ΨDO so với bộ nhân Fourier cổ điển.
+Điểm phần chính của định nghĩa không nằm ở hình thức tích phân kép, mà ở quy trình: phân tích tín hiệu thành các dao động, gán trọng số cho từng dao động theo một quy tắc phụ thuộc vị trí và tần số, rồi tổng hợp lại. Chính sự phụ thuộc theo biến $$ x $$ tạo nên khả năng biểu diễn rộng rãi của ΨDO so với bộ nhân Fourier cổ điển.
 
 ## Trực quan hóa bằng Python
 
@@ -313,11 +313,11 @@ $$
 - Bài toán: Xây dựng toán tử tương ứng với một đại lượng quan sát trên không gian pha.
 - Mô hình: Từ hàm $$ a(x,\xi) $$, thực hiện lượng tử hóa để thu được toán tử $$ \operatorname{Op}(a) $$.
 - Giả thiết và giới hạn: Kết quả phụ thuộc vào quy ước lượng tử hóa được chọn.
-- Diễn giải: Công thức này tạo cầu nối trực tiếp từ đại lượng cổ điển sang toán tử lượng tử.
+- Diễn giải: Công thức này tạo liên kết trực tiếp từ đại lượng cổ điển sang toán tử lượng tử.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Định nghĩa ΨDO thực hiện biến đổi Fourier theo không gian, nhân với ký hiệu rồi biến đổi ngược lại, nhưng hệ số nhân giờ đây có thể thay đổi theo vị trí — tức lọc tần số với quy tắc khác nhau ở từng vùng không gian. Vì thế, $$ a(x,\xi) $$ không phải đại lượng phụ trợ mà chính là đặc trưng cốt lõi quyết định bản chất toán tử.
+Định nghĩa ΨDO thực hiện biến đổi Fourier theo không gian, nhân với ký hiệu rồi biến đổi ngược lại, nhưng hệ số nhân giờ đây có thể thay đổi theo vị trí — tức lọc tần số với quy tắc khác nhau ở từng vùng không gian. Vì thế, $$ a(x,\xi) $$ không phải đại lượng phụ trợ mà chính là đặc trưng chính quyết định bản chất toán tử.
 
 ### 3. Trực quan hóa bằng Python
 

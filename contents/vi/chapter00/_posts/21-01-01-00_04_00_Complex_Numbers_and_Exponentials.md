@@ -13,14 +13,14 @@ lesson_type: required
 
 Một lò xo rung lên xuống hoàn toàn thực trong phòng thí nghiệm, vậy tại sao phương trình đặc trưng của nó $$r^2 + \omega^2 = 0$$ lại trả về nghiệm "ảo" $$r = \pm i\omega$$? Bí mật đẹp nhất của giải tích nằm ở **công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$: số phức không hề "ảo", mà chính là phép quay hình học biến mọi bài toán dao động lượng giác rắc rối thành đại số hàm mũ cực kỳ gọn nhẹ!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Số phức & Hàm mũ phức
+## Kiến thức cần nhớ: Bốn phần chính của Số phức & Hàm mũ phức
 
 ![Số phức và Hàm mũ Phức]({{ site.imgurl }}/chapter_img/chapter00/04_00_complex_numbers_and_exponentials.svg)
 
 1. **Dạng đại số & Dạng cực ($$z = a + bi = r e^{i\theta}$$)**:
    Phép cộng là tịnh tiến vector trên mặt phẳng Argand, còn phép nhân $$z_1 z_2 = r_1 r_2 e^{i(\theta_1 + \theta_2)}$$ là **co giãn theo môđun $$r$$ kết hợp quay theo góc pha $$\theta$$**.
 2. **Công thức Euler ($$e^{i\theta} = \cos\theta + i\sin\theta$$)**:
-   Cầu nối vàng giữa hàm mũ và hàm lượng giác: $$\cos\theta = \frac{e^{i\theta}+e^{-i\theta}}{2}$$ và $$\sin\theta = \frac{e^{i\theta}-e^{-i\theta}}{2i}$$.
+   Liên kết vàng giữa hàm mũ và hàm lượng giác: $$\cos\theta = \frac{e^{i\theta}+e^{-i\theta}}{2}$$ và $$\sin\theta = \frac{e^{i\theta}-e^{-i\theta}}{2i}$$.
 3. **Hàm mũ phức $$e^{(\alpha + i\beta)t} = e^{\alpha t}(\cos\beta t + i\sin\beta t)$$**:
    Phần thực $$\alpha$$ quyết định biên độ **tăng trưởng ($$\alpha > 0$$) hay tắt dần ($$\alpha < 0$$)**; phần ảo $$\beta$$ quyết định **tần số góc dao động**.
 4. **Tính bảo toàn phép đạo hàm**:
@@ -40,7 +40,7 @@ Sinh viên cần nắm vững căn bậc hai, hệ thức lượng trong tam gi�
 
 ## Dẫn nhập
 
-Khi giải phương trình vi phân tuyến tính hệ số hằng, ta thường gặp những phương trình đặc trưng như $$ r^2+2r+5=0 $$. Phương trình này không có nghiệm thực mà có hai nghiệm phức liên hợp $$ r=-1\pm 2i $$. Dù bước trung gian dùng đến số phức, **lời giải cuối cùng của ODE lại là các hàm thực như $$ e^{-t}\cos 2t $$ và $$ e^{-t}\sin 2t $$**. Vì thế, số phức là cầu nối trực tiếp giữa đại số và dao động.
+Khi giải phương trình vi phân tuyến tính hệ số hằng, ta thường gặp những phương trình đặc trưng như $$ r^2+2r+5=0 $$. Phương trình này không có nghiệm thực mà có hai nghiệm phức liên hợp $$ r=-1\pm 2i $$. Dù bước trung gian dùng đến số phức, **lời giải cuối cùng của ODE lại là các hàm thực như $$ e^{-t}\cos 2t $$ và $$ e^{-t}\sin 2t $$**. Vì thế, số phức là liên kết trực tiếp giữa đại số và dao động.
 
 Bên cạnh đại số, số phức còn mang ý nghĩa hình học rõ ràng: thay vì chỉ là một ký hiệu thỏa mãn $$ i^2=-1 $$, **mỗi số phức là một điểm trong mặt phẳng, đồng thời biểu diễn phép quay kết hợp co giãn**. Đây là công cụ nền tảng cho ODE, PDE và biến đổi Fourier ở các chương sau.
 
@@ -113,7 +113,7 @@ Luyện đọc một số phức theo độ dài (mô-đun) và góc (argument) 
 
 ### Bước 3: Nắm vững công thức Euler
 
-Hiểu công thức Euler như cầu nối giữa hàm mũ và hàm lượng giác, từ đó suy ra nhanh các quy tắc nhân, lũy thừa và khai căn.
+Hiểu công thức Euler như liên kết giữa hàm mũ và hàm lượng giác, từ đó suy ra nhanh các quy tắc nhân, lũy thừa và khai căn.
 
 ### Bước 4: Kết nối với ODE
 
@@ -207,7 +207,7 @@ ta tách phần thực và phần ảo để thu được hai nghiệm thực đ
 
 ## Tóm tắt dễ nhớ
 
-Số phức là ngôn ngữ gọn gàng cho phép quay và dao động. Dạng đại số thuận tiện cho phép cộng và nhân trực tiếp, dạng cực thể hiện rõ hình học và giúp tính lũy thừa, khai căn nhanh chóng, còn công thức Euler $$ e^{i\theta}=\cos\theta+i\sin\theta $$ là cầu nối trực tiếp giữa đại số, lượng giác và nghiệm dao động của phương trình vi phân.
+Số phức là ngôn ngữ gọn gàng cho phép quay và dao động. Dạng đại số thuận tiện cho phép cộng và nhân trực tiếp, dạng cực thể hiện rõ hình học và giúp tính lũy thừa, khai căn nhanh chóng, còn công thức Euler $$ e^{i\theta}=\cos\theta+i\sin\theta $$ là liên kết trực tiếp giữa đại số, lượng giác và nghiệm dao động của phương trình vi phân.
 
 ## Video tham khảo
 

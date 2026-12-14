@@ -14,7 +14,7 @@ A formula like $$e^{At}$$ or $$\lvert f(x) - f(y)\rvert \le L\lvert x - y\rvert$
 
 ## Key ideas: Four Visual Languages of Mathematical Foundations
 
-As you explore the interactive figures below, connect each visual to the analytical pillar it represents:
+As you explore the interactive figures below, connect each visual to the analytical main part it represents:
 
 1. **$$\varepsilon$$–$$\delta$$ Boxes and Lipschitz Cones (Real Analysis):** Visualizes continuity as trapping a curve inside a horizontal $$\varepsilon$$-band and Lipschitz continuity as restricting the graph inside a double cone of fixed slope $$\pm L$$.
 2. **Tangent Planes and Gradient Fields (Multivariable Calculus):** Shows how a nonlinear map looks locally like its Jacobian matrix and why gradient arrows always cross level sets orthogonally.
@@ -23,7 +23,7 @@ As you explore the interactive figures below, connect each visual to the analyti
 
 ### Worked example: Reading Four Foundational Quantities from One Visual Model
 
-Consider the planar linear map $$\mathbf{F}(x,y) = (x - 2y,\; 2x + y)$$, which combines every pillar in this gallery:
+Consider the planar linear map $$\mathbf{F}(x,y) = (x - 2y,\; 2x + y)$$, which combines every main part in this gallery:
 
 1. **Matrix and Jacobian representation:** Since $$\mathbf{F}$$ is linear, its Jacobian everywhere is
    $$A = \begin{pmatrix} 1 & -2 \\ 2 & 1 \end{pmatrix}.$$

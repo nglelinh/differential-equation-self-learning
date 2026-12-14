@@ -14,7 +14,7 @@ lesson_type: required
 
 Làm sao dạy máy tính giải phương trình Poisson $$-\Delta u = f$$ hay phương trình nhiệt $$u_t = \alpha u_{xx}$$ khi máy tính chỉ hiểu mảng số hữu hạn? **Phương pháp Sai phân Hữu hạn (Finite Difference Method — FDM)** phủ lên miền $$\Omega$$ một mạng lưới tọa độ bước $$h$$, thay mọi đạo hàm riêng bằng tổ hợp tuyến tính của vài nút lân cận (*stencil*), và biến PDE vô hạn chiều thành một **hệ phương trình đại số tuyến tính $$A\mathbf{u} = \mathbf{b}$$** có ma trận cực thưa!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Sai phân Hữu hạn cho PDE
+## Kiến thức cần nhớ: Bốn phần chính của Sai phân Hữu hạn cho PDE
 
 1. **Xây dựng Stencil 3 điểm (1D) và 5 điểm (2D) cho Toán tử Laplace**:
    Thay $$u_{xx} \approx \frac{u_{i-1} - 2u_i + u_{i+1}}{h^2}$$ ở 1D và cộng thêm chiều $$y$$ cho stencil 5 điểm 2D đạt bậc chính xác $$O(h^2)$$.
@@ -239,7 +239,7 @@ Rời rạc hóa phương trình Poisson/Laplace trên miền hình chữ nhật
 
 Trong các bài toán lan truyền sóng hoặc đối lưu, việc chọn sai phân không chỉ quyết định độ chính xác mà còn chi phối hướng truyền thông tin và tính ổn định — thể hiện rõ mối liên hệ giữa lược đồ số và vật lý của bài toán.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Sai phân hữu hạn hiệu quả vì quy bài toán vô hạn chiều về tương tác cục bộ trên một mẫu nút nhỏ (stencil). Tuy nhiên, rời rạc hóa không phải thao tác máy móc: cách chọn lưới, công thức sai phân và xử lý điều kiện biên ảnh hưởng quyết định đến chất lượng nghiệm số.
 

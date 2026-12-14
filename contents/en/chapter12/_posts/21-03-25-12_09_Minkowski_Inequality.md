@@ -24,7 +24,7 @@ Students should already know the definition of the $$ L^p $$ norm, Holder's ineq
 
 ## Key ideas: Convexity, Triangle Geometry, and Integral Norms
 
-Four analytical pillars explain Minkowski's inequality and its far-reaching integral extension:
+Four analytical main parts explain Minkowski's inequality and its far-reaching integral extension:
 
 1. **Convexity Threshold at $$p = 1$$:** The function $$t \mapsto t^p$$ is convex on $$[0,\infty)$$ if and only if $$p \ge 1$$. Convexity ensures that the unit ball $$\{\|f\|_p \le 1\}$$ is convex, which is geometrically equivalent to the triangle inequality $$\|f+g\|_p \le \|f\|_p + \|g\|_p$$.
 2. **Hölder's Inequality as the Proof Engine:** Writing $$\vert f+g\vert ^p \le \vert f\Vert f+g\vert ^{p-1} + \vert g\Vert f+g\vert ^{p-1}$$ and applying Hölder with conjugate exponent $$q = p/(p-1)$$ yields Minkowski's inequality in three lines—and reveals that equality holds iff $$f$$ and $$g$$ are nonnegative scalar multiples a.e.

@@ -14,7 +14,7 @@ lesson_type: optional
 
 Một tiếng vỗ tay vang qua sân trường ở tốc độ $$343\text{ m/s}$$ và một tín hiệu Wi-Fi băng qua căn phòng ở gần $$300.000\text{ km/s}$$ tưởng chừng thuộc về hai thế giới vật lý hoàn toàn khác nhau—một bên là va chạm cơ học của phân tử không khí, bên kia là trường điện từ dao động ngay cả trong chân không tuyệt đối. Vậy mà khi đặt phương trình Euler tuyến tính hóa của âm học cạnh hệ phương trình Maxwell của điện từ học, cả hai đều rút gọn về **cùng một phương trình sóng duy nhất** $$\partial_{tt} u = c^2 \Delta u$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột nối Âm học và Điện từ học qua Phương trình Sóng
+## Kiến thức cần nhớ: Bốn phần chính nối Âm học và Điện từ học qua Phương trình Sóng
 
 1. **Âm học tuyến tính (Phương trình sóng vô hướng cho áp suất)**:
    Tuyến tính hóa bảo toàn khối lượng và bảo toàn động lượng quanh trạng thái nghỉ $$(\rho_0, p_0)$$ cho ra phương trình sóng cho nhiễu động áp suất $$p'$$ với tốc độ âm thanh $$c_s = \sqrt{\gamma p_0 / \rho_0}$$—sóng dọc dao động song song với phương truyền.
@@ -43,7 +43,7 @@ Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Nếu chỉ nhìn phương trình sóng qua mô hình dây đàn rung, ta dễ đánh giá thấp phạm vi ứng dụng của nó. Trên thực tế, cùng một cấu trúc toán học xuất hiện khi âm thanh truyền trong không khí, khi ánh sáng lan truyền trong không gian, khi sóng điện từ chạy trong ống dẫn sóng và khi phòng hòa nhạc hình thành các tần số cộng hưởng đặc trưng.
 
-Thông điệp xuyên suốt của bài học là tính thống nhất của toán học ứng dụng: dù đại lượng vật lý thay đổi, các khái niệm cốt lõi vẫn là sự lan truyền với tốc độ hữu hạn, hệ mode riêng, điều kiện biên và năng lượng.
+Thông điệp xuyên suốt của bài học là tính thống nhất của toán học ứng dụng: dù đại lượng vật lý thay đổi, các khái niệm chính vẫn là sự lan truyền với tốc độ hữu hạn, hệ mode riêng, điều kiện biên và năng lượng.
 
 
 ### Giải thích: So sánh trực tiếp bước sóng âm thanh và sóng điện từ bằng phép tính tay
@@ -111,7 +111,7 @@ Nhìn nhận phòng hòa nhạc, ống dẫn sóng và hốc cộng hưởng nh�
 
 ### Ví dụ 2: Dây đàn và nhạc cụ
 
-Các họa âm của dây đàn chính là các mode riêng của phương trình sóng một chiều trên đoạn hữu hạn, tạo cầu nối trực quan từ bài toán dây rung sang âm học thực tế.
+Các họa âm của dây đàn chính là các mode riêng của phương trình sóng một chiều trên đoạn hữu hạn, tạo liên kết trực quan từ bài toán dây rung sang âm học thực tế.
 
 ### Ví dụ 3: Ống dẫn sóng điện từ
 

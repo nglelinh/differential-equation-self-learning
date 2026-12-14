@@ -83,7 +83,7 @@ The 2D Mizohata operator $$L = \partial_t + i t \partial_x$$ on $$\mathbb{R}^2$$
 ## Suggested Answers to the Discussion Prompts
 1. Directional information about singularities was a major advance because knowing only that a singularity sits at a point does not tell us how it will move or interact. The wave front set adds frequency-direction data, making it possible to track the transport of nonsmooth structure under operators and equations.
 2. Canonical relations and rays feel geometric because they describe singularities traveling along trajectories in phase space. At that point analysis stops being only about counting derivatives and becomes a study of how information flows along Hamiltonian and symplectic structures.
-3. Microlocal analysis became crucial for inverse problems and imaging because measurements often encode singularities direction by direction and ray by ray. To know what can be reconstructed, what is invisible, and where artifacts come from, one needs exactly the phase-space resolution that microlocal tools provide.
+3. Microlocal analysis became important for inverse problems and imaging because measurements often encode singularities direction by direction and ray by ray. To know what can be reconstructed, what is invisible, and where artifacts come from, one needs exactly the phase-space resolution that microlocal tools provide.
 
 ## References
 - Taylor, *Pseudodifferential Operators*. A useful bridge from symbol calculus to microlocal methods.

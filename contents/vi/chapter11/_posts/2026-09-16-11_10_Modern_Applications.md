@@ -12,7 +12,7 @@ lesson_type: optional
 
 Mỗi khi kỹ sư hàng không đổi hình dạng cánh máy bay hay kỹ sư chip thay đổi bố trí điện cực, họ lại phải chạy lại bộ giải phần tử hữu hạn (FEM) cho phương trình elliptic $$-\nabla \cdot (a(x)\nabla u) = f$$ từ đầu—tốn hàng giờ cho hàng nghìn cấu hình. **Toán tử Nơ-ron (Neural Operators)** như FNO và DeepONet đảo ngược cuộc chơi: thay vì học một nghiệm $$u(x)$$ đơn lẻ, mạng học thẳng **ánh xạ lời giải $$\mathcal{G}: (a, f) \mapsto u$$** giữa hai không gian hàm vô hạn chiều, dự đoán nghiệm mới chỉ trong vài mili-giây!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Học Toán tử cho Phương trình Elliptic
+## Kiến thức cần nhớ: Bốn phần chính của Học Toán tử cho Phương trình Elliptic
 
 ![Phương trình Laplace/Poisson trong Đồ họa & Xử lý Hình học]({{ site.imgurl }}/chapter_img/modern_apps/ma_11_laplace_geometry.svg)
 
@@ -57,7 +57,7 @@ So sánh hai mode nguồn có cùng biên độ $$|\hat{f}(k)| = 1$$:
 - **Mode tần số cao** $$k = (10, 0)$$: biên độ nghiệm bị dập tắt xuống $$\vert \hat{u}(10, 0)\vert  = \frac{1}{10^2} = \mathbf{0{,}01}$$ (giảm $$100\times$$!).
 - **Mode rất cao** $$k = (20, 0)$$: chỉ còn $$\frac{1}{400} = \mathbf{0{,}0025}$$.
 Chính hệ số suy giảm $$1/|k|^2$$ của toán tử elliptic giải thích vì sao giữ lại các mode thấp trong FNO đã nắm bắt gần như trọn vẹn năng lượng của nghiệm!
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Toán tử từ hệ số sang nghiệm
 

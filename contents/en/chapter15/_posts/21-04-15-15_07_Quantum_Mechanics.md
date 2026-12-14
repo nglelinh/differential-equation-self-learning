@@ -24,7 +24,7 @@ Students should know Hilbert spaces, eigenvalues, self-adjoint operators, and th
 
 ## Key ideas: PDE Foundations of Quantum Mechanics
 
-Four mathematical pillars connect the Schrödinger equation $$i\hbar\partial_t\psi = \hat{H}\psi$$ directly to functional and microlocal analysis:
+Four mathematical main parts connect the Schrödinger equation $$i\hbar\partial_t\psi = \hat{H}\psi$$ directly to functional and microlocal analysis:
 
 1. **Self-Adjointness and Stone's Theorem:** Physical observables are self-adjoint operators on $$L^2(\mathbb{R}^n)$$; Stone's Theorem guarantees that the Hamiltonian $$\hat{H} = -\frac{\hbar^2}{2m}\Delta + V(x)$$ generates a unique unitary evolution group $$U(t) = e^{-it\hat{H}/\hbar}$$ conserving total probability $$\|\psi(\cdot,t)\|_{L^2} = 1$$ iff $$\hat{H}$$ is self-adjoint!
 2. **Bound States vs. Scattering States (Discrete vs. Essential Spectrum):** Negative eigenvalues of $$\hat{H}$$ correspond to localized bound states (orbitals), while $$[0,\infty)$$ forms the continuous spectrum of escaping scattering waves.

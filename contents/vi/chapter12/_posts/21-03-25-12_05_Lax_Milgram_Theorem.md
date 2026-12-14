@@ -14,7 +14,7 @@ lesson_type: required
 
 Khi phương trình elliptic có thêm số hạng đối lưu $$\mathbf{b} \cdot \nabla u$$ (như dòng chất lỏng vừa khuếch tán vừa cuốn nhiệt đi theo gió), dạng song tuyến tính $$a(u, v)$$ **không còn đối xứng** ($$a(u, v) \neq a(v, u)$$), nên ta không thể xem nó là tích vô hướng để dùng Định lý Biểu diễn Riesz hay cực tiểu hóa năng lượng được nữa! **Định lý Lax–Milgram (1954)** chính là chiếc chìa khóa vạn năng bẻ khóa cả trường hợp không đối xứng: chỉ cần kiểm tra đúng **ba điều kiện**—liên tục của $$a$$, cưỡng bức của $$a$$, và liên tục của $$\ell$$—là có ngay tồn tại, duy nhất và ổn định nghiệm!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Định lý Lax–Milgram
+## Kiến thức cần nhớ: Bốn phần chính của Định lý Lax–Milgram
 
 1. **Ba giả thiết vàng trên Không gian Hilbert $$V$$**:
    - *Liên tục (bị chặn)*: $$\vert a(u, v)\vert  \le M \|u\|_V \|v\|_V$$.
@@ -24,12 +24,12 @@ Khi phương trình elliptic có thêm số hạng đối lưu $$\mathbf{b} \cdo
    Khi 3 giả thiết thỏa mãn, tồn tại **duy nhất** $$u \in V$$ sao cho $$a(u, v) = \ell(v)\;\forall v \in V$$, đồng thời nghiệm bị chặn ổn định theo dữ liệu đầu vào: $$\|u\|_V \le \frac{1}{\alpha}\|\ell\|_{V'}$$.
 3. **Liên hệ với Định lý Riesz & Nguyên lý Cực tiểu Năng lượng**:
    Khi $$a$$ đối xứng, $$u$$ đồng thời là điểm cực tiểu duy nhất của phiếm hàm năng lượng $$J(v) = \frac{1}{2}a(v, v) - \ell(v)$$. Khi $$a$$ không đối xứng, Lax–Milgram chứng minh bằng nguyên lý ánh xạ co Banach mà không cần $$J(v)$$!
-4. **Cầu nối trực tiếp sang Sai số Phần tử Hữu hạn (Bổ đề Céa)**:
+4. **Liên kết trực tiếp sang Sai số Phần tử Hữu hạn (Bổ đề Céa)**:
    Chính hai hằng số $$M$$ và $$\alpha$$ trong Lax–Milgram cho ra Bổ đề Céa nổi tiếng: $$\|u - u_h\|_V \le \frac{M}{\alpha} \inf_{v_h \in V_h} \|u - v_h\|_V$$—nghiệm FEM gần như là xấp xỉ tốt nhất có thể trong không gian hữu hạn chiều $$V_h$$!
 
 ## Mục tiêu
 
-Bài học này giới thiệu định lý Lax–Milgram như công cụ chứng minh tồn tại và duy nhất nền tảng cho các bài toán biến phân tuyến tính. Sau bài học, sinh viên cần nhận diện được hai điều kiện cốt lõi là tính liên tục (bị chặn) và tính cưỡng bức (coercive), hiểu ý nghĩa hình học của chúng, và áp dụng được định lý vào bài toán Poisson.
+Bài học này giới thiệu định lý Lax–Milgram như công cụ chứng minh tồn tại và duy nhất nền tảng cho các bài toán biến phân tuyến tính. Sau bài học, sinh viên cần nhận diện được hai điều kiện chính là tính liên tục (bị chặn) và tính cưỡng bức (coercive), hiểu ý nghĩa hình học của chúng, và áp dụng được định lý vào bài toán Poisson.
 
 ## Kiến thức nền
 
@@ -162,7 +162,7 @@ Xét
 
 $$ a(u,v)=\int_0^1 u'v'\,dx $$
 
-trên toàn bộ $$ H^1(0,1) $$ thay vì $$ H^1_0(0,1) $$. Với mọi hàm hằng khác không $$ u=c $$, ta có $$ a(u,u)=0 $$ dù $$ u\ne 0 $$, nên dạng này không cưỡng bức trên $$ H^1(0,1) $$. Ví dụ này cho thấy việc chọn đúng không gian hàm có vai trò quyết định.
+trên toàn bộ $$ H^1(0,1) $$ thay vì $$ H^1_0(0,1) $$. Với mọi hàm hằng khác không $$ u=c $$, ta có $$ a(u,u)=0 $$ dù $$ u\ne 0 $$, nên dạng này không cưỡng bức trên $$ H^1(0,1) $$. Ví dụ này cho thấy việc chọn không gian hàm có vai trò quyết định.
 
 ## Câu hỏi khái niệm
 

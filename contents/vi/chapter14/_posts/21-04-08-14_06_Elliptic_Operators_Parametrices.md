@@ -14,7 +14,7 @@ lesson_type: required
 
 Làm sao nghịch đảo một toán tử vi phân elliptic hệ số biến thiên $$P = -\nabla \cdot (a(x)\nabla) + \dots$$ khi ta không thể đơn giản chia cho đa thức như trường hợp hệ số hằng? Câu trả lời của đại số $$\Psi$$DO đẹp như một ván cờ: ta không cần tìm nghịch đảo chính xác ngay lập tức, mà xây dựng từng nấc một **nghịch đảo xấp xỉ tới sai số làm trơn** gọi là **Parametrix** $$Q \in \Psi^{-m}$$ sao cho $$PQ = I + R_1$$ và $$QP = I + R_2$$ với $$R_1, R_2 \in \Psi^{-\infty}$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Toán tử Elliptic và Xây dựng Parametrix
+## Kiến thức cần nhớ: Bốn phần chính của Toán tử Elliptic và Xây dựng Parametrix
 
 1. **Điều kiện Elliptic Toàn cục của Ký hiệu $$p \in S^m$$**:
    Tồn tại hằng số $$c > 0$$ và $$R > 0$$ sao cho $$|p(x, \xi)| \ge c\langle\xi\rangle^m$$ với mọi $$|\xi| \ge R$$. Điều kiện này đảm bảo $$1/p(x, \xi)$$ hoàn toàn trơn và thuộc $$S^{-m}$$ ở vùng tần số cao $$|\xi| \ge R$$!
@@ -144,7 +144,7 @@ Xét $$ P=\partial_{x_1} $$ với ký hiệu chính $$ i\xi_1 $$. Ký hiệu nà
 
 ### Ví dụ 4: Parametrix và tính chính quy
 
-Nếu $$ Pu=f $$ và $$ Q $$ là parametrix, thì $$ u=Qf-Ru $$. Trong đó $$ Q $$ làm tăng độ chính quy thêm $$ m $$ bậc còn $$ Ru $$ là hàm trơn, nên độ trơn của $$ u $$ gắn trực tiếp với độ trơn của $$ f $$. Đây là cầu nối trực tiếp sang định lý chính quy elliptic.
+Nếu $$ Pu=f $$ và $$ Q $$ là parametrix, thì $$ u=Qf-Ru $$. Trong đó $$ Q $$ làm tăng độ chính quy thêm $$ m $$ bậc còn $$ Ru $$ là hàm trơn, nên độ trơn của $$ u $$ gắn trực tiếp với độ trơn của $$ f $$. Đây là liên kết trực tiếp sang định lý chính quy elliptic.
 
 ## Câu hỏi khái niệm
 
@@ -194,7 +194,7 @@ Nếu $$ Pu=f $$ và $$ Q $$ là parametrix, thì $$ u=Qf-Ru $$. Trong đó $$ Q
 
 ## Ghi nhớ nhanh
 
-Toán tử elliptic là toán tử không mất khả năng kiểm soát ở tần số cao, do đó tồn tại một parametrix — tức nghịch đảo xấp xỉ có phần dư là toán tử làm trơn. Đây là công cụ cốt lõi của lý thuyết chính quy elliptic hiện đại.
+Toán tử elliptic là toán tử không mất khả năng kiểm soát ở tần số cao, do đó tồn tại một parametrix — tức nghịch đảo xấp xỉ có phần dư là toán tử làm trơn. Đây là công cụ phần chính của lý thuyết chính quy elliptic hiện đại.
 
 ---
 
@@ -216,7 +216,7 @@ Trong phương trình $$ -\nabla \cdot (k(x)\nabla u)=f $$, nếu hệ số dẫ
 
 Trong tĩnh điện học và bài toán tái tạo độ dẫn điện, các phương trình elliptic xuất hiện tự nhiên. Parametrix giúp xây dựng nghịch đảo xấp xỉ và giải thích vì sao tác động của nguồn cục bộ lan tỏa trơn tru thay vì sinh thêm điểm kỳ dị lan truyền như trong phương trình sóng.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Parametrix cho thấy trong nhiều bài toán PDE, ta không cần nghịch đảo tuyệt đối để hiểu cấu trúc của nghiệm: chỉ cần phần dư là toán tử làm trơn đã đủ để suy ra tính chính quy, tính giải được cục bộ và nhiều ước lượng Sobolev. Từ “xấp xỉ” ở đây không mang nghĩa yếu, mà là mức độ chính xác tự nhiên nhất theo nghĩa vi địa phương.
 
@@ -263,7 +263,7 @@ Tập trung vào hai ý chính: tính elliptic có nghĩa là không mất thôn
 
 ### Mức sau đại học (Graduate)
 
-Đi sâu vào quy trình hiệu chỉnh ký hiệu theo từng bậc, phần dư làm trơn, tính chất ánh xạ trên không gian Sobolev và cầu nối sang tính elliptic vi địa phương ở Chương 15.
+Đi sâu vào quy trình hiệu chỉnh ký hiệu theo từng bậc, phần dư làm trơn, tính chất ánh xạ trên không gian Sobolev và chuyển sang tính elliptic vi địa phương ở Chương 15.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -285,7 +285,7 @@ với $$ R $$ là toán tử làm trơn.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Tính elliptic đồng nghĩa với việc toán tử không làm mất thông tin ở vùng tần số cao, còn parametrix khẳng định rằng khi thông tin vi địa phương được bảo toàn thì có thể nghịch đảo xấp xỉ với sai số chỉ là một toán tử làm trơn. Trong giải tích hiện đại, nghịch đảo đúng đến toán tử làm trơn thường đã là kết quả then chốt.
+Tính elliptic đồng nghĩa với việc toán tử không làm mất thông tin ở vùng tần số cao, còn parametrix khẳng định rằng khi thông tin vi địa phương được bảo toàn thì có thể nghịch đảo xấp xỉ với sai số chỉ là một toán tử làm trơn. Trong giải tích hiện đại, nghịch đảo đúng đến toán tử làm trơn thường đã là kết quả quan trọng.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -333,6 +333,6 @@ là ví dụ đơn giản nhất của một parametrix elliptic.
 - [Andras Vasy - Microlocal analysis and wave propagation (Part 1)](https://www.youtube.com/watch?v=P9uB6J2trvM) — Institut Fourier, tiếng Anh. Bài giảng mở đầu về giải tích vi địa phương của András Vasy, bao gồm các ước lượng elliptic.
 - [Sketch of Elliptic regularity](https://www.youtube.com/watch?v=wecQr1yruVY) — Calculus is pictures., tiếng Anh. Minh họa hệ quả về tính chính quy của parametrix elliptic.
 
-## Góc nhìn Hình học Vi phân (CMSA Notes): Toán tử Elliptic, Toeplitz và Chỉ số Fredholm
+## Cách nhìn Hình học Vi phân (CMSA Notes): Toán tử Elliptic, Toeplitz và Chỉ số Fredholm
 
 Theo bài giảng *CMSA* của Daniel Freed (Harvard), một toán tử vi phân elliptic cấp $$m$$ giữa hai phân thớ vector $$P: C^\infty(X, E_0) \to C^\infty(X, E_1)$$ có tính chất **Fredholm** trên đa tạp đóng $$X$$ (hạt nhân và đối hạt nhân đều hữu hạn chiều). Một nguyên mẫu kinh điển trên đĩa đơn vị $$\Omega \subset \mathbb{C}$$ với biên $$S^1 = \partial\Omega$$ là **Toán tử Toeplitz** $$T_f = \pi \circ M_f \circ i$$ (nén phép nhân bởi hàm trơn không triệt tiêu $$f: S^1 \to \mathbb{C}^*$$ lên không gian Hardy các hàm chỉnh hình $$L^2$$). Định lý **Fritz Noether (1920)** khẳng định $$T_f$$ là toán tử Fredholm và chỉ số của nó bằng âm của số vòng quay (*winding number*): $$\operatorname{ind}(T_f) = -\operatorname{wind}(f)$$, tiền thân trực tiếp của Định lý Chỉ số Atiyah–Singer và công thức Atiyah–Bott.

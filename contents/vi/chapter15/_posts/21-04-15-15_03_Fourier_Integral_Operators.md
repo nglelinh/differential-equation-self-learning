@@ -14,7 +14,7 @@ lesson_type: required
 
 Toán tử Giả vi phân ($$\Psi$$DO) ở Chương 14 có một điểm yếu chí mạng khi gặp phương trình sóng: vì pha của nó cố định là $$(x - y)\cdot\xi$$, mọi $$\Psi$$DO đều **giữ nguyên vị trí kỳ dị** ($$\operatorname{WF}(Pu) \subset \operatorname{WF}(u)$$), nên nó **không bao giờ có thể biểu diễn toán tử tiến hóa sóng** $$e^{it\sqrt{-\Delta}}$$ vốn dịch chuyển xung sóng từ $$y$$ sang $$x = y \pm ct$$! Để giải quyết bài toán này, Lars Hörmander thay pha tuyến tính $$(x - y)\cdot\xi$$ bằng một **hàm pha tổng quát $$\Phi(x, y, \theta)$$**—khai sinh **Toán tử Tích phân Fourier (FIO)**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Toán tử Tích phân Fourier (FIO)
+## Kiến thức cần nhớ: Bốn phần chính của Toán tử Tích phân Fourier (FIO)
 
 1. **Cấu trúc Tổng quát $$(Au)(x) = \iint e^{i\Phi(x, y, \theta)} a(x, y, \theta) u(y)\,dy\,d\theta$$**:
    Khi $$\Phi(x, y, \theta) = (x - y)\cdot\theta$$, ta quay về đúng $$\Psi$$DO. Khi $$\Phi$$ tổng quát hơn (thuần nhất bậc $1$ theo $$\theta$$ và không suy biến), FIO có thể **dịch chuyển, xoay và hội tụ các tập mặt sóng** trong không gian pha!
@@ -111,13 +111,13 @@ Hiểu hàm pha là thành phần tạo nên biến đổi hình học của to�
 
 Thấy rõ FIO là công cụ toán tử hiện thực hóa định lý lan truyền kỳ dị.
 
-### Bước 4: Đặt FIO trong bức tranh tổng thể
+### Bước 4: Đặt FIO trong tổng thể
 
 Ghi nhận rằng toán tử tiến hóa của nhiều phương trình hyperbolic được biểu diễn dưới dạng FIO.
 
 ### Các điểm kiểm tra hiểu bài
 
-- Sinh viên có giải thích được điểm mở rộng cốt lõi của FIO so với ΨDO hay không?
+- Sinh viên có giải thích được điểm mở rộng phần chính của FIO so với ΨDO hay không?
 - Sinh viên có thấy hàm pha chi phối hình học của mặt sóng hay không?
 - Sinh viên có liên hệ được FIO với định lý lan truyền kỳ dị hay không?
 

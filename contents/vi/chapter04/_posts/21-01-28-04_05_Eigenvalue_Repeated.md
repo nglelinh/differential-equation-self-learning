@@ -13,7 +13,7 @@ lesson_type: required
 
 Điều gì xảy ra khi ma trận $$A$$ cỡ $$2\times 2$$ có trị riêng kép $$\lambda$$, nhưng khi giải $$(A - \lambda I)\mathbf{v} = \mathbf{0}$$ ta chỉ tìm được **duy nhất một hướng vector riêng**? Ta đang thiếu mất một nghiệm để tạo đủ không gian nghiệm 2 chiều! Lời giải không phải là nhân $$t$$ đơn thuần vào $$e^{\lambda t}\mathbf{v}$$ (thử thay vào sẽ thấy sai ngay!), mà là xây dựng một **vector riêng suy rộng (generalized eigenvector)** $$\mathbf{w}$$ thỏa $$(A - \lambda I)\mathbf{w} = \mathbf{v}$$ để tạo ra cặp nghiệm hoàn hảo $$(t\mathbf{v} + \mathbf{w})e^{\lambda t}$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Trị riêng Trùng
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Trị riêng Trùng
 
 1. **Bội đại số (AM) vs. Bội hình học (GM)**:
    - Nếu $$\text{GM} = \text{AM}$$ (ma trận đủ vector riêng, ví dụ $$A = \lambda I$$): vẫn đủ $$n$$ nghiệm dạng $$e^{\lambda t}\mathbf{v}_k$$—hình học là **nút sao (star node)**!

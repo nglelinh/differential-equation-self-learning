@@ -12,7 +12,7 @@ lesson_type: required
 
 Khi $$x = 0$$ là điểm kỳ dị (hệ số của $$y''$$ triệt tiêu), chuỗi Taylor thông thường $$\sum a_n x^n$$ có thể bị thiếu mất một hoặc cả hai nghiệm độc lập tuyến tính (vì nghiệm thật chứa $$\sqrt{x}$$, $$1/x$$, hoặc $$\ln x$$). **Phương pháp Frobenius** sửa chữa điều đó bằng một thay đổi thiên tài: nhân thêm thừa số lũy thừa $$x^r$$ vào trước chuỗi lũy thừa, $$y(x) = x^r \sum_{n=0}^{\infty} a_n x^n$$ ($$a_0 \neq 0$$)!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Frobenius
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Frobenius
 
 1. **Điểm kỳ dị chính quy (Regular Singular Point)**:
    Với $$y'' + p(x)y' + q(x)y = 0$$, điểm $$x_0 = 0$$ là kỳ dị chính quy nếu $$x p(x)$$ và $$x^2 q(x)$$ đều giải tích tại $0$ (độ kỳ dị không vượt quá $$1/x$$ ở $$p$$ và $$1/x^2$$ ở $$q$$).

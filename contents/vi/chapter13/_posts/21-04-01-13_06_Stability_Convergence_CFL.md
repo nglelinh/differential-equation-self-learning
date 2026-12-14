@@ -14,7 +14,7 @@ lesson_type: required
 
 Một sơ đồ sai phân trông hoàn hảo trên giấy, nhất quán bậc hai hẳn hoi, nhưng khi bấm chạy thì chỉ sau 15 bước thời gian toàn bộ màn hình biến thành răng cưa dao động $10^{30}$! Vì sao? Vì **Nhất quán một mình không bao giờ đủ cho Hội tụ**! Định lý Tương đương Lax–Richtmyer và điều kiện CFL là bộ đôi định luật tối cao giải mã trọn vẹn bí ẩn quan trọng này của mô phỏng PDE.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Ổn định, Hội tụ và Điều kiện CFL
+## Kiến thức cần nhớ: Bốn phần chính của Ổn định, Hội tụ và Điều kiện CFL
 
 1. **Định lý Tương đương Lax–Richtmyer**:
    Đối với một bài toán giá trị ban đầu tuyến tính đặt chỉnh, một sơ đồ sai phân **nhất quán** sẽ **hội tụ** khi và chỉ khi nó **ổn định**! Điều này chuyển bài toán khó (chứng minh hội tụ về nghiệm ẩn $$u$$) thành hai bài toán kiểm tra được (Taylor + Ổn định).
@@ -27,7 +27,7 @@ Một sơ đồ sai phân trông hoàn hảo trên giấy, nhất quán bậc ha
 
 ## Mục tiêu
 
-Bài học này trình bày ba khái niệm trụ cột trong phân tích lược đồ số: tính nhất quán (consistency), tính ổn định (stability) và sự hội tụ (convergence). Sau bài học, sinh viên cần giải thích được mối liên hệ giữa ba khái niệm này qua định lý tương đương Lax, nắm trực giác vật lý của điều kiện CFL, và hiểu vì sao một lược đồ số đáng tin cậy phải đồng thời xấp xỉ đúng phương trình và kiểm soát được sự lan truyền sai số.
+Bài học này trình bày ba khái niệm phần chính trong phân tích lược đồ số: tính nhất quán (consistency), tính ổn định (stability) và sự hội tụ (convergence). Sau bài học, sinh viên cần giải thích được mối liên hệ giữa ba khái niệm này qua định lý tương đương Lax, nắm trực giác vật lý của điều kiện CFL, và hiểu vì sao một lược đồ số đáng tin cậy phải đồng thời xấp xỉ đúng phương trình và kiểm soát được sự lan truyền sai số.
 
 ## Kiến thức nền
 
@@ -41,7 +41,7 @@ Sinh viên cần nắm sai phân hữu hạn, phương pháp Euler và nhận th
 
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): vi phạm điều kiện CFL khiến nhiễu số khuếch đại theo cấp số nhân.
 
-Xây dựng được một công thức sai phân mới chỉ là bước khởi đầu; câu hỏi then chốt là khi chạy trên máy tính, nghiệm số có thực sự bám sát nghiệm đúng hay không. Một lược đồ nhìn qua rất hợp lý vẫn có thể bùng nổ vì khuếch đại nhiễu quá nhanh. Do đó, thiết kế lược đồ và phân tích sai số–ổn định là hai phần gắn chặt với nhau.
+Xây dựng được một công thức sai phân mới chỉ là bước khởi đầu; câu hỏi Điểm chính là khi chạy trên máy tính, nghiệm số có thực sự bám sát nghiệm đúng hay không. Một lược đồ nhìn qua rất hợp lý vẫn có thể bùng nổ vì khuếch đại nhiễu quá nhanh. Do đó, thiết kế lược đồ và phân tích sai số–ổn định là hai phần gắn chặt với nhau.
 
 Ba tiêu chí nền tảng gồm:
 
@@ -230,7 +230,7 @@ Trong các mô hình khí quyển, sóng và dòng đối lưu lan truyền thô
 
 Trong tính toán động lực học chất lưu (CFD), tính ổn định quyết định trực tiếp việc mô phỏng có bắt đúng biên dạng sóng xung kích hay sụp đổ do nhiễu số. Bộ ba nhất quán – ổn định – hội tụ vì thế là tiêu chuẩn thiết yếu trong mọi phần mềm mô phỏng.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Tính nhất quán đảm bảo mỗi bước mô phỏng đúng phương trình; tính ổn định đảm bảo nhiễu nhỏ không bị khuếch đại mất kiểm soát; và sự hội tụ khẳng định toàn bộ quá trình tiến về nghiệm thật. Nhiều lược đồ thất bại không phải do sai công thức cục bộ mà do khuếch đại sai số tích lũy qua thời gian.
 

@@ -14,7 +14,7 @@ When an aerospace engineer designs an autopilot or an audio engineer designs an 
 
 ## Key ideas: Reading System Behavior Directly from $$H(s)$$
 
-Four system-theory pillars turn $$H(s) = N(s)/D(s)$$ into a complete engineering dashboard:
+Four system-theory main parts turn $$H(s) = N(s)/D(s)$$ into a complete engineering dashboard:
 
 1. **Definition (Zero Initial Conditions):** For $$a_n y^{(n)} + \dots + a_0 y = b_m u^{(m)} + \dots + b_0 u$$ with zero initial state, $$H(s) = \frac{Y(s)}{U(s)} = \frac{b_m s^m + \dots + b_0}{a_n s^n + \dots + a_0}$$, which is also the Laplace transform of the impulse response $$h(t)$$.
 2. **Poles, Zeros, and BIBO Stability:** The roots of $$D(s) = 0$$ are the **poles** (natural modes). A causal LTI system is Bounded-Input Bounded-Output (BIBO) stable if and only if **every pole lies strictly in the open left half-plane** ($$\operatorname{Re}(p_k) < 0$$).
@@ -134,7 +134,7 @@ If
 $$ H(s)=\frac{1}{(s+1)(s+3)}, $$
 then the poles at $$ s=-1 $$ and $$ s=-3 $$ give us two decaying modes
 $$ e^{-t},\qquad e^{-3t}. $$
-Since both poles have negative real part, the system is stable in the sense that free response decays. This is a very beautiful bridge between algebra in the $$ s $$ domain and dynamics in the time domain.
+Since both poles have negative real part, the system is stable in the sense that free response decays. This is a very beautiful link between algebra in the $$ s $$ domain and dynamics in the time domain.
 
 ## Conceptual Questions
 1. Why is the transfer function defined with zero initial conditions?

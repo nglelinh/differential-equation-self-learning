@@ -12,7 +12,7 @@ lesson_type: optional
 
 Nhìn vào công thức của một tầng mạng Fourier Neural Operator (FNO): biến đổi FFT dữ liệu sang miền tần số, nhân với một ma trận trọng số học được $$R(\xi)$$, rồi biến đổi ngược IFFT! Dưới con mắt của Chương 14, FNO không hề là một "hộp đen bí ẩn"—nó chính là một **toán tử giả vi phân (hoặc bộ nhân Fourier) có ký hiệu được học trực tiếp từ dữ liệu**! Kết nối này mở ra cách thiết kế kiến trúc AI vật lý vừa tiết kiệm tham số, vừa đảm bảo tính bị chặn trên không gian Sobolev $$H^s$$.
 
-## Kiến thức cần nhớ: Bốn trụ cột nối Toán tử Giả vi phân với Neural Operators
+## Kiến thức cần nhớ: Bốn phần chính nối Toán tử Giả vi phân với Neural Operators
 
 ![Toán tử Giả vi phân (PDO) trong Xử lý Ảnh & Tomographic]({{ site.imgurl }}/chapter_img/modern_apps/ma_14_pdo_imaging.svg)
 
@@ -27,7 +27,7 @@ Nhìn vào công thức của một tầng mạng Fourier Neural Operator (FNO):
 
 ## Mục tiêu
 
-Bài học tùy chọn này trình bày cách nhìn nhận Fourier neural operator (FNO), spectral neural operator và các kiến trúc liên quan giai đoạn 2022–2024 như phiên bản tính toán của toán tử giả vi phân. Sau bài học, sinh viên cần biết cách đối chiếu bộ nhân Fourier học được với ký hiệu trong lớp $$S^m$$, giải thích bài toán học toán tử không aliasing bằng ngôn ngữ của Hörmander, và hiểu parametrix elliptic như mô hình giải tích cho toán tử nghịch đảo học được. Nội dung này bổ sung góc nhìn ứng dụng chứ không thay thế phép tính ký hiệu của chương.
+Bài học tùy chọn này trình bày cách nhìn nhận Fourier neural operator (FNO), spectral neural operator và các kiến trúc liên quan giai đoạn 2022–2024 như phiên bản tính toán của toán tử giả vi phân. Sau bài học, sinh viên cần biết cách đối chiếu bộ nhân Fourier học được với ký hiệu trong lớp $$S^m$$, giải thích bài toán học toán tử không aliasing bằng ngôn ngữ của Hörmander, và hiểu parametrix elliptic như mô hình giải tích cho toán tử nghịch đảo học được. Nội dung này bổ sung cách nhìn ứng dụng chứ không thay thế phép tính ký hiệu của chương.
 
 ## Kiến thức nền
 
@@ -56,7 +56,7 @@ $$(Tu)(x) = a_1(x)\,\mathcal{F}^{-1}\!\left(\frac{1}{1 + \xi^2}\widehat{u}(\xi)\
    - Nhánh 1 suy giảm như $$O(\vert \xi\vert ^{-2}) \in S^{-2}$$ (tăng 2 bậc trơn).
    - Nhánh 2 suy giảm như $$O(\vert \xi\vert ^{-1}) \in S^{-1}$$ (tăng 1 bậc trơn).
    - Toàn tầng là một $$\Psi$$DO bậc $$m = \mathbf{-1}$$, nên nó ánh xạ liên tục từ $$L^2(\mathbb{R})$$ vào $$H^1(\mathbb{R})$$—giải thích chính xác bằng ngôn ngữ $$\Psi$$DO tại sao tầng FNO tự động tạo ra đầu ra mượt mà!
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Ký hiệu và bộ nhân học được
 
@@ -111,7 +111,7 @@ print(v.max(), v.min())
 
 ## Ứng dụng
 
-Góc nhìn xem neural operator như ký hiệu học được giúp làm rõ nhiều bài toán thực tế. Các mô hình giả lập thời tiết và khí hậu dùng kiến trúc nền Fourier thực chất đang học một ký hiệu hiệu dụng cho hệ có hệ số biến thiên phức tạp; do đó, không nên kỳ vọng phép tích chập thuần túy có thể mô phỏng tốt địa hình nếu thiếu biến đổi tọa độ hoặc kênh phụ thuộc vị trí. Các bài toán ngược cho phương trình elliptic và Helmholtz có thể hiểu như nỗ lực học parametrix từ dữ liệu. Tương tự, khử mờ ảnh với hàm lan truyền điểm (PSF) đã biết chính là bài toán đảo bộ nhân Fourier, và một mạng nơ-ron bỏ qua cấu trúc ký hiệu có nguy cơ học lại một bộ lọc Wiener kém hiệu quả hơn.
+Cách nhìn xem neural operator như ký hiệu học được giúp làm rõ nhiều bài toán thực tế. Các mô hình giả lập thời tiết và khí hậu dùng kiến trúc nền Fourier thực chất đang học một ký hiệu hiệu dụng cho hệ có hệ số biến thiên phức tạp; do đó, không nên kỳ vọng phép tích chập thuần túy có thể mô phỏng tốt địa hình nếu thiếu biến đổi tọa độ hoặc kênh phụ thuộc vị trí. Các bài toán ngược cho phương trình elliptic và Helmholtz có thể hiểu như nỗ lực học parametrix từ dữ liệu. Tương tự, khử mờ ảnh với hàm lan truyền điểm (PSF) đã biết chính là bài toán đảo bộ nhân Fourier, và một mạng nơ-ron bỏ qua cấu trúc ký hiệu có nguy cơ học lại một bộ lọc Wiener kém hiệu quả hơn.
 
 Cách tiếp cận này cũng kết nối trực tiếp Chương 08 (chuỗi Fourier) và Chương 12 (không gian hàm): một ký hiệu thuộc $$S^{m}$$ ánh xạ $$H^{s}$$ vào $$H^{s-m}$$. Do đó, một toán tử học được dùng để nghịch đảo toán tử elliptic bậc hai cần cải thiện độ chính quy Sobolev thêm khoảng hai bậc đạo hàm — đây là một tính chất có thể đo đạc và kiểm chứng được.
 
@@ -119,7 +119,7 @@ Cách tiếp cận này cũng kết nối trực tiếp Chương 08 (chuỗi Fou
 
 Các lớp phi tuyến nằm ngoài khuôn khổ phép tính ΨDO tuyến tính. Những bài toán có hệ số biến thiên hoặc đặt trên đa tạp đòi hỏi ký hiệu đầy đủ $$a(x,\xi)$$ thay vì chỉ $$a(\xi)$$. Ngoài ra, aliasing rời rạc có thể tạo ra sai số tưởng như nhỏ trong chuẩn $$L^2$$ nhưng lại lớn trong chuẩn $$H^{s}$$. Việc học parametrix từ dữ liệu cũng không tự động cung cấp các ước lượng phần dư chặt chẽ như lý thuyết Hörmander. Trên đa tạp cong, biến đổi Fourier nhanh (FFT) không còn là công cụ giải tích điều hòa phù hợp; khi đó cần đến các dạng tương tự trên mặt cầu hoặc phương pháp phần tử phổ.
 
-Câu hỏi suy ngẫm: nếu hai ký hiệu học được trùng khớp ở tần số cao và chỉ sai khác nhau một hàm Schwartz, liệu chúng có xác định cùng một toán tử modulo toán tử làm trơn hay không? Câu trả lời theo lý thuyết của chương là có, và đó cũng là lý do kiểm tra hành vi ở tần số cao là phép thử cốt lõi.
+Câu hỏi suy ngẫm: nếu hai ký hiệu học được trùng khớp ở tần số cao và chỉ sai khác nhau một hàm Schwartz, liệu chúng có xác định cùng một toán tử modulo toán tử làm trơn hay không? Câu trả lời theo lý thuyết của chương là có, và đó cũng là lý do kiểm tra hành vi ở tần số cao là phép thử chính.
 
 ## Video tham khảo
 

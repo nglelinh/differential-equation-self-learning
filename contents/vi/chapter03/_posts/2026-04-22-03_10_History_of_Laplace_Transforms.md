@@ -32,7 +32,7 @@ Sinh viên nên nắm các kỹ thuật tính toán của Chương 03. Trọng t
 ## Câu chuyện mở màn
 London, khoảng năm 1887. Oliver Heaviside, một cựu nhân viên điện báo phần lớn tự học, đang tìm cách phân tích diễn biến trên đường dây truyền tín hiệu khi công tắc được đóng đột ngột. Bài toán mang tính thực tiễn trực tiếp: tín hiệu cần truyền đi xa, ít méo dạng và đủ nhanh để hệ thống điện báo hoạt động ổn định. Tuy nhiên, trong miền thời gian, các đạo hàm, điều kiện đầu và tín hiệu đóng-ngắt làm phương trình vi phân trở nên cồng kềnh.
 
-Heaviside áp dụng một hướng tiếp cận khác: thay vì chỉ theo dõi dòng điện từng thời điểm, ông gom toàn bộ diễn biến của nó qua phép tính toán tử (sau này được chuẩn hóa bằng tích phân có trọng số hàm mũ). Với mạch RC đơn giản, phương trình $$V'(t) + \frac{1}{RC}V(t) = \frac{E}{RC}$$ khi đóng nguồn tại $$t=0$$ chuyển thành $$\left(s + \frac{1}{RC}\right)V(s) = \frac{E}{RCs} + V(0)$$ sau khi lấy biến đổi Laplace. Phép lấy đạo hàm chuyển thành phép nhân với $$s$$, đưa bài toán vi phân về bài toán đại số. Giá trị cốt lõi của biến đổi Laplace nằm ở chỗ nó giữ nguyên thông tin vật lý nhưng đổi góc nhìn để việc tính toán trở nên gọn gàng hơn.
+Heaviside áp dụng một hướng tiếp cận khác: thay vì chỉ theo dõi dòng điện từng thời điểm, ông gom toàn bộ diễn biến của nó qua phép tính toán tử (sau này được chuẩn hóa bằng tích phân có trọng số hàm mũ). Với mạch RC đơn giản, phương trình $$V'(t) + \frac{1}{RC}V(t) = \frac{E}{RC}$$ khi đóng nguồn tại $$t=0$$ chuyển thành $$\left(s + \frac{1}{RC}\right)V(s) = \frac{E}{RCs} + V(0)$$ sau khi lấy biến đổi Laplace. Phép lấy đạo hàm chuyển thành phép nhân với $$s$$, đưa bài toán vi phân về bài toán đại số. Giá trị phần chính của biến đổi Laplace nằm ở chỗ nó giữ nguyên thông tin vật lý nhưng đổi cách nhìn để việc tính toán trở nên gọn gàng hơn.
 
 ### Giải thích: Trải nghiệm "phép tính toán tử" kiểu Heaviside trên mạch RC $$y' + 2y = u_0(t),\; y(0) = 0$$
 
@@ -74,14 +74,14 @@ Lịch sử của chương là cuộc gặp gỡ giữa hai truyền thống v�
 8. **Hàm truyền và hệ thống.** Từ Maxwell và Heaviside đến Nyquist và Bode, biến đổi tích phân đã đưa phương trình vi phân thành công cụ thiết kế hệ thống trong miền tần số — một minh họa rõ nét cho việc giải tích định hình công nghệ.
 
 ## Những cảnh đáng nhớ
-Lịch sử biến đổi tích phân khởi nguồn từ cuối thế kỷ XVIII, khi các công trình của Laplace trong xác suất và cơ học đặt nền móng cho việc mã hóa một hàm theo thời gian bằng tích phân có trọng số mũ. Trong thập niên 1880–1890, phép tính toán tử của Heaviside đưa tư duy này vào kỹ thuật điện để xử lý các mạch đóng-ngắt và đường dây truyền tải. Đến đầu thế kỷ XX, Bromwich thiết lập công thức nghịch đảo chặt chẽ, hoàn thiện cầu nối giữa trực giác kỹ thuật và chứng minh giải tích.
+Lịch sử biến đổi tích phân khởi nguồn từ cuối thế kỷ XVIII, khi các công trình của Laplace trong xác suất và cơ học làm cơ sở cho việc mã hóa một hàm theo thời gian bằng tích phân có trọng số mũ. Trong thập niên 1880–1890, phép tính toán tử của Heaviside đưa tư duy này vào kỹ thuật điện để xử lý các mạch đóng-ngắt và đường dây truyền tải. Đến đầu thế kỷ XX, Bromwich thiết lập công thức nghịch đảo chặt chẽ, hoàn thiện liên kết giữa trực giác kỹ thuật và chứng minh giải tích.
 
 Hai dấu mốc tiếp theo hoàn chỉnh bức tranh: ký hiệu delta của Dirac giúp biểu diễn gọn tác động xung, còn lý thuyết điều khiển thế kỷ XX đưa hàm truyền thành ngôn ngữ thiết kế chuẩn. Từ biến đổi Laplace đến hàm truyền, hệ tuyến tính không chỉ được giải từng bài toán riêng lẻ mà còn được phân tích như một bộ biến đổi tín hiệu.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 03 minh họa một quy luật quen thuộc trong lịch sử toán ứng dụng: công cụ thường được phát triển qua nhiều giai đoạn. Các kỹ sư có thể ứng dụng sớm khi thấy hiệu quả thực nghiệm, nhà toán học xây dựng nền tảng chặt chẽ ở bước sau, và cuối cùng công cụ trở thành chuẩn mực chung của cả hai lĩnh vực.
 
-Quá trình đó cũng cho thấy giá trị của phép biến đổi không chỉ nằm ở tốc độ tính toán, mà ở việc thay đổi góc nhìn để làm lộ rõ cấu trúc ẩn của các hệ tuyến tính.
+Quá trình đó cũng cho thấy giá trị của phép biến đổi không chỉ nằm ở tốc độ tính toán, mà ở việc thay đổi cách nhìn để làm lộ rõ cấu trúc ẩn của các hệ tuyến tính.
 
 ## Câu hỏi thảo luận
 1. Vì sao các kỹ sư sẵn sàng sử dụng phép tính toán tử trước khi có chứng minh hoàn toàn chặt chẽ?
@@ -95,7 +95,7 @@ Quá trình đó cũng cho thấy giá trị của phép biến đổi không ch
 
 ## Tóm tắt kiến thức toán học
 - Biến đổi Laplace giúp xử lý gọn các bài toán có điều kiện đầu, đầu vào gián đoạn và tín hiệu đóng-ngắt.
-- Nguyên lý cốt lõi là chuyển phép vi phân theo thời gian thành phép toán đại số theo biến $$s$$.
+- Nguyên lý chính là chuyển phép vi phân theo thời gian thành phép toán đại số theo biến $$s$$.
 - Trong ví dụ mạch RC với phương trình $$V'(t) + \frac{1}{RC}V(t) = \frac{E}{RC}$$, biến đổi Laplace chuyển bài toán vi phân thành phương trình đại số dễ giải.
 
 ## Tài liệu tham khảo

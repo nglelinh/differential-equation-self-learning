@@ -12,7 +12,7 @@ lesson_type: optional
 
 Khi giải bài toán biên trên các hình học 3D phức tạp (cánh tuabin, mạch máu tim) hoặc khi ta có sẵn một ít dữ liệu đo đạc thực nghiệm nhưng chưa biết chính xác hệ số vật lý, chia lưới phần tử hữu hạn (FEM) trở nên cực kỳ tốn công. **Mạng nơ-ron tích hợp vật lý (PINN — Physics-Informed Neural Networks)** mở ra một hướng tiếp cận đột phá: biểu diễn nghiệm $$u_\theta(x)$$ bằng một mạng nơ-ron trơn, dùng **đạo hàm tự động (Autodiff)** để tính $$u_\theta', u_\theta''$$ chính xác, và đưa thẳng phần dư PTVP cùng điều kiện biên vào hàm mất mát!
 
-## Kiến thức cần nhớ: Bốn trụ cột của PINN cho Bài toán Biên
+## Kiến thức cần nhớ: Bốn phần chính của PINN cho Bài toán Biên
 
 ![Bài toán Giá trị Biên Sturm–Liouville & Phổ Đồ thị]({{ site.imgurl }}/chapter_img/modern_apps/ma_07_sturm_liouville_gnn.svg)
 
@@ -43,7 +43,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Bài toán giá trị biên đòi hỏi nghiệm phải đồng thời thỏa phương trình vi phân bên trong miền và các điều kiện ràng buộc tại hơn một điểm biên. Tính toàn cục này làm BVP khác căn bản so với bài toán giá trị đầu (IVP) và giải thích vì sao bộ giải nơ-ron đơn giản dễ thất bại: mạng có thể thỏa tốt phương trình vi phân bên trong miền nhưng sai lệch ở biên thứ hai, hoặc thỏa cả hai biên nhưng rơi vào nhầm không gian riêng.
 
-Raissi, Perdikaris và Karniadakis (2019) đã đặt nền móng cho khuôn khổ PINN hiện đại. Sau đó, Krishnapriyan, Gholami, Zhe, Kirby và Mahoney (*Characterizing possible failure modes in physics-informed neural networks*, NeurIPS 2021) chỉ ra rằng ngay cả các BVP đối lưu, phản ứng và tần số cao đơn giản cũng có thể khiến PINN thất bại. Wang, Yu và Perdikaris phân tích hiện tượng bất ổn gradient và tính cứng (stiffness) trong hàm mất mát của PINN. Cuomo và cộng sự (*J. Sci. Comput.*, 2022) khảo sát sự phát triển của phương pháp, còn Hao và cộng sự (*PINNacle*, NeurIPS 2024) hệ thống hóa các quan sát này thành một bộ kiểm chuẩn công khai.
+Raissi, Perdikaris và Karniadakis (2019) đã làm cơ sở cho khuôn khổ PINN hiện đại. Sau đó, Krishnapriyan, Gholami, Zhe, Kirby và Mahoney (*Characterizing possible failure modes in physics-informed neural networks*, NeurIPS 2021) chỉ ra rằng ngay cả các BVP đối lưu, phản ứng và tần số cao đơn giản cũng có thể khiến PINN thất bại. Wang, Yu và Perdikaris phân tích hiện tượng bất ổn gradient và tính cứng (stiffness) trong hàm mất mát của PINN. Cuomo và cộng sự (*J. Sci. Comput.*, 2022) khảo sát sự phát triển của phương pháp, còn Hao và cộng sự (*PINNacle*, NeurIPS 2024) hệ thống hóa các quan sát này thành một bộ kiểm chuẩn công khai.
 
 Song song với đó, nhánh biến phân — tiêu biểu là phương pháp Deep Ritz của E và Yu (2018) cùng các mở rộng sau này — cực tiểu hóa phiếm hàm năng lượng thay vì phần dư dạng mạnh, gần gũi hơn với dạng yếu trong lý thuyết Sturm–Liouville. Ở chiều ngược lại, quan điểm hàm Green cho thấy khi toán tử đã khả nghịch, việc học trực tiếp toán tử nghịch đảo (DeepONet, toán tử nơ-ron) sẽ giải quyết bài toán ở cấp độ toàn bộ lớp BVP thay vì từng nghiệm đơn lẻ.
 
@@ -60,7 +60,7 @@ Giả sử một mạng siêu nhỏ (1 tham số học $$w$$) có kiến trúc �
    $$\frac{d\mathcal{L}}{dw} = 8(w - 1) \implies w_1 = 0 - 0{,}1 \cdot (-8) = 0{,}8 \to \dots \to \mathbf{w^* = 1}.$$
    Mạng hội tụ về đúng $$w^* = 1$$, khôi phục chính xác nghiệm $$u^*(x) = x(1 - x)$$ mà không hề cần một điểm dữ liệu nhãn nào bên trong miền!
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Hàm mất mát PINN cho bài toán hai điểm
 

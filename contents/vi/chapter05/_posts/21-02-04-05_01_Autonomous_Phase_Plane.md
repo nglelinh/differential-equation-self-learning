@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Hầu hết các phương trình vi phân phi tuyến trong tự nhiên—từ con lắc biên độ lớn đến hệ sinh thái—đều **không có nghiệm công thức sơ cấp**. Thay vì cố viết $$x(t)$$ dưới dạng biểu thức tường minh, Henri Poincaré đã mở ra một góc nhìn thiên tài: vẽ trực tiếp quỹ đạo chuyển động $$(x(t), y(t))$$ trên **mặt phẳng pha (phase plane)** để đọc trọn vẹn số phận của hệ chỉ bằng hình học!
+Hầu hết các phương trình vi phân phi tuyến trong tự nhiên—từ con lắc biên độ lớn đến hệ sinh thái—đều **không có nghiệm công thức sơ cấp**. Thay vì cố viết $$x(t)$$ dưới dạng biểu thức tường minh, Henri Poincaré đã mở ra một cách nhìn thiên tài: vẽ trực tiếp quỹ đạo chuyển động $$(x(t), y(t))$$ trên **mặt phẳng pha (phase plane)** để đọc trọn vẹn số phận của hệ chỉ bằng hình học!
 
 ## Kiến thức cần nhớ: Bốn viên gạch của Hệ Tự trị & Mặt phẳng Pha
 
@@ -48,7 +48,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 - Dịch bệnh: tốc độ lây nhiễm tỷ lệ với tích giữa số người chưa nhiễm và số người đã nhiễm (tích phi tuyến).
 - Hóa học: tốc độ phản ứng phụ thuộc vào nồng độ các chất tham gia theo những hàm phi tuyến phức tạp.
 
-Điểm khác biệt cốt lõi là: với hệ tuyến tính, ta thường viết được nghiệm tường minh; còn với hệ phi tuyến, **công thức nghiệm đóng hiếm khi tồn tại**, nhưng ta vẫn có thể hiểu hành vi của hệ thông qua hình học.
+Điểm khác biệt chính là: với hệ tuyến tính, ta thường viết được nghiệm tường minh; còn với hệ phi tuyến, **công thức nghiệm đóng hiếm khi tồn tại**, nhưng ta vẫn có thể hiểu hành vi của hệ thông qua hình học.
 
 ### Mặt phẳng pha là gì?
 
@@ -61,7 +61,7 @@ Mỗi điểm $$(x, y)$$ trên mặt phẳng xác định đồng thời cả ha
 ### Tại sao dùng mặt phẳng pha?
 
 Thay vì vẽ riêng hai đồ thị $$x(t)$$ và $$y(t)$$ theo thời gian, ta vẽ **quỹ đạo** (trajectory) của cặp $$(x, y)$$ trực tiếp trên mặt phẳng. Cách biểu diễn này mang lại:
-- **Bức tranh toàn cảnh**: cho thấy hệ tiến về đâu, quay quanh vùng nào và có dao động hay không.
+- **Tổng quan**: cho thấy hệ tiến về đâu, quay quanh vùng nào và có dao động hay không.
 - **Cấu trúc động lực**: làm lộ rõ điểm cân bằng, quỹ đạo ổn định hay không ổn định và dao động tự duy trì.
 - **Trực giác hình học**: giúp phân tích hệ ngay cả khi không tìm được công thức nghiệm.
 

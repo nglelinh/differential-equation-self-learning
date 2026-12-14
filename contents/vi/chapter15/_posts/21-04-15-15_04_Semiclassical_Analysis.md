@@ -14,7 +14,7 @@ lesson_type: optional
 
 Làm sao một thế giới cơ học lượng tử đầy sóng xác suất, nhiễu xạ và bất định lại chuyển hóa êm ái thành thế giới cơ học cổ điển của Newton với các quỹ đạo hành tinh sắc nét khi hằng số Planck $$h \to 0$$? **Giải tích Bán cổ điển (Semiclassical Analysis)** đặt tham số nhỏ $$h \in (0, 1]$$ ngay trước mọi đạo hàm ($$h D_x = -ih\partial_x$$), biến ký hiệu $$\Psi$$DO thành hàm Hamilton cổ điển $$H(x, \xi) = \vert \xi\vert ^2 + V(x)$$ và cho phép ta quan sát trực tiếp **ranh giới giữa Sóng và Hạt**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Giải tích Bán cổ điển
+## Kiến thức cần nhớ: Bốn phần chính của Giải tích Bán cổ điển
 
 1. **Lượng tử hóa Bán cổ điển $$\operatorname{Op}_h(a)$$**:
    Thay $$D_x$$ bằng $$h D_x = -ih\partial_x$$: $$(Op_h(a) u)(x) = (2\pi h)^{-n}\iint e^{\frac{i}{h}(x-y)\cdot\xi} a(x, \xi) u(y)\,dy\,d\xi$$. Khi $$h \to 0$$, tham số $$1/h$$ đóng vai trò tương đương tần số lớn $$|\xi| \to \infty$$ trong phân tích vi địa phương!
@@ -29,7 +29,7 @@ Làm sao một thế giới cơ học lượng tử đầy sóng xác suất, nh
 
 ## Mục tiêu
 
-Bài học tùy chọn này giới thiệu giải tích bán cổ điển (semiclassical analysis) như cầu nối giữa chế độ tần số cao, PDE và cơ học cổ điển. Sau bài học, sinh viên cần hiểu ý nghĩa của tham số nhỏ $$ h $$, vai trò của giới hạn $$ h\to 0 $$, và mối liên hệ giữa quỹ đạo cổ điển, gói sóng (wave packets) và toán tử Schrödinger.
+Bài học tùy chọn này giới thiệu giải tích bán cổ điển (semiclassical analysis) như liên kết giữa chế độ tần số cao, PDE và cơ học cổ điển. Sau bài học, sinh viên cần hiểu ý nghĩa của tham số nhỏ $$ h $$, vai trò của giới hạn $$ h\to 0 $$, và mối liên hệ giữa quỹ đạo cổ điển, gói sóng (wave packets) và toán tử Schrödinger.
 
 ## Kiến thức nền
 
@@ -108,13 +108,13 @@ Liên kết trực tiếp ký hiệu bán cổ điển với hàm Hamilton cổ 
 
 ### Bước 3: Sử dụng gói sóng
 
-Xem gói sóng là cầu nối trực quan nhất giữa dao động sóng và quỹ đạo hạt.
+Xem gói sóng là liên kết trực quan nhất giữa dao động sóng và quỹ đạo hạt.
 
 ### Bước 4: Liên hệ với lý thuyết phổ và cơ học lượng tử
 
 Nhận ra nhiều bài toán trị riêng lớn có thể viết lại thành bài toán bán cổ điển.
 
-### Ghi chú sư phạm then chốt
+### Ghi chú sư phạm quan trọng
 
 Trong bài học này, người học dễ bị quá tải thuật ngữ khi phải làm việc đồng thời với sóng, hạt, phổ và quỹ đạo Hamilton. Có thể tóm tắt mạch tư duy qua ba bước liên kết:
 
@@ -142,7 +142,7 @@ Với $$ P_h=-h^2\Delta+V(x) $$, ký hiệu trở thành $$ \lvert \xi\rvert^2+V
 
 ### Ví dụ 3: Gói sóng
 
-Một gói sóng hẹp định xứ trong không gian pha sẽ di chuyển bám sát dòng Hamilton của ký hiệu trong một khoảng thời gian thích hợp — đây là trực giác cốt lõi của nguyên lý tương ứng cổ điển–lượng tử.
+Một gói sóng hẹp định xứ trong không gian pha sẽ di chuyển bám sát dòng Hamilton của ký hiệu trong một khoảng thời gian thích hợp — đây là trực giác phần chính của nguyên lý tương ứng cổ điển–lượng tử.
 
 ### Ví dụ 4: Phổ năng lượng cao
 
@@ -169,7 +169,7 @@ Một dạng nghiệm thử (ansatz) kinh điển là $$ u_h(x)\approx a(x)e^{iS
 ### Câu hỏi nên đặt trên lớp
 
 - Khi bước sóng trở nên rất nhỏ so với kích thước hệ, sóng sẽ có hành vi gần với mô hình nào?
-- Vì sao việc đưa thêm một tham số nhỏ lại tạo ra cả một góc nhìn giải tích mới?
+- Vì sao việc đưa thêm một tham số nhỏ lại tạo ra cả một cách nhìn giải tích mới?
 - Mối liên hệ giữa hàm Hamilton cổ điển và toán tử lượng tử thể hiện ở đâu?
 
 ### Hoạt động gợi ý

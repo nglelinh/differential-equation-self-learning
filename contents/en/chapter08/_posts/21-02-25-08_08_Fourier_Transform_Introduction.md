@@ -17,7 +17,7 @@ This limit is one of the most consequential bridges in all of mathematics: it co
 ## Key ideas: From Discrete Harmonics to Continuous Spectra
 
 1. **The $$ L \to \infty $$ Riemann-Sum Limit:** Setting $$ \omega_n = \frac{n\pi}{L} $$ and $$ \Delta\omega = \frac{\pi}{L} $$, the complex Fourier series $$ \sum c_n e^{i\omega_n x} $$ becomes $$ \frac{1}{2\pi}\int_{-\infty}^\infty \hat{f}(\omega) e^{i\omega x}\,d\omega $$, where $$ \hat{f}(\omega) = \int_{-\infty}^\infty f(x) e^{-i\omega x}\,dx $$ (watch normalization conventions—some texts use $$ \frac{1}{\sqrt{2\pi}} $$ symmetrically).
-2. **Differentiation & Convolution Theorems (PDE Superpower):** For functions decaying at infinity, $$ \widehat{f'}(\omega) = i\omega \hat{f}(\omega) $$ and $$ \widehat{f''}(\omega) = -\omega^2 \hat{f}(\omega) $$. Meanwhile, convolution $$ (f * g)(x) = \int_{-\infty}^\infty f(y)g(x-y)\,dy $$ transforms into pointwise multiplication $$ \widehat{f * g}(\omega) = \hat{f}(\omega)\hat{g}(\omega) $$.
+2. **Differentiation & Convolution Theorems (PDE Strength):** For functions decaying at infinity, $$ \widehat{f'}(\omega) = i\omega \hat{f}(\omega) $$ and $$ \widehat{f''}(\omega) = -\omega^2 \hat{f}(\omega) $$. Meanwhile, convolution $$ (f * g)(x) = \int_{-\infty}^\infty f(y)g(x-y)\,dy $$ transforms into pointwise multiplication $$ \widehat{f * g}(\omega) = \hat{f}(\omega)\hat{g}(\omega) $$.
 3. **Plancherel's Theorem (Continuous Energy Conservation):** The Fourier transform is an isometry on $$ L^2(\mathbb{R}) $$: $$ \int_{-\infty}^\infty \vert f(x)\vert ^2\,dx = \frac{1}{2\pi}\int_{-\infty}^\infty \vert \hat{f}(\omega)\vert ^2\,d\omega $$.
 4. **Time–Frequency Uncertainty Principle:** Scaling $$ f(ax) $$ scales its transform to $$ \frac{1}{\vert a\vert }\hat{f}(\omega/a) $$. Squeezing a pulse narrowly in space/time inevitably spreads its spectrum wide in frequency—a pure Fourier law that underlies both radar resolution and Heisenberg's uncertainty principle in quantum mechanics.
 
@@ -53,7 +53,7 @@ Students should know Fourier series, complex exponentials, and the idea that per
 
 Fourier series decompose periodic functions into discrete harmonics. On an infinite domain, that harmonic picture remains, but the frequency set becomes continuous rather than discrete. This transition leads naturally to the Fourier transform.
 
-The Fourier transform is one of the most powerful tools in modern analysis. It extends harmonic decomposition beyond periodic functions and becomes indispensable for PDEs on the whole line or whole space.
+The Fourier transform is one of the most useful tools in modern analysis. It extends harmonic decomposition beyond periodic functions and becomes indispensable for PDEs on the whole line or whole space.
 
 ## Concept in Three Ways
 

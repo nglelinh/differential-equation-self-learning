@@ -13,7 +13,7 @@ lesson_type: required
 
 Hãy tưởng tượng bạn đang đi bộ trên một sườn núi có độ cao $$F(x, y)$$ sao cho độ cao không bao giờ đổi—nghĩa là bạn đang đi dọc theo một **đường đồng mức** $$F(x, y) = C$$. Khi lấy vi phân toàn phần $$dF = F_x\,dx + F_y\,dy = 0$$, ta thu được ngay một **phương trình vi phân toàn phần**! Giải phương trình toàn phần thực chất chính là bài toán ngược đầy thú vị: từ bản đồ độ dốc $$(M, N)$$, dựng lại địa hình $$F(x, y)$$ bị ẩn giấu.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Toàn phần
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Toàn phần
 
 1. **Dạng vi phân $$M(x, y)\,dx + N(x, y)\,dy = 0$$**:
    Xem $$x$$ và $$y$$ bình đẳng nhau; nghiệm tổng quát là họ các đường đồng mức $$F(x, y) = C$$ của một hàm thế $$F$$.
@@ -40,7 +40,7 @@ $$
 dF=F_tdt+F_y dy
 $$
 
-là chìa khóa để kết nối tự nhiên giữa giải tích nhiều biến và bài học này.
+là điều quan trọng để kết nối tự nhiên giữa giải tích nhiều biến và bài học này.
 
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 01-04 Phương trình Toàn phần]({{ site.imgurl }}/chapter_img/chapter01/01_04_exact_equations.svg)
@@ -95,7 +95,7 @@ $$
 \frac{\partial M}{\partial y}=\frac{\partial N}{\partial t}.
 $$
 
-## Ý tưởng toán học cốt lõi
+## Ý tưởng toán học chính
 Về bản chất, ta đang kiểm tra xem trường vector $$ \left(M,N\right) $$ có phải là trường gradient của một hàm thế vô hướng hay không. Nếu tồn tại hàm thế $$ F $$ khả vi liên tục cấp hai, định lý Schwarz về đạo hàm riêng hỗn hợp cho $$ F_{ty}=F_{yt} $$, dẫn trực tiếp tới điều kiện $$ M_y=N_t $$. Trên miền đơn liên, điều kiện này cũng là điều kiện đủ để tích phân đường không phụ thuộc đường đi và ta có thể dựng lại hàm thế $$ F(t,y) $$.
 
 ## Những ngộ nhận thường gặp
@@ -208,7 +208,7 @@ Ta có $$ M_y=t+1 $$ nhưng $$ N_t=1 $$. Vì $$ M_y\neq N_t $$, phương trình 
 
 ## Chiến lược giảng dạy tương tác
 - Cho sinh viên dự đoán nhanh phương trình nào toàn phần trước khi tính $$ M_y $$ và $$ N_t $$ để kiểm chứng trực giác.
-- Minh họa một số họ đường đồng mức đơn giản như $$ F(t,y)=t^2+y^2 $$ để sinh viên quen với góc nhìn hình học của nghiệm ẩn.
+- Minh họa một số họ đường đồng mức đơn giản như $$ F(t,y)=t^2+y^2 $$ để sinh viên quen với cách nhìn hình học của nghiệm ẩn.
 - Cho các nhóm dựng hàm thế theo cả hai cách (tích phân $$ M $$ theo $$ t $$ hoặc tích phân $$ N $$ theo $$ y $$) rồi đối chiếu kết quả.
 - Nhấn mạnh thường xuyên câu hỏi: "Phần thêm vào sau tích phân riêng là hằng số hay hàm của biến còn lại?"
 

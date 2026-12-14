@@ -10,9 +10,9 @@ categories:
 ---
 
 
-Suốt gần hai thế kỷ kể từ Newton và Leibniz, các nhà toán học đã giải thành công vô số phương trình vi phân mô tả quỹ đạo hành tinh và dao động dây đàn, nhưng lại đứng trên một nền móng đầy vết nứt: "vô cùng bé" là gì, và khi nào một chuỗi vô hạn thực sự hội tụ về nghiệm đúng? Chính cuộc khủng hoảng nền tảng thế kỷ XIX đã thôi thúc Cauchy, Weierstrass, Hilbert và Banach dựng nên toàn bộ bộ khung giải tích hiện đại để lý thuyết phương trình vi phân đứng vững như đá tảng.
+Suốt gần hai thế kỷ kể từ Newton và Leibniz, các nhà toán học đã giải thành công vô số phương trình vi phân mô tả quỹ đạo hành tinh và dao động dây đàn, nhưng lại đứng trên một cơ sở đầy vết nứt: "vô cùng bé" là gì, và khi nào một chuỗi vô hạn thực sự hội tụ về nghiệm đúng? Chính cuộc khủng hoảng nền tảng thế kỷ XIX đã thôi thúc Cauchy, Weierstrass, Hilbert và Banach dựng nên toàn bộ bộ khung giải tích hiện đại để lý thuyết phương trình vi phân đứng vững như đá tảng.
 
-## Kiến thức cần nhớ: Bốn cột mốc dựng nền móng cho Phương trình Vi phân
+## Kiến thức cần nhớ: Bốn cột mốc dựng cơ sở cho Phương trình Vi phân
 
 1. **Giải tích hình học & Vô cùng bé (Thế kỷ XVII–XVIII)**:
    Newton, Leibniz và Euler coi đạo hàm là tỷ số các đại lượng vô cùng bé, mở đường cho cơ học cổ điển nhưng dễ vấp nghịch lý khi gặp hàm không trơn hoặc chuỗi phân kỳ.
@@ -30,7 +30,7 @@ Bài lịch sử này giúp sinh viên thấy rằng các kiến thức nền c�
 Sinh viên nên đã làm quen với các nội dung chính của Chương 00. Bài này không bổ sung kỹ thuật tính toán mới mà cung cấp bối cảnh lịch sử để giải thích vì sao những công cụ nền tảng đó cần hình thành trước khi phương trình vi phân phát triển thành một lý thuyết chặt chẽ.
 
 ## Câu chuyện mở màn
-Paris, năm 1821, tại giảng đường của École Polytechnique, Augustin-Louis Cauchy đối mặt với một bài toán sư phạm và nền tảng rõ rệt. Các kỹ sư tương lai cần giải tích để tính quỹ đạo, diện tích, vận tốc và dao động, nhưng nền giải tích kế thừa từ thế kỷ XVIII vẫn dựa nhiều vào các lập luận trực giác về "vô cùng bé". Euler đã vận dụng lối tính đó rất hiệu quả, song hiệu quả thực hành chưa đồng nghĩa với sự chặt chẽ về mặt chứng minh. Cauchy nhận ra rằng nếu nền móng còn lỏng lẻo, toàn bộ lý thuyết phương trình vi phân xây dựng phía trên sẽ thiếu cơ sở vững chắc.
+Paris, năm 1821, tại giảng đường của École Polytechnique, Augustin-Louis Cauchy đối mặt với một bài toán sư phạm và nền tảng rõ rệt. Các kỹ sư tương lai cần giải tích để tính quỹ đạo, diện tích, vận tốc và dao động, nhưng nền giải tích kế thừa từ thế kỷ XVIII vẫn dựa nhiều vào các lập luận trực giác về "vô cùng bé". Euler đã vận dụng lối tính đó rất hiệu quả, song hiệu quả thực hành chưa đồng nghĩa với sự chặt chẽ về mặt chứng minh. Cauchy nhận ra rằng nếu cơ sở còn lỏng lẻo, toàn bộ lý thuyết phương trình vi phân xây dựng phía trên sẽ thiếu cơ sở vững chắc.
 
 Vì thế, công việc của ông không chỉ là giảng lại kỹ thuật tính toán mà là đặt ra tiêu chuẩn chính xác cho giới hạn, tính liên tục và sự biến thiên. Khi khẳng định dãy $$1, \frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \dots$$ tiến về $$0$$, khẳng định đó cần một định nghĩa rõ ràng thay vì cảm nhận định tính. Khi xét thương sai phân $$\frac{(1+h)^2-1}{h} = 2 + h$$ và cho $$h \to 0$$ để thu được đạo hàm của $$x^2$$ tại $$x=1$$ bằng $$2$$, ông cho thấy lý do giới hạn, tính liên tục và phép xấp xỉ nghiêm ngặt phải được phát biểu minh bạch. Từ nhu cầu đó, toàn bộ ngôn ngữ hiện đại về chuẩn, không gian, ma trận và số phức từng bước trở thành phần không thể tách rời của giải tích.
 
@@ -65,7 +65,7 @@ Chặng thứ ba là cuộc tái thiết nền tảng trong thế kỷ XIX và X
 3. **Đại số tuyến tính.** Phép khử Gauss bắt nguồn từ thiên văn học và trắc địa, nổi bật qua công trình bình phương tối thiểu năm 1809 của Gauss. Khái niệm ma trận xuất hiện muộn hơn với Cayley và Sylvester, còn Jordan hệ thống hóa lý thuyết trị riêng và dạng chuẩn.
 4. **Số phức và hàm mũ.** Cardano và Bombelli mở đường từ đại số phương trình bậc ba, nhưng công thức của Euler cùng biểu diễn hình học của Argand và Gauss mới đưa số phức vào vị trí trung tâm của giải tích, gắn kết dao động, phép quay và hàm mũ.
 5. **Không gian metric.** Luận án năm 1906 của Maurice Fréchet trừu tượng hóa khái niệm khoảng cách, cho phép xét sự hội tụ mà không phụ thuộc vào hệ tọa độ—bước chuẩn bị thiết yếu cho không gian hàm và PDE.
-6. **Không gian định chuẩn.** Hình học số của Minkowski và chuyên khảo *Theory of Linear Operations* (1932) của Banach cung cấp ngôn ngữ về chuẩn, tính đầy đủ và toán tử tuyến tính, làm trụ cột cho giải tích hàm và PDE hiện đại.
+6. **Không gian định chuẩn.** Hình học số của Minkowski và chuyên khảo *Theory of Linear Operations* (1932) của Banach cung cấp ngôn ngữ về chuẩn, tính đầy đủ và toán tử tuyến tính, làm phần chính cho giải tích hàm và PDE hiện đại.
 7. **Không gian tích vô hướng.** Công trình của Hilbert về phương trình tích phân, cùng đóng góp của Riesz và Schmidt, đưa tính trực giao thành nguyên lý tổng quát vượt ra ngoài hình học Euclid, tạo nền cho khai triển Fourier và lý thuyết phổ.
 8. **Lý thuyết tích phân.** Tích phân Riemann gặp giới hạn khi xử lý các phép lấy giới hạn và các hàm gián đoạn nhiều điểm. Các công trình năm 1901–1902 của Lebesgue xây dựng lại tích phân dựa trên lý thuyết độ đo, còn định lý Fubini hoàn thiện cơ sở cho tích phân bội.
 9. **Giải tích vector.** Chuyên luận năm 1828 của Green, định lý thông lượng của Gauss, định lý tuần hoàn của Stokes và hệ phương trình điện từ của Maxwell đã biến gradient, divergence và curl thành ngôn ngữ chuẩn của lý thuyết trường và các định luật bảo toàn.

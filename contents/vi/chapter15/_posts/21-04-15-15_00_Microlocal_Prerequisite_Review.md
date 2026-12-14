@@ -25,13 +25,13 @@ Một nghịch lý đẹp nhất của Giải tích Fourier là sự đối ng�
 
 ## Mục tiêu
 
-Bài học bổ trợ này ôn tập đúng những khái niệm mà Chương 15 sử dụng ngay từ phần mở đầu: phân phối (distribution), biến đổi Fourier như công cụ phát hiện dao động và tính chính quy, hàm cắt trơn, giá kỳ dị (singular support), cùng trực giác cốt lõi của giải tích vi địa phương rằng một hàm có thể trơn theo một số hướng nhưng không trơn theo các hướng khác. Sau bài học, sinh viên có thể tiếp cận định nghĩa tập mặt sóng một cách liền mạch và tự nhiên.
+Bài học bổ trợ này ôn tập đúng những khái niệm mà Chương 15 sử dụng ngay từ phần mở đầu: phân phối (distribution), biến đổi Fourier như công cụ phát hiện dao động và tính chính quy, hàm cắt trơn, giá kỳ dị (singular support), cùng trực giác phần chính của giải tích vi địa phương rằng một hàm có thể trơn theo một số hướng nhưng không trơn theo các hướng khác. Sau bài học, sinh viên có thể tiếp cận định nghĩa tập mặt sóng một cách liền mạch và tự nhiên.
 
 ## Vì Sao Bài Này Cần Thiết
 
 Nhiều sinh viên cảm thấy giải tích vi địa phương là một bước chuyển khái niệm khá đột ngột. Ở các chương trước, câu hỏi chính là nghiệm có trơn trong lân cận một điểm hay không. Sang giải tích vi địa phương, câu hỏi ấy được tinh chỉnh qua hai bước: trước hết cắt cục bộ gần một điểm bằng hàm cắt trơn, sau đó chuyển đối tượng đã cắt sang không gian tần số để kiểm tra xem sự suy giảm nhanh có bị vi phạm trong một nón hướng nào đó hay không.
 
-Thực chất, các mảnh ghép nền tảng đều đã quen thuộc: phân phối từng xuất hiện trong lý thuyết nghiệm yếu, biến đổi Fourier đã dùng cho phương trình nhiệt và ký hiệu giả vi phân, còn giá kỳ dị chỉ là cách diễn đạt chính xác câu hỏi “tính không trơn nằm ở đâu”. Điểm mới là cách kết hợp chúng thành một góc nhìn hình học thống nhất.
+Thực chất, các mảnh ghép nền tảng đều đã quen thuộc: phân phối từng xuất hiện trong lý thuyết nghiệm yếu, biến đổi Fourier đã dùng cho phương trình nhiệt và ký hiệu giả vi phân, còn giá kỳ dị chỉ là cách diễn đạt chính xác câu hỏi “tính không trơn nằm ở đâu”. Điểm mới là cách kết hợp chúng thành một cách nhìn hình học thống nhất.
 
 ## Kiến thức nền
 
@@ -178,7 +178,7 @@ Giá kỳ dị tuy hữu ích nhưng vẫn chưa đủ cho PDE hiện đại, v�
 
 Ví dụ tiêu biểu là $$ u(x_1,x_2)=H(x_1) $$. Giá kỳ dị của nó là đường thẳng đứng $$ x_1=0 $$, nhưng sự không trơn không giống nhau theo mọi hướng: dọc theo hướng tiếp tuyến với đường thẳng này, hàm hoàn toàn không đổi; bước nhảy chỉ xuất hiện khi đi cắt qua theo hướng pháp tuyến. Trong ngôn ngữ không gian pha, kỳ dị gắn với các đồng vector (covector) pháp tuyến với mặt phân cách.
 
-Trực giác hình học cốt lõi của chương có thể tóm gọn như sau:
+Trực giác hình học phần chính của chương có thể tóm gọn như sau:
 
 > Một hàm có thể trơn theo các hướng tiếp tuyến nhưng không trơn theo các hướng pháp tuyến.
 
@@ -285,7 +285,7 @@ Nhiều điểm kỳ dị có hướng đặc trưng rõ rệt, tiêu biểu là
 
 Không đúng. Giá kỳ dị chỉ cho biết kỳ dị ở đâu mà không phản ánh hướng của nó trong không gian tần số.
 
-## 9. Cầu Nối Sang Tập Mặt Sóng
+## 9. Chuyển Sang Tập Mặt Sóng
 
 Có thể tóm tắt lộ trình dẫn tới tập mặt sóng qua bốn bước:
 

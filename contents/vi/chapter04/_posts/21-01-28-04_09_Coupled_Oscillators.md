@@ -13,7 +13,7 @@ lesson_type: required
 
 Gắn hai con lắc với nhau bằng một lò xo nhỏ rồi kéo lệch một bên: bạn sẽ chứng kiến màn "chuyền năng lượng" mê hoặc khi con lắc thứ nhất dừng hẳn lại để truyền toàn bộ dao động sang con lắc thứ hai, rồi lại nhận ngược về! Bí mật đằng sau chuyển động tưởng như rối rắm ấy—từ phân tử $$\text{CO}_2$$ đến hệ thống treo ô tô 4 bánh—nằm ở các **chế độ chuẩn (normal modes)** và **tần số riêng $$\omega_k$$** của ma trận độ cứng!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Dao động Liên kết
+## Kiến thức cần nhớ: Bốn phần chính của Dao động Liên kết
 
 1. **Hệ cấp hai dạng ma trận ($$M\mathbf{x}'' = -K\mathbf{x}$$ hay $$\mathbf{x}'' = A\mathbf{x}$$)**:
    Thay vì hạ bậc sang hệ $$4\times 4$$ cồng kềnh, thử trực tiếp $$\mathbf{x}(t) = \mathbf{v}\cos(\omega t)$$ biến ngay bài toán thành **bài toán trị riêng $$2\times 2$$**: $$A\mathbf{v} = -\omega^2 \mathbf{v}$$!

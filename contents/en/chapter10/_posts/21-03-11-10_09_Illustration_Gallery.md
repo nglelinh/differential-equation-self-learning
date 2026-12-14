@@ -36,7 +36,7 @@ The main lessons develop the formal derivations and solution methods. This compa
 
 ## How to Use This Lesson
 
-Work through the gallery in lesson order. After each figure, return to the corresponding lecture and ask what mathematical feature the image is encoding: force balance, characteristic propagation, eigenmode structure, geometric spreading, energy conservation, interface matching, or physical interpretation. This makes the page a bridge between formulas and wave intuition.
+Work through the gallery in lesson order. After each figure, return to the corresponding lecture and ask what mathematical feature the image is encoding: force balance, characteristic propagation, eigenmode structure, geometric spreading, energy conservation, interface matching, or physical interpretation. This makes the page a link between formulas and wave intuition.
 
 The lesson is also a good review before Chapter 11, because it clarifies which features belong specifically to wave propagation and which will disappear in elliptic problems.
 

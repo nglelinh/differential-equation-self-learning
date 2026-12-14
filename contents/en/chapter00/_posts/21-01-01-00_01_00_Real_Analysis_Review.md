@@ -16,11 +16,11 @@ Imagine computing the trajectory of a satellite by refining a numerical step siz
 
 ![Ôn tập Giải tích Thực]({{ site.imgurl }}/chapter_img/chapter00/01_00_real_analysis_review.svg)
 
-At the graduate level, four analytical pillars quietly power every existence theorem and approximation scheme in this course:
+At the graduate level, four analytical main parts quietly power every existence theorem and approximation scheme in this course:
 
 1. **Limits and $$\varepsilon$$–$$\delta$$ Precision:** Local behavior of derivatives and slope fields depends on controlling output error $$\lvert f(x) - L \rvert < \varepsilon$$ via input tolerances $$\lvert x - a \rvert < \delta$$—the exact mechanism behind continuous dependence on initial data.
 2. **Cauchy Sequences and Completeness of $$\mathbb{R}$$:** In practice we rarely know the exact limit of an iterative solver (like Picard iteration) in advance; completeness guarantees that if consecutive iterates get arbitrarily close to one another, a limit genuinely exists inside the space.
-3. **Compactness and Bolzano–Weierstrass:** Closed and bounded subsets of $$\mathbb{R}^n$$ force bounded sequences to have convergent subsequences and force continuous functions to attain global maxima—crucial for bounding nonlinear vector fields on local rectangles.
+3. **Compactness and Bolzano–Weierstrass:** Closed and bounded subsets of $$\mathbb{R}^n$$ force bounded sequences to have convergent subsequences and force continuous functions to attain global maxima—important for bounding nonlinear vector fields on local rectangles.
 4. **Uniform Convergence of Function Sequences:** Passing a derivative or integral inside an infinite series $$\sum f_n(x)$$ fails under mere pointwise convergence; uniform convergence is the gatekeeper for power-series and Picard-iteration solutions.
 
 ### Worked example: Proving a Recursive Sequence Is Cauchy and Finding Its Limit

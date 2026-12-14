@@ -44,7 +44,7 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Trong nhiều tài liệu, phương trình nhiệt thường được viết ngay dưới dạng $$ u_t=\alpha^2u_{xx} $$ hoặc $$ u_t=\alpha^2\Delta u $$ rồi chuyển thẳng sang phần tìm nghiệm. Nếu tiếp cận theo cách đó, người học dễ nhớ công thức mà không hiểu vì sao đạo hàm bậc nhất theo thời gian lại liên hệ với đạo hàm bậc hai theo không gian. Bài học này làm rõ mối liên hệ đó.
 
-Ý tưởng cốt lõi bắt nguồn từ cân bằng vật lý: nhiệt lượng trong một phần vật thể chỉ thay đổi khi có dòng nhiệt truyền qua biên hoặc có nguồn nhiệt sinh ra bên trong. Khi mật độ dòng nhiệt tỷ lệ với độ dốc nhiệt độ, phương trình cân bằng năng lượng tự động dẫn đến đạo hàm bậc hai theo không gian — dấu hiệu toán học đặc trưng của quá trình khuếch tán.
+Ý chính bắt nguồn từ cân bằng vật lý: nhiệt lượng trong một phần vật thể chỉ thay đổi khi có dòng nhiệt truyền qua biên hoặc có nguồn nhiệt sinh ra bên trong. Khi mật độ dòng nhiệt tỷ lệ với độ dốc nhiệt độ, phương trình cân bằng năng lượng tự động dẫn đến đạo hàm bậc hai theo không gian — dấu hiệu toán học đặc trưng của quá trình khuếch tán.
 
 ### Giải thích: Kiểm tra dấu của $$u_t = \alpha u_{xx}$$ bằng hình học độ cong tại đỉnh nóng và đáy lạnh
 
@@ -245,7 +245,7 @@ Từ định luật Fourier
 $$ q=-k u_x $$
 và phương trình bảo toàn năng lượng trên một đoạn nhỏ, ta thu được
 $$ u_t=\alpha^2 u_{xx}. $$
-Ý nghĩa vật lý cốt lõi là thông lượng nhiệt luôn hướng về phía có nhiệt độ thấp hơn, và tốc độ thay đổi nhiệt độ tại một điểm được quyết định bởi hiệu thông lượng đi vào và đi ra ở hai phía.
+Ý nghĩa vật lý chính là thông lượng nhiệt luôn hướng về phía có nhiệt độ thấp hơn, và tốc độ thay đổi nhiệt độ tại một điểm được quyết định bởi hiệu thông lượng đi vào và đi ra ở hai phía.
 
 ### 6. Phân tầng độ khó
 

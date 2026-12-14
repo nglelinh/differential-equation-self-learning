@@ -14,7 +14,7 @@ lesson_type: optional
 
 Ở Chương 14, nếu ký hiệu chính $$p_m(x, \xi)$$ triệt tiêu dù chỉ theo *một* hướng $$\xi$$ duy nhất, ta buộc phải gán nhãn toàn bộ toán tử là "không elliptic" và bỏ cuộc! **Lý thuyết Elliptic Vi địa phương (Microlocal Elliptic Theory)** cứu vãn tình thế một cách đầy tinh tế: một toán tử hoàn toàn có thể **elliptic theo hướng này** và **không elliptic theo hướng kia** ngay tại cùng một điểm $$x_0$$—và tại mọi hướng elliptic, ta vẫn dựng được parametrix vi địa phương để khóa chặt kỳ dị ra khỏi vùng đó!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Lý thuyết Elliptic Vi địa phương
+## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Elliptic Vi địa phương
 
 1. **Tập Elliptic $$\operatorname{Ell}(P)$$ và Tập Đặc trưng $$\operatorname{Char}(P)$$**:
    Điểm $$(x_0, \xi_0) \in T^*M \setminus 0$$ thuộc $$\operatorname{Ell}(P)$$ nếu $$|p(x, \xi)| \ge c\langle\xi\rangle^m$$ trong một lân cận nón quanh $$(x_0, \xi_0)$$. Phần bù $$\operatorname{Char}(P) = (T^*M \setminus 0) \setminus \operatorname{Ell}(P)$$ là nơi duy nhất kỳ dị được phép trú ngụ!
@@ -176,7 +176,7 @@ Trong chụp cắt lớp hoặc ảnh học, nếu toán tử đo có ký hiệu
 ### Hoạt động gợi ý
 
 - Lập bảng so sánh ký hiệu chính và tập đặc trưng của $$ -\Delta $$, $$ \partial_{x_1} $$ và $$ \Box $$.
-- Chia nhóm diễn giải bao hàm thức chính quy elliptic theo ba góc nhìn: hình học, xử lý tín hiệu và PDE cổ điển.
+- Chia nhóm diễn giải bao hàm thức chính quy elliptic theo ba cách nhìn: hình học, xử lý tín hiệu và PDE cổ điển.
 - Vẽ tập đặc trưng của một số ký hiệu đơn giản trong không gian tần số và tô phần bù là vùng elliptic.
 
 ### Cách tăng mức độ tham gia
@@ -219,7 +219,7 @@ Phân bố nhiệt độ ở trạng thái dừng thỏa $$ -\nabla \cdot (k(x) 
 
 Trong mô hình tĩnh điện hoặc bài toán dẫn điện gần dừng $$ \nabla \cdot (\gamma(x) \nabla u)=0 $$ với $$ \gamma(x)>0 $$, tính elliptic áp đặt ràng buộc chặt lên kỳ dị ẩn của nghiệm, miễn là hệ số không suy biến và dữ liệu không bị thiếu (trong khi hiện tượng điện từ phụ thuộc thời gian vượt ra ngoài lý thuyết elliptic thuần túy).
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Tính elliptic có nghĩa là không hướng tần số quan trọng nào bị toán tử xóa mất, nhờ đó có thể dựng parametrix để khôi phục đầu vào đúng đến sai số làm trơn. Trong bài toán tính chính quy, sai số làm trơn không tạo thêm phần tử mới cho tập mặt sóng nên hoàn toàn đủ mạnh để kết luận.
 

@@ -14,7 +14,7 @@ lesson_type: required
 
 Một tia chớp lóe lên trên bầu trời và tiếng sấm sắc gọn truyền đến tai bạn sau vài giây mà không hề tan loãng thành tiếng ù mờ như sự khuếch tán nhiệt. Tại sao phương trình sóng lại **vận chuyển các điểm kỳ dị đi xa nguyên vẹn** dọc theo những quỹ đạo sắc nét? **Định lý Lan truyền Kỳ dị của Hörmander (1971)** tiết lộ câu trả lời đầy kinh ngạc: tập mặt sóng $$\operatorname{WF}(u)$$ của nghiệm $$Pu = 0$$ bị giam chặt trong tập đặc trưng $$\operatorname{Char}(P)$$ và **chảy theo đúng phương trình Hamilton của cơ học cổ điển**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Định lý Lan truyền Kỳ dị
+## Kiến thức cần nhớ: Bốn phần chính của Định lý Lan truyền Kỳ dị
 
 1. **Tập Đặc trưng $$\operatorname{Char}(P) = \{(x, \xi) \in T^*M \setminus 0 : p_m(x, \xi) = 0\}$$**:
    Bên ngoài $$\operatorname{Char}(P)$$, toán tử $$P$$ là elliptic vi địa phương nên nghiệm tự động trơn ($$\operatorname{WF}(u) \subset \operatorname{Char}(P)$$ khi $$Pu \in C^\infty$$). Mọi kỳ dị chỉ có thể cư trú trên mặt đặc trưng!
@@ -43,7 +43,7 @@ Sinh viên nên nắm vững tập mặt sóng (wave front set), ký hiệu chí
 
 ## Dẫn nhập
 
-Một kết quả cốt lõi của giải tích vi địa phương là điểm kỳ dị có quỹ đạo xác định. Khi nghiệm của một PDE chứa kỳ dị, kỳ dị đó không biến mất hay phân tán hỗn loạn mà di chuyển dọc theo các đường quỹ đạo quyết định bởi ký hiệu chính của toán tử. Đây là phiên bản sắc nét hơn nhiều của trực giác “sóng truyền theo đường đặc trưng”.
+Một kết quả phần chính của giải tích vi địa phương là điểm kỳ dị có quỹ đạo xác định. Khi nghiệm của một PDE chứa kỳ dị, kỳ dị đó không biến mất hay phân tán hỗn loạn mà di chuyển dọc theo các đường quỹ đạo quyết định bởi ký hiệu chính của toán tử. Đây là phiên bản sắc nét hơn nhiều của trực giác “sóng truyền theo đường đặc trưng”.
 
 Kết quả này vừa sâu sắc về mặt lý thuyết vừa giàu ứng dụng thực tiễn, làm nền tảng cho phân tích truyền sóng, bài toán ngược, quang học hình học và chụp cắt lớp.
 
@@ -190,7 +190,7 @@ Với phương trình nhiệt, dữ liệu ban đầu có điểm gãy hay bư�
 
 - Tập trung trước vào phương trình đối lưu và phương trình sóng một chiều.
 - Giảm bớt ký hiệu hình thức của trường Hamilton trong lần tiếp cận đầu.
-- Nhấn mạnh thông điệp cốt lõi: kỳ dị di chuyển dọc theo hình học của phương trình.
+- Nhấn mạnh thông điệp chính: kỳ dị di chuyển dọc theo hình học của phương trình.
 
 ### Thử thách cho sinh viên khá giỏi
 
@@ -200,7 +200,7 @@ Với phương trình nhiệt, dữ liệu ban đầu có điểm gãy hay bư�
 
 ## Ghi nhớ nhanh
 
-Định lý lan truyền kỳ dị khẳng định rằng kỳ dị của nghiệm PDE hyperbolic không phân tán ngẫu nhiên mà di chuyển dọc theo các đường song đặc trưng của ký hiệu chính, tạo nên cầu nối trực tiếp giữa hình học phương trình và cấu trúc nghiệm.
+Định lý lan truyền kỳ dị khẳng định rằng kỳ dị của nghiệm PDE hyperbolic không phân tán ngẫu nhiên mà di chuyển dọc theo các đường song đặc trưng của ký hiệu chính, tạo nên liên kết trực tiếp giữa hình học phương trình và cấu trúc nghiệm.
 
 ---
 

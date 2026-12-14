@@ -14,7 +14,7 @@ lesson_type: optional
 
 Một hàm nằm trong không gian Sobolev $$W^{1,p}(\Omega)$$ có bị chặn hay liên tục hay không? Câu trả lời hóa ra phụ thuộc kịch tính vào **cuộc đua giữa số bậc tích phân $$p$$ và số chiều không gian $$n$$**! Trong 1 chiều ($$n = 1$$), mọi hàm $$H^1$$ đều liên tục; nhưng sang 2 chiều và 3 chiều, một hàm $$H^1$$ có thể tiến ra vô cực tại một điểm (như $$\ln\vert \ln r\vert $$ ở 2D)! **Lý thuyết Nhúng Sobolev** (Gagliardo–Nirenberg–Sobolev, Morrey và Rellich–Kondrachov) lập nên bản đồ chính xác cho cuộc đua kỳ thú ấy.
 
-## Kiến thức cần nhớ: Bốn định lý trụ cột của Lý thuyết Sobolev
+## Kiến thức cần nhớ: Bốn định lý phần chính của Lý thuyết Sobolev
 
 1. **Chế độ dưới tới hạn ($$p < n$$) — Nhúng Gagliardo–Nirenberg–Sobolev**:
    $$W^{1,p}(\mathbb{R}^n) \hookrightarrow L^{p^*}(\mathbb{R}^n)$$ với số mũ liên hợp Sobolev $$p^* = \frac{np}{n - p} > p$$. Có đạo hàm trong $$L^p$$ giúp hàm **tăng bậc khả tích** lên tận $$L^{p^*}$$, nhưng chưa đủ để liên tục!
@@ -71,7 +71,7 @@ Có thể minh họa bằng ba hình ảnh chính:
 - Một dãy hàm dao động ngày càng nhanh (như $$ \sin(kx) $$) minh họa vì sao chỉ bị chặn trong $$ L^2 $$ là chưa đủ để có tính compact.
 - Một miền có biên với giá trị hàm được ánh xạ ra biên để trực quan hóa toán tử vết biên (trace).
 
-Ba hình ảnh này tương ứng với ba trụ cột của lý thuyết Sobolev: tính chính quy bên trong miền, tính compact trong không gian hàm và dữ liệu trên biên.
+Ba hình ảnh này tương ứng với ba phần chính của lý thuyết Sobolev: tính chính quy bên trong miền, tính compact trong không gian hàm và dữ liệu trên biên.
 
 ### Cách hình thức
 
@@ -97,15 +97,15 @@ $$
 
 Các kết quả này giải thích vì sao trong nhiều bài toán biên, chỉ cần kiểm soát chuẩn của gradient là đủ để kiểm soát toàn bộ hàm.
 
-## Bức tranh lớn của lý thuyết Sobolev
+## Tổng quan của lý thuyết Sobolev
 
-Nếu bài 12.03 trả lời câu hỏi "không gian Sobolev là gì?", thì bài này trả lời câu hỏi "thuộc không gian Sobolev mang lại những tính chất gì?". Có thể tóm tắt qua ba trụ cột:
+Nếu bài 12.03 trả lời câu hỏi "không gian Sobolev là gì?", thì bài này trả lời câu hỏi "thuộc không gian Sobolev mang lại những tính chất gì?". Có thể tóm tắt qua ba phần chính:
 
 - `Nhúng (Embedding)`: kiểm soát đạo hàm yếu giúp cải thiện bậc khả tích hoặc suy ra tính liên tục.
 - `Tính compact (Compactness)`: dãy bị chặn trong chuẩn Sobolev không thể dao động tùy ý, nên luôn trích được dãy con hội tụ mạnh trong không gian yếu hơn.
 - `Vết biên (Trace)`: dữ liệu trên biên vẫn được định nghĩa chặt chẽ dù hàm không liên tục theo nghĩa cổ điển.
 
-Ba trụ cột này làm nền cho hầu hết các định lý tồn tại nghiệm yếu trong PDE elliptic, giải tích biến phân và phương pháp phần tử hữu hạn.
+Ba phần chính này làm nền cho hầu hết các định lý tồn tại nghiệm yếu trong PDE elliptic, giải tích biến phân và phương pháp phần tử hữu hạn.
 
 ## Ngộ nhận thường gặp
 
@@ -141,7 +141,7 @@ Nhấn mạnh vai trò quyết định của số chiều không gian $$ n $$ đ
 
 ### Bước 4: Giới thiệu tính compact
 
-Chỉ ra bước chuyển từ "dãy bị chặn" sang "trích được dãy con hội tụ mạnh" — công cụ then chốt trong các chứng minh tồn tại nghiệm.
+Chỉ ra bước chuyển từ "dãy bị chặn" sang "trích được dãy con hội tụ mạnh" — công cụ quan trọng trong các chứng minh tồn tại nghiệm.
 
 ### Bước 5: Giải thích định lý vết biên (trace)
 
@@ -201,7 +201,7 @@ Giả sử $$ u\in H^1(\Omega) $$ trên miền bị chặn $$ \Omega\subset\math
 
 1. Vì sao định lý nhúng Sobolev phụ thuộc mạnh vào số chiều không gian chứ không chỉ vào bậc đạo hàm?
 2. Nhúng compact mạnh hơn nhúng liên tục ở điểm nào, và vì sao điều đó thiết yếu trong chứng minh tồn tại nghiệm?
-3. Vì sao định lý vết biên là cầu nối không thể thiếu giữa nghiệm yếu trong miền và điều kiện biên?
+3. Vì sao định lý vết biên là liên kết không thể thiếu giữa nghiệm yếu trong miền và điều kiện biên?
 
 ## Bài toán ứng dụng
 
@@ -226,7 +226,7 @@ Giả sử $$ u\in H^1(\Omega) $$ trên miền bị chặn $$ \Omega\subset\math
 ### Cách tăng tham gia
 
 - Mở đầu bằng ví dụ $$ \sin(kx) $$ để thấy rõ lý do cần đến tính compact.
-- Yêu cầu sinh viên tóm tắt bằng lời ba trụ cột của lý thuyết Sobolev: nhúng, tính compact và vết biên.
+- Yêu cầu sinh viên tóm tắt bằng lời ba phần chính của lý thuyết Sobolev: nhúng, tính compact và vết biên.
 - Mời mỗi nhóm gắn một định lý Sobolev với một bài toán PDE cụ thể đã học.
 
 ## Phân hóa
@@ -235,7 +235,7 @@ Giả sử $$ u\in H^1(\Omega) $$ trên miền bị chặn $$ \Omega\subset\math
 
 - Làm việc trước trong không gian một chiều, nơi định lý nhúng và vết biên dễ hình dung nhất.
 - Giảm bớt ký hiệu tổng quát, tập trung vào $$ H^1(0,1) $$ và $$ H^1_0(0,1) $$.
-- Nhấn mạnh ba ý nghĩa trực quan cốt lõi trước khi đi vào phát biểu tổng quát.
+- Nhấn mạnh ba ý nghĩa trực quan chính trước khi đi vào phát biểu tổng quát.
 
 ### Thử thách cho sinh viên khá giỏi
 

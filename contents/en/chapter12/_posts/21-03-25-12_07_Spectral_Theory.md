@@ -16,7 +16,7 @@ lesson_type: optional
 
 ## Objectives
 
-This lesson introduces spectral theory as a way of understanding differential operators through their eigenmodes. After the lesson, students should understand eigenvalues, eigenfunctions, orthogonality, and why self-adjoint operators on Hilbert spaces play a role similar to symmetric matrices in finite dimensions. This lesson is optional, but it forms a major bridge between functional analysis, Fourier methods, and PDE.
+This lesson introduces spectral theory as a way of understanding differential operators through their eigenmodes. After the lesson, students should understand eigenvalues, eigenfunctions, orthogonality, and why self-adjoint operators on Hilbert spaces play a role similar to symmetric matrices in finite dimensions. This lesson is optional, but it forms a major link between functional analysis, Fourier methods, and PDE.
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ Students should know Hilbert spaces, inner products, orthogonality, Sturm-Liouvi
 
 ## Key ideas: Diagonalizing Differential Operators in Hilbert Space
 
-Four foundational pillars connect finite-dimensional matrix diagonalization to PDE eigenfunctions:
+Four foundational main parts connect finite-dimensional matrix diagonalization to PDE eigenfunctions:
 
 1. **Unbounded vs. Compact Inverse Operators:** The differential operator $$-\Delta$$ is unbounded (high frequencies get amplified by $$k^2$$), so we study its bounded inverse $$T = (-\Delta)^{-1}: L^2(\Omega) \to H_0^1(\Omega) \hookrightarrow L^2(\Omega)$$.
 2. **Compactness via Rellich–Kondrachov:** On a bounded domain $$\Omega$$, the embedding $$H_0^1(\Omega) \hookrightarrow L^2(\Omega)$$ is *compact*, forcing $$T = (-\Delta)^{-1}$$ to be a compact, symmetric, positive operator on $$L^2(\Omega)$$.

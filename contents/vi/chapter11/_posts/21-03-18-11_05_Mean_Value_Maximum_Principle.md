@@ -14,7 +14,7 @@ lesson_type: required
 
 Không cần giải ra một công thức nghiệm nào, chỉ nhìn vào bốn ký tự $$\Delta u = 0$$ ta đã có thể tuyên bố chắc nịch hai định luật thép: nhiệt độ tại tâm bất kỳ hình cầu nào luôn bằng **đúng trung bình cộng** nhiệt độ trên mặt cầu bao quanh nó, và điểm nóng nhất hay lạnh nhất của cả căn phòng cân bằng nhiệt **chỉ có thể nằm trên tường biên** chứ không bao giờ lơ lửng giữa phòng! Hai tính chất tưởng giản dị ấy—Tính chất Trung bình và Nguyên lý Cực đại—lại là vũ khí sắc bén nhất để chứng minh tính duy nhất và ổn định nghiệm của PDE elliptic.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Tính chất Trung bình & Nguyên lý Cực đại
+## Kiến thức cần nhớ: Bốn phần chính của Tính chất Trung bình & Nguyên lý Cực đại
 
 1. **Tính chất Giá trị Trung bình (Mean Value Property — MVP)**:
    Với mọi hình cầu $$B(x_0, r) \subset \Omega$$, hàm điều hòa $$u$$ thỏa mãn $$u(x_0) = \frac{1}{|\partial B|}\int_{\partial B(x_0, r)} u\,dS = \frac{1}{|B|}\int_{B(x_0, r)} u\,dx$$. Đáng kinh ngạc hơn: tính chất này là **điều kiện cần và đủ** để một hàm liên tục là hàm điều hòa!
@@ -32,7 +32,7 @@ Bài học này trình bày hai tính chất định tính quan trọng của h�
 
 ## Kiến thức nền
 
-Sinh viên cần nắm phương trình Laplace, trực giác về trạng thái cân bằng không nguồn và khái niệm bài toán biên. Đây là bài lý thuyết cốt lõi của chương vì nó mô tả hành vi đặc trưng của hàm điều hòa mà không cần đến công thức nghiệm tường minh.
+Sinh viên cần nắm phương trình Laplace, trực giác về trạng thái cân bằng không nguồn và khái niệm bài toán biên. Đây là bài lý thuyết phần chính của chương vì nó mô tả hành vi đặc trưng của hàm điều hòa mà không cần đến công thức nghiệm tường minh.
 
 ## Dẫn nhập
 

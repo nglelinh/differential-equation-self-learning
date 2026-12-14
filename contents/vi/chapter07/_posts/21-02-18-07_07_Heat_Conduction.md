@@ -12,7 +12,7 @@ lesson_type: required
 
 Khác với dây đàn rung giữ nguyên năng lượng và dao động mãi mãi, nhiệt năng trong một thanh kim loại luôn tự san phẳng mọi chênh lệch cho đến khi đạt trạng thái cân bằng. Dùng đúng một bộ hàm riêng Sturm–Liouville như bài dây rung, nhưng đạo hàm bậc nhất theo thời gian $$u_t = \alpha u_{xx}$$ thay đổi hoàn toàn định mệnh của nghiệm: mọi dao động biến thành **suy giảm hàm mũ cực nhanh**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán Dẫn nhiệt 1D
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán Dẫn nhiệt 1D
 
 1. **Phương trình nhiệt 1D ($$u_t = \alpha u_{xx}$$)**:
    $$\alpha = \frac{k}{\rho c_p} > 0$$ là hệ số khuếch tán nhiệt; vùng có độ cong âm ($$u_{xx} < 0$$, đỉnh nóng) sẽ giảm nhiệt ($$u_t < 0$$) và vùng lõm lạnh ($$u_{xx} > 0$$) sẽ ấm lên.

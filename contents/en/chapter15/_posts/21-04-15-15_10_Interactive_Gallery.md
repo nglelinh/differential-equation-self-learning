@@ -22,7 +22,7 @@ The main lessons establish the definitions and theorems. This companion lesson h
 
 The best use of this gallery is comparative. After studying a formal concept such as the wave front set or microlocal ellipticity, return to the interactive visualizations and ask which geometric feature is being encoded: localization, directional nonsmoothness, Hamiltonian transport, or high-frequency asymptotics. This helps students translate notation into mechanism.
 
-The page also serves as a bridge between the advanced chapter text and later research reading, where the geometric viewpoint is usually assumed rather than explained from scratch.
+The page also serves as a link between the advanced chapter text and later research reading, where the geometric viewpoint is usually assumed rather than explained from scratch.
 
 ## Key ideas: Navigating Phase-Space Visualizations in Chapter 15
 

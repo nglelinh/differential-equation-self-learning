@@ -14,7 +14,7 @@ lesson_type: required
 
 Không gian $$L^2(\Omega)$$ đủ rộng và đầy đủ nhưng lại không hề kiểm soát đạo hàm; không gian $$C^1(\bar{\Omega})$$ kiểm soát được đạo hàm nhưng lại bị "thủng" khi lấy giới hạn (như phản ví dụ Weierstrass đã chỉ ra). **Không gian Sobolev $$W^{k,p}(\Omega)$$**—và đặc biệt là không gian Hilbert $$H^1(\Omega) = W^{1,2}(\Omega)$$—là giao điểm hoàn hảo của cả hai thế giới: vừa đo được cả hàm lẫn các đạo hàm yếu tới bậc $$k$$, vừa **đầy đủ tuyệt đối**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Không gian Sobolev $$W^{k,p}(\Omega)$$
+## Kiến thức cần nhớ: Bốn phần chính của Không gian Sobolev $$W^{k,p}(\Omega)$$
 
 1. **Định nghĩa và Chuẩn Sobolev**:
    $$W^{k,p}(\Omega)$$ gồm mọi hàm $$u \in L^p(\Omega)$$ sao cho mọi đạo hàm yếu $$D^\alpha u$$ ($$|\alpha| \le k$$) đều nằm trong $$L^p(\Omega)$$, với chuẩn $$\|u\|_{W^{k,p}} = \left(\sum_{|\alpha|\le k} \|D^\alpha u\|_{L^p}^p\right)^{1/p}$$.
@@ -55,7 +55,7 @@ $$u(x) = \begin{cases} x, & 0 \le x \le \tfrac{1}{2}, \\ 1 - x, & \tfrac{1}{2} \
    $$\|u'\|_{L^2}^2 = \int_0^1 1\,dx = \mathbf{1}.$$
 3. **Cộng lại ra chuẩn $$H^1(0, 1)$$**:
    $$\|u\|_{H^1} = \sqrt{\frac{1}{12} + 1} = \sqrt{\frac{13}{12}} \approx \mathbf{1{,}0408} < \infty.$$
-   Vì $$u(0) = u(1) = 0$$ và liên tục từng khúc, ta có $$u \in H_0^1(0, 1)$$—đó là lý do các hàm mũ nón gãy khúc trở thành viên gạch cơ bản của Phương pháp Phần tử Hữu hạn (FEM)!
+   Vì $$u(0) = u(1) = 0$$ và liên tục từng khúc, ta có $$u \in H_0^1(0, 1)$$—đó là lý do các hàm mũ nón gãy khúc trở thành thành phần cơ bản của Phương pháp Phần tử Hữu hạn (FEM)!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -122,7 +122,7 @@ Làm rõ đây là không gian hàm tự nhiên cho nhiều bài toán biên Dir
 
 ### Bước 4: Hiểu trực giác về định lý nhúng Sobolev
 
-Kiểm soát đủ nhiều đạo hàm yếu sẽ hạn chế hành vi dao động bất thường của hàm — đây là cầu nối giữa năng lượng hữu hạn và tính trơn.
+Kiểm soát đủ nhiều đạo hàm yếu sẽ hạn chế hành vi dao động bất thường của hàm — đây nối giữa năng lượng hữu hạn và tính trơn.
 
 ### Các điểm kiểm tra hiểu bài
 

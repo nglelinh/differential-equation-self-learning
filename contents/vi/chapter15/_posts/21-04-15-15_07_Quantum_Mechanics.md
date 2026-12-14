@@ -10,11 +10,11 @@ categories:
 lesson_type: optional
 ---
 
-![Schrödinger equation và góc nhìn lượng tử của phổ]({{ site.imgurl }}/chapter_img/chapter15/07_quantum_mechanics.svg)
+![Schrödinger equation và cách nhìn lượng tử của phổ]({{ site.imgurl }}/chapter_img/chapter15/07_quantum_mechanics.svg)
 
-Nhiều người bất ngờ khi biết rằng hàng loạt khái niệm trụ cột của giải tích hiện đại—không gian Hilbert, toán tử tự liên hợp, lý thuyết phổ, ký hiệu $$\Psi$$DO và giải tích bán cổ điển—đều trưởng thành song hành cùng **Cơ học Lượng tử**! Phương trình Schrödinger $$i\hbar \partial_t \psi = \hat{H}\psi$$ không chỉ là một PDE vật lý, mà là tấm gương phản chiếu sâu sắc nhất toàn bộ lý thuyết toán tử ta đã xây dựng suốt khóa học.
+Nhiều người bất ngờ khi biết rằng hàng loạt khái niệm phần chính của giải tích hiện đại—không gian Hilbert, toán tử tự liên hợp, lý thuyết phổ, ký hiệu $$\Psi$$DO và giải tích bán cổ điển—đều trưởng thành song hành cùng **Cơ học Lượng tử**! Phương trình Schrödinger $$i\hbar \partial_t \psi = \hat{H}\psi$$ không chỉ là một PDE vật lý, mà là tấm gương phản chiếu sâu sắc nhất toàn bộ lý thuyết toán tử ta đã xây dựng suốt khóa học.
 
-## Kiến thức cần nhớ: Bốn trụ cột kết nối Lý thuyết PDE với Cơ học Lượng tử
+## Kiến thức cần nhớ: Bốn phần chính kết nối Lý thuyết PDE với Cơ học Lượng tử
 
 1. **Không gian Trạng thái $$L^2(\mathbb{R}^n)$$ và Diễn giải Xác suất Born**:
    Hàm sóng $$\psi(x, t) \in L^2$$ với $$\|\psi\|_{L^2} = 1$$ mã hóa mật độ xác suất $$|\psi(x, t)|^2$$ tìm thấy hạt tại vị trí $$x$$. Tính **tự liên hợp** của Hamilton $$\hat{H} = -\frac{\hbar^2}{2m}\Delta + V(x)$$ đảm bảo toán tử tiến hóa $$U(t) = e^{-it\hat{H}/\hbar}$$ là **toán tử unita** (Định lý Stone), nên tổng xác suất $$\int |\psi|^2\,dx = 1$$ được bảo toàn vĩnh viễn!
@@ -22,7 +22,7 @@ Nhiều người bất ngờ khi biết rằng hàng loạt khái niệm trụ c
    Vị trí $$\hat{x} = x$$, động lượng $$\hat{p} = -i\hbar\nabla$$, năng lượng $$\hat{H}$$. Phổ rời rạc (giá trị riêng) tương ứng **trạng thái liên kết** (như mức năng lượng rời rạc của nguyên tử Hydro), còn phổ liên tục tương ứng **trạng thái tán xạ** tự do!
 3. **Giao hoán tử $$[\hat{x}, \hat{p}] = i\hbar$$ và Nguyên lý Bất định Heisenberg**:
    Chính tính không giao hoán giữa phép nhân $$x$$ và đạo hàm $$-i\hbar\partial_x$$ (cùng nguồn gốc với công thức hợp thành $$\Psi$$DO!) dẫn trực tiếp tới bất đẳng thức Cauchy–Schwarz nổi tiếng nhất vật lý: $$\Delta x \cdot \Delta p \ge \frac{\hbar}{2}$$!
-4. **Cầu nối Lượng tử $$\leftrightarrow$$ Cổ điển qua Lượng tử hóa Weyl & Egorov**:
+4. **Liên kết Lượng tử $$\leftrightarrow$$ Cổ điển qua Lượng tử hóa Weyl & Egorov**:
    Biến đổi hàm Hamilton cổ điển $$H(x, p) = \frac{|p|^2}{2m} + V(x)$$ thành toán tử $$\hat{H}$$ chính là phép lượng tử hóa $$\Psi$$DO với tham số $$h = \hbar$$!
 
 ## Mục tiêu
@@ -96,7 +96,7 @@ Không đúng. Tính tự liên hợp bảo đảm năng lượng là số thự
 
 ### “Giới hạn bán cổ điển biến cơ học lượng tử thành cơ học cổ điển hoàn toàn”
 
-Không. Giới hạn bán cổ điển cung cấp cầu nối định lượng mạnh mẽ, nhưng các hiệu ứng lượng tử tinh vi vẫn tồn tại.
+Không. Giới hạn bán cổ điển cung cấp liên kết định lượng mạnh mẽ, nhưng các hiệu ứng lượng tử tinh vi vẫn tồn tại.
 
 ## Tiến trình học
 
@@ -184,12 +184,12 @@ Khi $$ \hbar $$ rất nhỏ, các gói sóng của phương trình Schrödinger 
 
 - Bám sát ví dụ giếng thế năng vô hạn quen thuộc.
 - Ưu tiên minh họa hình học thay vì đi sâu vào hình thức hóa lượng tử trừu tượng.
-- Nhấn mạnh ba trụ cột: toán tử Hamilton, tính tự liên hợp và phổ năng lượng.
+- Nhấn mạnh ba phần chính: toán tử Hamilton, tính tự liên hợp và phổ năng lượng.
 
 ### Thử thách cho sinh viên khá giỏi
 
 - Liên hệ với toán tử resolvent và hàm Green.
-- Tìm hiểu nguyên lý bất định dưới góc nhìn không gian pha.
+- Tìm hiểu nguyên lý bất định dưới cách nhìn không gian pha.
 - Khảo sát vai trò của giới hạn bán cổ điển trong hỗn loạn lượng tử.
 
 ## Ghi nhớ nhanh
@@ -224,7 +224,7 @@ Mô hình (khi bỏ qua tương tác giữa các nguyên tử) cho phổ rời r
 
 Khi hạt gặp rào thế, nghiệm dừng của phương trình Schrödinger xác định biên độ truyền qua và phản xạ (trong chế độ vận chuyển kết hợp, bỏ qua mất kết hợp). Xác suất xuyên hầm có thể khác 0 ngay cả khi năng lượng thấp hơn đỉnh rào thế — hiệu ứng nền tảng trong nhiều linh kiện nano.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Toán tử Hamilton không chỉ là một biểu thức vi phân tiện lợi mà mã hóa năng lượng, đối xứng và định luật bảo toàn của hệ. Cần lưu ý rằng bản thân hàm sóng không phải đại lượng đo trực tiếp; các đại lượng quan sát vật lý thu được từ chuẩn, giá trị kỳ vọng và phổ gắn với hàm sóng.
 

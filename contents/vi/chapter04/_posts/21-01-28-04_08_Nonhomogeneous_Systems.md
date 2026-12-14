@@ -13,7 +13,7 @@ lesson_type: required
 
 Trong thực tế kỹ thuật, hệ mạch điện nhiều nhánh hay chuỗi ngăn chứa hóa chất luôn chịu nguồn bơm, điện áp xoay chiều hoặc nhiễu ngoại lai $$\mathbf{g}(t)$$ tác động liên tục—dẫn đến **hệ không thuần nhất** $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$. Điều tuyệt vời là ta có tới **ba vũ khí sắc bén** để giải quyết hệ này: **Chéo hóa tách biến** (đưa về $$n$$ phương trình cấp một độc lập), **Biến thiên hằng số vector** (công thức Duhamel vạn năng), và **Hệ số bất định vector**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hệ Tuyến tính Không thuần nhất
+## Kiến thức cần nhớ: Bốn phần chính của Hệ Tuyến tính Không thuần nhất
 
 1. **Cấu trúc nghiệm tổng quát ($$\mathbf{x}(t) = \Phi(t)\mathbf{c} + \mathbf{x}_p(t)$$)**:
    Mọi nghiệm là tổng của nghiệm thuần nhất $$\mathbf{x}_h$$ và một nghiệm riêng $$\mathbf{x}_p$$.

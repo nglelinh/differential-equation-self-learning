@@ -12,7 +12,7 @@ lesson_type: required
 
 Điều gì xảy ra nếu ngoại lực tác động lên lò xo là $$\sec(t)$$, $$\ln(t)$$, hay $$e^t / t$$—những hàm mà đạo hàm của chúng sinh ra vô hạn dạng mới khiến phương pháp hệ số bất định hoàn toàn bó tay? Năm 1774, Lagrange đã tạo ra chiếc chìa khóa vạn năng **Biến thiên hằng số (Variation of Parameters)**: chỉ cần biết hai nghiệm thuần nhất $$y_1, y_2$$, ta có thể giải **mọi** phương trình tuyến tính không thuần nhất, kể cả khi hệ số biến thiên!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Biến thiên Hằng số
+## Kiến thức cần nhớ: Bốn phần chính của Biến thiên Hằng số
 
 1. **Ý tưởng thay hằng số bằng hàm số ($$y_p = u_1(t)y_1(t) + u_2(t)y_2(t)$$)**:
    Vì có 2 hàm ẩn $$u_1, u_2$$ nhưng chỉ có 1 phương trình, ta tự do áp đặt thêm điều kiện phụ thanh lịch $$u_1' y_1 + u_2' y_2 = 0$$ để loại bỏ toàn bộ đạo hàm cấp hai $$u_1'', u_2''$$.
@@ -33,7 +33,7 @@ Sinh viên cần nắm cách tìm nghiệm thuần nhất của phương trình 
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 02-06 Biến thiên Hằng số]({{ site.imgurl }}/chapter_img/chapter02/02_06_variation_of_parameters.svg)
 
-Phương pháp hệ số bất định gọn gàng nhưng chỉ áp dụng được cho một số họ hàm nhất định. Khi vế phải là $$ \ln t $$, $$ \tan t $$ hoặc một hàm không đóng dưới phép đạo hàm, ta cần một phương pháp tổng quát hơn: biến thiên hằng số. Ý tưởng cốt lõi xuất phát trực tiếp từ nghiệm thuần nhất $$ c_1y_1+c_2y_2 $$: khi có ngoại lực, thay vì giữ $$ c_1,c_2 $$ là hằng số, ta cho chúng biến thiên theo thời gian.
+Phương pháp hệ số bất định gọn gàng nhưng chỉ áp dụng được cho một số họ hàm nhất định. Khi vế phải là $$ \ln t $$, $$ \tan t $$ hoặc một hàm không đóng dưới phép đạo hàm, ta cần một phương pháp tổng quát hơn: biến thiên hằng số. Ý chính xuất phát trực tiếp từ nghiệm thuần nhất $$ c_1y_1+c_2y_2 $$: khi có ngoại lực, thay vì giữ $$ c_1,c_2 $$ là hằng số, ta cho chúng biến thiên theo thời gian.
 
 Cách làm này không dựa vào việc đoán dạng nghiệm từ bên ngoài mà dùng ngay cơ sở nghiệm của hệ thuần nhất để xây dựng đáp ứng cưỡng bức. Vì vậy, biến thiên hằng số là sự mở rộng tự nhiên của nguyên lý chồng chất.
 

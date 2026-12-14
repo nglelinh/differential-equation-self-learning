@@ -12,7 +12,7 @@ lesson_type: required
 
 Tại sao một đoàn binh phải bước đi lệch nhịp khi qua cầu treo, còn hệ thống treo trên ô tô lại được kỹ sư tinh chỉnh chính xác đến từng phần trăm hệ số cản? Tất cả đều là biểu hiện vật lý trực tiếp của phương trình dao động cơ học $$m x'' + c x' + k x = F(t)$$—nơi các đại lượng đại số như phần thực nghiệm đặc trưng hay đỉnh hàm truyền biến thành cảm giác êm ái hay thảm họa cộng hưởng ngoài đời thực!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Dao động Cơ học
+## Kiến thức cần nhớ: Bốn phần chính của Dao động Cơ học
 
 1. **Cân bằng động lực $$m x'' + c x' + k x = F(t)$$**:
    Ba lực cạnh tranh nhau: lực quán tính ($$m x''$$), lực cản nhớt tiêu tán năng lượng ($$c x'$$) và lực hồi phục Hooke ($$k x$$); tần số tự nhiên không cản là $$\omega_0 = \sqrt{k/m}$$.
@@ -24,7 +24,7 @@ Tại sao một đoàn binh phải bước đi lệch nhịp khi qua cầu treo,
    Biên độ xác lập $$A(\omega) = \frac{F_0}{\sqrt{(k - m\omega^2)^2 + (c\omega)^2}}$$ đạt đỉnh cực đại tại $$\omega_{\text{res}} = \sqrt{\omega_0^2 - \frac{c^2}{2m^2}}$$ (khi $$c$$ nhỏ); nếu $$c = 0$$ và $$\omega = \omega_0$$, biên độ tăng vô hạn theo $$t$$!
 
 ## Mục tiêu
-Bài học này áp dụng các kỹ thuật của Chương 02 vào một mô hình vật lý trọng tâm: hệ khối lượng - lò xo - giảm chấn. Sinh viên sẽ học cách thiết lập phương trình, phân biệt dao động tự do với dao động cưỡng bức, nhận diện ba chế độ quá tắt dần, tắt dần tới hạn và dưới tắt dần, đồng thời hiểu hiện tượng cộng hưởng dưới góc nhìn cơ học.
+Bài học này áp dụng các kỹ thuật của Chương 02 vào một mô hình vật lý trọng tâm: hệ khối lượng - lò xo - giảm chấn. Sinh viên sẽ học cách thiết lập phương trình, phân biệt dao động tự do với dao động cưỡng bức, nhận diện ba chế độ quá tắt dần, tắt dần tới hạn và dưới tắt dần, đồng thời hiểu hiện tượng cộng hưởng dưới cách nhìn cơ học.
 
 ## Kiến thức nền
 Sinh viên cần nắm phương trình tuyến tính cấp hai hệ số hằng, nghiệm thực, nghiệm phức và phương trình không thuần nhất. Về vật lý, chỉ cần các kiến thức cơ bản: định luật Newton, lực đàn hồi Hooke và lực cản nhớt tuyến tính.

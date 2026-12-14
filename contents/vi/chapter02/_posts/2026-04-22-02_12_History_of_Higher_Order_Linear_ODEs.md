@@ -17,7 +17,7 @@ categories:
 1. **Leonhard Euler (1743) — Đa thức đặc trưng**:
    Euler phát hiện rằng thử $$y = e^{rt}$$ biến phương trình vi phân hệ số hằng bậc $$n$$ thành một phương trình đại số bậc $$n$$—và dùng công thức $$e^{i\theta} = \cos\theta + i\sin\theta$$ thống nhất nghiệm phức với dao động thực.
 2. **Jean le Rond d'Alembert (1760s) — Hạ bậc & Nghiệm bội**:
-   Giải quyết triệt để trường hợp nghiệm đặc trưng bội (sinh ra nhân tử $$t e^{rt}$$) và đặt nền móng cho kỹ thuật hạ bậc khi biết trước một nghiệm.
+   Giải quyết triệt để trường hợp nghiệm đặc trưng bội (sinh ra nhân tử $$t e^{rt}$$) và làm cơ sở cho kỹ thuật hạ bậc khi biết trước một nghiệm.
 3. **Joseph-Louis Lagrange (1774) — Biến thiên hằng số**:
    Xuất phát từ bài toán nhiễu loạn quỹ đạo hành tinh, Lagrange cho hằng số $$c_1, c_2$$ biến thiên thành hàm $$u_1(t), u_2(t)$$—tạo ra công thức giải mọi phương trình không thuần nhất.
 4. **Józef Hoene-Wroński & Abel (Thế kỷ XIX) — Cấu trúc không gian nghiệm**:
@@ -82,7 +82,7 @@ Từ bài toán rung động, lý thuyết nhanh chóng đi vào vật lý và k
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 02 là nơi đại số và vật lý gắn kết chặt chẽ. Một phương trình vi phân tuyến tính hệ số hằng mang nhiều tính chất tương tự đa thức, còn một hệ cơ học hay mạch điện bộc lộ các chế độ dao động tự nhiên thông qua nghiệm của phương trình đặc trưng.
 
-Chính sự liên kết lịch sử này giải thích vì sao nội dung của chương vẫn giữ nguyên giá trị cho đến nay. Dù nghiên cứu cộng hưởng cơ học, thiết kế bộ lọc, xử lý tín hiệu hay điều khiển, các ý tưởng cốt lõi của ODE tuyến tính cổ điển vẫn thường xuyên được sử dụng.
+Chính sự liên kết lịch sử này giải thích vì sao nội dung của chương vẫn giữ nguyên giá trị cho đến nay. Dù nghiên cứu cộng hưởng cơ học, thiết kế bộ lọc, xử lý tín hiệu hay điều khiển, các ý chính của ODE tuyến tính cổ điển vẫn thường xuyên được sử dụng.
 
 ## Câu hỏi thảo luận
 1. Vì sao ý tưởng thử nghiệm dạng hàm mũ lại tạo ra bước ngoặt quan trọng trong giải ODE tuyến tính?
@@ -96,7 +96,7 @@ Chính sự liên kết lịch sử này giải thích vì sao nội dung của 
 
 ## Tóm tắt kiến thức toán học
 - ODE tuyến tính bậc cao xuất hiện khi mô hình cần phản ánh quán tính, dao động và đáp ứng của hệ trước lực cưỡng bức.
-- Công cụ then chốt là phương trình đặc trưng, vì các nghiệm của nó quyết định hệ tăng trưởng, tắt dần hay dao động.
+- Công cụ Điểm chính là phương trình đặc trưng, vì các nghiệm của nó quyết định hệ tăng trưởng, tắt dần hay dao động.
 - Trong ví dụ $$x'' + 2\beta x' + \omega^2 x = 0$$, việc nghiệm đặc trưng là thực hay phức dẫn đến các dạng chuyển động hoàn toàn khác nhau.
 
 ## Tài liệu tham khảo

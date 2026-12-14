@@ -11,7 +11,7 @@ categories:
 
 > **Storytelling Hook:** In 1928, Paul Dirac wanted a relativistic wave equation for the electron that was *first-order* in both space and time—which meant finding an algebraic "square root" of the Laplacian $$\Delta = \partial_x^2 + \partial_y^2 + \partial_z^2$$. Ordinary numbers cannot satisfy $$(\alpha\partial_x + \beta\partial_y)^2 = \partial_x^2 + \partial_y^2$$ because cross terms never cancel; Dirac discovered that **anticommuting matrices** (Clifford algebras) make the cross terms vanish identically, predicting antimatter and electron spin in a single stroke.
 
-![Dirac operators as a bridge between physics, geometry, and topology]({{ site.imgurl }}/chapter_img/chapter15/10_dirac_operators.svg)
+![Dirac operators as a link between physics, geometry, and topology]({{ site.imgurl }}/chapter_img/chapter15/10_dirac_operators.svg)
 
 ## Objectives
 
@@ -23,7 +23,7 @@ Students should know the basic language of elliptic operators, principal symbols
 
 ## Key ideas: Clifford Algebras, Spinors, and Elliptic First-Order Systems
 
-Four pillars unite Dirac's quantum equation with modern geometric analysis and index theory:
+Four main parts unite Dirac's quantum equation with modern geometric analysis and index theory:
 
 1. **Clifford Algebras and Anticommutation:** To factor $$-\Delta = \mathcal{D}^2$$, matrix coefficients $$\gamma_j$$ must obey $$\gamma_j\gamma_k + \gamma_k\gamma_j = 2\delta_{jk} I$$ (for Euclidean signature), eliminating mixed partial derivatives $$\partial_j\partial_k$$ automatically.
 2. **Ellipticity of First-Order Systems:** The principal symbol $$\sigma_1(\mathcal{D})(x,\xi) = \sum_j \gamma_j \xi_j$$ satisfies $$(\sigma_1(\mathcal{D}))^2 = \vert \xi\vert ^2 I$$, so it is invertible for every $$\xi \neq 0$$ with inverse $$\vert \xi\vert ^{-2}\sigma_1(\mathcal{D})$$—making $$\mathcal{D}$$ a prototype elliptic first-order system.

@@ -13,7 +13,7 @@ lesson_type: required
 
 Tự nhiên hiếm khi nói thẳng cho ta biết vị trí của một hành tinh hay nhiệt độ của một tách cà phê tại mọi thời điểm; thay vào đó, tự nhiên chỉ tiết lộ **quy luật thay đổi** của chúng ngay tại khoảnh khắc hiện tại. Phương trình vi phân chính là ngôn ngữ dịch những quy luật thay đổi cục bộ đó thành dự đoán toàn cục theo thời gian!
 
-## Kiến thức cần nhớ: Bốn viên gạch đầu tiên của Phương trình Vi phân
+## Kiến thức cần nhớ: Bốn thành phần cơ bản của Phương trình Vi phân
 
 1. **Phân loại ODE vs. PDE**:
    Phương trình vi phân thường (ODE) chỉ có **một biến độc lập** (thường là thời gian $$t$$); phương trình đạo hàm riêng (PDE) có từ hai biến độc lập trở lên (như vị trí $$x$$ và thời gian $$t$$).
@@ -76,7 +76,7 @@ $$
 
 Bậc của phương trình là bậc của đạo hàm cao nhất xuất hiện trong phương trình (bậc một, bậc hai, v.v.). Một nghiệm của phương trình là một hàm khả vi $$ y(t) $$ thỏa mãn đẳng thức trên một khoảng xác định nào đó.
 
-## Các ý niệm cốt lõi cần nhận biết
+## Các ý niệm chính cần nhận biết
 Khi phân tích một ODE, ta thường kiểm tra bốn đặc trưng cơ bản: phương trình có bậc mấy? Tuyến tính hay phi tuyến? Tự trị hay phụ thuộc tường minh vào biến độc lập? Có đi kèm điều kiện đầu hay không?
 
 Phương trình $$ \frac{dy}{dt}+p(t)y=q(t) $$ là phương trình tuyến tính cấp một vì $$ y $$ và $$ \frac{dy}{dt} $$ chỉ xuất hiện ở bậc nhất và không nhân với nhau. Ngược lại, $$ \frac{dy}{dt}=y^2-t $$ là phương trình phi tuyến do có số hạng $$ y^2 $$. Phương trình $$ \frac{dy}{dt}=f(y) $$ được gọi là tự trị vì vế phải không phụ thuộc tường minh vào biến thời gian $$ t $$.
@@ -123,7 +123,7 @@ $$
 \frac{dy}{dt}+3y=t, \qquad \frac{dy}{dt}=y(1-y), \qquad \frac{d^2x}{dt^2}+\omega^2 x=0.
 $$
 
-Phương trình thứ nhất là tuyến tính cấp một, không tự trị; phương trình thứ hai là phi tuyến cấp một, tự trị; phương trình thứ ba là tuyến tính cấp hai. Nhận diện đúng loại phương trình ngay từ đầu giúp chọn đúng kỹ thuật giải ở các bài tiếp theo.
+Phương trình thứ nhất là tuyến tính cấp một, không tự trị; phương trình thứ hai là phi tuyến cấp một, tự trị; phương trình thứ ba là tuyến tính cấp hai. Nhận diện đúng loại phương trình ngay từ đầu giúp chọn kỹ thuật giải ở các bài tiếp theo.
 
 ### Ví dụ 4: Đọc trường hướng đơn giản
 Với phương trình $$ \frac{dy}{dt}=t-y $$, hệ số góc tại $$ \left(0,0\right) $$ bằng $$ 0 $$, tại $$ \left(1,0\right) $$ bằng $$ 1 $$, còn tại $$ \left(0,1\right) $$ bằng $$ -1 $$. Do đó, ở phía dưới đường thẳng $$ y=t $$ (nơi $$ t-y>0 $$), đường cong nghiệm đi lên; ở phía trên đường thẳng $$ y=t $$ (nơi $$ t-y<0 $$), đường cong nghiệm đi xuống. Ngay cả khi chưa giải tường minh, ta đã nắm được xu hướng định tính của nghiệm.
@@ -150,7 +150,7 @@ Với phương trình $$ \frac{dy}{dt}=t-y $$, hệ số góc tại $$ \left(0,0
 Sử dụng bảng hai cột gồm "ký hiệu" và "ý nghĩa thực tế" (chẳng hạn $$ \frac{dy}{dt} $$ là tốc độ thay đổi, $$ y(0)=2 $$ là trạng thái ban đầu), kết hợp với các ví dụ quen thuộc như nhiệt độ, số dư tiền gửi hoặc mực nước trong bể.
 
 ### Thử thách cho sinh viên khá giỏi
-So sánh hai góc nhìn "nghiệm là đồ thị hàm số" và "nghiệm là quỹ đạo tiếp xúc với trường hướng", đồng thời phân tích vì sao một phương trình không có nghiệm dạng đóng vẫn hữu ích trong mô hình hóa khi kết hợp với phân tích định tính và mô phỏng số.
+So sánh hai cách nhìn "nghiệm là đồ thị hàm số" và "nghiệm là quỹ đạo tiếp xúc với trường hướng", đồng thời phân tích vì sao một phương trình không có nghiệm dạng đóng vẫn hữu ích trong mô hình hóa khi kết hợp với phân tích định tính và mô phỏng số.
 
 ## Tóm tắt dễ nhớ
 Phương trình vi phân không cho trực tiếp giá trị của đại lượng mà cho quy luật biến thiên của nó. Khi đọc một ODE, hãy kiểm tra bốn yếu tố: bậc, tính tuyến tính, tính tự trị và điều kiện đầu. Nghiệm của ODE chính là quỹ đạo tiến hóa theo thời gian của hệ.

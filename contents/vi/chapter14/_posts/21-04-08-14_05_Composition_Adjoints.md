@@ -14,7 +14,7 @@ lesson_type: required
 
 Sức mạnh thực sự của Toán tử Giả vi phân không nằm ở từng toán tử đơn lẻ, mà ở chỗ chúng tạo thành một **đại số có phép nhân và phép lấy liên hợp khép kín**: hợp thành của $$P \in \Psi^{m_1}$$ với $$Q \in \Psi^{m_2}$$ lại là một $$\Psi$$DO thuộc $$\Psi^{m_1 + m_2}$$, và ký hiệu của nó—thay vì chỉ là tích $$p\cdot q$$—được cho bởi chuỗi tiệm cận Kohn–Nirenberg kỳ diệu, trong đó số hạng hiệu chỉnh bậc nhất chính là **ngoặc Poisson** của cơ học cổ điển!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phép Hợp thành & Toán tử Liên hợp trong $$\Psi$$DO
+## Kiến thức cần nhớ: Bốn phần chính của Phép Hợp thành & Toán tử Liên hợp trong $$\Psi$$DO
 
 1. **Công thức Hợp thành Kohn–Nirenberg ($$P \circ Q = \operatorname{Op}(p \# q)$$)**:
    $$\sigma(P \circ Q)(x, \xi) \sim \sum_{\alpha} \frac{(-i)^{|\alpha|}}{\alpha!} \big(\partial_\xi^\alpha p(x, \xi)\big)\big(\partial_x^\alpha q(x, \xi)\big).$$
@@ -27,7 +27,7 @@ Sức mạnh thực sự của Toán tử Giả vi phân không nằm ở từng
    $$\sigma(P^*)(x, \xi) \sim \sum_{\alpha} \frac{(-i)^{|\alpha|}}{\alpha!} \partial_\xi^\alpha \partial_x^\alpha \overline{p(x, \xi)}.$$
    Ký hiệu chính của $$P^*$$ chỉ đơn giản là liên hợp phức $$\overline{p_m(x, \xi)}$$!
 4. **Hàm ý trực tiếp cho Cơ học Lượng tử & PDE**:
-   Khi hai toán tử có ký hiệu thực đối xứng, giao hoán tử lượng tử $$\frac{i}{\hbar}[P, Q]$$ hội tụ về đúng ngoặc Poisson cổ điển $$\{p, q\}$$—cầu nối toán học chuẩn xác cho Nguyên lý Tương ứng của Bohr và Giải tích Bán cổ điển ở Chương 15!
+   Khi hai toán tử có ký hiệu thực đối xứng, giao hoán tử lượng tử $$\frac{i}{\hbar}[P, Q]$$ hội tụ về đúng ngoặc Poisson cổ điển $$\{p, q\}$$—liên kết toán học chuẩn xác cho Nguyên lý Tương ứng của Bohr và Giải tích Bán cổ điển ở Chương 15!
 
 ## Mục tiêu
 
@@ -232,7 +232,7 @@ Các đại lượng quan sát vật lý được biểu diễn bằng các toá
 
 Trong giải số PDE, người ta thường ghép toán tử gốc với một toán tử tiền điều kiện (preconditioner) hoặc ứng viên nghịch đảo. Khảo sát ký hiệu hợp thành giúp kiểm tra xem phép ghép có xấp xỉ toán tử đồng nhất hay không, từ đó định hướng thiết kế các thuật toán ổn định.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Phép hợp thành cho thấy ΨDO không chỉ là một định nghĩa tĩnh mà là một công cụ đại số thực sự. Khai triển tiệm cận không phải công thức hình thức thuần túy; nó diễn đạt định lượng hiệu ứng phụ phát sinh khi ghép hai quy trình lọc phụ thuộc vị trí.
 
@@ -299,7 +299,7 @@ với ký hiệu mới được cho bởi khai triển tiệm cận của $$ a $
 - Bài toán: Tái tạo ảnh và tối ưu hóa ngược thường cần toán tử liên hợp để lan truyền ngược sai số.
 - Mô hình: Nếu $$ A=\operatorname{Op}(a) $$ thì $$ A^*=\operatorname{Op}(a^*) $$ đúng đến các số hạng bậc thấp hơn.
 - Giả thiết và giới hạn: Cần xác định rõ tích vô hướng và chuẩn trong không gian Hilbert tương ứng.
-- Diễn giải: Toán tử liên hợp là thành phần cốt lõi trong các phương pháp nghịch đảo dựa trên gradient.
+- Diễn giải: Toán tử liên hợp là thành phần chính trong các phương pháp nghịch đảo dựa trên gradient.
 
 ### 2. Trực giác bổ sung và các kết nối
 

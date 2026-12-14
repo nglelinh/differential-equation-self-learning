@@ -9,13 +9,13 @@ categories:
 - chapter10
 ---
 
-Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộc về **âm thanh, ánh sáng và sự truyền tin**: **Phương trình Sóng** $$u_{tt} = c^2 u_{xx}$$ là phương trình đạo hàm riêng **đầu tiên trong lịch sử nhân loại** được viết ra và giải thành công bởi Jean le Rond d'Alembert năm 1747! Cuộc tranh luận kịch tính suốt 50 năm sau đó giữa d'Alembert, Euler và Daniel Bernoulli về sợi dây đàn rung đã đặt nền móng cho toàn bộ lý thuyết PDE, giải tích Fourier và cả phương trình Maxwell về sóng điện từ!
+Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộc về **âm thanh, ánh sáng và sự truyền tin**: **Phương trình Sóng** $$u_{tt} = c^2 u_{xx}$$ là phương trình đạo hàm riêng **đầu tiên trong lịch sử nhân loại** được viết ra và giải thành công bởi Jean le Rond d'Alembert năm 1747! Cuộc tranh luận kịch tính suốt 50 năm sau đó giữa d'Alembert, Euler và Daniel Bernoulli về sợi dây đàn rung đã làm cơ sở cho toàn bộ lý thuyết PDE, giải tích Fourier và cả phương trình Maxwell về sóng điện từ!
 
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử vĩ đại của Phương trình Sóng
 
 1. **d'Alembert (1747) — Nghiệm sóng chạy $$F(x - ct) + G(x + ct)$$**:
    Chứng minh mọi sóng 1D đơn giản là chồng chất của một sóng chạy sang phải và một sóng chạy sang trái với cùng vận tốc hữu hạn $$c$$.
-2. **Euler (1748) & Bernoulli (1753) — Hai góc nhìn Sóng chạy vs. Sóng đứng**:
+2. **Euler (1748) & Bernoulli (1753) — Hai cách nhìn Sóng chạy vs. Sóng đứng**:
    Euler mở rộng nghiệm d'Alembert cho cả hình dạng dây có góc gãy (nghiệm yếu!), còn Bernoulli biểu diễn bằng chuỗi vô hạn sóng đứng sin—hai bức tranh tưởng đối lập nhưng thực chất tương đương hoàn toàn nhờ công thức lượng giác!
 3. **James Clerk Maxwell (1865) — Thống nhất Ánh sáng và Điện từ**:
    Từ 4 phương trình điện từ, Maxwell rút ra phương trình sóng 3D cho điện trường $$\mathbf{E}$$ và từ trường $$\mathbf{B}$$ với vận tốc $$c = 1/\sqrt{\mu_0 \varepsilon_0} \approx 3 \times 10^8\text{ m/s}$$—khám phá ra ánh sáng chính là sóng điện từ!
@@ -33,13 +33,13 @@ Năm 1747 tại Paris, Jean le Rond d'Alembert khảo sát một sợi dây đà
 
 Từ đó ra đời công thức nổi tiếng $$u(x,t)=F(x-ct)+G(x+ct)$$. Chỉ trong một dòng, biểu thức này diễn đạt trọn vẹn cơ chế vật lý: một xung ban đầu tách thành hai thành phần, một truyền sang phải và một truyền sang trái với tốc độ $$c$$. Chẳng hạn, một xung hẹp ban đầu trên dây không biến mất ngay mà dịch chuyển dọc theo dây. Phát hiện này đánh dấu bước ngoặt của Chương 10: PDE bắt đầu mô tả quá trình truyền tin, phản xạ và tốc độ lan truyền hữu hạn.
 
-### Giải thích: Cầu nối 1 dòng giữa Sóng đứng (Bernoulli) và Sóng chạy (d'Alembert)
+### Giải thích: Liên kết 1 dòng giữa Sóng đứng (Bernoulli) và Sóng chạy (d'Alembert)
 
 #### Video ngắn: Cuộc Tranh Luận Bernoulli vs d'Alembert (1747)
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1010-wave-standing-vs-traveling.mp4"></video>
 
-Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thống nhất góc nhìn sóng đứng (tổng mode) và sóng chạy ngược chiều.
+Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): thống nhất cách nhìn sóng đứng (tổng mode) và sóng chạy ngược chiều.
 
 Tại sao một sóng đứng $$\sin(kx)\cos(kct)$$ lại chính là tổng của hai sóng chạy ngược chiều? Chỉ cần dùng đúng công thức tích thành tổng lớp 10:
 $$\sin(kx)\cos(kct) = \mathbf{\frac{1}{2}\sin\big(k(x - ct)\big) + \frac{1}{2}\sin\big(k(x + ct)\big)}!$$
@@ -66,7 +66,7 @@ Từ nền tảng đó, lý thuyết mở rộng sang nhiều nhánh: phương t
 2. **Nghiệm d'Alembert.** Công thức $$ u(x,t) = f(x-ct) + g(x+ct) $$ đưa ra hình ảnh hiện đại về sóng chạy, thể hiện tính định hướng, bảo lưu dạng xung và tốc độ lan truyền hữu hạn.
 3. **Phương pháp tách biến.** Trên miền hữu hạn, khai triển theo các mode kiểu Fourier xuất hiện tự nhiên, gắn kết chặt chẽ lịch sử phương trình sóng với Chương 08.
 4. **Sóng nhiều chiều.** Công thức của Poisson, biểu diễn của Kirchhoff và sau này là các công trình của Hadamard làm rõ ảnh hưởng của số chiều và hình học miền lên quá trình lan truyền sóng.
-5. **Năng lượng và tính duy nhất.** Định luật bảo toàn năng lượng trở thành đặc trưng cấu trúc cốt lõi, đặt nền móng cho phương pháp năng lượng tiêu chuẩn trong lý thuyết PDE hyperbolic.
+5. **Năng lượng và tính duy nhất.** Định luật bảo toàn năng lượng trở thành đặc trưng cấu trúc chính, làm cơ sở cho phương pháp năng lượng tiêu chuẩn trong lý thuyết PDE hyperbolic.
 6. **Phản xạ và truyền qua.** Các nghiên cứu về quang học và âm học, tiêu biểu là Fresnel, thúc đẩy việc khảo sát mặt phân cách môi trường và các điều kiện ghép biên.
 7. **Tán sắc và tiêu tán.** Môi trường thực tế thường sai khác so với phương trình sóng lý tưởng; Stokes, Kelvin và các mô hình kỹ thuật sau này bổ sung hiệu ứng tắt dần và tốc độ lan truyền phụ thuộc tần số.
 8. **Ứng dụng trong âm học và điện từ học.** Công trình âm học của Helmholtz và lý thuyết điện từ của Maxwell đưa phương trình sóng từ bài toán dây đàn trở thành mô hình phổ quát của vật lý hiện đại.
@@ -93,7 +93,7 @@ Theo dõi tiến trình lịch sử cũng giúp người học gắn kết chặ
 
 ## Tóm tắt kiến thức toán học
 - Phương trình sóng xuất phát từ bài toán dao động và truyền tín hiệu trong môi trường đàn hồi.
-- Đặc trưng cốt lõi của phương trình sóng là sự lan truyền với vận tốc hữu hạn, thể hiện qua tổng các sóng truyền sang trái và sang phải.
+- Đặc trưng phần chính của phương trình sóng là sự lan truyền với vận tốc hữu hạn, thể hiện qua tổng các sóng truyền sang trái và sang phải.
 - Công thức tiêu biểu $$u(x,t)=F(x-ct)+G(x+ct)$$ cho thấy một xung ban đầu trên dây tách ra và dịch chuyển thay vì suy giảm tắt dần tại chỗ.
 
 ## Tài liệu tham khảo

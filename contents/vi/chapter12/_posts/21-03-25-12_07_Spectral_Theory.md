@@ -14,7 +14,7 @@ lesson_type: optional
 
 Tại sao phương pháp tách biến ở các chương trước luôn "may mắn" tìm ra một họ hàm riêng $$\{\sin(n\pi x/L)\}$$ vừa trực giao, vừa đầy đủ để khai triển **mọi** hàm $$L^2$$ trên miền hình chữ nhật, hình tròn hay bất kỳ hình dạng méo mó nào? Bí mật nằm ở **Lý thuyết Phổ của Toán tử Compact Tự liên hợp**: nghịch đảo $$T = (-\Delta)^{-1}$$ là một toán tử compact đối xứng trên $$L^2(\Omega)$$, nên định lý phổ vô hạn chiều đảm bảo tồn tại một cơ sở trực chuẩn đầy đủ các hàm riêng—y hệt định lý chéo hóa ma trận đối xứng trong Đại số Tuyến tính!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Lý thuyết Phổ cho Toán tử PDE
+## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Phổ cho Toán tử PDE
 
 1. **Từ Toán tử Không bị chặn $$(-\Delta)$$ sang Toán tử Compact $$T = (-\Delta)^{-1}$$**:
    Toán tử vi phân $$-\Delta$$ không bị chặn trên $$L^2$$, nhưng nhờ Lax–Milgram kết hợp Nhúng Compact Rellich–Kondrachov ($$H_0^1(\Omega) \Subset L^2(\Omega)$$), toán tử giải $$T: f \mapsto u$$ là toán tử **tuyến tính, compact và tự liên hợp** trên $$L^2(\Omega)$$!
@@ -27,7 +27,7 @@ Tại sao phương pháp tách biến ở các chương trước luôn "may mắ
 
 ## Mục tiêu
 
-Bài học tùy chọn này giới thiệu lý thuyết phổ như phương pháp phân tích toán tử vi phân thông qua các mode riêng. Sau bài học, sinh viên cần nắm khái niệm trị riêng, hàm riêng, tính trực giao, và hiểu vì sao toán tử tự liên hợp trên không gian Hilbert giữ vai trò tương tự ma trận đối xứng trong không gian hữu hạn chiều. Nội dung này tạo cầu nối trực tiếp giữa giải tích hàm, chuỗi Fourier và PDE.
+Bài học tùy chọn này giới thiệu lý thuyết phổ như phương pháp phân tích toán tử vi phân thông qua các mode riêng. Sau bài học, sinh viên cần nắm khái niệm trị riêng, hàm riêng, tính trực giao, và hiểu vì sao toán tử tự liên hợp trên không gian Hilbert giữ vai trò tương tự ma trận đối xứng trong không gian hữu hạn chiều. Nội dung này tạo liên kết trực tiếp giữa giải tích hàm, chuỗi Fourier và PDE.
 
 ## Kiến thức nền
 

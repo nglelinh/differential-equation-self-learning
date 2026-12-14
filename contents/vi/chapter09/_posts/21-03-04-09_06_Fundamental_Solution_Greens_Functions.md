@@ -12,9 +12,9 @@ lesson_type: required
 
 ![21 03 04 09 06 Fundamental Solution Greens Functions]({{ site.imgurl }}/chapter_img/chapter09/06_fundamental_solution_greens_functions.svg)
 
-Điều gì xảy ra nếu ta tập trung toàn bộ một đơn vị nhiệt năng vào **đúng một điểm duy nhất** $$x = 0$$ lúc $$t = 0$$ (xung Dirac $$\delta(x)$$) rồi thả ra? Ngọn lửa điểm vô cùng sắc nhọn đó lập tức tỏa rộng thành một đường cong chuông Gaussian mượt mà: chính là **Nghiệm Cơ bản (Fundamental Solution)** $$\Phi(x, t)$$—viên gạch nền tạo ra mọi nghiệm của phương trình nhiệt cả khi có nguồn ngoài $$q(x, t)$$ lẫn trên miền nửa trục $$[0, \infty)$$!
+Điều gì xảy ra nếu ta tập trung toàn bộ một đơn vị nhiệt năng vào **đúng một điểm duy nhất** $$x = 0$$ lúc $$t = 0$$ (xung Dirac $$\delta(x)$$) rồi thả ra? Ngọn lửa điểm vô cùng sắc nhọn đó lập tức tỏa rộng thành một đường cong chuông Gaussian mượt mà: chính là **Nghiệm Cơ bản (Fundamental Solution)** $$\Phi(x, t)$$—thành phần cơ bản tạo ra mọi nghiệm của phương trình nhiệt cả khi có nguồn ngoài $$q(x, t)$$ lẫn trên miền nửa trục $$[0, \infty)$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Nghiệm Cơ bản & Hàm Green Nhiệt
+## Kiến thức cần nhớ: Bốn phần chính của Nghiệm Cơ bản & Hàm Green Nhiệt
 
 1. **Ba tính chất của Nghiệm Cơ bản $$\Phi(x, t) = \frac{1}{\sqrt{4\pi\alpha t}} e^{-x^2/(4\alpha t)}$$**:
    - Bảo toàn tổng nhiệt lượng: $$\int_{-\infty}^{\infty} \Phi(x, t)\,dx = 1$$ với mọi $$t > 0$$.
@@ -31,7 +31,7 @@ lesson_type: required
 
 ## Mục tiêu
 
-Bài học này trình bày nghiệm cơ bản và hàm Green theo góc nhìn đáp ứng xung của phương trình nhiệt. Sau bài học, sinh viên cần hiểu nghiệm cơ bản là nghiệm ứng với nguồn điểm, nắm vai trò của nhân Gaussian, vận dụng được công thức biểu diễn nghiệm qua hàm Green và thấy rõ vì sao chỉ cần biết đáp ứng với một xung đơn vị là đủ để xây dựng nghiệm cho dữ liệu và nguồn nhiệt tổng quát.
+Bài học này trình bày nghiệm cơ bản và hàm Green theo cách nhìn đáp ứng xung của phương trình nhiệt. Sau bài học, sinh viên cần hiểu nghiệm cơ bản là nghiệm ứng với nguồn điểm, nắm vai trò của nhân Gaussian, vận dụng được công thức biểu diễn nghiệm qua hàm Green và thấy rõ vì sao chỉ cần biết đáp ứng với một xung đơn vị là đủ để xây dựng nghiệm cho dữ liệu và nguồn nhiệt tổng quát.
 
 ## Kiến thức nền
 
@@ -92,7 +92,7 @@ $$ G(x,\xi,t)=\Phi(x-\xi,t). $$
 ## Những ngộ nhận thường gặp
 
 - "Delta Dirac là một hàm số thông thường nhận giá trị vô hạn tại gốc." Không chính xác; cần hiểu nó như một nguồn điểm theo nghĩa hàm suy rộng (phân phối) hoặc giới hạn của dãy hàm chuẩn hóa.
-- "Nghiệm cơ bản chỉ là một trường hợp riêng ít ứng dụng." Sai; nó là viên gạch nền tảng để xây dựng công thức nghiệm tổng quát qua hàm Green.
+- "Nghiệm cơ bản chỉ là một trường hợp riêng ít ứng dụng." Sai; nó là thành phần cơ bản để xây dựng công thức nghiệm tổng quát qua hàm Green.
 - "Hàm Gaussian xuất hiện chỉ vì thuận tiện cho biến đổi Fourier." Không chỉ vậy; nó phản ánh trực tiếp quy luật lan tỏa vật lý của một xung nhiệt.
 - "Hàm Green chỉ bổ sung thêm một công thức tích phân." Không đúng; nó cung cấp cách nhìn tổng quát về toán tử nghịch đảo của phương trình nhiệt.
 

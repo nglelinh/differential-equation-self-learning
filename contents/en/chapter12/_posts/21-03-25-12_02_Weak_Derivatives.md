@@ -24,7 +24,7 @@ Students should know classical derivatives, integration by parts, smooth compact
 
 ## Key ideas: Extending Differentiation Beyond Smooth Functions
 
-Weak derivatives generalize calculus without sacrificing rigor by resting on four pillars:
+Weak derivatives generalize calculus without sacrificing rigor by resting on four main parts:
 
 1. **Smooth Compactly Supported Test Functions $$C_c^\infty(\Omega)$$:** Test functions vanish near $$\partial\Omega$$, killing all boundary terms in integration by parts and isolating the interior behavior of $$u$$.
 2. **Integration by Parts as a Definition:** We call $$v \in L^1_{\text{loc}}(\Omega)$$ the $$\alpha$$-th weak derivative of $$u \in L^1_{\text{loc}}(\Omega)$$ if $$\int_\Omega u\,D^\alpha \varphi\,dx = (-1)^{\vert \alpha\vert }\int_\Omega v\,\varphi\,dx$$ for every $$\varphi \in C_c^\infty(\Omega)$$.

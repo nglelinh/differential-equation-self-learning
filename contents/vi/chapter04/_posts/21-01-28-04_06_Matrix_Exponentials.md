@@ -13,7 +13,7 @@ lesson_type: required
 
 Với phương trình vô hướng $$x' = ax$$, nghiệm đẹp nhất đời là $$x(t) = e^{at}x_0$$. Khi nâng lên hệ nhiều chiều $$\mathbf{x}' = A\mathbf{x}$$, ta có thể viết hệt như vậy: **$$\mathbf{x}(t) = e^{At}\mathbf{x}_0$$**, trong đó **Ma trận mũ** được định nghĩa bằng chuỗi lũy thừa $$e^{At} = I + At + \frac{t^2}{2!}A^2 + \dots$$! Điểm quan trọng cần cảnh giác: khác với số thực, $$e^{(A+B)t} = e^{At}e^{Bt}$$ **chỉ đúng khi $$AB = BA$$**—một chi tiết nhỏ nhưng cực kỳ quan trọng trong vật lý lượng tử và robot học!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Ma trận Mũ $$e^{At}$$
+## Kiến thức cần nhớ: Bốn phần chính của Ma trận Mũ $$e^{At}$$
 
 1. **Định nghĩa chuỗi & Tính hội tụ tuyệt đối**:
    $$e^{At} = \sum_{k=0}^\infty \frac{t^k}{k!}A^k$$ hội tụ trên toàn $$\mathbb{R}$$ với mọi ma trận vuông $$A$$, thỏa $$\frac{d}{dt}e^{At} = A e^{At}$$ và $$e^{A\cdot 0} = I$$—là ma trận cơ bản chuẩn hóa tại $$t = 0$$.
@@ -24,7 +24,7 @@ Với phương trình vô hướng $$x' = ax$$, nghiệm đẹp nhất đời l�
    - **Từ ma trận cơ bản bất kỳ $$\Phi(t)$$**: $$e^{At} = \Phi(t)\Phi(0)^{-1}$$.
 3. **Tính chất nhóm một tham số & Điều kiện giao hoán**:
    $$e^{A(t+s)} = e^{At}e^{As}$$ và $$(e^{At})^{-1} = e^{-At}$$ luôn đúng (nên $$e^{At}$$ luôn khả nghịch!); nhưng $$e^{A+B} = e^A e^B$$ đòi hỏi $$AB = BA$$.
-4. **Cầu nối tới Hệ không thuần nhất (Công thức Duhamel)**:
+4. **Chuyển tới Hệ không thuần nhất (Công thức Duhamel)**:
    Nhờ $$e^{At}$$, nghiệm hệ $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$ gói gọn trong một dòng: $$\mathbf{x}(t) = e^{At}\mathbf{x}_0 + \int_0^t e^{A(t-s)}\mathbf{g}(s)\,ds$$.
 
 ## Mục tiêu

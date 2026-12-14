@@ -12,9 +12,9 @@ lesson_type: required
 
 ![21 03 18 11 01 Laplace Equation Introduction]({{ site.imgurl }}/chapter_img/chapter11/01_laplace_equation_introduction.svg)
 
-Hãy nhúng một khung dây thép uốn cong bất kỳ vào chậu nước xà phòng rồi nhấc lên: màng xà phòng căng mịn hiện ra trong nháy mắt không có một đỉnh nhọn hay hố lõm nào bên trong. Ở trạng thái cân bằng, mọi điểm trên màng chỉ làm đúng một việc đơn giản: **trung bình hóa độ cao của các điểm lân cận quanh nó**. Khi viết sự cân bằng ấy thành ngôn ngữ vi phân, ta thu được **Phương trình Laplace** $$\Delta u = u_{xx} + u_{yy} = 0$$—trái tim của thế giới PDE elliptic!
+Hãy nhúng một khung dây thép uốn cong bất kỳ vào chậu nước xà phòng rồi nhấc lên: màng xà phòng căng mịn hiện ra trong nháy mắt không có một đỉnh nhọn hay hố lõm nào bên trong. Ở trạng thái cân bằng, mọi điểm trên màng chỉ làm đúng một việc đơn giản: **trung bình hóa độ cao của các điểm lân cận quanh nó**. Khi viết sự cân bằng ấy thành ngôn ngữ vi phân, ta thu được **Phương trình Laplace** $$\Delta u = u_{xx} + u_{yy} = 0$$—phần chính của thế giới PDE elliptic!
 
-## Kiến thức cần nhớ: Bốn trực giác cốt lõi để làm chủ Phương trình Laplace
+## Kiến thức cần nhớ: Bốn trực giác chính để làm chủ Phương trình Laplace
 
 1. **Ý nghĩa hình học của Toán tử Laplace $$\Delta u$$**:
    Đạo hàm bậc hai $$u_{xx}$$ đo độ cong theo trục $$x$$, còn $$u_{yy}$$ đo độ cong theo trục $$y$$. Điều kiện $$u_{xx} + u_{yy} = 0$$ buộc mọi điểm bên trong phải có dạng **yên ngựa** (cong lên theo hướng này bao nhiêu thì phải cong xuống theo hướng vuông góc bấy nhiêu).
@@ -59,7 +59,7 @@ So sánh hai đa thức bậc hai rất giống nhau trên mặt phẳng $$\math
 
 ### Cách nhìn trực quan
 
-Hãy xét một tấm kim loại đã đạt trạng thái nhiệt ổn định, tức nhiệt độ bên trong không còn thay đổi theo thời gian. Nếu tại một điểm bên trong tấm, nhiệt độ cao hơn hẳn xung quanh, thì cân bằng chưa thực sự đạt được vì nhiệt vẫn tiếp tục truyền đi. Do đó, ở trạng thái cân bằng, giá trị tại mỗi điểm phải cân bằng với các giá trị xung quanh. Đó là trực giác cốt lõi của hàm điều hòa.
+Hãy xét một tấm kim loại đã đạt trạng thái nhiệt ổn định, tức nhiệt độ bên trong không còn thay đổi theo thời gian. Nếu tại một điểm bên trong tấm, nhiệt độ cao hơn hẳn xung quanh, thì cân bằng chưa thực sự đạt được vì nhiệt vẫn tiếp tục truyền đi. Do đó, ở trạng thái cân bằng, giá trị tại mỗi điểm phải cân bằng với các giá trị xung quanh. Đó là trực giác phần chính của hàm điều hòa.
 
 ### Cách nhìn hình ảnh
 
@@ -92,7 +92,7 @@ Sinh viên cần phân biệt rõ đây là bài toán cân bằng, không phả
 
 ### Bước 3: Liên hệ với bài toán biên
 
-Điểm cốt lõi là nghiệm bên trong miền bị điều khiển bởi điều kiện biên.
+Điểm chính là nghiệm bên trong miền bị điều khiển bởi điều kiện biên.
 
 ### Bước 4: Dự đoán các tính chất định tính
 

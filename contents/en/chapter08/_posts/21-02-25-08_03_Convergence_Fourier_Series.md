@@ -162,7 +162,7 @@ Advanced students can compare convergence in $$ L^2 $$ versus pointwise converge
 
 ## Summary
 
-Convergence theory tells us what a Fourier series really means. It is the bridge between formal harmonic expansion and mathematically justified representation, and it becomes essential in later PDE applications.
+Convergence theory tells us what a Fourier series really means. It is the link between formal harmonic expansion and mathematically justified representation, and it becomes essential in later PDE applications.
 
 ## Extended: Applications, Intuition, and Visualization
 

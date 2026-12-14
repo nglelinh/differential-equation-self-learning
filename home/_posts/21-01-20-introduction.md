@@ -24,7 +24,7 @@ $$\frac{\partial u}{\partial t} = \mathcal{L}u \quad \Longleftrightarrow \quad u
 <figure class="textbook-figure" style="margin: 1.6rem 0; text-align: center;">
   <img src="{{ site.baseurl }}/img/home/intro_concept.svg" alt="Trường hướng mặt phẳng pha ODE với chu trình giới hạn và sự làm trơn phổ Fourier của PDE truyền nhiệt" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
   <figcaption style="margin-top: 0.6rem; font-size: 0.92rem; color: #475569; font-style: italic;">
-    Hai gương mặt cốt lõi của Phương trình vi phân: (Trái) Trong hệ ODE phi tuyến, trường vector cục bộ dẫn dắt các quỹ đạo trên mặt phẳng pha xoắn hội tụ về một chu trình giới hạn bền vững; (Phải) Trong PDE truyền nhiệt $\partial_t u = \alpha\,\partial_{xx}u$, các thành phần tần số cao $e^{-\alpha n^2 t}\sin(nx)$ tắt rất nhanh, tự động làm trơn mọi góc nhọn ban đầu.
+    Hai gương mặt phần chính của Phương trình vi phân: (Trái) Trong hệ ODE phi tuyến, trường vector cục bộ dẫn dắt các quỹ đạo trên mặt phẳng pha xoắn hội tụ về một chu trình giới hạn bền vững; (Phải) Trong PDE truyền nhiệt $\partial_t u = \alpha\,\partial_{xx}u$, các thành phần tần số cao $e^{-\alpha n^2 t}\sin(nx)$ tắt rất nhanh, tự động làm trơn mọi góc nhọn ban đầu.
   </figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ Toàn bộ chương trình được chia thành bốn tầng kiến trúc tăng 
 
 1. **Tầng I · Chương 00–04 — ODE Cổ điển, Biến đổi Laplace và Hệ Tuyến tính (63 bài VI):** Ôn tập nền tảng giải tích thực/phức/metric, giải tích định tính trên trường hướng, phương trình cấp một và cấp cao, dao động cộng hưởng mạch RLC, phép biến đổi Laplace cho tín hiệu gián đoạn/xung Dirac và hệ $$\mathbf{x}' = A\mathbf{x}$$ qua ma trận mũ $$e^{At}$$.
 2. **Tầng II · Chương 05–08 — Động lực Phi tuyến, Nghiệm Chuỗi và Phổ Trực giao (45 bài VI):** Quỹ đạo không gian pha, điểm yên ngựa, chu trình giới hạn, hàm năng lượng ổn định Lyapunov, phương pháp chuỗi Frobenius (hàm Bessel, Legendre), bài toán biên **Sturm–Liouville** và khai triển chuỗi Fourier trực giao.
-3. **Tầng III · Chương 09–12 — Ba Phương trình PDE Kinh điển và Giải tích Hàm (47 bài VI):** Ba trụ cột của vật lý toán — *Truyền nhiệt* (parabolic), *Truyền sóng* (hyperbolic) và *Laplace/Poisson* (elliptic) — trước khi nâng lên ngôn ngữ hiện đại của không gian $$L^p$$, đạo hàm yếu phân bố, **không gian Sobolev $$H^k$$** và định lý Lax–Milgram.
+3. **Tầng III · Chương 09–12 — Ba Phương trình PDE Kinh điển và Giải tích Hàm (47 bài VI):** Ba phần chính của vật lý toán — *Truyền nhiệt* (parabolic), *Truyền sóng* (hyperbolic) và *Laplace/Poisson* (elliptic) — trước khi nâng lên ngôn ngữ hiện đại của không gian $$L^p$$, đạo hàm yếu phân bố, **không gian Sobolev $$H^k$$** và định lý Lax–Milgram.
 4. **Tầng IV · Chương 13–15 — Giải tích Số, Toán tử Giả vi phân và Giải tích Vi địa phương (38 bài VI):** Sai phân hữu hạn, điều kiện ổn định Courant–Friedrichs–Lewy (CFL), phương pháp phần tử hữu hạn (FEM), ký hiệu toán tử giả vi phân và tập mặt đầu sóng (*wavefront sets*) theo trường phái Hörmander.
 
 ## Điểm nhấn học liệu: Nền tảng kinh điển gặp Khoa học Tính toán hiện đại
@@ -46,7 +46,7 @@ Toàn bộ chương trình được chia thành bốn tầng kiến trúc tăng 
 
 **Kiến thức cần biết trước:** Nắm vững Giải tích 1–2 (đạo hàm, tích phân, chuỗi, đạo hàm riêng) và Đại số tuyến tính cơ bản (ma trận, định thức, trị riêng). [Chương 00]({{ site.baseurl }}/contents/vi/chapter00/) (14 bài) đã hệ thống hóa đầy đủ từ hội tụ đều, không gian metric, số phức đến giải tích vector để người tự học bù đắp ngay những chỗ hổng.
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Sinh viên Kỹ thuật, Vật lý & Khoa học ứng dụng** | Chương 01–04 $$\rightarrow$$ Chương 08–11 $$\rightarrow$$ Chương 13 (phần ODE/FDM) | ODE tuyến tính, Biến đổi Laplace, hệ $$e^{At}$$, chuỗi Fourier, ba phương trình Nhiệt – Sóng – Laplace và phương pháp sai phân số |
 | **Người làm AI Khoa học (SciML) & Mô phỏng Số** | Chương 01, 04–05 $$\rightarrow$$ Chương 08–11 $$\rightarrow$$ Chương 12–13 + chuỗi bài *Modern Applications* | Mặt phẳng pha, ổn định Lyapunov, phổ Fourier, nghiệm yếu FEM, Neural ODE, PINNs, Fourier Neural Operators và phương trình khuếch tán |
@@ -69,7 +69,7 @@ Toàn bộ chương trình được chia thành bốn tầng kiến trúc tăng 
 - **Phép tính biến phân và Lý thuyết điều khiển tối ưu (*Optimal Control*):** Nối bài toán biên ODE/PDE với nguyên lý cực đại Pontryagin và phương trình Hamilton–Jacobi–Bellman trong điều khiển tên lửa, robot và học tăng cường liên tục.
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
-- **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/) & [Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/):** Hai trụ cột đầu vào cung cấp vi tích phân nhiều biến, định lý Green/Gauss cho công thức tích phân năng lượng PDE và trị riêng/vector riêng cho hệ phương trình vi phân.
+- **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/) & [Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/):** Hai phần chính đầu vào cung cấp vi tích phân nhiều biến, định lý Green/Gauss cho công thức tích phân năng lượng PDE và trị riêng/vector riêng cho hệ phương trình vi phân.
 - **[Giải tích phức](https://nglelinh.github.io/complex-analysis-self-learning/):** Dùng thặng dư tích phân đường phức (công thức Bromwich) để tính biến đổi ngược Laplace, đồng thời dùng ánh xạ bảo giác giải nghiệm điều hòa của phương trình Laplace phẳng $$\Delta u = 0$$.
 - **[Hình học vi phân](https://nglelinh.github.io/differential-geometry-self-learning/):** Đường trắc địa trên mặt cong chính là nghiệm của hệ ODE phi tuyến cấp hai với ký hiệu Christoffel, còn toán tử Laplace–Beltrami tổng quát hóa $$\Delta u$$ lên đa tạp Riemann.
 - **[Tối ưu hóa trong Khoa học Dữ liệu](https://nglelinh.github.io/optimization-for-data-science-self-learning/):** Nhìn từ thời gian liên tục, thuật toán Gradient Descent chính là phép rời rạc hóa Euler của dòng gradient $$\dot{x} = -\nabla f(x)$$, còn tăng tốc Nesterov tương ứng với phương trình vi phân dao động tắt dần cấp hai.

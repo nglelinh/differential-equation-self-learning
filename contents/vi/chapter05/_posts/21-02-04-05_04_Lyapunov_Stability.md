@@ -12,7 +12,7 @@ lesson_type: required
 
 Điều gì xảy ra khi tuyến tính hóa bó tay—chẳng hạn trị riêng bằng $0$ hoặc thuần ảo, hoặc bạn muốn chứng minh ổn định trên một **miền lớn** chứ không chỉ trong lân cận vô cùng bé? Aleksandr Lyapunov (1892) đã đưa ra một ý tưởng trực quan tuyệt đẹp lấy cảm hứng từ vật lý: nếu tìm được một "hàm năng lượng tổng quát" $$V(\mathbf{x})$$ có đáy duy nhất tại điểm cân bằng và **luôn giảm dần** theo thời gian dọc theo mọi quỹ đạo, thì hệ chắc chắn phải lăn xuống đáy và đứng yên!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Lý thuyết Ổn định Lyapunov
+## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Ổn định Lyapunov
 
 1. **Ba bậc ổn định (Lyapunov, Tiệm cận, Toàn cục)**:
    - **Ổn định Lyapunov**: Khởi đầu đủ gần gốc thì mãi mãi ở gần gốc ($$\forall \varepsilon > 0, \exists \delta > 0$$).
@@ -45,7 +45,7 @@ Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Nhiều hệ phi tuyến quan trọng không thể giải được bằng công thức tường minh. Nếu chỉ xét tính ổn định sau khi tìm được nghiệm đóng, ta sẽ không thể phân tích phần lớn các mô hình thực tế. Phương pháp Lyapunov mở ra một hướng tiếp cận khác: thay vì theo dõi trực tiếp quỹ đạo, ta xây dựng một hàm vô hướng đóng vai trò tương tự năng lượng rồi khảo sát xem đại lượng đó tăng, giảm hay giữ nguyên dọc theo chuyển động.
 
-Ý tưởng cốt lõi là tìm một "thước đo độ lệch khỏi vị trí cân bằng" mà hệ không thể làm tăng lên. Nếu thước đo này giảm nghiêm ngặt theo thời gian, ta suy ra hệ bị kéo dần về điểm cân bằng. Cách tiếp cận này vừa có ý nghĩa hình học và vật lý rõ ràng, vừa có tính ứng dụng cao.
+Ý chính là tìm một "thước đo độ lệch khỏi vị trí cân bằng" mà hệ không thể làm tăng lên. Nếu thước đo này giảm nghiêm ngặt theo thời gian, ta suy ra hệ bị kéo dần về điểm cân bằng. Cách tiếp cận này vừa có ý nghĩa hình học và vật lý rõ ràng, vừa có tính ứng dụng cao.
 
 ### Giải thích: Chứng minh ổn định tiệm cận cho hệ phi tuyến $$\dot{x} = -x^3 + y,\; \dot{y} = -x - y^3$$ nơi tuyến tính hóa bó tay
 

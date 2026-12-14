@@ -23,7 +23,7 @@ Cùng là hai hàm liên tục hoàn hảo trên $(0, 1)$, tại sao hàm $$f(x)
    Một giá trị $$\delta(\varepsilon)$$ duy nhất dùng chung cho **mọi điểm $$x, y$$** trên toàn miền; theo định lý Heine–Cantor, mọi hàm liên tục trên đoạn compact $$[a, b]$$ đều liên tục đều.
 3. **Liên tục Lipschitz ($$\vert f(x) - f(y)\vert \le L\vert x - y\vert$$)**:
    Độ dốc cát tuyến bị chặn toàn cục bởi hằng số $$L$$—chính là điều kiện vàng đảm bảo nghiệm của $$y' = f(t, y)$$ là **duy nhất**!
-4. **Cầu nối đến giải tích số**:
+4. **Liên kết đến giải tích số**:
    Tính liên tục đều cho phép kiểm soát sai số toàn cục khi xấp xỉ tích phân Riemann hay rời rạc hóa phương trình vi phân trên lưới.
 
 ## Mục tiêu

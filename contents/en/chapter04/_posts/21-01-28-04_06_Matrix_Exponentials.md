@@ -215,7 +215,7 @@ $$
 $$
 then once $$ e^{At} $$ is known,
 $$ \mathbf{x}(t)=e^{At}\mathbf{x}(0). $$
-The initial condition is handled at the very end by a single matrix-vector product. This is one reason the matrix exponential is so powerful in applications and computation.
+The initial condition is handled at the very end by a single matrix-vector product. This is one reason the matrix exponential is so useful in applications and computation.
 
 ## Conceptual Questions
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Trước khi chinh phục điểm kỳ dị tổng quát bằng phương pháp Frobenius, ta có một "phòng tập" hoàn hảo giải được bằng công thức đóng: **Phương trình Cauchy–Euler** $$x^2 y'' + \alpha x y' + \beta y = 0$$. Điểm kỳ dị tại $$x = 0$$ trông có vẻ đáng sợ, nhưng chỉ cần đặt nghiệm thử $$y = x^r$$ (hoặc đổi biến $$x = e^t$$), phương trình rút gọn thẳng về một phương trình đặc trưng bậc hai quen thuộc!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Cauchy–Euler
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Cauchy–Euler
 
 1. **Đối xứng co giãn (Scale Invariance)**:
    Thay $$x \to kx$$ giữ nguyên hoàn toàn cấu trúc phương trình—đó là lý do sâu xa giải thích vì sao nghiệm tự nhiên có dạng lũy thừa $$y = x^r$$.
@@ -22,12 +22,12 @@ Trước khi chinh phục điểm kỳ dị tổng quát bằng phương pháp F
    - Hai nghiệm thực phân biệt $$r_1 \neq r_2$$: $$y = c_1 x^{r_1} + c_2 x^{r_2}$$.
    - Nghiệm kép $$r_1 = r_2 = r$$: $$y = (c_1 + c_2 \ln x) x^r$$ (xuất hiện $$\ln x$$!).
    - Cặp nghiệm phức $$\lambda \pm i\mu$$: $$y = x^\lambda\big(c_1 \cos(\mu \ln x) + c_2 \sin(\mu \ln x)\big)$$.
-4. **Cầu nối sang Phương pháp Frobenius**:
+4. **Chuyển sang Phương pháp Frobenius**:
    Mọi phương trình có điểm kỳ dị chính quy tại $$x = 0$$ đều hành xử *gần giống* phương trình Euler khi $$x \to 0$$!
 
 ## Mục tiêu
 
-Bài học này giúp sinh viên nhận dạng và giải phương trình Euler (hay Cauchy–Euler), xem đây là cầu nối giữa nghiệm dạng lũy thừa, phương trình chỉ số và phép đổi biến logarit. Sau bài học, sinh viên cần hiểu vì sao dạng thử $$ x^r $$ xuất hiện tự nhiên, biết phân loại ba trường hợp nghiệm và nắm được phép đổi biến đưa phương trình Euler về phương trình hệ số hằng.
+Bài học này giúp sinh viên nhận dạng và giải phương trình Euler (hay Cauchy–Euler), xem đây nối giữa nghiệm dạng lũy thừa, phương trình chỉ số và phép đổi biến logarit. Sau bài học, sinh viên cần hiểu vì sao dạng thử $$ x^r $$ xuất hiện tự nhiên, biết phân loại ba trường hợp nghiệm và nắm được phép đổi biến đưa phương trình Euler về phương trình hệ số hằng.
 
 ## Kiến thức nền
 

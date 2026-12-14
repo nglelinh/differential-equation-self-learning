@@ -12,7 +12,7 @@ lesson_type: required
 
 Nếu phóng to một đường cong trơn bất kỳ dưới kính hiển vi, nó trông gần như một đoạn thẳng. Ý tưởng **tuyến tính hóa (linearization)** làm điều hệt như vậy cho hệ phương trình vi phân phi tuyến: phóng to cực gần một **điểm cân bằng** $$(x^*, y^*)$$ để thay thế hệ phi tuyến rắc rối bằng một hệ tuyến tính ma trận Jacobian $$J(x^*, y^*)$$ giải được trọn vẹn bằng đại số tuyến tính!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Điểm Cân bằng & Tuyến tính hóa
+## Kiến thức cần nhớ: Bốn phần chính của Điểm Cân bằng & Tuyến tính hóa
 
 1. **Điểm cân bằng (Equilibrium / Fixed Point)**:
    Nghiệm đại số của hệ $$f(x^*, y^*) = 0$$ và $$g(x^*, y^*) = 0$$—nơi vận tốc triệt tiêu hoàn toàn.
@@ -302,7 +302,7 @@ trong đó $$ \mathbf{u}=\mathbf{x}-\mathbf{x}_* $$.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Tuyến tính hóa hoạt động như một kính lúp cục bộ, cho thấy hình dạng của hệ ở rất gần điểm cân bằng. Một sai lầm phổ biến là suy rộng kết luận cục bộ thành kết luận toàn cục. Khi điểm cân bằng là hyperbolic, tuyến tính hóa đáng tin cậy; khi không hyperbolic, cần áp dụng các phương pháp phi tuyến sâu hơn. Bài học này đóng vai trò cầu nối trực tiếp từ hệ tuyến tính sang động lực học phi tuyến.
+Tuyến tính hóa hoạt động như một kính lúp cục bộ, cho thấy hình dạng của hệ ở rất gần điểm cân bằng. Một sai lầm phổ biến là suy rộng kết luận cục bộ thành kết luận toàn cục. Khi điểm cân bằng là hyperbolic, tuyến tính hóa đáng tin cậy; khi không hyperbolic, cần áp dụng các phương pháp phi tuyến sâu hơn. Bài học này đóng vai trò liên kết trực tiếp từ hệ tuyến tính sang động lực học phi tuyến.
 
 ### 3. Trực quan hóa bằng Python
 

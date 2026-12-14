@@ -14,7 +14,7 @@ Just as a single scalar second-order homogeneous ODE has a 2-dimensional vector 
 
 ## Key ideas: Fundamental Matrices and Liouville's Volume Law
 
-Four matrix-calculus pillars organize all linear systems theory:
+Four matrix-calculus main parts organize all linear systems theory:
 
 1. **Matrix Differentiation and Superposition:** Differentiating a matrix entrywise obeys the product rule $$(AB)' = A'B + AB'$$ (preserving order!). If $$\mathbf{x}^{(1)}, \dots, \mathbf{x}^{(n)}$$ solve $$\mathbf{x}' = A(t)\mathbf{x}$$, then $$\Psi(t) = [\mathbf{x}^{(1)}(t)\;\cdots\;\mathbf{x}^{(n)}(t)]$$ satisfies the matrix ODE $$\Psi'(t) = A(t)\Psi(t)$$.
 2. **Wronskian and Liouville's Formula (Abel's Matrix Generalization):** The determinant $$W(t) = \det\Psi(t)$$ measures the signed $$n$$-dimensional volume of the parallelepiped spanned by the columns and satisfies

@@ -184,7 +184,7 @@ $$ u_x(0,t)=0 \quad \text{or} \quad u_x(L,t)=0. $$
 
 ### 2. Additional Intuition and Connections
 
-Boundary conditions determine the mode basis, not just a few constants. A common pitfall is to use the wrong sine-cosine basis because the physical meaning of the boundary has been ignored. This lesson is a direct bridge between Fourier series and PDE.
+Boundary conditions determine the mode basis, not just a few constants. A common pitfall is to use the wrong sine-cosine basis because the physical meaning of the boundary has been ignored. This lesson is a direct link between Fourier series and PDE.
 
 ### 3. Python Visualization
 

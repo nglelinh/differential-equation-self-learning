@@ -14,7 +14,7 @@ lesson_type: required
 
 Mỗi chiếc tụ điện trên bo mạch chủ, lồng Faraday chống sét cho máy bay hay ống cáp đồng trục dẫn tín hiệu Internet đều được thiết kế bằng chính những công cụ bạn vừa học trong Chương 11. Khi điện tích đứng yên, trường tĩnh điện $$\mathbf{E}$$ hoàn toàn không xoáy ($$\nabla \times \mathbf{E} = \mathbf{0}$$), nên mọi thông tin của trường vector 3 chiều thu gọn vào một hàm thế vô hướng duy nhất $$\varphi$$ thỏa mãn phương trình Poisson $$-\Delta \varphi = \rho / \varepsilon_0$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột kết nối PDE Elliptic với Tĩnh điện học
+## Kiến thức cần nhớ: Bốn phần chính kết nối PDE Elliptic với Tĩnh điện học
 
 1. **Từ Định luật Gauss đến Phương trình Poisson & Laplace**:
    Kết hợp $$\mathbf{E} = -\nabla \varphi$$ với $$\nabla \cdot \mathbf{E} = \rho / \varepsilon_0$$ cho ra $$-\Delta \varphi = \rho / \varepsilon_0$$ (Poisson) trong vùng có điện tích và $$\Delta \varphi = 0$$ (Laplace) trong không gian điện môi trống.
@@ -156,7 +156,7 @@ Một điện tích điểm đặt gần mặt phẳng dẫn điện có thể �
 
 ### Hỗ trợ sinh viên còn gặp khó khăn
 
-Nên tập trung vào ba công thức cốt lõi:
+Nên tập trung vào ba công thức chính:
 
 $$
 \Delta V=-\rho/\varepsilon_0,\qquad \mathbf E=-\nabla V,

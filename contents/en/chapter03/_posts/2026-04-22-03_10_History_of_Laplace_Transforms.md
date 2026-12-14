@@ -56,7 +56,7 @@ Integral transforms became powerful when mathematicians realized that differenti
 4. **Solving IVPs with transforms.** Heaviside and later Carson showed how operational methods could solve forced linear systems almost mechanically. This dramatically changed engineering practice.
 5. **Step functions and discontinuous forcing.** Heaviside's own notation and circuit problems made piecewise inputs mathematically urgent. The unit step function is therefore both an analytical device and an engineering artifact.
 6. **Impulse functions and the delta distribution.** Dirac's delta in 1926 gave a compact language for impulsive forcing. Later distribution theory justified and extended that viewpoint rigorously.
-7. **Convolution theorem.** The link between products of transforms and convolutions in time helped unify forcing, memory, and impulse response. It became a cornerstone of system theory.
+7. **Convolution theorem.** The link between products of transforms and convolutions in time helped unify forcing, memory, and impulse response. It became a basis of system theory.
 8. **Transfer functions and systems.** From Maxwell and Heaviside to Nyquist and Bode, transform methods turned differential equations into frequency-domain design tools. This is one of the clearest examples of pure analysis reshaping technology.
 
 ## Landmark Works and Events

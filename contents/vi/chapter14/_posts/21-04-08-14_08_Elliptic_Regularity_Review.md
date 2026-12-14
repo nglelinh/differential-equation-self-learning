@@ -14,7 +14,7 @@ lesson_type: optional
 
 Ở Chương 12, để chứng minh một nghiệm yếu của PDE elliptic hệ số biến thiên thực sự trơn $$C^\infty$$, ta phải xoay xở với các thương sai phân (difference quotients), hàm cắt và ước lượng năng lượng dài nhiều trang giấy. Đến Chương 14, toàn bộ chứng minh ấy bỗng thu gọn lại thành **đúng 3 dòng đại số thần kỳ** nhờ Parametrix của $$\Psi$$DO! Bài học này nhìn lại Định lý Tính Chính quy Elliptic từ đỉnh cao của lý thuyết toán tử giả vi phân.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Chứng minh Tính Chính quy Elliptic bằng $$\Psi$$DO
+## Kiến thức cần nhớ: Bốn phần chính của Chứng minh Tính Chính quy Elliptic bằng $$\Psi$$DO
 
 1. **Chứng minh 3 dòng qua Parametrix $$Q \in \Psi^{-m}$$**:
    Từ $$Pu = f \in H^s$$, dựng parametrix $$Q \in \Psi^{-m}$$ thỏa mãn $$QP = I + R$$ ($$R \in \Psi^{-\infty}$$). Nhân trái hai vế với $$Q$$: $$u = Qf - Ru$$. Vì $$Qf \in H^{s+m}$$ và $$Ru \in C^\infty$$, lập tức suy ra $$u \in H^{s+m}$$!
@@ -24,7 +24,7 @@ lesson_type: optional
    Từ $$u = Qf - Ru$$ và tính bị chặn $$\Psi^k: H^r \to H^{r-k}$$, ta thu được ngay bất đẳng thức vàng:
    $$\|u\|_{H^{s+m}} \le C\big(\|Pu\|_{H^s} + \|u\|_{H^s}\big),$$
    khẳng định chuẩn bậc cao của nghiệm được khống chế chặt bởi vế phải và chuẩn bậc thấp!
-4. **Cầu nối sang Bước nhảy Chương 15 (Tính Chính quy Vi địa phương)**:
+4. **Chuyển sang Bước nhảy Chương 15 (Tính Chính quy Vi địa phương)**:
    Thay vì đòi hỏi $$p_m(x, \xi) \neq 0$$ cho *mọi* hướng $$\xi$$, điều gì xảy ra nếu nó chỉ khác $0$ theo một *vài* hướng $$\xi_0$$? Ta vẫn dựng được parametrix *theo đúng hướng ấy*—đó chính là cửa ngõ mở ra **Phân tích Vi địa phương** ở Chương 15!
 
 ## Mục tiêu
@@ -204,7 +204,7 @@ $$ u=Qf-Ru. $$
 
 ## Ghi nhớ nhanh
 
-Tính chính quy elliptic dưới góc nhìn phép tính giả vi phân có thể gói gọn trong một ý tưởng: toán tử elliptic có parametrix bậc âm, nên nghiệm thu được bằng cách áp một toán tử nâng bậc trơn lên dữ liệu nguồn cộng với một phần dư làm trơn vô hạn.
+Tính chính quy elliptic dưới cách nhìn phép tính giả vi phân có thể gói gọn trong một ý tưởng: toán tử elliptic có parametrix bậc âm, nên nghiệm thu được bằng cách áp một toán tử nâng bậc trơn lên dữ liệu nguồn cộng với một phần dư làm trơn vô hạn.
 
 ---
 
@@ -222,7 +222,7 @@ Trong nhiều mô hình tái tạo ảnh, ta cần giải một phương trình 
 
 Tính chính quy elliptic là nền tảng để khảo sát nhân nhiệt (heat kernel), toán tử resolvent và phân bố trị riêng của toán tử elliptic. Vì thế, định lý chính quy không chỉ khẳng định độ trơn của nghiệm mà còn mở đường sang lý thuyết phổ, công thức vết và hình học vi phân hiện đại.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Điểm nổi bật của bài tổng kết này là một định lý giải tích sâu lại được cô đọng trong biểu thức ngắn gọn $$ u = Qf - Ru $$, nơi toàn bộ cơ chế chính quy nằm ở việc $$ Q $$ có bậc âm còn $$ R $$ là toán tử làm trơn. Thay vì là tập hợp các kỹ thuật rời rạc cho từng phương trình, phép tính giả vi phân cho thấy tính chính quy elliptic là một cơ chế thống nhất.
 
@@ -269,7 +269,7 @@ Giữ trọng tâm ở nhận định chính: toán tử bậc âm làm tăng đ
 
 ### Mức sau đại học (Graduate)
 
-Đi sâu vào tính chất ánh xạ Sobolev, tính chính quy cục bộ so với toàn cục, điều kiện biên, lý thuyết Fredholm và cầu nối sang lý thuyết elliptic vi địa phương ở Chương 15.
+Đi sâu vào tính chất ánh xạ Sobolev, tính chính quy cục bộ so với toàn cục, điều kiện biên, lý thuyết Fredholm và chuyển sang lý thuyết elliptic vi địa phương ở Chương 15.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

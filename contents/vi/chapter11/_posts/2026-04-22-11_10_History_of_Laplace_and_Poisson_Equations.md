@@ -15,7 +15,7 @@ Câu chuyện của Chương 11 bắt đầu không phải trong phòng thí ngh
 
 1. **Laplace (1782–1785) — Cơ học thiên thể và Hàm điều hòa cầu**:
    Chuyển bài toán lực hấp dẫn vector thành bài toán thế vô hướng thỏa mãn $$\Delta \Phi = 0$$ trong không gian trống, đồng thời phát minh khai triển theo hàm điều hòa cầu.
-2. **Poisson (1813) — Phương trình có nguồn và Cầu nối Vật lý**:
+2. **Poisson (1813) — Phương trình có nguồn và Liên kết Vật lý**:
    Sửa lỗi giả thiết $$\Delta \Phi = 0$$ bên trong vật thể có mật độ $$\rho \neq 0$$, mở đường cho phương trình Poisson thống trị cả hấp dẫn, tĩnh điện học ($$-\Delta \varphi = \rho/\varepsilon_0$$) lẫn truyền nhiệt dừng.
 3. **George Green (1828) — Công thức Green và Hàm Green**:
    Một thợ xay bột tự học ở Nottingham đã công bố chuyên khảo *An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism*, biến bài toán biên elliptic thành phép tích chập với đáp ứng nguồn điểm.
@@ -73,14 +73,14 @@ Có thể hình dung Green bên cối xay gió ở Nottingham khi ông xét mộ
 8. **Dòng chảy chất lưu.** Lý thuyết dòng chảy thế gắn hàm điều hòa với chuyển động không nén được và không xoáy, mở ra một lĩnh vực ứng dụng lớn khác bên cạnh tĩnh điện.
 
 ## Những cảnh đáng nhớ
-Công trình của Laplace trong cơ học thiên thể đặt nền móng cho lý thuyết thế cổ điển: thay vì chỉ mô tả lực hút tác dụng từ xa, trường hấp dẫn và thế năng được biểu diễn thông qua một phương trình cân bằng trong không gian. Poisson tiếp tục mở rộng phương trình ấy bằng cách đưa vào số hạng nguồn, giúp mật độ khối lượng hoặc điện tích xuất hiện tường minh thay vì chỉ xét miền không nguồn.
+Công trình của Laplace trong cơ học thiên thể làm cơ sở cho lý thuyết thế cổ điển: thay vì chỉ mô tả lực hút tác dụng từ xa, trường hấp dẫn và thế năng được biểu diễn thông qua một phương trình cân bằng trong không gian. Poisson tiếp tục mở rộng phương trình ấy bằng cách đưa vào số hạng nguồn, giúp mật độ khối lượng hoặc điện tích xuất hiện tường minh thay vì chỉ xét miền không nguồn.
 
 Bước tiến tiếp theo là nghiên cứu vai trò của biên và tính tồn tại nghiệm. Gauss và Green đưa vào các đồng nhất thức tích phân và phương pháp biên, chứng tỏ giá trị nghiệm bên trong miền có thể được tính từ dữ liệu trên bề mặt. Trong thế kỷ XIX, nguyên lý Dirichlet định hình lại bài toán tồn tại khi chuyển việc tìm hàm điều hòa thành bài toán cực tiểu hóa năng lượng. Sau đó, Maxwell và Kelvin phát triển sâu lý thuyết thế trong vật lý, đưa cặp phương trình Laplace–Poisson thành ngôn ngữ chung cho điện, từ và nhiều trường cân bằng khác.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 11 có ý nghĩa quan trọng về mặt lịch sử vì nó chuyển khái niệm trạng thái cân bằng sang ngôn ngữ hình học. Nghiệm không chỉ chịu ràng buộc bởi các phương trình vi phân cục bộ mà còn bởi cấu trúc biên toàn cục và những tính chất định tính chặt chẽ.
 
-Góc nhìn này cũng giải thích vì sao PDE elliptic mang đặc trưng khác hẳn phương trình nhiệt và phương trình sóng. Thay vì mô tả quá trình tiến hóa hay lan truyền theo thời gian, ý tưởng chi phối ở đây là sự tương thích trên toàn bộ miền không gian.
+Cách nhìn này cũng giải thích vì sao PDE elliptic mang đặc trưng khác hẳn phương trình nhiệt và phương trình sóng. Thay vì mô tả quá trình tiến hóa hay lan truyền theo thời gian, ý tưởng chi phối ở đây là sự tương thích trên toàn bộ miền không gian.
 
 ## Câu hỏi thảo luận
 1. Vì sao lý thuyết thế trở thành điểm gặp gỡ hiệu quả giữa vật lý và giải tích?
@@ -94,7 +94,7 @@ Góc nhìn này cũng giải thích vì sao PDE elliptic mang đặc trưng khá
 
 ## Tóm tắt kiến thức toán học
 - Phương trình Laplace và phương trình Poisson bắt nguồn từ cơ học thiên thể, tĩnh điện, dòng chảy thế và các bài toán trạng thái cân bằng.
-- Ý tưởng cốt lõi là phân bố nguồn và điều kiện biên cùng xác định cấu trúc của nghiệm trên toàn miền.
+- Ý chính là phân bố nguồn và điều kiện biên cùng xác định cấu trúc của nghiệm trên toàn miền.
 - Ví dụ trung tâm là phương trình $$\Delta u = 0$$ trong miền không có nguồn, cho thấy nghiệm điều hòa bên trong miền bị chi phối bởi dữ liệu trên biên.
 
 ## Tài liệu tham khảo

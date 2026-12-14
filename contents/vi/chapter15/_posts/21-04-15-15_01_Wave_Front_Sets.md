@@ -14,7 +14,7 @@ lesson_type: required
 
 Hãy tưởng tượng bạn đứng trên một cánh đồng phẳng có một rãnh nứt kéo dài theo hướng Bắc–Nam. Nếu bạn đi dọc theo hướng Bắc–Nam, mặt đất phẳng lì trơn tru; nhưng nếu bạn bước ngang hướng Đông–Tây băng qua rãnh, bạn lập tức vấp phải bước nhảy! **Tập Mặt sóng $$\operatorname{WF}(u)$$ (Wave Front Set)** của Lars Hörmander nắm bắt chính xác trực giác ấy: nó không chỉ đánh dấu vị trí rãnh nứt $$x$$, mà còn chỉ rõ **hướng tần số $$\xi$$ nào bị vấp kỳ dị**—một bước nâng cấp vĩ đại biến không gian vị trí thành không gian pha $$T^*\mathbb{R}^n \setminus 0$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Tập Mặt sóng $$\operatorname{WF}(u)$$
+## Kiến thức cần nhớ: Bốn phần chính của Tập Mặt sóng $$\operatorname{WF}(u)$$
 
 1. **Định nghĩa Chặt chẽ trên $$T^*\mathbb{R}^n \setminus 0$$**:
    Điểm $$(x_0, \xi_0) \notin \operatorname{WF}(u)$$ khi và chỉ khi tồn tại hàm cắt $$\phi \in C_c^\infty$$ ($$\phi(x_0) \neq 0$$) và một hình nón mở $$\Gamma$$ chứa $$\xi_0$$ sao cho $$|\widehat{\phi u}(\xi)| \le C_N (1 + |\xi|)^{-N}$$ với mọi $$N$$ và mọi $$\xi \in \Gamma$$.
@@ -216,7 +216,7 @@ Xét ảnh nhị phân có nửa trái màu đen, nửa phải màu trắng vớ
 
 ## Ghi nhớ nhanh
 
-Tập mặt sóng là công cụ mô tả kỳ dị tinh tế hơn giá kỳ dị: nó cho biết cả vị trí lẫn hướng tần số của tính không trơn, tạo nền tảng mở đầu và cốt lõi cho giải tích vi địa phương.
+Tập mặt sóng là công cụ mô tả kỳ dị tinh tế hơn giá kỳ dị: nó cho biết cả vị trí lẫn hướng tần số của tính không trơn, tạo nền tảng mở đầu và chính cho giải tích vi địa phương.
 
 ---
 
@@ -254,7 +254,7 @@ Trong phòng hòa nhạc, các xung âm thanh sắc nét phản xạ và nhiễu
 
 ---
 
-## Trực giác sâu hơn: Tại sao hướng lại quan trọng?
+## Trực giác hơn: Tại sao hướng lại quan trọng?
 
 Một hiểu nhầm phổ biến là chỉ cần biết vị trí không trơn là đủ. Xét hai phân phối trên $$ \mathbb{R}^2 $$:
 - $$ u_1(x_1, x_2) = H(x_1) $$ (hàm bước theo $$ x_1 $$)
@@ -272,7 +272,7 @@ Dưới tác động của một PDE hyperbolic, hai kỳ dị này sẽ lan tru
 
 ## Trực quan hóa bằng Python
 
-Đoạn mã dưới đây minh họa ba ví dụ cốt lõi của tập mặt sóng: hàm trơn, phân phối delta Dirac và hàm bước. Với mỗi trường hợp, ta tính và hiển thị phổ Fourier sau khi cắt cục bộ để quan sát sự suy giảm theo từng hướng.
+Đoạn mã dưới đây minh họa ba ví dụ phần chính của tập mặt sóng: hàm trơn, phân phối delta Dirac và hàm bước. Với mỗi trường hợp, ta tính và hiển thị phổ Fourier sau khi cắt cục bộ để quan sát sự suy giảm theo từng hướng.
 
 ```python
 import numpy as np

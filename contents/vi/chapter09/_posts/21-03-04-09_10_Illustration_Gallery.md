@@ -27,7 +27,7 @@ Việc đối chiếu liên tục giữa công thức và hình ảnh giúp nắ
 
 ## Cách Sử Dụng Bài Này
 
-Nên xem bộ minh họa theo đúng thứ tự các bài học trong chương. Sau mỗi hình, hãy đối chiếu lại bài học tương ứng để nhận diện ý tưởng toán học nào đang được thể hiện: định luật bảo toàn, phân rã phổ, lựa chọn mode theo điều kiện biên, chuẩn hóa bài toán không thuần nhất, phép tích chập, kiểm soát định tính hay điều kiện ổn định số. Nhờ vậy, bộ minh họa trở thành cầu nối giữa công thức ký hiệu và ý nghĩa vật lý.
+Nên xem bộ minh họa theo đúng thứ tự các bài học trong chương. Sau mỗi hình, hãy đối chiếu lại bài học tương ứng để nhận diện ý tưởng toán học nào đang được thể hiện: định luật bảo toàn, phân rã phổ, lựa chọn mode theo điều kiện biên, chuẩn hóa bài toán không thuần nhất, phép tích chập, kiểm soát định tính hay điều kiện ổn định số. Nhờ vậy, bộ minh họa trở thành liên kết giữa công thức ký hiệu và ý nghĩa vật lý.
 
 Trang này cũng thuận tiện để ôn tập trước khi chuyển sang Chương 10 và Chương 11, vì nhiều cấu trúc phương pháp từ phương trình nhiệt sẽ tiếp tục được dùng cho phương trình sóng và phương trình elliptic.
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Hàm số nào có đạo hàm tỷ lệ với chính nó? Chỉ có hàm mũ $$e^{rt}$$! Chính phép thử giản dị ấy của Euler đã biến phương trình vi phân cấp hai hệ số hằng $$ay'' + by' + cy = 0$$ thành một phương trình bậc hai quen thuộc từ trung học $$ar^2 + br + c = 0$$. Khi biệt thức $$\Delta \ge 0$$, bài học này giải mã trọn vẹn hai kịch bản nghiệm thực phân biệt và nghiệm thực kép—từ mạch tiêu tán năng lượng đến bộ giảm xóc tắt dần tới hạn.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hệ số Hằng Nghiệm Thực
+## Kiến thức cần nhớ: Bốn phần chính của Hệ số Hằng Nghiệm Thực
 
 1. **Phương trình đặc trưng $$ar^2 + br + c = 0$$**:
    Thay $$y = e^{rt}$$ vào $$ay'' + by' + cy = 0$$ cho $$e^{rt}(ar^2 + br + c) = 0$$; vì $$e^{rt} > 0$$, toàn bộ bài toán vi phân quy về tìm nghiệm đa thức bậc hai.
@@ -144,7 +144,7 @@ Cả hai thành phần đều suy giảm về 0, nên hệ ổn định theo ngh
 
 ## Chiến lược giảng dạy tương tác
 - Cho sinh viên dự đoán hình dạng đồ thị từ nghiệm đặc trưng trước khi giải chi tiết.
-- Yêu cầu lớp so sánh một bài có nghiệm thực phân biệt với một bài có nghiệm kép và diễn đạt bằng lời điểm khác biệt cốt lõi.
+- Yêu cầu lớp so sánh một bài có nghiệm thực phân biệt với một bài có nghiệm kép và diễn đạt bằng lời điểm khác biệt chính.
 - Cho sinh viên làm nhanh bài tập ghép cặp giữa phương trình đặc trưng và dạng nghiệm tương ứng.
 - Đặt câu hỏi: "Nếu một nghiệm đặc trưng âm và một nghiệm dương, điều gì xảy ra khi $$ t $$ lớn?"
 
@@ -156,7 +156,7 @@ Nên cho sinh viên làm theo quy trình bốn bước cố định: viết phư
 Yêu cầu sinh viên chứng minh trực tiếp rằng $$ te^{rt} $$ là nghiệm khi $$ r $$ là nghiệm kép, hoặc liên hệ bội của nghiệm đặc trưng với số nghiệm độc lập tuyến tính cần xây dựng.
 
 ## Tóm tắt dễ nhớ
-Với ODE cấp hai hệ số hằng thuần nhất, bước mấu chốt là thử $$ e^{rt} $$ để chuyển về phương trình đặc trưng. Hai nghiệm thực phân biệt cho hai thành phần hàm mũ độc lập; nghiệm kép cho dạng $$ \left(c_1+c_2t\right)e^{rt} $$. Dấu của nghiệm đặc trưng cho biết hệ tăng trưởng hay suy giảm.
+Với ODE cấp hai hệ số hằng thuần nhất, bước Điểm chính là thử $$ e^{rt} $$ để chuyển về phương trình đặc trưng. Hai nghiệm thực phân biệt cho hai thành phần hàm mũ độc lập; nghiệm kép cho dạng $$ \left(c_1+c_2t\right)e^{rt} $$. Dấu của nghiệm đặc trưng cho biết hệ tăng trưởng hay suy giảm.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

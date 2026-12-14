@@ -26,7 +26,7 @@ Vào cuối thập niên 1960, hai trường phái toán học độc lập ở 
 Bài học này lần theo quá trình hình thành và phát triển của giải tích vi địa phương từ quang học hình học và các phương pháp Fourier đến tập mặt sóng (wave front set), toán tử tích phân Fourier, giải tích bán cổ điển, bài toán ngược và các hướng nghiên cứu hiện đại. Qua đó, người học thấy Chương 15 đánh dấu bước chuyển khi lý thuyết PDE không chỉ xác định vị trí của điểm kỳ dị mà còn theo dõi cách điểm kỳ dị lan truyền.
 
 ## Kiến thức nền
-Người học nên nắm các khái niệm cốt lõi của Chương 15, gồm tập mặt sóng, sự lan truyền điểm kỳ dị, toán tử tích phân Fourier, giải tích bán cổ điển, tiệm cận phổ, bài toán ngược, các liên hệ với cơ học lượng tử và lý thuyết elliptic vi địa phương.
+Người học nên nắm các khái niệm phần chính của Chương 15, gồm tập mặt sóng, sự lan truyền điểm kỳ dị, toán tử tích phân Fourier, giải tích bán cổ điển, tiệm cận phổ, bài toán ngược, các liên hệ với cơ học lượng tử và lý thuyết elliptic vi địa phương.
 
 ## Câu chuyện mở màn
 Tại Lund vào cuối thập niên 1960, Lars Hörmander theo đuổi một câu hỏi mà lý thuyết phân bố cổ điển chưa trả lời đầy đủ: khi nghiệm của một PDE có điểm kỳ dị, điểm kỳ dị đó không chỉ nằm tại một vị trí mà còn gắn với những hướng tần số nào, và nó di chuyển theo quy luật gì? Chỉ biết giá kỳ dị (singular support) là chưa đủ nếu ta muốn phân tích phản xạ sóng, quang học hình học, bài toán ngược hay hành vi ở tần số cao.

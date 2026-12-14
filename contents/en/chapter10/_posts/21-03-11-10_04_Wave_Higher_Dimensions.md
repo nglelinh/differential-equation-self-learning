@@ -49,7 +49,7 @@ Students should know the one-dimensional wave equation, d'Alembert's formula con
 
 ![Wave equation in higher dimensions]({{ site.imgurl }}/chapter_img/chapter10/04_wave_higher_dimensions.svg)
 
-Waves in one dimension already show propagation, superposition, and finite speed. In higher dimensions, the same basic PDE ideas remain, but geometry becomes far more important. Disturbances may spread in circles, spheres, or domain-dependent patterns, and symmetry now plays a central role in choosing coordinates and methods.
+Waves in one dimension already show propagation, superposition, and finite speed. In higher dimensions, the same basic PDE ideas remain, but geometry becomes far more important. Disturbances may spread in circles, spheres, or domain-dependent patterns, and symmetry now is important in choosing coordinates and methods.
 
 This lesson is where students begin to see that PDEs are deeply shaped by geometry. The underlying equation may look similar, but the spatial setting changes everything about the natural solution structure.
 

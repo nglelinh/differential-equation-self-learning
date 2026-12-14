@@ -22,7 +22,7 @@ Students should know partial derivatives, basic boundary conditions, and the ide
 
 ## Key ideas: Foundations of Harmonic Equilibrium
 
-To appreciate why $$\Delta u = 0$$ behaves so differently from time-evolution PDEs, anchor your intuition in four connected mathematical pillars:
+To appreciate why $$\Delta u = 0$$ behaves so differently from time-evolution PDEs, anchor your intuition in four connected mathematical main parts:
 
 1. **Divergence, Flux, and Conservation Laws (Vector Calculus):** In steady-state physics, the flux $$\mathbf{J} = -k\nabla u$$ satisfies $$\nabla \cdot \mathbf{J} = 0$$ in any source-free region. The Laplacian $$\Delta u = \nabla \cdot (\nabla u)$$ measures the net outward flux of the gradient; setting it to zero declares that inflow and outflow balance identically at every infinitesimal control volume.
 2. **Dirichlet Energy and Calculus of Variations:** Harmonic functions are the critical points (in fact, unique minimizers) of the Dirichlet energy $$E[u] = \frac{1}{2}\int_\Omega \vert \nabla u\vert ^2\,dx$$ among all functions matching prescribed boundary data. Equilibrium is literally the path of least total gradient tension.
@@ -108,7 +108,7 @@ The equation belongs naturally to a boundary-value setting rather than an initia
 
 ### Worked example: Verifying Harmonicity, Zero Net Flux, and Dirichlet Energy
 
-Let us test all three pillars of Laplace's equation—pointwise vanishing Laplacian, zero net boundary flux, and finite Dirichlet energy—on the canonical saddle function $$u(x,y) = x^2 - y^2$$ over the unit disk $$B_1 = \{(x,y) : x^2 + y^2 < 1\}$$.
+Let us test all three main parts of Laplace's equation—pointwise vanishing Laplacian, zero net boundary flux, and finite Dirichlet energy—on the canonical saddle function $$u(x,y) = x^2 - y^2$$ over the unit disk $$B_1 = \{(x,y) : x^2 + y^2 < 1\}$$.
 
 1. **Check the PDE directly:** Compute the pure second partial derivatives:
    $$u_x = 2x \implies u_{xx} = 2, \qquad u_y = -2y \implies u_{yy} = -2.$$

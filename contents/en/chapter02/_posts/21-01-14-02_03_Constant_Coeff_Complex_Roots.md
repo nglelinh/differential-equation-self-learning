@@ -103,7 +103,7 @@ Check for negative discriminant to recognize complex roots.
 This is an intermediate step, not the final destination.
 
 ### Step 3: Use Euler's formula to convert to real solution
-This is the important bridge between algebra and geometry.
+This is the important link between algebra and geometry.
 
 ### Step 4: Interpret the real and imaginary parts
 The real part controls amplitude, the imaginary part controls frequency.

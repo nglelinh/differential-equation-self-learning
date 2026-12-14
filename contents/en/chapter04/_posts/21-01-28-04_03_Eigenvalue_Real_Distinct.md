@@ -260,7 +260,7 @@ with two distinct real eigenvalues.
 - Model:
 $$ \lambda_1>0,\qquad \lambda_2<0. $$
 - Assumptions and limitations: Linear or linearized setting.
-- Interpretation: The saddle is crucial because it attracts in one direction and repels in another.
+- Interpretation: The saddle is important because it attracts in one direction and repels in another.
 
 #### Two-speed transient response
 - Problem: An engineering system has two different time scales.

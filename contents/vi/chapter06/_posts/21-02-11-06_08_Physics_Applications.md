@@ -75,13 +75,13 @@ Quy trình giải tổng quát gồm năm bước:
 4. Giải từng phương trình vi phân thường bằng họ hàm riêng thích hợp.
 5. Áp đặt điều kiện biên để xác định phổ trị riêng rời rạc và tổ hợp các chế độ riêng thành nghiệm tổng quát.
 
-Quy trình này là cầu nối trực tiếp giữa PDE, ODE, hàm đặc biệt và vật lý toán.
+Quy trình này là liên kết trực tiếp giữa PDE, ODE, hàm đặc biệt và vật lý toán.
 
 ## Những ngộ nhận thường gặp
 
 - "Hàm đặc biệt chỉ là bước kỹ thuật phụ sau khi tách biến." Sai. Chúng biểu diễn trực tiếp hình dạng vật lý của các chế độ dao động hay phân bố trường.
 - "Điều kiện biên chỉ dùng để tìm hằng số tích phân." Không đúng. Trong nhiều bài toán, điều kiện biên còn quyết định cả tập trị riêng cho phép.
-- "Chỉ cần nhớ công thức nghiệm cuối cùng." Chưa đủ; điều cốt lõi là hiểu đường đi từ đối xứng hình học đến họ hàm đặc biệt.
+- "Chỉ cần nhớ công thức nghiệm cuối cùng." Chưa đủ; điều chính là hiểu đường đi từ đối xứng hình học đến họ hàm đặc biệt.
 - "Bessel và Legendre là hai chủ đề hoàn toàn tách biệt." Sai. Cả hai đều là biểu hiện của cùng một nguyên lý phổ trên hai hình học khác nhau.
 
 ## Tiến trình học tập đề xuất
@@ -148,7 +148,7 @@ Dây đàn dẫn đến chuỗi Fourier; màng tròn dẫn đến hàm Bessel; m
 
 1. Vì sao cùng một phương trình vật lý nhưng đặt trên các miền có hình học khác nhau lại dẫn đến những họ hàm đặc biệt khác nhau?
 2. Điều kiện biên ảnh hưởng như thế nào đến việc xác định các chế độ riêng khả dĩ của hệ?
-3. Vì sao tiếp cận hàm đặc biệt theo góc nhìn "chế độ riêng của hình học" hiệu quả hơn việc học thuộc từng công thức riêng lẻ?
+3. Vì sao tiếp cận hàm đặc biệt theo cách nhìn "chế độ riêng của hình học" hiệu quả hơn việc học thuộc từng công thức riêng lẻ?
 
 ## Bài toán ứng dụng
 
@@ -175,7 +175,7 @@ Có thể yêu cầu sinh viên đặt các bài toán vật lý trên vào khu�
 
 ## Tóm tắt dễ nhớ
 
-Mạch tư duy cốt lõi của chương là: hình học xác định hệ tọa độ, phép tách biến dẫn đến ODE đặc biệt, ODE đặc biệt sinh ra họ hàm riêng và điều kiện biên chọn ra các chế độ vật lý khả dĩ. Các họ Bessel, Legendre, Hermite và Chebyshev đều là biểu hiện cụ thể của cấu trúc hình học và phổ toán tử.
+Mạch tư duy phần chính của chương là: hình học xác định hệ tọa độ, phép tách biến dẫn đến ODE đặc biệt, ODE đặc biệt sinh ra họ hàm riêng và điều kiện biên chọn ra các chế độ vật lý khả dĩ. Các họ Bessel, Legendre, Hermite và Chebyshev đều là biểu hiện cụ thể của cấu trúc hình học và phổ toán tử.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

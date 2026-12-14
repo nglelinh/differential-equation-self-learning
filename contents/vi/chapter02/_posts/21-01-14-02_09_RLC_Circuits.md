@@ -12,7 +12,7 @@ lesson_type: required
 
 Mỗi khi bạn xoay núm dò đài radio hoặc khi điện thoại lọc lấy đúng băng tần Wi-Fi giữa hàng trăm tín hiệu nhiễu trong không khí, bên trong thiết bị là một **mạch điện RLC** đang thực hiện phép cộng hưởng tần số! Hơn thế nữa, phương trình Kirchhoff của mạch RLC giống hệt từng ký tự với phương trình lò xo–vật nặng—biến mọi trực giác cơ học của bạn thành hiểu biết sâu sắc về kỹ thuật điện tử.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Mạch điện RLC nối tiếp
+## Kiến thức cần nhớ: Bốn phần chính của Mạch điện RLC nối tiếp
 
 1. **Định luật điện áp Kirchhoff ($$L q'' + R q' + \frac{1}{C} q = E(t)$$)**:
    Tổng độ sụt áp qua cuộn cảm ($$L i'$$), điện trở ($$R i$$) và tụ điện ($$q/C$$) bằng sức điện động nguồn $$E(t)$$, với dòng điện $$i(t) = q'(t)$$.

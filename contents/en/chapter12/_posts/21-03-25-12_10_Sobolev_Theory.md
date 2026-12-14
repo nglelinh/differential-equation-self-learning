@@ -199,7 +199,7 @@ Suppose $$ u\in H^1(\Omega) $$ where $$ \Omega\subset\mathbb{R}^2 $$ is bounded.
 
 1. Why does Sobolev embedding depend so strongly on spatial dimension rather than only on the derivative order?
 2. In what sense is compact embedding strictly stronger than continuous embedding, and why does that matter for existence proofs?
-3. Why is the trace theorem the natural bridge between weak interior solutions and boundary conditions?
+3. Why is the trace theorem the natural link between weak interior solutions and boundary conditions?
 
 ## Application Problems
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Trong thế giới thực, một cây cầu chịu gió thổi tuần hoàn hay một mạch điện cắm vào nguồn xoay chiều $$g(t)$$ đều là **phương trình không thuần nhất** $$ay'' + by' + cy = g(t)$$. Nếu vế phải $$g(t)$$ thuộc "câu lạc bộ khép kín dưới phép đạo hàm"—gồm đa thức, hàm mũ, $$\sin/\cos$$ và tích của chúng—thì **phương pháp Hệ số bất định** cho phép ta đoán chính xác hình dáng của nghiệm riêng $$y_p$$ rồi giải một hệ đại số tuyến tính nhỏ để tìm hệ số!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Hệ số Bất định
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Hệ số Bất định
 
 1. **Phạm vi áp dụng (Lớp hàm đóng dưới đạo hàm)**:
    Chỉ áp dụng khi phương trình có **hệ số hằng** và vế phải $$g(t)$$ là tổ hợp của $$t^m$$, $$e^{\alpha t}$$, $$\cos(\beta t)$$, $$\sin(\beta t)$$ (không dùng được cho $$\tan t$$, $$\ln t$$ hay $$1/t$$).
@@ -24,7 +24,7 @@ Trong thế giới thực, một cây cầu chịu gió thổi tuần hoàn hay 
    Thực chất phương pháp này tương đương với việc tác động một toán tử vi phân triệt tiêu $$g(t)$$ lên cả hai vế để đưa về phương trình thuần nhất bậc cao hơn.
 
 ## Mục tiêu
-Bài học này giúp sinh viên giải phương trình tuyến tính cấp hai không thuần nhất bằng phương pháp hệ số bất định, chọn đúng dạng nghiệm riêng thử, xử lý hiện tượng cộng hưởng bằng cách nhân thêm lũy thừa của $$ t $$, và hiểu vì sao phương pháp này chỉ áp dụng được cho những họ hàm đóng dưới phép đạo hàm.
+Bài học này giúp sinh viên giải phương trình tuyến tính cấp hai không thuần nhất bằng phương pháp hệ số bất định, chọn dạng nghiệm riêng thử, xử lý hiện tượng cộng hưởng bằng cách nhân thêm lũy thừa của $$ t $$, và hiểu vì sao phương pháp này chỉ áp dụng được cho những họ hàm đóng dưới phép đạo hàm.
 
 ## Kiến thức nền
 Sinh viên cần nắm cách tìm nghiệm thuần nhất của phương trình hệ số hằng, nguyên lý chồng chất và kỹ năng đạo hàm đa thức, hàm mũ, hàm sin-cos. Trong bài này, việc nhận diện đúng dạng vế phải quan trọng ngang với kỹ thuật thay vào phương trình.

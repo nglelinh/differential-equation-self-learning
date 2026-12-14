@@ -14,7 +14,7 @@ lesson_type: required
 
 Với phương trình nhiệt (Chương 9), ta chứng minh tính duy nhất nghiệm bằng Nguyên lý Cực đại. Nhưng phương trình sóng **không** thỏa Nguyên lý Cực đại (hai sóng nhỏ gặp nhau có thể cộng hưởng tạo đỉnh cao gấp đôi!). Thay vào đó, vũ khí sắc bén nhất cho phương trình sóng là **Phương pháp Năng lượng (Energy Method)**: chứng minh tổng động năng + thế năng không đổi (hoặc không tăng) theo thời gian!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Năng lượng cho Phương trình Sóng
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Năng lượng cho Phương trình Sóng
 
 1. **Hàm Năng lượng của Sóng 1D**:
    $$E(t) = \frac{1}{2}\int_0^L \big(u_t^2 + c^2 u_x^2\big)\,dx \ge 0$$
@@ -106,7 +106,7 @@ Nhận diện rõ thành phần động năng (gắn với $$ u_t^2 $$) và th�
 
 ### Bước 2: Nhân PDE với $$ u_t $$
 
-Đây là phép biến đổi cốt lõi tạo ra đạo hàm toàn phần của năng lượng.
+Đây là phép biến đổi chính tạo ra đạo hàm toàn phần của năng lượng.
 
 ### Bước 3: Tích phân từng phần và phân tích số hạng biên
 

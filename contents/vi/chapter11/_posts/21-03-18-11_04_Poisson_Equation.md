@@ -14,7 +14,7 @@ lesson_type: required
 
 Nếu phương trình Laplace $$\Delta u = 0$$ mô tả một căn phòng cân bằng nhiệt không có lò sưởi hay máy lạnh bên trong, thì **Phương trình Poisson** $$-\Delta u = f$$ là lúc ta bật nguồn nhiệt phân bố $$f(x, y)$$ ngay giữa phòng—hoặc đặt điện tích mật độ $$\rho(x, y)$$ vào không gian, hay đổ tải trọng $$f$$ lên màng đàn hồi. Nhờ tính tuyến tính, bài toán phức tạp này luôn tách gọn thành hai mảnh ghép rõ ràng: tìm một nghiệm riêng chịu trách nhiệm cho nguồn $$f$$, rồi cộng thêm nghiệm điều hòa để chỉnh đúng điều kiện biên!
 
-## Kiến thức cần nhớ: Bốn trụ cột giải Phương trình Poisson $$-\Delta u = f$$
+## Kiến thức cần nhớ: Bốn phần chính giải Phương trình Poisson $$-\Delta u = f$$
 
 1. **Tách nghiệm $$u = u_p + u_h$$ (Nghiệm riêng + Nghiệm điều hòa)**:
    Tìm một hàm $$u_p$$ bất kỳ thỏa mãn $$-\Delta u_p = f$$; khi đó hiệu $$u_h = u - u_p$$ thỏa mãn phương trình Laplace thuần nhất $$\Delta u_h = 0$$ với điều kiện biên mới $$u_h|_{\partial\Omega} = g - u_p|_{\partial\Omega}$$.
@@ -127,7 +127,7 @@ Khi mật độ điện tích $$ \rho $$ khác 0 trong một vùng, điện th�
 
 $$ \Delta V=-\frac{\rho}{\varepsilon_0}. $$
 
-Đây là cầu nối trực tiếp tới phần ứng dụng tĩnh điện ở cuối chương.
+Đây là liên kết trực tiếp tới phần ứng dụng tĩnh điện ở cuối chương.
 
 ### Ví dụ 3: Truyền nhiệt ổn định có nguồn
 

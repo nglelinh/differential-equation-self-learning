@@ -160,7 +160,7 @@ Advanced students can begin thinking about Green's functions and representation 
 
 ## Summary
 
-Poisson's equation extends harmonic theory to include sources. It is the natural equilibrium model when internal generation is present, and it plays a central role in electrostatics, gravitation, heat balance, and later elliptic PDE theory.
+Poisson's equation extends harmonic theory to include sources. It is the natural equilibrium model when internal generation is present, and it is important in electrostatics, gravitation, heat balance, and later elliptic PDE theory.
 
 ## Extended: Applications, Intuition, and Visualization
 

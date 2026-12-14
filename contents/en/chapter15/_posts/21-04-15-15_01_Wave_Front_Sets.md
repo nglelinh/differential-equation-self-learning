@@ -24,7 +24,7 @@ Students should know distributions, the Fourier transform, smooth cutoff functio
 
 ## Key ideas: Geometry and Calculus of the Wave Front Set
 
-Four pillars make $$\operatorname{WF}(u)$$ the central organizing object of microlocal analysis:
+Four main parts make $$\operatorname{WF}(u)$$ the central organizing object of microlocal analysis:
 
 1. **Conic Subsets of the Punctured Cotangent Bundle $$T^*\Omega \setminus \{0\}$$:** A point $$(x_0, \xi_0)$$ ($$\xi_0 \neq 0$$) lies *outside* $$\operatorname{WF}(u)$$ iff there exists a cutoff $$\varphi \in C_c^\infty(\Omega)$$ with $$\varphi(x_0) \neq 0$$ and an open cone $$\Gamma \ni \xi_0$$ such that $$\vert \widehat{\varphi u}(\xi)\vert  \le C_N \langle\xi\rangle^{-N}$$ for all $$\xi \in \Gamma$$ and all $$N$$.
 2. **Projection onto Singular Support:** Projecting $$\operatorname{WF}(u)$$ onto the base space $$\pi(x,\xi) = x$$ recovers $$\operatorname{sing\,supp}(u)$$ exactly—so $$u \in C^\infty(\Omega) \iff \operatorname{WF}(u) = \emptyset$$.

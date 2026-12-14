@@ -146,7 +146,7 @@ ma trận có cặp trị riêng phức liên hợp với phần thực âm. Do 
 
 1. Vì sao ổn định tiệm cận là điều kiện chặt hơn ổn định Lyapunov?
 2. Vì sao điểm yên ngựa luôn không ổn định mặc dù vẫn có một hướng hút?
-3. Điểm khác biệt cốt lõi về hành vi dài hạn giữa tâm và tiêu điểm hút là gì?
+3. Điểm khác biệt chính về hành vi dài hạn giữa tâm và tiêu điểm hút là gì?
 
 ## Bài toán ứng dụng
 

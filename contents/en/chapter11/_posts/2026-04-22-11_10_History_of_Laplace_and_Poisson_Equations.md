@@ -19,7 +19,7 @@ Students should know the main analytical content of Chapter 11: separation of va
 
 ## Key ideas: Four Historical Turning Points in Potential Theory
 
-Tracing how potential theory matured from astronomy into functional analysis highlights four pivotal shifts:
+Tracing how potential theory matured from astronomy into functional analysis highlights four important shifts:
 
 1. **Laplace's Celestial Potential (1782–1799):** Replacing vector gravitational forces with a single scalar potential $$V$$ revealed that $$V$$ satisfies $$\Delta V = 0$$ outside attracting bodies, launching spherical harmonics and separation of variables in spherical coordinates.
 2. **Poisson's Interior Source Correction (1813):** Siméon Denis Poisson discovered that inside a mass distribution of density $$\rho$$, Laplace's equation acquires a right-hand side, $$\Delta V = 4\pi G\rho$$, unifying interior and exterior potential theory.

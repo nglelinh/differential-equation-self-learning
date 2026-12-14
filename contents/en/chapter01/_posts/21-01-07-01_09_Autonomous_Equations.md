@@ -104,7 +104,7 @@ Not necessarily. The sign may change on different intervals, and equilibria may 
 
 ### "The phase line is only a sketching device"
 
-False. It is a rigorous and powerful tool for qualitative analysis in one-dimensional autonomous systems.
+False. It is a rigorous and useful tool for qualitative analysis in one-dimensional autonomous systems.
 
 ## Learning Progression
 

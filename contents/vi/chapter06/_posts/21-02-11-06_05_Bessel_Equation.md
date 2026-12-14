@@ -12,7 +12,7 @@ lesson_type: required
 
 Mỗi khi bạn ném viên sỏi xuống mặt hồ phẳng lặng, gõ vào mặt trống tròn, hay dẫn sóng điện từ qua cáp quang hình trụ, phương trình vật lý tách biến trong tọa độ trụ đều dẫn về đúng một phương trình kinh điển: **Phương trình Bessel** $$x^2 y'' + x y' + (x^2 - \nu^2) y = 0$$.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình & Hàm Bessel
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình & Hàm Bessel
 
 1. **Hàm Bessel loại I ($$J_\nu(x)$$) & Hàm Bessel loại II ($$Y_\nu(x)$$)**:
    Tại điểm kỳ dị chính quy $$x = 0$$, phương trình chỉ số $$r^2 - \nu^2 = 0$$ cho $$r = \pm \nu$$. Nghiệm hữu hạn tại gốc $$x = 0$$ là $$J_\nu(x) = \sum_{m=0}^\infty \frac{(-1)^m}{m!\,\Gamma(m+\nu+1)}\left(\frac{x}{2}\right)^{2m+\nu}$$, còn $$Y_\nu(x)$$ chứa $$\ln x$$ và tiến ra $$-\infty$$ tại $$x = 0$$ (nên thường bị loại trong bài toán đĩa tròn đặc!).
@@ -81,7 +81,7 @@ Khi $$ \nu $$ không phải số nguyên, hai nghiệm độc lập tuyến tín
 
 ## Những ngộ nhận thường gặp
 
-- "Hàm Bessel chỉ là một công thức chuỗi cần học thuộc." Sai. Ý nghĩa cốt lõi nằm ở nguồn gốc đối xứng trụ và các tính chất vật lý của nó.
+- "Hàm Bessel chỉ là một công thức chuỗi cần học thuộc." Sai. Ý nghĩa chính nằm ở nguồn gốc đối xứng trụ và các tính chất vật lý của nó.
 - "Vì đồ thị giống sin–cos nên có thể thay bằng sin–cos." Không đúng; hình học tròn và hình học đoạn thẳng dẫn đến hai họ hàm riêng khác nhau.
 - "Chỉ cần biết khai triển chuỗi định nghĩa là đủ." Chưa đủ; cần nắm vai trò của điều kiện hữu hạn tại gốc và ý nghĩa trị riêng của các không điểm.
 - "Không điểm của hàm Bessel chỉ là chi tiết phụ về mặt tính toán." Sai. Các không điểm này xác định trực tiếp tần số riêng và các đường nút vật lý của bài toán biên.

@@ -25,13 +25,13 @@ Trước khi bước vào thế giới kỳ diệu của Toán tử Giả vi ph�
 
 ## Mục tiêu
 
-Bài học bổ trợ này ôn lại cầu nối khái niệm từ toán tử vi phân cổ điển sang toán tử giả vi phân. Sau bài học, sinh viên cần hiểu vì sao bộ nhân Fourier là điểm xuất phát tự nhiên, cách toán tử vi phân được mã hóa bởi ký hiệu (symbol) đa thức, vì sao tính không địa phương tất yếu xuất hiện khi vượt ra khỏi lớp toán tử vi phân, và cách trực giác elliptic dẫn đến lớp toán tử rộng hơn trong lý thuyết PDE hiện đại.
+Bài học bổ trợ này ôn lại liên kết khái niệm từ toán tử vi phân cổ điển sang toán tử giả vi phân. Sau bài học, sinh viên cần hiểu vì sao bộ nhân Fourier là điểm xuất phát tự nhiên, cách toán tử vi phân được mã hóa bởi ký hiệu (symbol) đa thức, vì sao tính không địa phương tất yếu xuất hiện khi vượt ra khỏi lớp toán tử vi phân, và cách trực giác elliptic dẫn đến lớp toán tử rộng hơn trong lý thuyết PDE hiện đại.
 
 ## Vì Sao Bài Này Cần Thiết
 
-Chương 14 thường gây khó khăn không phải vì toán tử giả vi phân có kỹ thuật quá phức tạp, mà vì người học chưa kịp tổ chức lại các kiến thức đã biết dưới cùng một góc nhìn. Trong chương trình tiêu chuẩn, đạo hàm, biến đổi Fourier, ước lượng elliptic và toán tử nghịch đảo thường được trình bày tách rời cho từng mục tiêu riêng. Lý thuyết toán tử giả vi phân bắt đầu đúng tại thời điểm các ý tưởng đó được thống nhất trong một ngôn ngữ chung.
+Chương 14 thường gây khó khăn không phải vì toán tử giả vi phân có kỹ thuật quá phức tạp, mà vì người học chưa kịp tổ chức lại các kiến thức đã biết dưới cùng một cách nhìn. Trong chương trình tiêu chuẩn, đạo hàm, biến đổi Fourier, ước lượng elliptic và toán tử nghịch đảo thường được trình bày tách rời cho từng mục tiêu riêng. Lý thuyết toán tử giả vi phân bắt đầu đúng tại thời điểm các ý tưởng đó được thống nhất trong một ngôn ngữ chung.
 
-Điểm chuyển đổi cốt lõi là: thay vì chỉ xem một toán tử như tổ hợp hữu hạn các đạo hàm trong không gian vật lý, ta khảo sát nó thông qua cách tác động lên từng tần số. Khi góc nhìn này trở nên quen thuộc, bước chuyển từ bộ nhân đa thức sang các ký hiệu tổng quát hơn diễn ra rất tự nhiên, mở ra phép tính ký hiệu (symbolic calculus).
+Điểm chuyển đổi chính là: thay vì chỉ xem một toán tử như tổ hợp hữu hạn các đạo hàm trong không gian vật lý, ta khảo sát nó thông qua cách tác động lên từng tần số. Khi cách nhìn này trở nên quen thuộc, bước chuyển từ bộ nhân đa thức sang các ký hiệu tổng quát hơn diễn ra rất tự nhiên, mở ra phép tính ký hiệu (symbolic calculus).
 
 ## Kiến thức nền
 
@@ -79,7 +79,7 @@ $$
 
 Đây là một tính chất cấu trúc quan trọng của giải tích hiện đại: một toán tử vi phân không chỉ là biểu thức cục bộ theo đạo hàm, mà đồng thời còn là một bộ nhân trong không gian tần số.
 
-Quan sát này đặt ra một câu hỏi tự nhiên: nếu phép nhân bởi đơn thức $$ \xi^\alpha $$ là quen thuộc, tại sao ta không xét phép nhân bởi một hàm tổng quát hơn $$ m(\xi) $$? Câu hỏi đó mở ra cánh cửa đầu tiên bước vào tư duy giả vi phân.
+Quan sát này đặt ra một câu hỏi tự nhiên: nếu phép nhân bởi đơn thức $$ \xi^\alpha $$ là quen thuộc, tại sao ta không xét phép nhân bởi một hàm tổng quát hơn $$ m(\xi) $$? Câu hỏi đó mở đường đầu tiên bước vào tư duy giả vi phân.
 
 ### Ý nghĩa vật lý
 
@@ -116,7 +116,7 @@ Các ký hiệu đa thức chỉ mô tả được toán tử vi phân, trong kh
 - các toán tử tích phân kỳ dị,
 - các parametrix của bài toán elliptic.
 
-Những toán tử trên đều được mô tả tự nhiên trong miền tần số, nhưng bộ nhân của chúng không còn là đa thức. Do đó, góc nhìn theo ký hiệu vẫn giữ nguyên giá trị, chỉ có khuôn khổ vi phân cổ điển là không còn đủ rộng.
+Những toán tử trên đều được mô tả tự nhiên trong miền tần số, nhưng bộ nhân của chúng không còn là đa thức. Do đó, cách nhìn theo ký hiệu vẫn giữ nguyên giá trị, chỉ có khuôn khổ vi phân cổ điển là không còn đủ rộng.
 
 ## 3. Vượt Qua Đa Thức: Bộ Nhân và Tính Không Địa Phương
 
@@ -136,7 +136,7 @@ $$ m(\xi)=\frac{1}{1+\lvert \xi\rvert^2}, $$
 
 thì $$ T $$ có tính chất của một toán tử nghịch đảo elliptic; còn nếu $$ m(\xi)=\lvert \xi\rvert^s $$, thì $$ T $$ đóng vai trò của một đạo hàm phân số.
 
-Những ví dụ này cho thấy nhu cầu xây dựng một lý thuyết rộng hơn là hoàn toàn thực chất. Lớp toán tử nảy sinh tự nhiên từ PDE bao gồm cả toán tử làm trơn, toán tử nghịch đảo và lũy thừa phân số — chúng là thành phần cốt lõi chứ không phải các ví dụ ngoại lệ.
+Những ví dụ này cho thấy nhu cầu xây dựng một lý thuyết rộng hơn là hoàn toàn thực chất. Lớp toán tử nảy sinh tự nhiên từ PDE bao gồm cả toán tử làm trơn, toán tử nghịch đảo và lũy thừa phân số — chúng là thành phần chính chứ không phải các ví dụ ngoại lệ.
 
 ### Vì sao tính không địa phương xuất hiện
 
@@ -148,7 +148,7 @@ Nguyên lý chuyển dịch khái niệm quan trọng nhất là:
 
 Nguyên lý này là nền tảng của giải tích điều hòa, lý thuyết PDE và toán tử giả vi phân.
 
-## 4. Góc Nhìn Nhân Tích Chập: Vì Sao Toán Tử Không Địa Phương Vẫn Hợp Lý
+## 4. Cách nhìn Nhân Tích Chập: Vì Sao Toán Tử Không Địa Phương Vẫn Hợp Lý
 
 Nếu một toán tử được xác định bởi bộ nhân $$ m(\xi) $$, về mặt hình thức ta có thể biểu diễn nó dưới dạng tích chập
 
@@ -156,7 +156,7 @@ $$ Tu(x)=\int K(x-y)u(y)\,dy, $$
 
 trong đó $$ K $$ là biến đổi Fourier ngược của $$ m $$. Như vậy, các bộ nhân Fourier tương ứng với các nhân tích chập (kernel) trong không gian vị trí.
 
-Góc nhìn này giải thích trực tiếp nguồn gốc của tính không địa phương. Nếu nhân $$ K $$ có giá (support) trải rộng hoặc có đuôi kỳ dị, thì giá trị $$ Tu(x) $$ sẽ phụ thuộc vào giá trị của $$ u $$ tại những điểm ở xa $$ x $$. Với toán tử giả vi phân có ký hiệu phụ thuộc đồng thời vào $$ x $$ và $$ \xi $$, cấu trúc của nhân trở nên tinh tế hơn, nhưng nguyên tắc chung không thay đổi:
+Cách nhìn này giải thích trực tiếp nguồn gốc của tính không địa phương. Nếu nhân $$ K $$ có giá (support) trải rộng hoặc có đuôi kỳ dị, thì giá trị $$ Tu(x) $$ sẽ phụ thuộc vào giá trị của $$ u $$ tại những điểm ở xa $$ x $$. Với toán tử giả vi phân có ký hiệu phụ thuộc đồng thời vào $$ x $$ và $$ \xi $$, cấu trúc của nhân trở nên tinh tế hơn, nhưng nguyên tắc chung không thay đổi:
 
 - ký hiệu mô tả hành vi của toán tử trên không gian pha,
 - nhân mô tả cách toán tử truyền tải thông tin trong không gian vật lý.
@@ -290,7 +290,7 @@ Trường hợp hệ số hằng chỉ là điểm khởi đầu. Việc cho ph�
 
 Tính elliptic trước hết là một điều kiện đặt lên ký hiệu chính; các hệ quả về phương trình đạo hàm riêng được suy ra từ điều kiện đó.
 
-## 9. Cầu Nối Sang Chương 14 Chính
+## 9. Chuyển Sang Chương 14 Chính
 
 Từ những phân tích trên, lộ trình vào Chương 14 hiện ra theo trình tự tự nhiên:
 

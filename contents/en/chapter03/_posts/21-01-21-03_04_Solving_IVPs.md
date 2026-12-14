@@ -14,7 +14,7 @@ In Chapter 2, solving an initial value problem required a three-stage relay race
 
 ## Key ideas: The Algebraic IVP Pipeline
 
-Four operational pillars power Laplace-based IVP solving:
+Four operational main parts power Laplace-based IVP solving:
 
 1. **Derivative Transform Formulas:** Integration by parts yields
    $$\mathcal{L}\{y'\} = sY(s) - y(0), \qquad \mathcal{L}\{y''\} = s^2 Y(s) - s\,y(0) - y'(0),$$
@@ -61,7 +61,7 @@ Partial fraction skills are essential for this lesson.
 ## Introduction
 ![Illustration for Lesson 03-04 Solving Initial Value Problems with Laplace]({{ site.imgurl }}/chapter_img/chapter03/03_04_solving_ivps.svg)
 
-In previous chapters, we solved many ODEs using characteristic equations, undetermined coefficients, or variation of parameters. Those methods are very powerful, but when initial conditions are complex, forcing is discontinuous, or the equation form is unwieldy, Laplace often provides a shorter and more consistent path. The most appealing point is that initial conditions don't need to be handled separately at the end; they appear immediately in the transform of derivatives.
+In previous chapters, we solved many ODEs using characteristic equations, undetermined coefficients, or variation of parameters. Those methods are very useful, but when initial conditions are complex, forcing is discontinuous, or the equation form is unwieldy, Laplace often provides a shorter and more consistent path. The most appealing point is that initial conditions don't need to be handled separately at the end; they appear immediately in the transform of derivatives.
 
 Therefore, Laplace is not just another method. It is a different solving style: convert the entire differential problem into an algebraic problem for $$ Y(s) $$, then return via inverse Laplace. Once familiar with this workflow, students have an extremely flexible tool for many types of linear problems.
 

@@ -78,7 +78,7 @@ This is the Fourier-series version of the Pythagorean theorem in an infinite-dim
 
 Parseval's theorem transforms Fourier analysis from a representation theory into a geometry of function space. It shows that orthogonal expansions preserve energy and that trigonometric coefficients behave like coordinates in a Hilbert-space setting.
 
-This is crucial in PDEs. When solutions are expanded into Fourier modes, Parseval's theorem lets us estimate norms, compare energies, and understand how much each mode contributes to the total solution.
+This is important in PDEs. When solutions are expanded into Fourier modes, Parseval's theorem lets us estimate norms, compare energies, and understand how much each mode contributes to the total solution.
 
 ## Common Misconceptions
 
@@ -163,7 +163,7 @@ Advanced students can connect Parseval's theorem to Hilbert spaces, orthonormal 
 
 ## Summary
 
-Parseval's theorem is an energy balance between physical space and frequency space. It is one of the central structural results of Fourier analysis and one of the key reasons orthogonal expansions are so powerful in PDE theory.
+Parseval's theorem is an energy balance between physical space and frequency space. It is one of the central structural results of Fourier analysis and one of the key reasons orthogonal expansions are so useful in PDE theory.
 
 ## Extended: Applications, Intuition, and Visualization
 

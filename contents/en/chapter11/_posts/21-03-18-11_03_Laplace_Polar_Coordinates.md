@@ -22,7 +22,7 @@ Students should know Laplace's equation, the basics of polar coordinates, and se
 
 ## Key ideas: Circular Symmetry and Polar Potential Theory
 
-Mastering Laplace's equation on disks, annuli, and wedges relies on four structural pillars:
+Mastering Laplace's equation on disks, annuli, and wedges relies on four structural main parts:
 
 1. **Curvilinear Laplacian and Area Scaling:** Transforming $$\Delta u = u_{xx} + u_{yy}$$ to $$(r,\theta)$$ produces $$u_{rr} + \frac{1}{r}u_r + \frac{1}{r^2}u_{\theta\theta} = 0$$. The factor $$1/r$$ reflects the circumference $$2\pi r$$ growing linearly with radius, while $$1/r^2$$ converts angular change into arc length.
 2. **Periodicity on $$S^1$$ and Full Fourier Series:** On a full disk or annulus, there are no side walls in $$\theta$$; instead, single-valuedness demands $$u(r,\theta+2\pi) = u(r,\theta)$$, yielding integer angular modes $$\cos(n\theta)$$ and $$\sin(n\theta)$$ ($$n \ge 0$$).

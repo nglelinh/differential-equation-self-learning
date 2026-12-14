@@ -27,11 +27,11 @@ Phương trình Laplace và Poisson là chương giàu trực giác hình học 
 
 Bài học này tập hợp toàn bộ các hình minh họa của Chương 11 vào một không gian ôn tập trực quan thống nhất. Phương trình Laplace và phương trình Poisson giới thiệu lớp bài toán elliptic ở dạng cổ điển rõ nét nhất: trạng thái cân bằng thay cho tiến hóa theo thời gian, dữ liệu biên chi phối phần bên trong miền, và các tính chất định tính giữ vai trò quan trọng ngang với các công thức nghiệm tường minh. Bộ minh họa giúp kết nối liền mạch các chủ đề này xuyên suốt chương.
 
-Các bài chính lần lượt đi qua hình học miền, số hạng nguồn, các nguyên lý định tính, biểu diễn nghiệm bằng hàm Green và các ứng dụng vật lý. Trang tổng hợp này giúp người học đối chiếu toàn bộ bức tranh trong cùng một giao diện: miền chữ nhật so với miền tròn, bài toán không nguồn so với bài toán có nguồn, tính chất giá trị trung bình so với nguyên lý cực đại, và lý thuyết hàm điều hòa khi áp dụng vào tĩnh điện và dòng chảy thế. Góc nhìn tổng thể này hữu ích trước khi khóa học chuyển sang giải tích hàm và lý thuyết nghiệm yếu ở Chương 12.
+Các bài chính lần lượt đi qua hình học miền, số hạng nguồn, các nguyên lý định tính, biểu diễn nghiệm bằng hàm Green và các ứng dụng vật lý. Trang tổng hợp này giúp người học đối chiếu toàn bộ bức tranh trong cùng một giao diện: miền chữ nhật so với miền tròn, bài toán không nguồn so với bài toán có nguồn, tính chất giá trị trung bình so với nguyên lý cực đại, và lý thuyết hàm điều hòa khi áp dụng vào tĩnh điện và dòng chảy thế. Cách nhìn tổng thể này hữu ích trước khi khóa học chuyển sang giải tích hàm và lý thuyết nghiệm yếu ở Chương 12.
 
 ## Cách Sử Dụng Bài Này
 
-Nên xem bộ minh họa theo đúng thứ tự các bài học. Sau mỗi hình, hãy đối chiếu lại với bài giảng tương ứng và xác định cấu trúc toán học đang được minh họa: vai trò chi phối của dữ liệu biên, lựa chọn hệ tọa độ theo hình học miền, tác động của nguồn bên trong, tính chất chặt chẽ của hàm điều hòa, đáp ứng của miền qua hàm Green, hay ý nghĩa vật lý của nghiệm. Nhờ đó, trang này trở thành cầu nối giữa lý thuyết elliptic hình thức và trực giác hình học.
+Nên xem bộ minh họa theo đúng thứ tự các bài học. Sau mỗi hình, hãy đối chiếu lại với bài giảng tương ứng và xác định cấu trúc toán học đang được minh họa: vai trò chi phối của dữ liệu biên, lựa chọn hệ tọa độ theo hình học miền, tác động của nguồn bên trong, tính chất chặt chẽ của hàm điều hòa, đáp ứng của miền qua hàm Green, hay ý nghĩa vật lý của nghiệm. Nhờ đó, trang này trở thành liên kết giữa lý thuyết elliptic hình thức và trực giác hình học.
 
 Đây cũng là tài liệu ôn tập hữu ích trước khi bước sang Chương 12, vì nó làm rõ những đặc trưng của PDE elliptic sẽ được diễn đạt lại bằng ngôn ngữ giải tích hàm.
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Độ võng của một thanh dầm cầu chịu tải trọng được mô tả bởi phương trình vi phân **cấp bốn** $$EI\,y^{(4)} = q(x)$$! Tin vui là bạn không cần học lại lý thuyết mới từ đầu: toàn bộ bộ máy của phương trình cấp hai—nguyên lý chồng chất, đa thức đặc trưng, Wronskian $$n\times n$$ và biến thiên hằng số—đều mở rộng cực kỳ mượt mà lên **cấp $$n$$ bất kỳ**.
 
-## Kiến thức cần nhớ: Bốn trụ cột của PTVP Tuyến tính Bậc Cao ($$n \ge 3$$)
+## Kiến thức cần nhớ: Bốn phần chính của PTVP Tuyến tính Bậc Cao ($$n \ge 3$$)
 
 1. **Không gian nghiệm $$n$$ chiều & Wronskian cấp $$n$$**:
    PTVP tuyến tính thuần nhất cấp $$n$$ có không gian nghiệm $$n$$ chiều; $$n$$ nghiệm $$y_1, \dots, y_n$$ tạo thành cơ sở khi định thức Wronskian $$n\times n$$ khác $0$.
@@ -121,7 +121,7 @@ $$ y(t)=c_1e^{-t}+c_2\cos t+c_3\sin t. $$
 Hệ gồm một thành phần suy giảm và một thành phần dao động không tắt dần.
 
 ### Ví dụ 4: Điều kiện đầu cho phương trình bậc ba
-Với phương trình $$ y'''-6y''+11y'-6y=0 $$ kèm điều kiện đầu $$ y(0)=1 $$, $$ y'(0)=0 $$, $$ y''(0)=2 $$, ta thu được hệ ba phương trình tuyến tính cho $$ c_1,c_2,c_3 $$. Dù phép giải dài hơn, điểm cốt lõi là phương trình bậc ba cần đúng ba điều kiện đầu để xác định ba thành phần độc lập.
+Với phương trình $$ y'''-6y''+11y'-6y=0 $$ kèm điều kiện đầu $$ y(0)=1 $$, $$ y'(0)=0 $$, $$ y''(0)=2 $$, ta thu được hệ ba phương trình tuyến tính cho $$ c_1,c_2,c_3 $$. Dù phép giải dài hơn, điểm chính là phương trình bậc ba cần đúng ba điều kiện đầu để xác định ba thành phần độc lập.
 
 ## Câu hỏi khái niệm
 1. Vì sao phương trình bậc $$ n $$ thường cần $$ n $$ điều kiện đầu?

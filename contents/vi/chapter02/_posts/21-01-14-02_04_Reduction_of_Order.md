@@ -12,7 +12,7 @@ lesson_type: required
 
 Với phương trình hệ số biến thiên $$y'' + p(t)y' + q(t)y = 0$$, phương trình đặc trưng không còn dùng được nữa—nhưng giả sử bằng trực giác hay quan sát vật lý bạn tìm được **một nghiệm $$y_1(t)$$**. Liệu có cách nào vắt kiệt thông tin từ $$y_1$$ để tự động sinh ra nghiệm độc lập thứ hai $$y_2(t)$$? Câu trả lời chính là **phương pháp Hạ bậc (Reduction of Order)**: đặt $$y_2(t) = v(t)y_1(t)$$ sẽ làm triệt tiêu sạch số hạng chứa $$v$$ và đưa bài toán về phương trình tách biến cấp một cho $$w = v'$$!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Hạ bậc
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Hạ bậc
 
 1. **Phép thế d'Alembert ($$y_2(t) = v(t)\,y_1(t)$$)**:
    Nếu $$v$$ là hằng số thì $$v y_1$$ phụ thuộc tuyến tính với $$y_1$$; để độc lập tuyến tính, ta cho $$v(t)$$ biến thiên không hằng!
@@ -173,7 +173,7 @@ Hạ bậc chuyển thông tin từ một nghiệm đã biết thành toàn bộ
 - Giả thiết và giới hạn: Phương pháp có thể dẫn tới tích phân phức tạp, nên đúng về cấu trúc không đồng nghĩa luôn có biểu thức sơ cấp gọn.
 - Diễn giải: Hàm $$ v(t) $$ bù phần tự do còn thiếu để tạo ra hướng nghiệm độc lập thứ hai.
 
-#### Cầu nối tới cơ học lượng tử và bài toán Sturm-Liouville
+#### Chuyển tới cơ học lượng tử và bài toán Sturm-Liouville
 - Bài toán: Nhiều bài toán giá trị riêng cho trước một nghiệm đặc biệt và cần xây dựng nghiệm thứ hai.
 - Mô hình: Phương pháp hạ bậc cho ODE tuyến tính cấp hai.
 - Giả thiết và giới hạn: Khi điều kiện biên hoặc điểm kỳ dị phức tạp, cần bổ sung các công cụ lý thuyết sâu hơn.

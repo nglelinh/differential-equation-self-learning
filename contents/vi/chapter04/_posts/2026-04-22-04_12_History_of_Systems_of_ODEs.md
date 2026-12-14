@@ -76,9 +76,9 @@ Do đó, Chương 04 là nơi hợp nhất giữa đại số tuyến tính và 
 10. **Mô hình ngăn chứa.** Các bài toán quần thể, dược động học, dịch tễ và chuyển khối hóa học mở rộng phạm vi của hệ ODE ra ngoài cơ học, trở thành ngôn ngữ chung cho các hệ gồm nhiều ngăn trao đổi qua lại.
 
 ## Những cảnh đáng nhớ
-Khởi đầu từ cơ học, công trình của Lagrange về dao động nhỏ đặt nền móng cho phép phân tích theo chế độ riêng: nhiều biến cùng biến đổi nhưng có thể tách thành các phương chuyển động độc lập. Cayley và Sylvester đưa ma trận thành công cụ đại số trung tâm để gom nhiều phương trình ghép thành một biểu thức duy nhất. Khi phép chéo hóa không thực hiện được, dạng chuẩn Jordan giải quyết trọn vẹn trường hợp trị riêng lặp.
+Khởi đầu từ cơ học, công trình của Lagrange về dao động nhỏ làm cơ sở cho phép phân tích theo chế độ riêng: nhiều biến cùng biến đổi nhưng có thể tách thành các phương chuyển động độc lập. Cayley và Sylvester đưa ma trận thành công cụ đại số trung tâm để gom nhiều phương trình ghép thành một biểu thức duy nhất. Khi phép chéo hóa không thực hiện được, dạng chuẩn Jordan giải quyết trọn vẹn trường hợp trị riêng lặp.
 
-Tiếp đó, lý thuyết định tính của Poincaré mang lại góc nhìn hình học với quỹ đạo, điểm nút, yên ngựa và xoắn ốc. Sang thế kỷ XX, lý thuyết điều khiển đưa hệ tuyến tính và vector trạng thái thành ngôn ngữ chuẩn mực của kỹ thuật hiện đại.
+Tiếp đó, lý thuyết định tính của Poincaré mang lại cách nhìn hình học với quỹ đạo, điểm nút, yên ngựa và xoắn ốc. Sang thế kỷ XX, lý thuyết điều khiển đưa hệ tuyến tính và vector trạng thái thành ngôn ngữ chuẩn mực của kỹ thuật hiện đại.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 04 đánh dấu bước chuyển của phương trình vi phân sang không gian nhiều chiều: thay vì chỉ tìm một hàm số theo thời gian, ta nghiên cứu sự tiến hóa của cả một trạng thái trong không gian.

@@ -14,7 +14,7 @@ lesson_type: required
 
 Nhược điểm chí mạng của phương pháp Euler là nó mù quáng tin vào độ dốc tại đầu đoạn $$[t_n, t_n + h]$$ trong khi đường cong nghiệm đang uốn lượn liên tục. Vậy nếu ta thử bước ra giữa đoạn, thăm dò độ dốc tại đó, sửa lại ước lượng một lần nữa, rồi lấy **trung bình có trọng số** của 4 độ dốc thăm dò thì sao? Bạn vừa phát minh lại **Runge–Kutta bậc 4 (RK4)**—cỗ máy giải ODE kinh điển thống trị khoa học kỹ thuật suốt hơn một thế kỷ!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Họ Phương pháp Runge–Kutta
+## Kiến thức cần nhớ: Bốn phần chính của Họ Phương pháp Runge–Kutta
 
 1. **Ý tưởng Lấy mẫu Đa điểm Nội bộ (Stages $$k_1, \dots, k_s$$)**:
    Thay vì tính đạo hàm bậc cao $$y'', y''', y^{(4)}$$ phức tạp, RK chỉ gọi hàm $$f(t, y)$$ nhiều lần trong cùng một bước $$[t_n, t_n + h]$$ rồi ghép trọng số sao cho khớp chuỗi Taylor tới bậc $$p$$.
@@ -247,7 +247,7 @@ Các mô hình như SIR hay logistic mở rộng thường cần chạy nhanh nh
 
 Trạng thái robot tuân theo các hệ ODE phi tuyến. RK4 cho độ chính xác quỹ đạo cao hơn Euler, nhưng bốn lần gọi hàm mỗi bước có thể tạo áp lực lên chu kỳ tính toán thời gian thực — thể hiện rõ sự đánh đổi giữa độ chính xác và tốc độ.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Runge–Kutta dựa trên ý tưởng khai thác nhiều thông tin hơn trong cùng một bước thay vì chỉ chia nhỏ bước liên tục. Sức mạnh của RK4 không nằm ở việc có bốn công thức con, mà ở việc vị trí các tầng và bộ trọng số được chọn chính xác để khớp khai triển Taylor đến bậc bốn.
 

@@ -14,7 +14,7 @@ lesson_type: required
 
 Trên một đĩa tròn hay hình vành khăn, hệ tọa độ Descartes $$(x, y)$$ trở nên vụng về vì biên cong không khớp với lưới vuông góc. Chuyển sang tọa độ cực $$(r, \theta)$$ làm hình học trở nên gọn gàng ngay lập tức, nhưng đổi lại xuất hiện một "người khách quen" đầy thú vị từ Chương 6: phương trình hướng kính biến thành **phương trình Cauchy–Euler** $$r^2 R'' + r R' - n^2 R = 0$$, kéo theo công thức tích phân Poisson tuyệt đẹp cho giá trị tại mọi điểm bên trong hình tròn!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Laplace trong Tọa độ Cực
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Laplace trong Tọa độ Cực
 
 1. **Biến đổi Toán tử Laplace sang $$(r, \theta)$$**:
    $$\Delta u = u_{rr} + \frac{1}{r} u_r + \frac{1}{r^2} u_{\theta\theta} = 0.$$
@@ -47,7 +47,7 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Nếu giải bài toán trên đĩa tròn bằng tọa độ Descartes, công thức và hình học của miền sẽ không khớp nhau, khiến việc áp đặt điều kiện biên trở nên cồng kềnh. Ngược lại, tọa độ cực khớp tự nhiên với miền tròn và làm lộ rõ cấu trúc nghiệm: chuỗi Fourier theo góc kết hợp với lũy thừa theo bán kính.
 
-Về mặt khái niệm, bài học này cho thấy việc chọn đúng hệ tọa độ không chỉ rút gọn phép tính mà còn làm nổi bật tính đối xứng của bài toán. Hình học tròn khiến nghiệm biểu diễn tự nhiên nhất theo góc và bán kính.
+Về mặt khái niệm, bài học này cho thấy việc chọn hệ tọa độ không chỉ rút gọn phép tính mà còn làm nổi bật tính đối xứng của bài toán. Hình học tròn khiến nghiệm biểu diễn tự nhiên nhất theo góc và bán kính.
 
 
 ### Giải thích: Giải nhanh bằng tay bài toán Dirichlet trên đĩa tròn bán kính $$R = 2$$
@@ -64,7 +64,7 @@ $$u(2, \theta) = 10 + 4\cos\theta - 8\sin(2\theta).$$
 
 ### Cách nhìn trực quan
 
-Nếu dữ liệu trên đường tròn biên biến thiên theo góc như một dạng sóng quanh tâm, thì ảnh hưởng của nó vào bên trong miền sẽ phụ thuộc đồng thời vào bậc mode góc và khoảng cách tới tâm. Càng gần tâm, các mode bậc cao suy yếu càng nhanh — đó là trực giác cốt lõi của nghiệm điều hòa trong đĩa tròn.
+Nếu dữ liệu trên đường tròn biên biến thiên theo góc như một dạng sóng quanh tâm, thì ảnh hưởng của nó vào bên trong miền sẽ phụ thuộc đồng thời vào bậc mode góc và khoảng cách tới tâm. Càng gần tâm, các mode bậc cao suy yếu càng nhanh — đó là trực giác phần chính của nghiệm điều hòa trong đĩa tròn.
 
 ### Cách nhìn hình ảnh
 

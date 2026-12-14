@@ -13,7 +13,7 @@ lesson_type: optional
 
 Năm 2018, một bài báo đạt giải Best Paper tại NeurIPS đã làm chấn động cộng đồng AI khi phát hiện ra rằng mạng nơ-ron sâu ResNet thực chất chỉ là **phương pháp Euler rời rạc** của một phương trình vi phân cấp một! Từ khoảnh khắc đó, **Neural ODE** và **Flow Matching** ra đời—biến chiều sâu rời rạc của mạng nơ-ron thành thời gian liên tục $$t \in [0, T]$$ và mở khóa các mô hình sinh ảnh, video hàng đầu hiện nay.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Neural ODE & Mạng độ sâu liên tục
+## Kiến thức cần nhớ: Bốn phần chính của Neural ODE & Mạng độ sâu liên tục
 
 ![Phương trình Vi phân Bậc 1 & Neural ODEs (Chen et al.)]({{ site.imgurl }}/chapter_img/modern_apps/ma_01_neural_odes.svg)
 
@@ -63,7 +63,7 @@ Video dài khoảng 15 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
    $$h_4 = (1 - 0{,}125)^4 = (0{,}875)^4 \approx \mathbf{0{,}58618}$$ (sai số giảm một nửa còn $0{,}020$).
 4. **Định lý giới hạn**: Với $$N$$ lớp độ sâu, $$(1 - \frac{0{,}5}{N})^N \to e^{-0{,}5}$$ khi $$N \to \infty$$—Neural ODE dùng bộ giải thích nghi (như RK45) đạt sai số $10^{-6}$ mà không cần cố định số lớp!
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Mạng dư như phép rời rạc hóa Euler
 

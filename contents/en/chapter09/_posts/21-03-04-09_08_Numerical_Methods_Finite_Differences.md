@@ -162,7 +162,7 @@ Advanced students can study von Neumann analysis or compare finite differences w
 
 ## Summary
 
-Finite differences turn diffusion PDEs into computable grid dynamics. They provide the first practical route from exact analysis to simulation and teach the crucial distinction between continuous PDE behavior and discrete numerical stability.
+Finite differences turn diffusion PDEs into computable grid dynamics. They provide the first practical route from exact analysis to simulation and teach the important distinction between continuous PDE behavior and discrete numerical stability.
 
 ## Extended: Applications, Intuition, and Visualization
 

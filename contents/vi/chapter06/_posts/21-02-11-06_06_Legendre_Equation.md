@@ -12,7 +12,7 @@ lesson_type: required
 
 Nếu hàm Bessel thống trị hình học trụ, thì **Phương trình Legendre** $$(1 - x^2)y'' - 2x y' + \ell(\ell + 1) y = 0$$ thống trị mọi bài toán có **đối xứng cầu**—từ trường hấp dẫn Trái Đất, bức xạ phông vi sóng vũ trụ (CMB) cho đến các vân đạo nguyên tử $$s, p, d, f$$ trong cơ học lượng tử!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Đa thức Legendre $$P_n(x)$$
+## Kiến thức cần nhớ: Bốn phần chính của Đa thức Legendre $$P_n(x)$$
 
 1. **Cắt cụt chuỗi thành Đa thức khi $$\ell = n \in \mathbb{N}$$**:
    Điểm $$x = 0$$ là điểm thường, nhưng $$x = \pm 1$$ là điểm kỳ dị chính quy! Để nghiệm **hữu hạn tại hai cực $$x = \pm 1$$** ($$\cos\theta = \pm 1$$), chuỗi vô hạn buộc phải cắt cụt—điều này xảy ra **khi và chỉ khi** hằng số $$\lambda = n(n + 1)$$ với $$n = 0, 1, 2, \dots$$, tạo ra **Đa thức Legendre $$P_n(x)$$**!
@@ -82,7 +82,7 @@ $$
 ## Những ngộ nhận thường gặp
 
 - "Đa thức Legendre chỉ là một họ đa thức đặt tên tùy ý." Sai. Chúng là nghiệm riêng tự nhiên của một toán tử vi phân trong tọa độ cầu.
-- "Vì là đa thức nên bài toán không có gì đặc biệt." Không đúng; giá trị cốt lõi nằm ở cấu trúc trực giao và vai trò hàm riêng của chúng.
+- "Vì là đa thức nên bài toán không có gì đặc biệt." Không đúng; giá trị chính nằm ở cấu trúc trực giao và vai trò hàm riêng của chúng.
 - "Tính trực giao chỉ là một đẳng thức tích phân đẹp." Sai. Trực giao chính là cơ sở cho phép khai triển các hàm tùy ý theo đa thức Legendre.
 - "Chỉ cần học thuộc vài đa thức bậc thấp là đủ." Chưa đủ; cần hiểu nguồn gốc hình học và cách vận dụng chúng trong khai triển nghiệm.
 

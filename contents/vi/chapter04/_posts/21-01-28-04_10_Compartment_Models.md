@@ -13,7 +13,7 @@ lesson_type: optional
 
 Khi bạn uống một viên thuốc, hoạt chất đi từ dạ dày vào máu, phân tán sang các mô rồi mới được gan thận thải trừ; tương tự, ô nhiễm hóa học luân chuyển giữa chuỗi hồ thông nhau hay carbon tuần hoàn giữa khí quyển và đại dương. Tất cả đều được mô tả bởi **Mô hình Ngăn (Compartment Models)**—một lớp hệ tuyến tính $$\mathbf{x}' = A\mathbf{x} + \mathbf{b}$$ có cấu trúc ma trận cực kỳ đẹp đảm bảo nồng độ không bao giờ âm và hệ luôn hội tụ về cân bằng bền vững!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Mô hình Ngăn
+## Kiến thức cần nhớ: Bốn phần chính của Mô hình Ngăn
 
 1. **Nguyên lý cân bằng dòng chảy cho từng ngăn**:
    $$x_i'(t) = \sum_{j \ne i} k_{ij} x_j - \left(\sum_{j \ne i} k_{ji} + k_{0i}\right)x_i + b_i(t)$$: phần tử ngoài đường chéo $$a_{ij} \ge 0$$ (dòng chảy vào từ ngăn $$j$$), phần tử đường chéo $$a_{ii} \le 0$$ (tổng dòng chảy ra khỏi ngăn $$i$$).
@@ -174,7 +174,7 @@ Yêu cầu sinh viên phân tích dấu phần thực của trị riêng trong m
 
 ## Tóm tắt dễ nhớ
 
-Mô hình ngăn biểu diễn dòng chuyển dịch vật chất hoặc cá thể giữa các khoang: mỗi biến ghi nhận lượng hiện có, còn các mũi tên xác định luồng đi vào và đi ra. Hai thao tác cốt lõi là viết đúng cân bằng vào – ra cho từng ngăn và kiểm tra biến thiên của tổng lượng toàn hệ.
+Mô hình ngăn biểu diễn dòng chuyển dịch vật chất hoặc cá thể giữa các khoang: mỗi biến ghi nhận lượng hiện có, còn các mũi tên xác định luồng đi vào và đi ra. Hai thao tác chính là viết đúng cân bằng vào – ra cho từng ngăn và kiểm tra biến thiên của tổng lượng toàn hệ.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

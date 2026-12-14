@@ -12,7 +12,7 @@ lesson_type: required
 
 Trong vật lý và kỹ thuật, không phải lúc nào ta cũng biết cả vị trí lẫn vận tốc tại thời điểm đầu ($$t = 0$$). Khi tính độ võng của một cây cầu bắc qua sông hay nhiệt độ ổn định của thanh kim loại nối giữa hai bể nhiệt, điều kiện được cho ở **hai đầu không gian** $$x = a$$ và $$x = b$$. Đó là **Bài toán Giá trị Biên Hai điểm (Two-Point BVP)**—nơi sự tồn tại và duy nhất nghiệm trở nên tinh tế hơn hẳn bài toán giá trị ban đầu!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán Biên Hai điểm
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán Biên Hai điểm
 
 1. **Ba loại điều kiện biên kinh điển**:
    - **Dirichlet**: ấn định giá trị hàm $$u(a) = A$$ (nhiệt độ cố định / đầu dây buộc chặt).
@@ -45,7 +45,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Ở các chương trước, ta thường biết trạng thái của hệ tại một thời điểm ban đầu rồi dùng phương trình để xác định diễn biến tiếp theo — đó là bài toán giá trị đầu (IVP). Tuy nhiên, trong nhiều bài toán vật lý, thông tin cho trước lại là ràng buộc tại hai đầu không gian: một dây đàn cố định hai đầu, một thanh kim loại được giữ nhiệt độ tại hai mép hay một dầm đàn hồi được gối ở hai đầu. Những tình huống đó dẫn đến **bài toán giá trị biên** (BVP).
 
-Đặc điểm cốt lõi của BVP là nghiệm mang tính toàn cục: ta không thể giải tuần tự từ đầu trái rồi mặc nhiên khớp đầu phải, mà nghiệm phải thỏa mãn đồng thời phương trình vi phân và các ràng buộc ở cả hai đầu biên. Chính đặc điểm này mở đường sang các khái niệm trị riêng, hàm riêng và hàm Green.
+Đặc điểm phần chính của BVP là nghiệm mang tính toàn cục: ta không thể giải tuần tự từ đầu trái rồi mặc nhiên khớp đầu phải, mà nghiệm phải thỏa mãn đồng thời phương trình vi phân và các ràng buộc ở cả hai đầu biên. Chính đặc điểm này mở đường sang các khái niệm trị riêng, hàm riêng và hàm Green.
 
 ### Giải thích: Giải làm từng bước bài toán độ võng dầm $$y'' = -12x,\; y(0) = 0,\; y(1) = 0$$
 
@@ -68,7 +68,7 @@ Hãy hình dung việc uốn một thanh đàn hồi đi qua hai điểm neo c�
 
 ### Cách nhìn hình ảnh
 
-Trên đồ thị, một IVP giống như xuất phát từ một điểm với độ dốc cho trước rồi vẽ tiếp quỹ đạo về phía trước. Ngược lại, một BVP đặt hai điểm neo tại hai đầu đoạn $$ [a,b] $$ và yêu cầu tìm đường cong nối hai đầu đó trong khi thỏa mãn phương trình vi phân. Góc nhìn hình học này giúp dễ hiểu vì sao có thể không có đường cong nào thỏa mãn, hoặc có vô số đường cong cùng thỏa mãn.
+Trên đồ thị, một IVP giống như xuất phát từ một điểm với độ dốc cho trước rồi vẽ tiếp quỹ đạo về phía trước. Ngược lại, một BVP đặt hai điểm neo tại hai đầu đoạn $$ [a,b] $$ và yêu cầu tìm đường cong nối hai đầu đó trong khi thỏa mãn phương trình vi phân. Cách nhìn hình học này giúp dễ hiểu vì sao có thể không có đường cong nào thỏa mãn, hoặc có vô số đường cong cùng thỏa mãn.
 
 ### Cách nhìn hình thức
 
@@ -91,7 +91,7 @@ Khác với IVP, sự trơn tru của các hệ số và hai điều kiện biê
 
 - "BVP chỉ là IVP đặt điều kiện ở hai điểm khác nhau." Sai. Tính toàn cục của BVP làm thay đổi căn bản điều kiện tồn tại và duy nhất nghiệm.
 - "Phương trình cấp hai kèm hai điều kiện biên thì chắc chắn có nghiệm duy nhất." Sai. Bài toán có thể vô nghiệm hoặc có vô số nghiệm.
-- "Điều kiện biên chỉ là chi tiết kỹ thuật phụ thêm." Sai. Chúng biểu diễn trực tiếp các ràng buộc vật lý cốt lõi của mô hình.
+- "Điều kiện biên chỉ là chi tiết kỹ thuật phụ thêm." Sai. Chúng biểu diễn trực tiếp các ràng buộc vật lý phần chính của mô hình.
 - "Điều kiện Dirichlet luôn đơn giản hơn Neumann về mọi mặt." Không hẳn; mỗi loại phản ánh một cơ chế tương tác vật lý riêng ở biên.
 
 ## Tiến trình học tập đề xuất
@@ -207,7 +207,7 @@ Có thể yêu cầu sinh viên liên hệ điều kiện có nghiệm duy nhấ
 
 ## Tóm tắt dễ nhớ
 
-Bài toán giá trị biên hai điểm tìm nghiệm trên một đoạn thỏa mãn ràng buộc tại cả hai đầu biên. Do bản chất toàn cục, BVP có thể có nghiệm duy nhất, vô nghiệm hoặc có vô số nghiệm. Các điều kiện biên (Dirichlet, Neumann, Robin) là thành phần vật lý cốt lõi của mô hình.
+Bài toán giá trị biên hai điểm tìm nghiệm trên một đoạn thỏa mãn ràng buộc tại cả hai đầu biên. Do bản chất toàn cục, BVP có thể có nghiệm duy nhất, vô nghiệm hoặc có vô số nghiệm. Các điều kiện biên (Dirichlet, Neumann, Robin) là thành phần vật lý phần chính của mô hình.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

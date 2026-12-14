@@ -10,9 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-Đa thức Legendre, hàm Chebyshev hay hàm Bessel không phải là di vật bảo tàng thế kỷ 19. Trong điện toán khoa học và AI vật lý hiện đại (2020–2026), chúng chính là **cơ sở phổ (spectral basis)** giúp đạt độ chính xác 15 chữ số chỉ với vài chục bậc tự do—và là xương sống của các mô hình **Học toán tử (Operator Learning / DeepONet / Neural Spectral Methods)** dự báo thời tiết và khí động học nhanh hơn mô phỏng truyền thống hàng nghìn lần!
+Đa thức Legendre, hàm Chebyshev hay hàm Bessel không phải là di vật bảo tàng thế kỷ 19. Trong điện toán khoa học và AI vật lý hiện đại (2020–2026), chúng chính là **cơ sở phổ (spectral basis)** giúp đạt độ chính xác 15 chữ số chỉ với vài chục bậc tự do—và là phần chính của các mô hình **Học toán tử (Operator Learning / DeepONet / Neural Spectral Methods)** dự báo thời tiết và khí động học nhanh hơn mô phỏng truyền thống hàng nghìn lần!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Phổ & Học Toán tử hiện đại
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Phổ & Học Toán tử hiện đại
 
 ![Hàm Đặc biệt (Bessel / Legendre) trong Vật lý Tính toán]({{ site.imgurl }}/chapter_img/modern_apps/ma_06_special_functions_ai.svg)
 
@@ -53,7 +53,7 @@ Giả sử bạn cần xấp xỉ nghiệm trơn của một PTVP với sai số
 
 Chỉ với **19 hệ số phổ** thay vì **10.000 điểm lưới** (nén bậc tự do hơn **$$500\times$$**!), phương pháp phổ và các mạng Neural Operator dựa trên cơ sở phổ đạt cùng độ chính xác $10^{-8}$ với chi phí tính toán nhỏ hơn hàng bậc độ lớn.
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Thiên kiến phổ và các hệ cơ sở cổ điển
 
@@ -87,7 +87,7 @@ Nghiệm của phương trình $$(1-x^2)y''-2x y'+n(n+1)y=0$$ là các đa thứ
 
 ### Ví dụ 2: Số mũ Frobenius như đặc trưng đầu vào
 
-Gần một điểm kỳ dị chính quy, số mũ đặc trưng đầu $$r$$ mang thông tin đại số cốt lõi của nghiệm. Một mạng nơ-ron đưa $$\log x$$ hoặc $$x^r$$ làm đặc trưng đầu vào thực chất đang tích hợp sẵn tư tưởng Frobenius. Nếu không có đặc trưng này, mạng phải tiêu tốn nhiều năng lực biểu diễn để cố xấp xỉ điểm rẽ nhánh và thường thất bại. Đây là một dạng thất bại đa thang đã được ghi nhận trong tài liệu PINN giai đoạn 2023–2024 và bộ kiểm chuẩn PINNacle.
+Gần một điểm kỳ dị chính quy, số mũ đặc trưng đầu $$r$$ mang thông tin đại số phần chính của nghiệm. Một mạng nơ-ron đưa $$\log x$$ hoặc $$x^r$$ làm đặc trưng đầu vào thực chất đang tích hợp sẵn tư tưởng Frobenius. Nếu không có đặc trưng này, mạng phải tiêu tốn nhiều năng lực biểu diễn để cố xấp xỉ điểm rẽ nhánh và thường thất bại. Đây là một dạng thất bại đa thang đã được ghi nhận trong tài liệu PINN giai đoạn 2023–2024 và bộ kiểm chuẩn PINNacle.
 
 ### Ví dụ 3: Kiểm tra sai số xấp xỉ Chebyshev
 
@@ -109,7 +109,7 @@ Một PINN phổ không đạt được mức sai số tương đương trên m�
 
 Các phương pháp học toán tử phổ hiện được ứng dụng cho nhiều bài toán PDE có tham số trong cơ học chất lưu, truyền bức xạ và điện từ học — những lĩnh vực có nghiệm tự nhiên dưới dạng khai triển theo hàm điều hòa trụ hoặc cầu. Mô hình thay thế trong cơ học lượng tử cho toán tử Schrödinger hướng kính là sự nối tiếp trực tiếp các ứng dụng vật lý của chương. Trong kỹ thuật, PINN dùng cơ sở Chebyshev thường đóng vai trò bộ giải nội bộ chi phí thấp trong vòng lặp tối ưu thiết kế.
 
-Ngôn ngữ hàm đặc biệt cũng tạo cầu nối chính xác giữa nhà giải tích và nhà tính toán khoa học: nhận định “mạng thân đã học được một cơ sở hướng kính dạng Bessel” truyền đạt nhiều thông tin cấu trúc hơn hẳn nhận định chung chung “mạng tổng quát hóa tốt”.
+Ngôn ngữ hàm đặc biệt cũng tạo liên kết chính xác giữa nhà giải tích và nhà tính toán khoa học: nhận định “mạng thân đã học được một cơ sở hướng kính dạng Bessel” truyền đạt nhiều thông tin cấu trúc hơn hẳn nhận định chung chung “mạng tổng quát hóa tốt”.
 
 ## Thách thức và hướng mở rộng
 

@@ -14,7 +14,7 @@ lesson_type: required
 
 Chẳng cần giải ra một công thức nghiệm nào, trực giác vật lý mách bảo ta một điều hiển nhiên: trong một thanh kim loại không có nguồn nhiệt bên trong, **điểm nóng nhất không bao giờ có thể tự dưng bùng lên ở giữa thanh ở thời điểm sau**—nhiệt độ lớn nhất (và nhỏ nhất!) chắc chắn phải nằm ở **trạng thái ban đầu $$t = 0$$** hoặc trên **hai đầu biên $$x = 0, L$$**! Phát biểu hình học mộc mạc đó chính là **Nguyên lý Cực đại (Maximum Principle)**—vũ khí chứng minh **tính duy nhất** và **tính ổn định** nghiệm nhanh nhất toàn ngành PDE!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Nguyên lý Cực đại cho Phương trình Nhiệt
+## Kiến thức cần nhớ: Bốn phần chính của Nguyên lý Cực đại cho Phương trình Nhiệt
 
 1. **Biên Parabol ($$\Gamma_T$$)**:
    Trên hình chữ nhật không–thời gian $$Q_T = (0, L) \times (0, T]$$, biên parabol $$\Gamma_T$$ gồm đúng **3 cạnh**: đáy ban đầu ($$t = 0$$), vách trái ($$x = 0$$) và vách phải ($$x = L$$) — **không bao gồm nắp trên $$t = T$$**!

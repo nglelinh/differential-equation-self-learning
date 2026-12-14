@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Nhiều phương trình vi phân thoạt nhìn trông vừa không tách biến, vừa không tuyến tính, lại chẳng toàn phần—nhưng chỉ cần một phép đổi góc nhìn thông minh (phép thế biến), toàn bộ cấu trúc rắc rối lập tức sụp đổ thành bài toán quen thuộc! Trong toán học, **phép thế (substitution)** chính là nghệ thuật khai thác **đối xứng ẩn** của phương trình—như đối xứng co giãn ở phương trình đẳng cấp hay đối xứng lũy thừa ở phương trình Bernoulli.
+Nhiều phương trình vi phân thoạt nhìn trông vừa không tách biến, vừa không tuyến tính, lại chẳng toàn phần—nhưng chỉ cần một phép đổi cách nhìn thông minh (phép thế biến), toàn bộ cấu trúc rắc rối lập tức sụp đổ thành bài toán quen thuộc! Trong toán học, **phép thế (substitution)** chính là nghệ thuật khai thác **đối xứng ẩn** của phương trình—như đối xứng co giãn ở phương trình đẳng cấp hay đối xứng lũy thừa ở phương trình Bernoulli.
 
 ## Kiến thức cần nhớ: Bốn họ Phép thế kinh điển cho PTVP Cấp Một
 
@@ -25,7 +25,7 @@ Nhiều phương trình vi phân thoạt nhìn trông vừa không tách biến,
    Khi biết trước một nghiệm riêng $$y_1(x)$$, phép thế $$y = y_1 + \frac{1}{u}$$ biến phương trình phi tuyến bậc hai thành tuyến tính cấp một!
 
 ## Mục tiêu
-Bài học này giúp sinh viên nhận ra rằng nhiều phương trình vi phân phi tuyến có vẻ phức tạp thực chất ẩn chứa một biến phụ tự nhiên. Khi chọn đúng phép thế, phương trình được đưa về các dạng quen thuộc như tách biến, tuyến tính hoặc toàn phần. Trọng tâm bài học là nhận diện và giải thành thạo các dạng tiêu biểu gồm phương trình Bernoulli và phương trình thuần nhất cấp một.
+Bài học này giúp sinh viên nhận ra rằng nhiều phương trình vi phân phi tuyến có vẻ phức tạp thực chất ẩn chứa một biến phụ tự nhiên. Khi chọn phép thế, phương trình được đưa về các dạng quen thuộc như tách biến, tuyến tính hoặc toàn phần. Trọng tâm bài học là nhận diện và giải thành thạo các dạng tiêu biểu gồm phương trình Bernoulli và phương trình thuần nhất cấp một.
 
 ## Kiến thức nền
 Sinh viên cần nắm chắc phương trình tách biến, phương trình tuyến tính cấp một và quy tắc dây chuyền. Khó khăn chính của bài học không nằm ở bước lấy tích phân mà ở việc phát hiện biến phụ giúp bộc lộ cấu trúc ẩn của phương trình.

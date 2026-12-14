@@ -22,7 +22,7 @@ Students should know Euler's method, local linearization, and the idea of trunca
 
 ## Key ideas: Inside Runge–Kutta Stage Design
 
-Four pillars explain how Runge–Kutta (RK) methods achieve dramatic accuracy while remaining single-step:
+Four main parts explain how Runge–Kutta (RK) methods achieve dramatic accuracy while remaining single-step:
 
 1. **Quadrature Analogy (Midpoint, Heun, Simpson):** When $$f(t,y) = f(t)$$ depends only on $$t$$, RK2 reduces to the trapezoidal or midpoint rule and classical RK4 reduces directly to Simpson's rule $$\frac{h}{6}(f_0 + 4f_{1/2} + f_1)$$.
 2. **Butcher Tableaux and Order Conditions:** An $$s$$-stage RK method is encoded by nodes $$c_i$$, stage weights $$a_{ij}$$, and quadrature weights $$b_i$$. Matching the Taylor expansion of $$y(t_n+h)$$ through $$O(h^p)$$ yields algebraic order conditions—for $$p \le 4$$, $$s = p$$ stages suffice, whereas $$p = 5$$ requires $$s = 6$$ stages (Butcher barrier).

@@ -13,7 +13,7 @@ lesson_type: required
 
 Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô lập: số lượng thỏ ảnh hưởng đến số lượng cáo, dòng điện ở nhánh mạch này cảm ứng sang nhánh kia, và chuyển động của con lắc kéo theo phản lực lên điểm treo. **Hệ phương trình vi phân thường** gom tất cả những mối tương tác đan xen đó vào một vector trạng thái duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$—và đáng kinh ngạc hơn nữa, **mọi** phương trình vi phân bậc $$n$$ bất kỳ đều quy đổi tương đương hoàn toàn về một hệ bậc một!
 
-## Kiến thức cần nhớ: Bốn viên gạch đầu tiên của Hệ PTVP
+## Kiến thức cần nhớ: Bốn thành phần cơ bản của Hệ PTVP
 
 1. **Chuyển đổi PTVP bậc $$n$$ thành Hệ bậc một**:
    Đặt $$x_1 = y,\; x_2 = y', \dots, x_n = y^{(n-1)}$$—mọi bộ giải số máy tính (như `scipy.integrate.solve_ivp`) thực chất chỉ cần một thuật toán duy nhất cho hệ bậc một $$\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$$!
@@ -176,7 +176,7 @@ Với hệ $$ \mathbf{x}'=\mathbf{f}(t,\mathbf{x}) $$, điều kiện đầu có
 
 - Mở đầu bằng câu hỏi: "Để dự đoán chuyển động tiếp theo của một vật dao động, chỉ biết vị trí hiện tại có đủ không?"
 - Cho sinh viên thực hành theo cặp chuyển 2–3 ODE bậc hai thành hệ bậc nhất.
-- Vẽ song song đồ thị $$ y(t) $$ và quỹ đạo trên mặt phẳng $$ \left(y,y'\right) $$ để so sánh hai góc nhìn.
+- Vẽ song song đồ thị $$ y(t) $$ và quỹ đạo trên mặt phẳng $$ \left(y,y'\right) $$ để so sánh hai cách nhìn.
 - Yêu cầu sinh viên diễn giải bằng lời ý nghĩa vật lý của từng thành phần trong vector trạng thái.
 
 ## Phân hóa học tập
@@ -191,7 +191,7 @@ Yêu cầu sinh viên khảo sát điều kiện để khử biến đưa một 
 
 ## Tóm tắt dễ nhớ
 
-Hệ phương trình vi phân là ngôn ngữ của các hệ nhiều biến trạng thái. Mọi ODE bậc cao đều chuyển được về hệ bậc nhất, nhưng giá trị lớn hơn của dạng hệ là làm rõ tương tác giữa các thành phần và mở ra góc nhìn hình học qua quỹ đạo trong không gian trạng thái.
+Hệ phương trình vi phân là ngôn ngữ của các hệ nhiều biến trạng thái. Mọi ODE bậc cao đều chuyển được về hệ bậc nhất, nhưng giá trị lớn hơn của dạng hệ là làm rõ tương tác giữa các thành phần và mở ra cách nhìn hình học qua quỹ đạo trong không gian trạng thái.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -241,7 +241,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Chuyển từ một hàm vô hướng sang một vector trạng thái nhiều chiều là thay đổi tư duy cốt lõi của chương. Mọi ODE bậc cao đều có thể xem như hệ bậc nhất, tạo nền trực tiếp cho việc nghiên cứu phổ ma trận và chân dung pha ở các bài sau. Cần tránh đọc rời rạc từng phương trình thành phần, vì đặc trưng của hệ nằm ở sự liên kết giữa chúng.
+Chuyển từ một hàm vô hướng sang một vector trạng thái nhiều chiều là thay đổi tư duy phần chính của chương. Mọi ODE bậc cao đều có thể xem như hệ bậc nhất, tạo nền trực tiếp cho việc nghiên cứu phổ ma trận và chân dung pha ở các bài sau. Cần tránh đọc rời rạc từng phương trình thành phần, vì đặc trưng của hệ nằm ở sự liên kết giữa chúng.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -294,7 +294,7 @@ Biểu diễn này giữ nguyên thông tin của phương trình gốc đồng 
 
 ### 6. Phân tầng độ khó
 
-**Bậc đại học.** Chọn đúng biến trạng thái và chuyển thành thạo ODE bậc cao sang hệ bậc nhất.
+**Bậc đại học.** Chọn biến trạng thái và chuyển thành thạo ODE bậc cao sang hệ bậc nhất.
 
 **Bậc sau đại học.** Mở rộng sang không gian trạng thái, dòng động lực học và toán tử tiến hóa trên $$ \mathbb{R}^n $$.
 

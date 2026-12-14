@@ -14,7 +14,7 @@ lesson_type: required
 
 Làm sao giải bài toán Dirichlet $$-\Delta u = f$$ với dữ liệu biên $$u\vert _{\partial\Omega} = g$$ một lần duy nhất cho *mọi* hàm $$f$$ và $$g$$ bất kỳ? George Green đã đưa ra một ý tưởng thiên tài: đặt một **điện tích điểm đơn vị** tại $$y$$ bên trong một vỏ kim loại nối đất ($$G = 0$$ trên $$\partial\Omega$$) và đo điện thế $$G(x, y)$$ nó sinh ra. Một khi biết được "phản ứng đơn vị" $$G(x, y)$$ ấy, mọi nghiệm phức tạp đến đâu cũng chỉ còn là phép xếp chồng tích phân!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hàm Green cho Phương trình Laplace
+## Kiến thức cần nhớ: Bốn phần chính của Hàm Green cho Phương trình Laplace
 
 1. **Định nghĩa vật lý và cấu trúc $$G(x, y) = \Phi(x - y) - h_y(x)$$**:
    Hàm Green thỏa mãn $$-\Delta_x G(x, y) = \delta(x - y)$$ trong $$\Omega$$ và $$G(x, y) = 0$$ trên $$\partial\Omega$$. Ta tách nó thành phần kỳ dị tự do $$\Phi(x - y)$$ trừ đi một hàm điều hòa trơn $$h_y(x)$$ đóng vai trò "bộ hiệu chỉnh biên".

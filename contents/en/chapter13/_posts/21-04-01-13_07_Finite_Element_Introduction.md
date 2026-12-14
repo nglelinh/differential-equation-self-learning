@@ -22,7 +22,7 @@ Students should know weak formulations from Chapter 12 and basic numerical PDE d
 
 ## Key ideas: From Weak Formulations to Galerkin Finite Elements
 
-Four foundational pillars link Sobolev spaces directly to industrial-strength engineering software:
+Four foundational main parts link Sobolev spaces directly to industrial-strength engineering software:
 
 1. **Galerkin Projection onto Finite-Dimensional Subspaces $$V_h \subset H_0^1(\Omega)$$:** Replacing the infinite-dimensional test space $$H_0^1(\Omega)$$ by a finite-dimensional span of basis functions $$\{\phi_1, \dots, \phi_N\}$$ converts $$a(u,v) = F(v)$$ into the linear system $$K\mathbf{c} = \mathbf{f}$$ with stiffness matrix $$K_{ij} = a(\phi_j, \phi_i)$$.
 2. **Local Hat Basis Functions and Sparsity:** Choosing piecewise-linear ($$P_1$$) hat functions supported only on elements touching node $$i$$ ensures $$K_{ij} = 0$$ whenever nodes $$i$$ and $$j$$ do not share an element, keeping $$K$$ ultra-sparse and symmetric positive definite.

@@ -12,7 +12,7 @@ lesson_type: optional
 
 Khi máy chụp cắt lớp CT bệnh viện chỉ quay được một góc hạn chế (ví dụ $$120^\circ$$ thay vì đủ $$180^\circ$$ để giảm liều tia X), ảnh tái tạo truyền thống luôn xuất hiện những vệt nhòe và cạnh bị "biến mất" đầy bí ẩn. Phân tích vi địa phương giải thích chính xác từng milimet **cạnh nào bị mù (invisible singularities)** theo định lý Quinto—và ngày nay, các mô hình AI tái tạo ảnh y khoa kết hợp **prior vi cục bộ** chính để khôi phục thông minh phần mặt sóng bị thiếu mà không bịa ra khối u giả!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán Ngược Học được & Prior Vi cục bộ
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán Ngược Học được & Prior Vi cục bộ
 
 ![Giải tích Vi địa phương, Tán xạ & Hệ lượng tử]({{ site.imgurl }}/chapter_img/modern_apps/ma_15_microlocal_quantum.svg)
 
@@ -27,11 +27,11 @@ Khi máy chụp cắt lớp CT bệnh viện chỉ quay được một góc hạ
 
 ## Mục tiêu
 
-Bài học tùy chọn này kết nối tập mặt sóng, sự lan truyền kỳ dị và bài toán ngược với các hướng thực hành giai đoạn 2022–2024 về neural inverse operator và tái tạo ảnh dựa trên hàm score. Sau bài học, sinh viên cần xác định được những kỳ dị nào một mô hình tái tạo ảnh học được có cơ sở để khôi phục, giải thích vì sao một hình ảnh trông hợp lý về mặt thị giác vẫn có thể sai lệch về mặt vi địa phương, và nhận diện giao điểm giữa bài “Các hướng nghiên cứu hiện nay” của chương với học máy khoa học (SciML). Nội dung này bổ sung góc nhìn tính toán chứ không thay thế các định lý vi địa phương đã học.
+Bài học tùy chọn này kết nối tập mặt sóng, sự lan truyền kỳ dị và bài toán ngược với các hướng thực hành giai đoạn 2022–2024 về neural inverse operator và tái tạo ảnh dựa trên hàm score. Sau bài học, sinh viên cần xác định được những kỳ dị nào một mô hình tái tạo ảnh học được có cơ sở để khôi phục, giải thích vì sao một hình ảnh trông hợp lý về mặt thị giác vẫn có thể sai lệch về mặt vi địa phương, và nhận diện giao điểm giữa bài “Các hướng nghiên cứu hiện nay” của chương với học máy khoa học (SciML). Nội dung này bổ sung cách nhìn tính toán chứ không thay thế các định lý vi địa phương đã học.
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững tập mặt sóng (wave front set), định lý lan truyền kỳ dị cho toán tử kiểu chính thực, khái niệm toán tử tích phân Fourier (FIO) và bài tùy chọn về bài toán ngược. Bài “Các hướng nghiên cứu hiện nay” vẽ bản đồ từ phía giải tích; bài này bổ sung góc nhìn từ học máy.
+Sinh viên cần nắm vững tập mặt sóng (wave front set), định lý lan truyền kỳ dị cho toán tử kiểu chính thực, khái niệm toán tử tích phân Fourier (FIO) và bài tùy chọn về bài toán ngược. Bài “Các hướng nghiên cứu hiện nay” vẽ bản đồ từ phía giải tích; bài này bổ sung cách nhìn từ học máy.
 
 ### Video ngắn: Bài Toán Ngược Học Được & Prior Vi Cục Bộ (CT)
 
@@ -54,7 +54,7 @@ Giả sử máy CT góc hạn chế chỉ chiếu tia X theo các phương tạo
    - **Bờ cạnh nằm ngang** (chạy dọc $$Ox$$, góc $$0^\circ \in [-60^\circ, 60^\circ]$$): có tia X chạy dọc theo đúng bờ cạnh $$\implies$$ **NHÌN THẤY RÕ NÉT**!
    - **Bờ cạnh thẳng đứng** (chạy dọc $$Oy$$, góc $$90^\circ \notin [-60^\circ, 60^\circ]$$): không có bất kỳ tia X nào đi tiếp tuyến với bờ cạnh $$\implies$$ **BỊ MÙ (nhòe mờ hoàn toàn trong FBP)**!
 3. **Ý nghĩa ứng dụng**: Đây chính là lý do prior vi cục bộ được thiết kế tập trung vào việc nội suy các hướng sóng bị thiếu quanh $$90^\circ$$ mà giữ nguyên dữ liệu đo ở vùng $$[-60^\circ, 60^\circ]$$!
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Tập mặt sóng khả kiến và không khả kiến
 
@@ -80,7 +80,7 @@ Phương pháp nghịch đảo dùng mạng nơ-ron tích hợp vật lý (PINN)
 4. Kiểm thử trên mẫu chuẩn (phantom) có một phần tập mặt sóng không khả kiến; phương pháp “tái tạo” được phần không khả kiến đó thực chất đang quá khớp với tiên nghiệm.
 5. Báo cáo đồng thời sai số trong miền ảnh và phần dư tập mặt sóng trong miền dữ liệu.
 
-Quy trình này bổ sung trực tiếp góc nhìn tính toán cho bản đồ giải tích (bài toán ngược, hình học phổ, nhiễu giả ảnh học) ở bài “Các hướng nghiên cứu hiện nay”.
+Quy trình này bổ sung trực tiếp cách nhìn tính toán cho bản đồ giải tích (bài toán ngược, hình học phổ, nhiễu giả ảnh học) ở bài “Các hướng nghiên cứu hiện nay”.
 
 ## Ví dụ
 

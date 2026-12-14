@@ -50,7 +50,7 @@ Students need to master Heaviside, basic Laplace, and intuition about signals wi
 
 A hammer strike on an object, an extremely short electrical pulse, an instantaneous jolt to an oscillating system: all have very small duration but still transmit a finite amount of impact. If we try to model such events with ordinary functions, we must work with pulses that become increasingly narrow and tall. The Dirac delta appears as the perfect idealization for this type of forcing.
 
-This lesson is very important because it opens the language of impulse response. In systems theory, if we know how a system reacts to a delta, we nearly know the entire system. Therefore, delta is not just a strange object from analysis; it is the cornerstone of linear system analysis.
+This lesson is very important because it opens the language of impulse response. In systems theory, if we know how a system reacts to a delta, we nearly know the entire system. Therefore, delta is not just a strange object from analysis; it is the basis of linear system analysis.
 
 ## Three Ways to Understand the Concept
 ### Intuitive View

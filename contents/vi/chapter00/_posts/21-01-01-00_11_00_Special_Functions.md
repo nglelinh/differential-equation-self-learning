@@ -13,7 +13,7 @@ lesson_type: optional
 
 Hầu hết các phương trình vi phân trong vật lý thực tế—từ dao động mặt trống tròn đến xác suất chuẩn và biến đổi Laplace của lũy thừa phân số—đều vượt ra ngoài kho hàm sơ cấp quen thuộc ($$\sin, \cos, e^x, \ln x$$). Thay vì bó tay, toán học mở rộng kho từ vựng bằng **các hàm đặc biệt** như Gamma $$\Gamma(z)$$, Beta $$B(x, y)$$, hàm lỗi $$\operatorname{erf}(x)$$ và hàm Bessel—những "hàm sơ cấp thế hệ mới" với tính chất đại số và giải tích cực kỳ đẹp mắt.
 
-## Kiến thức cần nhớ: Bốn họ Hàm đặc biệt cốt lõi cho PTVP
+## Kiến thức cần nhớ: Bốn họ Hàm đặc biệt chính cho PTVP
 
 ![Các Hàm Đặc biệt]({{ site.imgurl }}/chapter_img/chapter00/11_00_special_functions.svg)
 

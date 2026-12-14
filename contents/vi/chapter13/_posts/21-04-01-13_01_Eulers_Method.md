@@ -14,7 +14,7 @@ lesson_type: required
 
 Nếu bạn đang lái xe trong sương mù dày đặc và chỉ thấy độ dốc mặt đường ngay dưới bánh xe hiện tại, chiến lược đơn giản nhất là giữ nguyên hướng lái ấy đi thẳng một quãng ngắn $$h$$, rồi dừng lại đo độ dốc mới và lặp lại. Đó chính là **Phương pháp Euler (1768)**: $$y_{n+1} = y_n + h f(t_n, y_n)$$—thuật toán giải ODE lâu đời nhất, dễ hiểu nhất, và cũng là phòng thí nghiệm hoàn hảo nhất để tận mắt thấy hiện tượng mất ổn định số!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Euler
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Euler
 
 1. **Ý nghĩa Hình học (Đường gấp khúc Tiếp tuyến) & Đại số (Taylor bậc 1)**:
    Từ $$y(t_n + h) = y(t_n) + h y'(t_n) + \frac{h^2}{2}y''(\xi)$$, bỏ số hạng $$O(h^2)$$ cho ra bước cập nhật Euler hiện $$y_{n+1} = y_n + h f(t_n, y_n)$$.
@@ -213,7 +213,7 @@ Với mô hình $$ T'=-k(T-T_{\text{env}}) $$ (nhiệt độ môi trường và 
 
 Với phương trình $$ v'=a(t,v) $$, Euler tiến tương ứng với quy tắc cập nhật vận tốc bằng gia tốc nhân khoảng thời gian $$ h $$. Cách làm này hợp lý khi gia tốc biến thiên chậm trong một bước, nhưng với hệ dao động hoặc hệ bảo toàn năng lượng, Euler tiến dễ tích lũy sai số đáng kể.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Phương pháp Euler thể hiện rõ sự đánh đổi giữa mô tả liên tục và tính toán rời rạc: chính xác trên bước đủ ngắn nhưng dễ tích lũy sai số hoặc mất ổn định khi chạy dài hạn. Giá trị lớn nhất của phương pháp Euler không chỉ nằm ở ứng dụng tính nhanh, mà ở việc phơi bày minh bạch mọi khái niệm cơ bản của giải tích số.
 
@@ -289,7 +289,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Euler tiến đi theo tiếp tuyến tại đầu bước nên là phép xấp xỉ bậc nhất tự nhiên nhất. Điểm cốt lõi là mỗi lược đồ số thay thế tiến hóa liên tục bằng một quy tắc cập nhật rời rạc; với hệ cứng, yêu cầu ổn định còn khắt khe hơn yêu cầu độ chính xác cục bộ.
+Euler tiến đi theo tiếp tuyến tại đầu bước nên là phép xấp xỉ bậc nhất tự nhiên nhất. Điểm chính là mỗi lược đồ số thay thế tiến hóa liên tục bằng một quy tắc cập nhật rời rạc; với hệ cứng, yêu cầu ổn định còn khắt khe hơn yêu cầu độ chính xác cục bộ.
 
 ### 3. Trực quan hóa bằng Python
 

@@ -24,7 +24,7 @@ Students should know wave front sets, principal symbols, and the basic idea of c
 
 ## Key ideas: Characteristics, Hamiltonian Flow, and Singularity Transport
 
-Four pillars unite hyperbolic PDEs with classical symplectic mechanics:
+Four main parts unite hyperbolic PDEs with classical symplectic mechanics:
 
 1. **Characteristic Set $$\operatorname{Char}(P) = \{p_m(x,\xi) = 0\}$$:** By microlocal ellipticity, whenever $$Pu \in C^\infty$$, $$\operatorname{WF}(u)$$ is trapped entirely inside $$\operatorname{Char}(P)$$—singularities can *only* exist where the principal symbol vanishes.
 2. **Hamiltonian Vector Field $$H_p$$ and Null Bicharacteristics:** Given a real principal symbol $$p(x,\xi)$$, Hamilton's equations $$\dot{x} = \nabla_\xi p$$, $$\dot{\xi} = -\nabla_x p$$ preserve $$p(x(s),\xi(s)) = 0$$. The resulting curves inside $$\operatorname{Char}(P)$$ are the **null bicharacteristics**, and their spatial projections $$x(s)$$ are the rays of geometric optics.

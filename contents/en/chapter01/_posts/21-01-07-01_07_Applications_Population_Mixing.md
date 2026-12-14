@@ -54,7 +54,7 @@ Students should know separable equations, first-order linear equations, and the 
 
 ## Introduction
 
-A good mathematical model does not begin with a clever formula. It begins with the right question. Population changes because of births and deaths. Salt concentration changes in a tank because material flows in and flows out. The key step is to choose a state variable and then write its rate of change as the sum of the mechanisms acting on it. Once that is done, ODE become the natural bridge between observation and prediction.
+A good mathematical model does not begin with a clever formula. It begins with the right question. Population changes because of births and deaths. Salt concentration changes in a tank because material flows in and flows out. The key step is to choose a state variable and then write its rate of change as the sum of the mechanisms acting on it. Once that is done, ODE become the natural link between observation and prediction.
 
 These two model families are especially valuable pedagogically. Population models reveal growth, saturation, and the role of equilibrium. Mixing problems train one of the most universal principles in applied science: rate of change equals rate in minus rate out.
 

@@ -24,7 +24,7 @@ lesson_type: required
    Với nút hút $$\lambda_1 < \lambda_2 < 0$$, thành phần $$e^{\lambda_1 t}$$ tắt nhanh hơn $$e^{\lambda_2 t}$$ nên mọi quỹ đạo (trừ đường thẳng dọc $$\mathbf{v}_1$$) đều **tiếp xúc với trục chậm $$\mathbf{v}_2$$** khi tiến về $(0, 0)$!
 3. **Tính nhạy cảm cấu trúc (Structural Stability)**:
    Nút, yên ngựa và xoáy ốc là bền vững cấu trúc; ngược lại **Tâm ($$\tau = 0$$)** và **Nút suy biến ($$D = 0$$)** nằm đúng trên đường ranh giới—chỉ cần nhiễu cực nhỏ $10^{-6}$ là Tâm biến thành Xoáy ốc!
-4. **Cầu nối trực tiếp sang Hệ phi tuyến Chương 05**:
+4. **Liên kết trực tiếp sang Hệ phi tuyến Chương 05**:
    Theo định lý Hartman–Grobman, chân dung pha của hệ phi tuyến quanh điểm cân bằng hyperbol giống hệt chân dung pha tuyến tính của ma trận Jacobi tại điểm đó!
 
 ## Mục tiêu
@@ -39,7 +39,7 @@ Sinh viên cần nắm trị riêng thực, trị riêng phức và các dạng 
 
 ![Chân dung pha của hệ tuyến tính hai chiều]({{ site.imgurl }}/chapter_img/chapter04/07_phase_portraits.svg)
 
-Một công thức nghiệm tường minh cho giá trị chính xác tại từng thời điểm nhưng không phải lúc nào cũng giúp hình dung nhanh bức tranh tổng thể. Chân dung pha làm điều ngược lại: bỏ qua chi tiết đại số để thể hiện trực tiếp hình học của chuyển động — quỹ đạo đi về đâu, rời khỏi đâu, có xoắn hay không và có những phương bất biến nào.
+Một công thức nghiệm tường minh cho giá trị chính xác tại từng thời điểm nhưng không phải lúc nào cũng giúp hình dung nhanh tổng quan. Chân dung pha làm điều ngược lại: bỏ qua chi tiết đại số để thể hiện trực tiếp hình học của chuyển động — quỹ đạo đi về đâu, rời khỏi đâu, có xoắn hay không và có những phương bất biến nào.
 
 Chỉ từ ma trận $$ A $$, ta đã có thể phân loại gốc tọa độ thành điểm yên ngựa, nút hút, nút đẩy, tâm hay tiêu điểm. Kỹ năng định tính này rất cần thiết vì trong nhiều mô hình phức tạp, việc đọc cấu trúc pha là bước mở đầu trước khi tính toán chi tiết.
 
@@ -217,7 +217,7 @@ Chân dung pha là bản đồ hình học của hệ tuyến tính. Với hệ 
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Chân dung pha tổng hợp trị riêng, vector riêng và trường vector vào một biểu diễn hình học thống nhất, đồng thời là cầu nối trực tiếp sang nghiên cứu hệ phi tuyến ở các chương sau — nơi nghiệm giải tích thường không tồn tại nhưng phân tích pha vẫn phát huy hiệu quả.
+Chân dung pha tổng hợp trị riêng, vector riêng và trường vector vào một biểu diễn hình học thống nhất, đồng thời là liên kết trực tiếp sang nghiên cứu hệ phi tuyến ở các chương sau — nơi nghiệm giải tích thường không tồn tại nhưng phân tích pha vẫn phát huy hiệu quả.
 
 ### 3. Trực quan hóa bằng Python
 

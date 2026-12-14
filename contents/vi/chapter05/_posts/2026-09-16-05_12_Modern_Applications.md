@@ -12,7 +12,7 @@ lesson_type: optional
 
 Hơn một thế kỷ qua, phương pháp trực tiếp của Lyapunov là chuẩn vàng để chứng minh robot hay máy bay tự hành ổn định mà không cần giải tường minh hệ phi tuyến. Tuy nhiên, tìm bằng tay một hàm năng lượng $$V(\mathbf{x})$$ cho hệ 12 chiều là bài toán cực khó. Ngày nay, các nhà nghiên cứu dùng **mạng nơ-ron** để *học* hàm Lyapunov $$V_\theta(\mathbf{x})$$ và dùng bộ giải **SMT/SDP** để cấp chứng chỉ toán học tuyệt đối cho tính an toàn của nó.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Chứng chỉ Lyapunov Nơ-ron
+## Kiến thức cần nhớ: Bốn phần chính của Chứng chỉ Lyapunov Nơ-ron
 
 ![Động lực Phi tuyến, Rẽ nhánh & Dự báo Hỗn loạn (Reservoir)]({{ site.imgurl }}/chapter_img/modern_apps/ma_05_chaos_bifurcation.svg)
 
@@ -43,7 +43,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Hàm Lyapunov đóng vai trò như một chứng chỉ dạng năng lượng: nếu $$V$$ xác định dương và $$\dot V\le 0$$ dọc theo quỹ đạo, điểm cân bằng là ổn định. Tuy nhiên, việc tìm hàm $$V$$ bằng tay thường rất khó. Ý tưởng hiện đại là tham số hóa $$V_\theta$$ bằng mạng nơ-ron và huấn luyện nó — thường đồng thời với bộ điều khiển $$u_\theta$$ — sao cho các bất đẳng thức Lyapunov được đưa vào hàm mất mát. Chang, Roohi và Gao (*Neural Lyapunov Control*, NeurIPS 2019) đã đề xuất một khuôn khổ nền tảng có ảnh hưởng lớn cho hướng tiếp cận này. Sau đó, Dawson, Gao và Fan khảo sát toàn cảnh về các chứng chỉ Lyapunov, barrier và contraction nơ-ron trên *IEEE Transactions on Robotics* 39 (2023): 1749–1767 ([https://doi.org/10.1109/TRO.2022.3232542](https://doi.org/10.1109/TRO.2022.3232542); [arXiv:2202.11762](https://arxiv.org/abs/2202.11762)).
 
-Wu, Clark, Kantaros và Vorobeychik (*Neural Lyapunov Control for Discrete-Time Systems*, NeurIPS 2023; [arXiv:2305.06547](https://arxiv.org/abs/2305.06547)) mở rộng ý tưởng này sang hệ thời gian rời rạc bằng kiểm chứng quy hoạch nguyên hỗn hợp (mixed-integer), tạo ra các bộ điều khiển ổn định có chứng minh trên những bài toán chuẩn phi tuyến. Thông điệp khái niệm cốt lõi cho chương này rất rõ ràng: mạng nơ-ron không nới lỏng định lý Lyapunov, mà chỉ tìm kiếm một hàm đáp ứng đúng các điều kiện của định lý.
+Wu, Clark, Kantaros và Vorobeychik (*Neural Lyapunov Control for Discrete-Time Systems*, NeurIPS 2023; [arXiv:2305.06547](https://arxiv.org/abs/2305.06547)) mở rộng ý tưởng này sang hệ thời gian rời rạc bằng kiểm chứng quy hoạch nguyên hỗn hợp (mixed-integer), tạo ra các bộ điều khiển ổn định có chứng minh trên những bài toán chuẩn phi tuyến. Thông điệp khái niệm chính cho chương này rất rõ ràng: mạng nơ-ron không nới lỏng định lý Lyapunov, mà chỉ tìm kiếm một hàm đáp ứng đúng các điều kiện của định lý.
 
 ### Giải thích: Kiểm chứng làm từng bước một ứng viên hàm Lyapunov $$V(x_1, x_2)$$ và tìm phản ví dụ
 
@@ -54,7 +54,7 @@ Xét hệ phi tuyến 2 chiều $$\dot{x}_1 = -x_1 + x_2^2$$, $$\dot{x}_2 = -x_2
 3. **Kiểm chứng trên miền $$\mathcal{D} = \{x_1 < 1\}$$**: Khi $$x_1 < 1$$, ta có $$x_1 - 1 < 0 \implies \dot{V} < 0$$ với mọi $$(x_1, x_2) \neq (0, 0)$$ → **chứng chỉ ổn định tiệm cận hợp lệ trên đĩa $$x_1^2 + x_2^2 < 1$$**!
 4. **Phản ví dụ ngoài miền**: Thử điểm $$(x_1, x_2) = (2, 3)$$: $$\dot{V} = -4 + 9(2 - 1) = +5 > 0$$ — đây chính là kiểu phản ví dụ mà bộ Verifier trả về để thu hẹp miền hoặc huấn luyện lại $$V_\theta$$.
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Chứng chỉ so với bộ dự đoán
 
@@ -121,7 +121,7 @@ Kết quả tiến gần $$1$$ trên các điểm mẫu ngẫu nhiên là một 
 
 ## Ứng dụng
 
-Các chứng chỉ học được hiện đã được sử dụng trong kỹ thuật robot và điều khiển: ổn định máy bay bốn cánh (quadrotor), điều khiển xe bám quỹ đạo và học tăng cường an toàn đều cần cơ sở để bảo đảm chính sách nơ-ron không rời khỏi tập an toàn. Dịch tễ học mang đến một góc nhìn ứng dụng khác: hàm Lyapunov học được cho mô hình dạng SIR có thể chứng nhận trạng thái cân bằng không dịch bệnh là ổn định tiệm cận khi $$R_0<1$$, hoặc thất bại theo cách làm lộ sai lệch trong số hạng lây nhiễm đã học. Trong lĩnh vực học máy khoa học (SciML) rộng hơn, một mạng PINN tuyên bố hội tụ về trạng thái dừng ổn định có thể được yêu cầu cung cấp chứng chỉ ổn định thay vì chỉ báo cáo phần dư nhỏ.
+Các chứng chỉ học được hiện đã được sử dụng trong kỹ thuật robot và điều khiển: ổn định máy bay bốn cánh (quadrotor), điều khiển xe bám quỹ đạo và học tăng cường an toàn đều cần cơ sở để bảo đảm chính sách nơ-ron không rời khỏi tập an toàn. Dịch tễ học mang đến một cách nhìn ứng dụng khác: hàm Lyapunov học được cho mô hình dạng SIR có thể chứng nhận trạng thái cân bằng không dịch bệnh là ổn định tiệm cận khi $$R_0<1$$, hoặc thất bại theo cách làm lộ sai lệch trong số hạng lây nhiễm đã học. Trong lĩnh vực học máy khoa học (SciML) rộng hơn, một mạng PINN tuyên bố hội tụ về trạng thái dừng ổn định có thể được yêu cầu cung cấp chứng chỉ ổn định thay vì chỉ báo cáo phần dư nhỏ.
 
 Dawson và cộng sự (2023) đã tổng hợp các lĩnh vực ứng dụng cùng những dạng thất bại phổ biến nhất: kiểm chứng không đầy đủ, miền hút thu được quá nhỏ và chứng chỉ bỏ qua giới hạn của cơ cấu chấp hành.
 

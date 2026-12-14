@@ -14,9 +14,9 @@ From predicting ICU patient trajectories measured at irregular hospital hours to
 
 ## Key ideas: Linear Systems Theory Inside Modern Sequence & Scientific AI
 
-Four Chapter 04 pillars sit directly inside state-of-the-art machine learning architectures:
+Four Chapter 04 main parts sit directly inside state-of-the-art machine learning architectures:
 
-1. **Latent ODEs for Irregular Time Series:** Real clinical or sensor data arrive at uneven timestamps $$t_1, t_2, \dots$$; an encoder maps history into an initial latent state $$\mathbf{z}(0) \in \mathbb{R}^d$$, evolves $$\mathbf{z}' = f_\theta(\mathbf{z})$$ continuously to *any* query time $$t$$, and decodes predictions seamlessly across missing intervals.
+1. **Latent ODEs for Irregular Time Series:** Real clinical or sensor data arrive at uneven timestamps $$t_1, t_2, \dots$$; an encoder maps history into an initial latent state $$\mathbf{z}(0) \in \mathbb{R}^d$$, evolves $$\mathbf{z}' = f_\theta(\mathbf{z})$$ continuously to *any* query time $$t$$, and decodes predictions smoothly across missing intervals.
 2. **Koopman Operator & Dynamic Mode Decomposition (DMD):** Even a strongly nonlinear ODE $$\mathbf{x}' = \mathbf{f}(\mathbf{x})$$ becomes *strictly linear* when lifted to observable functions $$\mathbf{g}(\mathbf{x})$$; autoencoders learn the lifting map $$\mathbf{z} = \phi_\theta(\mathbf{x})$$ so latent dynamics obey $$\mathbf{z}' = A\mathbf{z}$$ and multi-step forecasting is just $$e^{At}\mathbf{z}_0$$!
 3. **Diagonal State-Space Models (S4D / Mamba):** Restricting $$A = \operatorname{diag}(\lambda_1, \dots, \lambda_d)$$ with $$\operatorname{Re}(\lambda_k) < 0$$ eliminates expensive matrix exponentials completely: discretizing with Zero-Order Hold (ZOH) step $$\Delta$$ turns $$e^{A\Delta}$$ into an $$O(d)$$ elementwise exponential!
 4. **Exact ZOH Discretization Formula:** Passing from continuous time $$\mathbf{z}' = A\mathbf{z} + B u$$ to discrete step $$\Delta$$ yields $$\mathbf{z}_{k+1} = \bar{A}\mathbf{z}_k + \bar{B}u_k$$ where $$\bar{A} = e^{A\Delta}$$ and $$\bar{B} = A^{-1}(e^{A\Delta} - I)B$$—pure Chapter 04 variation of parameters!

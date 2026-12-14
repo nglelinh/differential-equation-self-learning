@@ -14,7 +14,7 @@ Flip a light switch on an RLC circuit or strike a drumhead with a mallet: the fo
 
 ## Key ideas: Why the Improper Integral Exists and Behaves Cleanly
 
-Four analytical pillars anchor the Laplace transform from the very first definition:
+Four analytical main parts anchor the Laplace transform from the very first definition:
 
 1. **Integral Operator & Linearity:** Because integration is linear, $$\mathcal{L}\{c_1 f + c_2 g\} = c_1\mathcal{L}\{f\} + c_2\mathcal{L}\{g\}$$, turning linear constant-coefficient ODEs into linear algebraic equations in $$Y(s)$$.
 2. **Piecewise Continuity + Exponential Order (Sufficient Existence):** If $$f(t)$$ is piecewise continuous on $$[0,\infty)$$ and grows no faster than an exponential ($$\lvert f(t)\rvert \le M e^{at}$$ for $$t \ge T$$), then the damping kernel $$e^{-st}$$ overpowers $$f(t)$$ for all $$s > a$$, guaranteeing absolute convergence.
@@ -161,7 +161,7 @@ Advanced students can be asked to prove exponential shifting themselves or inves
 ## Memorable Summary
 The Laplace transform is a way to encode a time function using the integral
 $$ \int_0^\infty e^{-st}f(t)\,dt. $$
-The factor $$ e^{-st} $$ both aids convergence and plays the role of a "filter." To understand Laplace, remember three things: it is a weighted integral, it has a region of convergence, and it is very powerful because it turns derivatives into algebra.
+The factor $$ e^{-st} $$ both aids convergence and plays the role of a "filter." To understand Laplace, remember three things: it is a weighted integral, it has a region of convergence, and it is very useful because it turns derivatives into algebra.
 
 ## Enrichment: Applications, Insight, and Visualization
 

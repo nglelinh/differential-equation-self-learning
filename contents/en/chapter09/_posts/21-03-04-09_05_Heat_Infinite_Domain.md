@@ -74,7 +74,7 @@ one applies the Fourier transform in space, turning differentiation into multipl
 
 This lesson shows the transition from Fourier series to Fourier transforms in a concrete PDE setting. It reveals that bounded and unbounded domains require different spectral languages.
 
-It also gives one of the most natural examples of why transform methods are so powerful: they diagonalize the PDE in frequency space.
+It also gives one of the most natural examples of why transform methods are so useful: they diagonalize the PDE in frequency space.
 
 ## Common Misconceptions
 

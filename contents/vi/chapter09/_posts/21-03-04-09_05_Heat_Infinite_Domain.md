@@ -14,7 +14,7 @@ lesson_type: required
 
 Điều gì xảy ra nếu thanh kim loại dài vô hạn trên cả trục thực $$(-\infty, +\infty)$$? Không còn biên hai đầu để tạo ra các tần số rời rạc $$n\pi/L$$ nữa—thay vào Chuỗi Fourier, ta dùng **Biến đổi Fourier** và thu được một công thức nghiệm tích phân tuyệt đẹp: **Tích chập giữa nhiệt độ ban đầu $$f(x)$$ với Nhân Nhiệt Gaussian (Heat Kernel)**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương trình Nhiệt trên $$\mathbb{R}$$
+## Kiến thức cần nhớ: Bốn phần chính của Phương trình Nhiệt trên $$\mathbb{R}$$
 
 1. **Giải nhanh trong miền tần số Fourier**:
    Áp dụng $$\mathcal{F}_x$$ vào $$u_t = \alpha u_{xx}$$ cho $$\hat{u}_t(\omega, t) = -\alpha \omega^2 \hat{u}(\omega, t) \implies \hat{u}(\omega, t) = \hat{f}(\omega)\, e^{-\alpha\omega^2 t}$$.
@@ -45,7 +45,7 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Trên đoạn hữu hạn, điều kiện biên tạo ra một dãy mode riêng đếm được và bài toán được giải bằng chuỗi Fourier. Khi không còn biên tại $$ x=0 $$ hay $$ x=L $$, phổ tần số không còn rời rạc mà trở thành liên tục trên toàn trục thực. Do đó, biến đổi Fourier thay thế chuỗi Fourier một cách tự nhiên.
 
-Ý tưởng cốt lõi vẫn không đổi: nghiệm vẫn được phân rã thành các mode điều hòa, chỉ khác là chỉ số tần số giờ đây biến thiên liên tục. Đây là bước chuyển quan trọng từ chuỗi Fourier sang biến đổi Fourier trong lý thuyết PDE.
+Ý chính vẫn không đổi: nghiệm vẫn được phân rã thành các mode điều hòa, chỉ khác là chỉ số tần số giờ đây biến thiên liên tục. Đây là bước chuyển quan trọng từ chuỗi Fourier sang biến đổi Fourier trong lý thuyết PDE.
 
 ### Giải thích: Tính tay nghiệm bằng hàm sai số $$\operatorname{erf}$$ khi nửa thanh phải nóng $$100^\circ\text{C}$$ và nửa trái $$0^\circ\text{C}$$
 
@@ -172,7 +172,7 @@ Nếu dữ liệu ban đầu chứa nhiều thành phần tần số cao, trong 
 
 ### Hỗ trợ sinh viên còn gặp khó khăn
 
-Nên tập trung vào hai công thức cốt lõi: nghiệm trong miền phổ $$ \hat u=\hat f e^{-\alpha^2\xi^2 t} $$ và nghiệm tích chập với nhân Gaussian. Khi đã quen với hai công thức này, phần diễn giải chi tiết sẽ dễ tiếp thu hơn.
+Nên tập trung vào hai công thức chính: nghiệm trong miền phổ $$ \hat u=\hat f e^{-\alpha^2\xi^2 t} $$ và nghiệm tích chập với nhân Gaussian. Khi đã quen với hai công thức này, phần diễn giải chi tiết sẽ dễ tiếp thu hơn.
 
 ### Thử thách cho sinh viên khá giỏi
 

@@ -14,9 +14,9 @@ lesson_type: optional
 
 Mọi bài toán thuận từ Chương 1 đến Chương 14 đều đi theo chiều xuôi: biết vật liệu bên trong, dự đoán kết quả đo bên ngoài. **Bài toán Ngược (Inverse Problems)** lật ngược toàn bộ câu hỏi: bác sĩ chỉ đo tia X hay dòng điện **trên mặt da**, nhà địa chất chỉ nghe sóng rung **trên mặt đất**, vậy có thể suy ngược ra chính xác hình ảnh cơ quan nội tạng hay túi dầu nằm sâu bên trong không? Câu hỏi tưởng giản dị ấy lại ẩn chứa thách thức lớn nhất của toán ứng dụng: **tính đặt không chỉnh (ill-posedness)** theo nghĩa Hadamard!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán Ngược trong PDE
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán Ngược trong PDE
 
-1. **Ba câu hỏi cốt lõi: Tính Duy nhất, Ổn định và Tái tạo (Reconstruction)**:
+1. **Ba câu hỏi chính: Tính Duy nhất, Ổn định và Tái tạo (Reconstruction)**:
    Một bài toán đặt chỉnh theo Hadamard cần tồn tại, duy nhất và ổn định. Bài toán ngược thường vi phạm nặng nề điều kiện thứ ba: nhiễu đo $10^{-4}$ trên dữ liệu có thể thổi phồng thành sai số khổng lồ trong nghiệm phục hồi!
 2. **Ba bài toán ngược kinh điển trong khoa học & y học**:
    - *Chụp cắt lớp X-quang (Biến đổi Radon)*: tính không ổn định nhẹ (mất $1/2$ bậc đạo hàm—giải được bằng chiếu ngược lọc FBP).
@@ -33,7 +33,7 @@ Bài học tùy chọn này giới thiệu bài toán ngược như một hướ
 
 ## Kiến thức nền
 
-Sinh viên nên nắm định lý lan truyền kỳ dị, các phương trình sóng và elliptic cơ bản cùng trực giác về dữ liệu đo có nhiễu. Điểm khác biệt cốt lõi là trong bài toán thuận, mô hình và tham số đã biết trước; còn trong bài toán ngược, chính cấu trúc ẩn của hệ là đối tượng cần tìm.
+Sinh viên nên nắm định lý lan truyền kỳ dị, các phương trình sóng và elliptic cơ bản cùng trực giác về dữ liệu đo có nhiễu. Điểm khác biệt chính là trong bài toán thuận, mô hình và tham số đã biết trước; còn trong bài toán ngược, chính cấu trúc ẩn của hệ là đối tượng cần tìm.
 
 ### Video ngắn: Bài Toán Ngược & Khuếch Đại Nhiễu
 
@@ -83,7 +83,7 @@ Do đó, ta cần các phương pháp chính quy hóa và thông tin tiên nghi�
 
 ### “Bài toán ngược chỉ là giải ngược một công thức đại số”
 
-Sai. Trở ngại cốt lõi nằm ở tính không ổn định và sự thiếu hụt dữ liệu đo.
+Sai. Trở ngại chính nằm ở tính không ổn định và sự thiếu hụt dữ liệu đo.
 
 ### “Càng nhiều dữ liệu thì kết quả tái tạo tự động càng tốt”
 
@@ -191,7 +191,7 @@ Nếu thiết bị chỉ thu thập dữ liệu trên một dải góc chiếu h
 
 - Tập trung vào sơ đồ khái niệm trước khi đi vào công thức chi tiết.
 - Khai thác các ví dụ thực tiễn như CT, địa chấn và siêu âm.
-- Nhấn mạnh thông điệp cốt lõi: bài toán ngược khó do dữ liệu không đầy đủ và có nhiễu.
+- Nhấn mạnh thông điệp chính: bài toán ngược khó do dữ liệu không đầy đủ và có nhiễu.
 
 ### Thử thách cho sinh viên khá giỏi
 
@@ -225,7 +225,7 @@ Trong EIT, ta đặt điện áp trên biên cơ thể và đo dòng điện sin
 
 Với phương trình sóng $$ u_{tt}-c(x)^2\Delta u=s $$, mục tiêu là suy ra vận tốc $$ c(x) $$ hoặc các mặt phản xạ từ dữ liệu bề mặt (dưới giả thiết biết nguồn phát và chế độ gần tuyến tính). Hiện tượng đa đường truyền (multipathing), suy hao và sai số nguồn khiến bài toán khó hơn nhiều; thông tin tin cậy nhất thường nằm ở thời gian truyền và vị trí các mặt phản xạ thay vì toàn bộ trường vận tốc trơn.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Bài toán ngược không đơn thuần là đảo chiều một phép tính mà là đảo một ánh xạ vốn có thể làm mờ, suy giảm hoặc mất mát thông tin. Thêm dữ liệu chỉ hữu ích khi hình học đo bổ sung được các hướng khả kiến mới và kiểm soát tốt mức khuếch đại nhiễu.
 

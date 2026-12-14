@@ -12,7 +12,7 @@ lesson_type: required
 
 Trước khi giải phương trình vi phân bằng chuỗi vô hạn, bạn cần sử dụng thành thạo "bộ cờ lê đại số" của **chuỗi lũy thừa** $$\sum_{n=0}^{\infty} a_n (x - x_0)^n$$: tìm bán kính hội tụ để biết nghiệm có nghĩa ở đâu, lấy đạo hàm từng số hạng, và đặc biệt là kỹ thuật **dịch chỉ số (index shifting)** để cộng gộp các tổng có lũy thừa lệch nhau về cùng một mẫu $$x^k$$.
 
-## Kiến thức cần nhớ: Bốn thao tác xương sống với Chuỗi Lũy thừa
+## Kiến thức cần nhớ: Bốn thao tác phần chính với Chuỗi Lũy thừa
 
 1. **Bán kính hội tụ $$R$$ (Tiêu chuẩn D'Alembert / Cauchy)**:
    $$R = \lim_{n\to\infty} \left\vert \frac{a_n}{a_{n+1}} \right\vert$$. Chuỗi hội tụ tuyệt đối khi $$\vert x - x_0 \vert < R$$ và phân kỳ khi $$\vert x - x_0 \vert > R$$.
@@ -286,7 +286,7 @@ $$
 nên ở bậc xấp xỉ đầu tiên ta có
 $$ \theta''+\frac{g}{L}\theta\approx 0. $$
 - Giả thiết và giới hạn: Chỉ chính xác khi góc lệch nhỏ; khi góc lớn, các số hạng bậc cao đóng vai trò đáng kể.
-- Diễn giải: Chuỗi lũy thừa là cầu nối tự nhiên giữa mô hình phi tuyến và mô hình tuyến tính quen thuộc.
+- Diễn giải: Chuỗi lũy thừa là liên kết tự nhiên giữa mô hình phi tuyến và mô hình tuyến tính quen thuộc.
 
 #### Xấp xỉ đáp ứng sớm của hệ kỹ thuật
 - Bài toán: Xấp xỉ đáp ứng gần $$ t=0 $$ của một hệ tuyến tính chịu kích thích giải tích bằng vài số hạng đầu của chuỗi.

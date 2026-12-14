@@ -31,7 +31,7 @@ Các khái niệm giải tích số thường khó ghi nhớ nếu chỉ học q
 
 ## Cách Sử Dụng Bài Này
 
-Nên quay lại bộ minh họa sau khi hoàn thành từng phương pháp hoặc định lý trong bài chính. Với mỗi minh họa, hãy xác định đại lượng đang được kiểm soát: sai số cắt cụt, hệ số khuếch đại, phản ứng trước độ cứng, độ mịn lưới hay sự khác biệt giữa thành phần ngẫu nhiên và xu hướng xác định. Nhờ đó, trang tổng hợp trở thành cầu nối giữa công thức toán học và hành vi mô phỏng.
+Nên quay lại bộ minh họa sau khi hoàn thành từng phương pháp hoặc định lý trong bài chính. Với mỗi minh họa, hãy xác định đại lượng đang được kiểm soát: sai số cắt cụt, hệ số khuếch đại, phản ứng trước độ cứng, độ mịn lưới hay sự khác biệt giữa thành phần ngẫu nhiên và xu hướng xác định. Nhờ đó, trang tổng hợp trở thành liên kết giữa công thức toán học và hành vi mô phỏng.
 
 Trang này cũng phù hợp để ôn tập khi chuyển từ giải số ODE sang giải số PDE, vì nó hệ thống hóa cùng một chỗ các khái niệm nhất quán, ổn định và hội tụ.
 

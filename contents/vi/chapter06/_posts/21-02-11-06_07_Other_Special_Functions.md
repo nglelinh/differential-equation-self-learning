@@ -21,7 +21,7 @@ Bessel và Legendre mới chỉ là hai đỉnh núi đầu tiên trong "hệ si
 3. **Đa thức Laguerre $$L_n(x)$$** trên $$[0, +\infty)$$ với trọng số $$w(x) = e^{-x}$$:
    Nghiệm của $$xy'' + (1 - x)y' + ny = 0$$, xuất hiện trực tiếp trong phần bán kính của **nguyên tử Hydro**!
 4. **Hàm Gamma $$\Gamma(z) = \int_0^\infty t^{z-1} e^{-t}\,dt$$**:
-   Thỏa $$\Gamma(z+1) = z\Gamma(z)$$, $$\Gamma(n+1) = n!$$ và $$\Gamma(1/2) = \sqrt{\pi}$$—chiếc chìa khóa cho mọi hệ số trong chuỗi Bessel và thống kê!
+   Thỏa $$\Gamma(z+1) = z\Gamma(z)$$, $$\Gamma(n+1) = n!$$ và $$\Gamma(1/2) = \sqrt{\pi}$$—chiếc cách cho mọi hệ số trong chuỗi Bessel và thống kê!
 
 ## Mục tiêu
 
@@ -29,7 +29,7 @@ Bài học tùy chọn này mở rộng tầm nhìn ra ngoài hai họ Bessel v�
 
 ## Kiến thức nền
 
-Sinh viên nên nắm khái niệm hàm đặc biệt như một họ nghiệm chuẩn, tính trực giao cơ bản và ý tưởng trị riêng của toán tử vi phân. Bài học thiên về định hướng hệ thống hơn là tính toán chi tiết nhằm giúp sinh viên nắm bức tranh tổng thể.
+Sinh viên nên nắm khái niệm hàm đặc biệt như một họ nghiệm chuẩn, tính trực giao cơ bản và ý tưởng trị riêng của toán tử vi phân. Bài học thiên về định hướng hệ thống hơn là tính toán chi tiết nhằm giúp sinh viên nắm tổng quan.
 
 ## Dẫn nhập
 

@@ -12,7 +12,7 @@ lesson_type: required
 
 Giống như logarit biến phép nhân rắc rối thành phép cộng đơn giản, **Biến đổi Laplace** $$\mathcal{L}\{f\}(s) = \int_0^\infty e^{-st}f(t)\,dt$$ là một "cây cầu toán tử" biến phép **lấy đạo hàm** thành phép **nhân đại số với $$s$$**! Điểm thuận lợi nữa là các điều kiện ban đầu $$y(0), y'(0)$$ tự động chui ngay vào phương trình đại số mà không cần bước tìm hằng số riêng lẻ ở cuối bài.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Định nghĩa & Tính chất Biến đổi Laplace
+## Kiến thức cần nhớ: Bốn phần chính của Định nghĩa & Tính chất Biến đổi Laplace
 
 1. **Định nghĩa tích phân suy rộng $$\mathcal{L}\{f\}(s) = \int_0^\infty e^{-st}f(t)\,dt$$**:
    Nhân hàm $$f(t)$$ với "bộ giảm chấn mũ" $$e^{-st}$$ rồi tích phân trên $$[0, \infty)$$; tích phân hội tụ với mọi $$s > a$$ nếu $$f$$ liên tục từng khúc và có **cấp mũ $$\vert f(t)\vert \le M e^{at}$$**.
@@ -147,7 +147,7 @@ Hướng dẫn sinh viên theo quy trình ba bước: viết định nghĩa tíc
 Yêu cầu sinh viên tự chứng minh tính chất dịch chuyển theo hàm mũ hoặc tìm thêm ví dụ hàm không có biến đổi Laplace để nắm rõ giới hạn áp dụng.
 
 ## Tóm tắt dễ nhớ
-Biến đổi Laplace mã hóa hàm thời gian qua tích phân $$ \int_0^\infty e^{-st}f(t)\,dt $$. Nhân tử $$ e^{-st} $$ đảm bảo điều kiện hội tụ và gán trọng số theo thời gian. Ba điểm cốt lõi cần nhớ: định nghĩa tích phân có trọng số, miền hội tụ và khả năng chuyển đạo hàm thành biểu thức đại số.
+Biến đổi Laplace mã hóa hàm thời gian qua tích phân $$ \int_0^\infty e^{-st}f(t)\,dt $$. Nhân tử $$ e^{-st} $$ đảm bảo điều kiện hội tụ và gán trọng số theo thời gian. Ba điểm chính cần nhớ: định nghĩa tích phân có trọng số, miền hội tụ và khả năng chuyển đạo hàm thành biểu thức đại số.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -176,7 +176,7 @@ $$ y'(t)+ay(t)=f(t). $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Biến đổi Laplace là cầu nối từ phương trình vi phân sang ngôn ngữ lý thuyết hệ thống. Trong kỹ thuật điều khiển và xử lý tín hiệu, biến $$ s $$ dùng để đọc vị trí cực, đánh giá tính ổn định và xây dựng hàm truyền. Một hiểu lầm thường gặp là xem $$ s $$ chỉ như ký hiệu đại số hình thức; thực chất $$ s $$ vừa kiểm soát miền hội tụ vừa điều chỉnh mức độ đóng góp của phần đầu và phần đuôi tín hiệu trong tích phân.
+Biến đổi Laplace nối giữa phương trình vi phân sang ngôn ngữ lý thuyết hệ thống. Trong kỹ thuật điều khiển và xử lý tín hiệu, biến $$ s $$ dùng để đọc vị trí cực, đánh giá tính ổn định và xây dựng hàm truyền. Một hiểu lầm thường gặp là xem $$ s $$ chỉ như ký hiệu đại số hình thức; thực chất $$ s $$ vừa kiểm soát miền hội tụ vừa điều chỉnh mức độ đóng góp của phần đầu và phần đuôi tín hiệu trong tích phân.
 
 ### 3. Trực quan hóa bằng Python
 

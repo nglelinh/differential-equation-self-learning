@@ -14,7 +14,7 @@ lesson_type: optional
 
 Phương pháp sai phân hữu hạn (FDM) tuyệt vời trên hình vuông, nhưng hãy thử phủ lưới ô vuông lên một cánh tuabin máy bay hay động mạch chủ uốn lượn—biên cong sẽ bị cắt nham nhở như bậc thang! **Phương pháp Phần tử Hữu hạn (Finite Element Method — FEM)** kết hợp trực tiếp **Dạng yếu $$H^1$$** của Chương 12 với nghệ thuật chia miền thành các tam giác nhỏ linh hoạt và xấp xỉ nghiệm bằng tổ hợp tuyến tính của các "hàm mũ nón" địa phương—tạo nên công cụ mô phỏng kỹ thuật quyền năng nhất thế kỷ XX–XXI!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Phần tử Hữu hạn (FEM)
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Phần tử Hữu hạn (FEM)
 
 1. **Từ Dạng yếu Vô hạn chiều sang Bài toán Galerkin Hữu hạn chiều**:
    Thay không gian $$V = H_0^1(\Omega)$$ bằng không gian con hữu hạn chiều $$V_h = \operatorname{span}\{\phi_1, \dots, \phi_N\}$$, yêu cầu $$a(u_h, v_h) = \ell(v_h)\;\forall v_h \in V_h$$ lập tức dẫn tới hệ tuyến tính $$K\mathbf{c} = \mathbf{F}$$ với **ma trận độ cứng** $$K_{ij} = a(\phi_j, \phi_i)$$ và **vector tải** $$F_i = \ell(\phi_i)$$.
@@ -227,9 +227,9 @@ Miền kỹ thuật thực tế hiếm khi là hình chữ nhật đơn giản. 
 
 Trong mô phỏng dòng máu hoặc biến dạng mô mềm, FEM kết hợp với làm mịn lưới thích nghi và các bộ giải hệ thưa kích thước lớn tạo thành công cụ chủ lực của tính toán khoa học hiện đại.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
-Điểm khác biệt cốt lõi của FEM là bắt đầu từ không gian hàm và dạng biến phân thay vì xấp xỉ đạo hàm từng điểm. Vì thế, FEM không phải là "sai phân hữu hạn viết phức tạp hơn" mà là hiện thực hóa trực tiếp lý thuyết nghiệm yếu và định lý Lax–Milgram trong không gian hữu hạn chiều.
+Điểm khác biệt phần chính của FEM là bắt đầu từ không gian hàm và dạng biến phân thay vì xấp xỉ đạo hàm từng điểm. Vì thế, FEM không phải là "sai phân hữu hạn viết phức tạp hơn" mà là hiện thực hóa trực tiếp lý thuyết nghiệm yếu và định lý Lax–Milgram trong không gian hữu hạn chiều.
 
 ## Trực quan hóa bằng Python
 

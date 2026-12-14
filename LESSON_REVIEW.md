@@ -156,7 +156,7 @@ Phase order: `01` (sample) → `02–03` → `04–05` → `00` → `06–08` �
 | 15 | 7 | `contents/vi/chapter15/_posts/21-04-15-15_07_Quantum_Mechanics.md` | Liên Kết Với Cơ Học Lượng Tử | no | yes | pass | Stone theorem |
 | 15 | 8 | `contents/vi/chapter15/_posts/21-04-15-15_08_Current_Research_Directions.md` | Hướng Nghiên Cứu Hiện Tại | no | yes | pass | QUE mean vs unique |
 | 15 | 9 | `contents/vi/chapter15/_posts/21-04-15-15_09_Microlocal_Elliptic_Theory.md` | Lý Thuyết Elliptic Vi Địa Phương | no | yes | pass | microlocal elliptic regularity |
-| 15 | 10 | `contents/vi/chapter15/_posts/21-04-15-15_10_Dirac_Operators.md` | Toán Tử Dirac: Xuất Phát, Tính Chất, và Các Định Lý Cốt Lõi | no | yes | pass | Clifford ellipticity |
+| 15 | 10 | `contents/vi/chapter15/_posts/21-04-15-15_10_Dirac_Operators.md` | Toán Tử Dirac: Xuất Phát, Tính Chất, và Các Định Lý Chính | no | yes | pass | Clifford ellipticity |
 | 00 | 13 | `contents/vi/chapter00/_posts/2026-04-22-00_13_History_of_Mathematical_Foundations.md` | 00-13 Lịch sử các Nền tảng Toán học | no | yes | pass | Cauchy 1821 scene; names + narrative polish |
 | 01 | 11 | `contents/vi/chapter01/_posts/2026-04-22-01_11_History_of_First_Order_ODEs.md` | 01-11 Lịch sử Phương trình Vi phân Cấp Một | no | yes | pass | Verhulst 1838 logistic; Poincaré/Lindelöf |
 | 02 | 12 | `contents/vi/chapter02/_posts/2026-04-22-02_12_History_of_Higher_Order_Linear_ODEs.md` | 02-12 Lịch sử Phương trình Vi phân Tuyến tính Bậc Cao | no | yes | pass | Lagrange 1788 oscillator |

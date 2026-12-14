@@ -13,7 +13,7 @@ lesson_type: required
 
 Một vận động viên nhảy dù rơi qua không khí và một tụ điện đang nạp dòng trong mạch RC nhìn bề ngoài chẳng liên quan gì đến nhau—nhưng khi viết định luật Newton $$F = ma$$ và định luật Kirchhoff về điện áp, cả hai lại sinh ra **cùng một phương trình vi phân tuyến tính cấp một**! Đó chính là vẻ đẹp thống nhất của toán học ứng dụng: giải một phương trình, ta hiểu đồng thời cả cơ học lẫn điện học.
 
-## Kiến thức cần nhớ: Bốn trụ cột Cơ học & Mạch điện Cấp Một
+## Kiến thức cần nhớ: Bốn phần chính Cơ học & Mạch điện Cấp Một
 
 1. **Chuyển động có lực cản không khí ($$m\frac{dv}{dt} = mg - kv$$ hoặc $$mg - kv^2$$)**:
    Khi lực cản cân bằng trọng lực ($$dv/dt = 0$$), vật đạt **vận tốc giới hạn (terminal velocity)** $$v_T = mg/k$$ (cản tuyến tính) hoặc $$v_T = \sqrt{mg/k}$$ (cản bậc hai).
@@ -86,7 +86,7 @@ $$
 
 Sau khi chia cho hệ số đứng trước đạo hàm, cả ba đều trở thành phương trình tuyến tính cấp một ở dạng chuẩn.
 
-## Những ý tưởng mô hình hóa cốt lõi
+## Những ý tưởng mô hình hóa chính
 Trong cơ học, ta áp dụng định luật II Newton (tổng lực bằng khối lượng nhân gia tốc); trong mạch điện, ta áp dụng định luật điện áp Kirchhoff (tổng độ giảm điện áp dọc vòng kín bằng sức điện động nguồn). Sau khi lập được phương trình, quá trình giải quay về phương pháp nhân tử tích phân quen thuộc.
 
 Điều quan trọng không kém là đọc ý nghĩa của các tổ hợp tham số: các hằng số thời gian $$ \frac{m}{c} $$, $$ RC $$ và $$ \frac{L}{R} $$ đo trực tiếp thang thời gian đặc trưng mà hệ tiến về trạng thái ổn định.

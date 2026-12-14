@@ -12,7 +12,7 @@ lesson_type: optional
 
 Khi một loại virus mới xuất hiện trong thành phố 1 triệu dân, làm sao các nhà dịch tễ học dự báo được đỉnh dịch sẽ rơi vào tuần nào, bao nhiêu phần trăm dân số cần tiêm vaccine để đạt **miễn dịch cộng đồng**, và việc đeo khẩu trang giảm 30% tiếp xúc sẽ làm phẳng đường cong đến đâu? Câu trả lời nằm trong hệ 3 phương trình vi phân phi tuyến kinh điển của Kermack và McKendrick (1927): **Mô hình SIR**.
 
-## Kiến thức cần nhớ: Bốn trụ cột toán học của Mô hình Dịch tễ SIR
+## Kiến thức cần nhớ: Bốn phần chính toán học của Mô hình Dịch tễ SIR
 
 1. **Ba ngăn bảo toàn dân số ($$S + I + R = N$$)**:
    $$S(t)$$: người nhạy cảm (Susceptible); $$I(t)$$: người đang nhiễm bệnh (Infected); $$R(t)$$: người đã hồi phục/miễn dịch (Recovered). Vì $$\dot{S} + \dot{I} + \dot{R} = 0$$, tổng dân số $$N$$ là một bất biến.
@@ -41,7 +41,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Mô hình dịch tễ SIR và dòng chuyển giữa các ngăn]({{ site.imgurl }}/chapter_img/chapter05/10_sir_epidemiology.svg)
 
-Một đợt dịch không chỉ là chuỗi số liệu ca mắc theo thời gian, mà là quá trình chuyển dịch dân số giữa các trạng thái: dễ nhiễm (Susceptible), đang nhiễm (Infectious) và hồi phục hoặc miễn dịch (Recovered). Mô hình SIR giữ lại cấu trúc cốt lõi của quá trình chuyển dịch này dưới dạng một hệ phương trình tương đối gọn.
+Một đợt dịch không chỉ là chuỗi số liệu ca mắc theo thời gian, mà là quá trình chuyển dịch dân số giữa các trạng thái: dễ nhiễm (Susceptible), đang nhiễm (Infectious) và hồi phục hoặc miễn dịch (Recovered). Mô hình SIR giữ lại cấu trúc phần chính của quá trình chuyển dịch này dưới dạng một hệ phương trình tương đối gọn.
 
 Giá trị lớn của mô hình SIR nằm ở chỗ nó không chỉ mô tả xu hướng tăng giảm của số ca mắc mà còn làm rõ khái niệm **ngưỡng bùng phát**. Dịch không tự bùng lên chỉ vì xuất hiện ca bệnh, mà phụ thuộc vào tỷ lệ giữa tốc độ lây truyền và tốc độ rời khỏi nhóm đang nhiễm. Từ đó xuất hiện hai khái niệm trung tâm: số sinh sản cơ bản và ngưỡng miễn dịch cộng đồng.
 
@@ -68,7 +68,7 @@ Hãy hình dung dân số được chia thành ba ngăn: nhóm dễ nhiễm, nh�
 
 ### Cách nhìn hình ảnh
 
-Đồ thị theo thời gian của $$ S(t), I(t), R(t) $$ thường cho thấy $$ S $$ giảm đơn điệu, $$ I $$ tăng lên đạt đỉnh rồi suy giảm, còn $$ R $$ tăng dần. Điểm mấu chốt về mặt động lực học không chỉ là vị trí đỉnh dịch mà là thời điểm $$ I $$ bắt đầu giảm — tức là khi số người dễ nhiễm giảm xuống dưới ngưỡng đủ để duy trì sự lây lan.
+Đồ thị theo thời gian của $$ S(t), I(t), R(t) $$ thường cho thấy $$ S $$ giảm đơn điệu, $$ I $$ tăng lên đạt đỉnh rồi suy giảm, còn $$ R $$ tăng dần. Điểm chính về mặt động lực học không chỉ là vị trí đỉnh dịch mà là thời điểm $$ I $$ bắt đầu giảm — tức là khi số người dễ nhiễm giảm xuống dưới ngưỡng đủ để duy trì sự lây lan.
 
 ### Cách nhìn hình thức
 
@@ -171,7 +171,7 @@ Mô hình SIR cơ bản chưa xét đến thời kỳ ủ bệnh, cấu trúc đ
 
 ### Hỗ trợ sinh viên còn gặp khó khăn
 
-Nên hướng dẫn sinh viên bám sát ba bước chính: đọc dòng chuyển giữa các ngăn, kiểm tra bảo toàn tổng dân số và xét dấu của $$ I' $$. Ba bước này đã bao quát phần lớn trực giác cốt lõi của bài học.
+Nên hướng dẫn sinh viên bám sát ba bước chính: đọc dòng chuyển giữa các ngăn, kiểm tra bảo toàn tổng dân số và xét dấu của $$ I' $$. Ba bước này đã bao quát phần lớn trực giác phần chính của bài học.
 
 ### Thử thách cho sinh viên khá giỏi
 

@@ -22,7 +22,7 @@ Students should know Fourier transforms, multipliers, and the motivational ideas
 
 ## Key ideas: Quantization and Phase-Space Dictionaries
 
-Four pillars anchor the Fourier-transform quantization $$a(x,D)$$ of symbols into operators:
+Four main parts anchor the Fourier-transform quantization $$a(x,D)$$ of symbols into operators:
 
 1. **Standard (Kohn–Nirenberg / Left) Quantization:** Given a symbol $$a(x,\xi)$$, we define $$(a(x,D)u)(x) = (2\pi)^{-n}\int_{\mathbb{R}^n} e^{ix\cdot\xi} a(x,\xi)\hat{u}(\xi)\,d\xi$$—putting all derivatives $$D$$ to the *right* and spatial coefficients $$x$$ to the *left*.
 2. **Schwartz Space $$\mathcal{S}(\mathbb{R}^n)$$ as the Clean Arena:** Because $$\mathcal{F}: \mathcal{S} \to \mathcal{S}$$ is an isomorphism and oscillatory integrals converge rapidly on $$\mathcal{S}$$, every polynomial-growth symbol defines a continuous operator $$\mathcal{S} \to \mathcal{S}$$.

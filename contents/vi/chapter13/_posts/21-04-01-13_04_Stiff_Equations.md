@@ -14,7 +14,7 @@ lesson_type: required
 
 Hãy hình dung một phản ứng hóa học có hai quá trình xảy ra đồng thời: một chất trung gian phân hủy sạch trong $10^{-6}$ giây, còn sản phẩm chính biến đổi chậm rãi suốt $10$ giây. Sau vài micro-giây đầu tiên, đường cong nghiệm trông phẳng lì và êm đềm—vậy mà nếu bạn chạy RK4 với bước $$h = 0{,}01$$ giây, nghiệm số lập tức nổ tung ra `NaN`! Chào mừng đến với thế giới **Phương trình Cứng (Stiff Equations)**—nơi **ổn định**, chứ không phải độ chính xác, mới là kẻ bóp nghẹt bước thời gian của mọi phương pháp hiện!
 
-## Kiến thức cần nhớ: Bốn trụ cột để nhận diện và thuần hóa Phương trình Cứng
+## Kiến thức cần nhớ: Bốn phần chính để nhận diện và thuần hóa Phương trình Cứng
 
 1. **Dấu hiệu nhận diện: Tỷ số Độ cứng (Stiffness Ratio) lớn**:
    Một hệ $$y' = f(t, y)$$ có tính cứng khi ma trận Jacobian $$J = \partial f/\partial y$$ có các giá trị riêng với phần thực âm chênh lệch nhau nhiều bậc độ lớn ($$\max |\operatorname{Re}\lambda_i| \gg \min |\operatorname{Re}\lambda_i|$$)—xuất hiện dày đặc trong động học hóa học, mạch điện và PDE khuếch tán sau bán rời rạc hóa!
@@ -209,7 +209,7 @@ Trong mạch gồm điện trở, tụ điện và cuộn cảm có thang đáp 
 
 Khi tốc độ hấp thụ vào máu lớn hơn rất nhiều so với tốc độ đào thải khỏi mô, hệ phương trình nhiều ngăn trở nên cứng. Euler lùi hoặc các bộ giải BDF chuyên dụng giúp mô phỏng dài hạn ổn định và tiết kiệm chi phí.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Độ cứng cho thấy nghiệm mượt không đồng nghĩa với bài toán số dễ. Khi một mode suy giảm rất nhanh ẩn trong hệ, yếu tố quyết định hiệu quả của bộ giải nằm ở độ rộng miền ổn định chứ không chỉ ở bậc chính xác.
 

@@ -13,14 +13,14 @@ lesson_type: required
 
 Trong không gian một chiều, đạo hàm chỉ là độ dốc của một đường tiếp tuyến; nhưng thế giới thực của phương trình vi phân là không gian nhiều biến—nơi nhiệt độ thay đổi theo cả vị trí lẫn thời gian, và hệ động lực có hàng chục trạng thái tương tác lẫn nhau. Khi bước lên nhiều chiều, đạo hàm biến hóa thành **ma trận Jacobi**, **vector gradient** và **vi phân toàn phần**—chiếc kính hiển vi tuyến tính hóa cục bộ mọi hiện tượng phi tuyến.
 
-## Kiến thức cần nhớ: Bốn công cụ cốt lõi của Giải tích Đa biến
+## Kiến thức cần nhớ: Bốn công cụ phần chính của Giải tích Đa biến
 
 ![Đạo hàm và Giải tích Nhiều biến]({{ site.imgurl }}/chapter_img/chapter00/01_02_derivatives_and_multivariable_calculus.svg)
 
 1. **Đạo hàm riêng & Gradient ($$\nabla f$$)**:
    Đạo hàm riêng đo tốc độ biến thiên dọc từng trục tọa độ; vector $$\nabla f$$ chỉ hướng tăng nhanh nhất của hàm vô hướng và vuông góc với mọi đường đồng mức $$f(x, y) = C$$.
 2. **Vi phân toàn phần & Xấp xỉ tuyến tính ($$df = \nabla f \cdot d\mathbf{x}$$)**:
-   Thay mặt cong phức tạp quanh một điểm bằng mặt phẳng tiếp xúc—chìa khóa để nhận diện phương trình vi phân toàn phần ở Chương 01.
+   Thay mặt cong phức tạp quanh một điểm bằng mặt phẳng tiếp xúc—cách để nhận diện phương trình vi phân toàn phần ở Chương 01.
 3. **Ma trận Jacobi ($$J_{\mathbf{F}}$$) & Quy tắc dây chuyền đa biến**:
    Với ánh xạ vector $$\mathbf{F}: \mathbb{R}^n \to \mathbb{R}^m$$, ma trận Jacobi gom toàn bộ đạo hàm riêng cấp một và quyết định tính ổn định cục bộ của hệ phi tuyến ở Chương 05.
 4. **Định lý Clairaut–Schwarz ($$f_{xy} = f_{yx}$$)**:

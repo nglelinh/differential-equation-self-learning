@@ -14,7 +14,7 @@ lesson_type: optional
 
 Năm 1911, Hermann Weyl chứng minh một định lý khiến giới vật lý và toán học kinh ngạc: nếu bạn chỉ được nghe toàn bộ danh sách các tần số dao động riêng $$\lambda_1 \le \lambda_2 \le \dots$$ của một mặt trống phẳng $$\Omega$$ mà **không hề nhìn thấy hình dạng của nó**, bạn vẫn có thể tính chính xác **diện tích** của cái trống! Công thức đếm $$N(\lambda) \sim \frac{\operatorname{Area}(\Omega)}{4\pi}\lambda$$—**Định luật Weyl**—là viên ngọc mở đầu cho **Tiệm cận Phổ (Spectral Asymptotics)**, nơi giải tích vi địa phương đọc ra hình học của không gian từ âm thanh của nó!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Tiệm cận Phổ & Định luật Weyl
+## Kiến thức cần nhớ: Bốn phần chính của Tiệm cận Phổ & Định luật Weyl
 
 1. **Hàm Đếm Giá trị riêng $$N(\lambda) = \#\{k : \lambda_k \le \lambda\}$$ và Thể tích Không gian Pha**:
    Theo nguyên lý bán cổ điển, mỗi trạng thái lượng tử chiếm đúng một ô thể tích $$(2\pi)^n$$ trong không gian pha $$T^*\Omega$$. Do đó số giá trị riêng $$\le \lambda$$ của $$-\Delta$$ tiệm cận bằng thể tích vùng $$\{(x, \xi) \in T^*\Omega : |\xi|^2 \le \lambda\}$$ chia cho $$(2\pi)^n$$:
@@ -28,7 +28,7 @@ Năm 1911, Hermann Weyl chứng minh một định lý khiến giới vật lý 
 
 ## Mục tiêu
 
-Bài học tùy chọn này giới thiệu tiệm cận phổ (spectral asymptotics), trọng tâm là định luật Weyl, như cầu nối giữa phổ năng lượng cao, hình học và giải tích vi địa phương. Sau bài học, sinh viên cần hiểu ý nghĩa của hàm đếm trị riêng, trực giác của định luật Weyl, và lý do phổ năng lượng cao phản ánh thể tích không gian pha chứ không chỉ là một dãy số rời rạc.
+Bài học tùy chọn này giới thiệu tiệm cận phổ (spectral asymptotics), trọng tâm là định luật Weyl, như liên kết giữa phổ năng lượng cao, hình học và giải tích vi địa phương. Sau bài học, sinh viên cần hiểu ý nghĩa của hàm đếm trị riêng, trực giác của định luật Weyl, và lý do phổ năng lượng cao phản ánh thể tích không gian pha chứ không chỉ là một dãy số rời rạc.
 
 ## Kiến thức nền
 
@@ -68,7 +68,7 @@ Có thể vẽ đồ thị hàm đếm trị riêng $$ N(\lambda) $$ — số l�
 
 ### Cách hình thức
 
-Nếu $$ N(\lambda) $$ là số trị riêng (kể cả bội) không vượt quá $$ \lambda $$ của một toán tử elliptic bậc $$ m $$ (tự liên hợp, dương), thì trong nhiều bối cảnh chuẩn ta có $$ N(\lambda)\sim C\lambda^{n/m} $$ khi $$ \lambda\to\infty $$, trong đó $$ n $$ là số chiều không gian và $$ C $$ là hằng số hình học gắn với thể tích không gian pha. Đây là nội dung cốt lõi của định luật Weyl.
+Nếu $$ N(\lambda) $$ là số trị riêng (kể cả bội) không vượt quá $$ \lambda $$ của một toán tử elliptic bậc $$ m $$ (tự liên hợp, dương), thì trong nhiều bối cảnh chuẩn ta có $$ N(\lambda)\sim C\lambda^{n/m} $$ khi $$ \lambda\to\infty $$, trong đó $$ n $$ là số chiều không gian và $$ C $$ là hằng số hình học gắn với thể tích không gian pha. Đây là nội dung phần chính của định luật Weyl.
 
 ## Ngộ nhận thường gặp
 
@@ -178,7 +178,7 @@ Nếu xem tập các cặp $$ \left(x,\xi\right) $$ thỏa $$ \lvert \xi\rvert^2
 
 - Bám sát ví dụ một chiều $$ \lambda_k=k^2 $$.
 - Minh họa bằng đồ thị hàm bậc thang trước khi nói đến chứng minh.
-- Nhấn mạnh ý cốt lõi: số lượng trị riêng bậc cao tuân theo quy luật hình học.
+- Nhấn mạnh ý chính: số lượng trị riêng bậc cao tuân theo quy luật hình học.
 
 ### Thử thách cho sinh viên khá giỏi
 
@@ -206,7 +206,7 @@ Với toán tử Hamilton lượng tử có phổ rời rạc, hàm đếm mức
 
 Các tần số cộng hưởng trong phòng hoặc khoang nhạc cụ được xác định bởi trị riêng của toán tử Laplace cùng điều kiện biên tương ứng. Ở dải tần cao, mật độ mode phản ánh thể tích khoang cộng hưởng nhiều hơn là các chi tiết hình học nhỏ (khi bỏ qua tiêu hao và hiệu ứng phi tuyến), cho biết không gian đó hỗ trợ bao nhiêu dao động độc lập.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Định luật Weyl không đơn thuần là công thức đếm trị riêng mà diễn đạt nguyên lý rằng khi năng lượng lớn, số trạng thái dao động tỷ lệ với thể tích vùng tương ứng trong không gian pha. Số hạng dẫn đầu mô tả xu thế chung, còn các thông tin hình học tinh vi hơn (như diện tích biên hay quỹ đạo tuần hoàn) ẩn trong phần dư bậc thấp hơn.
 
@@ -273,7 +273,7 @@ tuân theo tiệm cận kiểu Weyl.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Tiệm cận phổ khảo sát phân bố trị riêng ở miền năng lượng lớn với trực giác cốt lõi rằng mỗi ô thể tích đơn vị trong không gian pha tương ứng xấp xỉ một trạng thái lượng tử. Cần tránh suy đoán toàn bộ phổ chỉ từ vài trị riêng đầu tiên, vì quy luật tiệm cận chỉ thể hiện rõ ở chế độ năng lượng cao.
+Tiệm cận phổ khảo sát phân bố trị riêng ở miền năng lượng lớn với trực giác chính rằng mỗi ô thể tích đơn vị trong không gian pha tương ứng xấp xỉ một trạng thái lượng tử. Cần tránh suy đoán toàn bộ phổ chỉ từ vài trị riêng đầu tiên, vì quy luật tiệm cận chỉ thể hiện rõ ở chế độ năng lượng cao.
 
 ### 3. Trực quan hóa bằng Python
 

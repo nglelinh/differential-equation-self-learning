@@ -31,7 +31,7 @@ Bài học này giải quyết một tình huống thường gặp trong PDE: d�
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững chuỗi Fourier trên miền đối xứng cùng vai trò của hàm chẵn và hàm lẻ. Bài học này là cầu nối trực tiếp giữa chuỗi Fourier và phương pháp tách biến cho phương trình nhiệt cũng như phương trình sóng.
+Sinh viên cần nắm vững chuỗi Fourier trên miền đối xứng cùng vai trò của hàm chẵn và hàm lẻ. Bài học này là liên kết trực tiếp giữa chuỗi Fourier và phương pháp tách biến cho phương trình nhiệt cũng như phương trình sóng.
 
 ## Dẫn nhập
 

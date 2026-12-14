@@ -101,7 +101,7 @@ Sinh viên nên tập quan sát tính đối xứng trên đồ thị trước k
 
 ### Bước 3: Kết nối với chuỗi sin và chuỗi cos
 
-Bước này tạo cầu nối trực tiếp sang bài khai triển nửa khoảng tiếp theo.
+Bước này tạo liên kết trực tiếp sang bài khai triển nửa khoảng tiếp theo.
 
 ### Các điểm kiểm tra
 

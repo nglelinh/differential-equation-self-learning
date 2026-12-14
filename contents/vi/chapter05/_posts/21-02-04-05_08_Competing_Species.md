@@ -29,7 +29,7 @@ Bài học này giúp sinh viên phân tích mô hình hai loài cạnh tranh t�
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững mặt phẳng pha, đường nullcline, điểm cân bằng và mô hình tăng trưởng logistic. Bài học này áp dụng trực tiếp tư duy phân tích hệ phi tuyến vào câu hỏi sinh học cốt lõi: hai loài sẽ cùng tồn tại hay một loài sẽ loại trừ loài kia?
+Sinh viên cần nắm vững mặt phẳng pha, đường nullcline, điểm cân bằng và mô hình tăng trưởng logistic. Bài học này áp dụng trực tiếp tư duy phân tích hệ phi tuyến vào câu hỏi sinh học chính: hai loài sẽ cùng tồn tại hay một loài sẽ loại trừ loài kia?
 
 ## Dẫn nhập
 

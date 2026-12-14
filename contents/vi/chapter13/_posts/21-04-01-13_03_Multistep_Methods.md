@@ -14,7 +14,7 @@ lesson_type: required
 
 Phương pháp RK4 rất chính xác, nhưng ở mỗi bước nó phải đánh giá hàm vế phải $$f(t, y)$$ tới **4 lần** rồi ném bỏ toàn bộ kết quả sau khi bước sang $$t_{n+1}$$—một sự lãng phí lớn khi $$f$$ là một mô phỏng vật lý thiên văn hay khí quyển cực kỳ tốn CPU! **Phương pháp Đa bước Tuyến tính (Linear Multistep Methods)** như Adams–Bashforth, Adams–Moulton và BDF giải quyết bài toán ấy đầy thông minh: tận dụng lại lịch sử các giá trị $$f_{n}, f_{n-1}, \dots, f_{n-k+1}$$ đã tính sẵn để đạt bậc chính xác cao mà chỉ cần **đúng 1 lần gọi hàm $$f$$ mỗi bước**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Phương pháp Đa bước (LMM)
+## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Đa bước (LMM)
 
 1. **Họ Adams (Nội suy đa thức cho vế phải $$f$$)**:
    - *Adams–Bashforth (Hiện)*: nội suy $$f$$ qua các điểm quá khứ $$t_n, t_{n-1}, \dots$$ để ngoại suy sang $$[t_n, t_{n+1}]$$.
@@ -194,7 +194,7 @@ Nếu một bước nào đó phát sinh sai số lớn, sai số đó sẽ ti�
 ### Hỗ trợ sinh viên gặp khó khăn
 
 - Tập trung trước vào công thức hai bước (AB2).
-- Nhấn mạnh ý tưởng cốt lõi là tái sử dụng các độ dốc đã tính.
+- Nhấn mạnh ý chính là tái sử dụng các độ dốc đã tính.
 - Ưu tiên diễn giải hình học và quy trình tính trước khi đi sâu vào chứng minh bậc sai số.
 
 ### Thử thách cho sinh viên khá giỏi
@@ -223,7 +223,7 @@ Khi mỗi bước phải tính nhiều phản ứng tương tác phức tạp, v
 
 Trong mô phỏng cơ học hoặc mạch điện dài hạn, việc lưu trữ một vài bước lịch sử để đổi lấy ít phép tính hơn trên mỗi bước là lựa chọn phổ biến, thể hiện sự cân bằng thực tế giữa bộ nhớ, tốc độ và tính ổn định.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
 Phương pháp đa bước cho thấy dữ liệu quá khứ không chỉ là kết quả lưu trữ mà còn là nguồn thông tin tính toán. Tuy vậy, thêm lịch sử không tự động đồng nghĩa với kết quả tốt hơn: ta đang đánh đổi giữa chi phí mỗi bước thấp hơn với yêu cầu khắt khe hơn về khởi động và tính ổn định.
 

@@ -29,7 +29,7 @@ Bài học này trình bày quá trình hình thành của toán tử giả vi p
 Người học nên nắm vững các nội dung giải tích và phép tính ký hiệu của Chương 14: bộ nhân Fourier, lớp ký hiệu (symbol), định nghĩa toán tử giả vi phân, phép hợp thành, toán tử liên hợp, parametrix, mở rộng trên đa tạp và tính chính quy elliptic.
 
 ## Câu chuyện mở màn
-Tại New York vào đầu thập niên 1960, Louis Nirenberg và Joseph Kohn làm việc trong bối cảnh lý thuyết PDE hiện đại đặt ra nhiều câu hỏi sâu về tính chính quy, trong khi các toán tử vi phân cổ điển ngày càng bộc lộ giới hạn. Vấn đề cốt lõi không chỉ là phương trình có giải được hay không, mà tinh tế hơn: để nghịch đảo một toán tử elliptic, theo dõi điểm kỳ dị và xây dựng parametrix, giải tích cần một lớp ký hiệu rộng hơn các đa thức theo biến tần số $$\xi$$.
+Tại New York vào đầu thập niên 1960, Louis Nirenberg và Joseph Kohn làm việc trong bối cảnh lý thuyết PDE hiện đại đặt ra nhiều câu hỏi sâu về tính chính quy, trong khi các toán tử vi phân cổ điển ngày càng bộc lộ giới hạn. Vấn đề chính không chỉ là phương trình có giải được hay không, mà tinh tế hơn: để nghịch đảo một toán tử elliptic, theo dõi điểm kỳ dị và xây dựng parametrix, giải tích cần một lớp ký hiệu rộng hơn các đa thức theo biến tần số $$\xi$$.
 
 Xét toán tử $$1-\partial_x^2$$. Trong miền Fourier, phép lấy đạo hàm chuyển thành phép nhân với $$i\xi$$, nên toán tử này có ký hiệu là $$1+\xi^2$$. Khi muốn tìm một nghịch đảo gần đúng, ta tự nhiên dẫn tới ký hiệu $$\frac{1}{1+\xi^2}$$, nhưng đối tượng này không còn tương ứng với một toán tử vi phân cổ điển. Ví dụ đơn giản này giải thích lý do toán tử giả vi phân ra đời: nó cung cấp một khuôn khổ chặt chẽ cho các phép toán “gần nghịch đảo”, cho bài toán tính chính quy và cho việc phân tích hành vi đồng thời theo vị trí lẫn tần số mà PDE hiện đại đòi hỏi.
 
@@ -78,7 +78,7 @@ Tiếp theo, phép tính ký hiệu của Hörmander và các chuyên khảo sau
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 14 đánh dấu bước mở rộng quan trọng về ý nghĩa của việc “giải” hay “nghịch đảo” một toán tử vi phân. Thay vì tìm nghịch đảo chính xác, ta làm việc với nghịch đảo ký hiệu modulo các toán tử làm trơn, và đó thường là mức độ mô tả phù hợp nhất trong giải tích.
 
-Về mặt lịch sử, chương này cũng đặt nền móng cho giải tích vi địa phương. Nếu không có ngôn ngữ toán tử giả vi phân, nhiều kết quả quan trọng của Chương 15 thậm chí chưa thể được phát biểu một cách chính xác.
+Về mặt lịch sử, chương này cũng làm cơ sở cho giải tích vi địa phương. Nếu không có ngôn ngữ toán tử giả vi phân, nhiều kết quả quan trọng của Chương 15 thậm chí chưa thể được phát biểu một cách chính xác.
 
 ## Câu hỏi thảo luận
 1. Vì sao chỉ làm việc trong lớp các toán tử vi phân cổ điển là chưa đủ?
@@ -92,7 +92,7 @@ Về mặt lịch sử, chương này cũng đặt nền móng cho giải tích 
 
 ## Tóm tắt kiến thức toán học
 - Toán tử giả vi phân ra đời khi lớp toán tử vi phân cổ điển không còn đủ linh hoạt cho các bài toán về tính chính quy, parametrix và giải tích vi địa phương.
-- Ý tưởng cốt lõi là mô tả toán tử thông qua ký hiệu trong miền Fourier, từ đó xây dựng một phép tính đủ rộng cho phép hợp thành và nghịch đảo gần đúng.
+- Ý chính là mô tả toán tử thông qua ký hiệu trong miền Fourier, từ đó xây dựng một phép tính đủ rộng cho phép hợp thành và nghịch đảo gần đúng.
 - Ví dụ tiêu biểu là toán tử $$1-\partial_x^2$$ có ký hiệu $$1+\xi^2$$ và parametrix có ký hiệu $$\frac{1}{1+\xi^2}$$.
 
 ## Tài liệu tham khảo

@@ -22,7 +22,7 @@ Students should know basic pseudo-differential operators in Euclidean space and 
 
 ## Key ideas: Lifting $$\Psi\text{DOs}$$ to Curved Manifolds
 
-Four geometric pillars make pseudo-differential operators completely coordinate-free on any smooth manifold $$M$$:
+Four geometric main parts make pseudo-differential operators completely coordinate-free on any smooth manifold $$M$$:
 
 1. **Diffeomorphism Invariance of $$\Psi^m$$:** Under a smooth change of coordinates $$y = \kappa(x)$$, the pullback of an operator $$A \in \Psi^m$$ remains in $$\Psi^m$$! Its full symbol transforms in a messy way involving higher derivatives of $$\kappa$$, *except* at leading order.
 2. **Principal Symbol as a Function on $$T^*M$$:** Under $$y = \kappa(x)$$, covectors transform by $$\xi = (d\kappa_x)^\top \eta$$, and the leading symbol satisfies $$\tilde{a}_m(\kappa(x), \eta) = a_m(x, (d\kappa_x)^\top \eta)$$—defining a canonical, chart-independent function $$\sigma_m(A) \in S^m(T^*M)/S^{m-1}(T^*M)$$.

@@ -39,7 +39,7 @@ A chapter like this becomes much easier to retain when students can move repeate
 
 ## How to Use This Lesson
 
-Work through the gallery in the same order as the chapter. After viewing each figure, return to the corresponding lesson and ask which mathematical idea the image is encoding: conservation law, spectral decomposition, boundary-driven mode selection, homogenization, convolution, qualitative control, or numerical stability. This makes the gallery a bridge between symbolic derivations and physical meaning.
+Work through the gallery in the same order as the chapter. After viewing each figure, return to the corresponding lesson and ask which mathematical idea the image is encoding: conservation law, spectral decomposition, boundary-driven mode selection, homogenization, convolution, qualitative control, or numerical stability. This makes the gallery a link between symbolic derivations and physical meaning.
 
 The page is also useful as a review before Chapter 10 and Chapter 11, since the heat equation establishes many of the structural habits later reused in wave propagation and elliptic theory.
 

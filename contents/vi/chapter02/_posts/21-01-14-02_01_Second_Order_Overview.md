@@ -12,7 +12,7 @@ lesson_type: required
 
 Bước từ phương trình cấp một sang **phương trình tuyến tính cấp hai** $$y'' + p(t)y' + q(t)y = g(t)$$ là bước nhảy vọt từ chuyển động đơn điệu sang thế giới phong phú của **dao động, sóng và cộng hưởng**. Điểm tựa vững chắc nhất của cả chương là một sự thật đại số đẹp đẽ: toàn bộ vô số nghiệm của phương trình thuần nhất đều được sinh ra từ chỉ **hai nghiệm cơ sở độc lập tuyến tính**.
 
-## Kiến thức cần nhớ: Bốn trụ cột Tổng quan PTVP Tuyến tính Cấp Hai
+## Kiến thức cần nhớ: Bốn phần chính Tổng quan PTVP Tuyến tính Cấp Hai
 
 1. **Nguyên lý Chồng chất (Superposition Principle)**:
    Nếu $$y_1, y_2$$ là nghiệm của phương trình thuần nhất $$L[y] = 0$$, thì mọi tổ hợp tuyến tính $$c_1 y_1 + c_2 y_2$$ cũng là nghiệm—điều hoàn toàn **sai** với phương trình phi tuyến!
@@ -68,7 +68,7 @@ $$ y_h(t)=c_1y_1(t)+c_2y_2(t). $$
 Với phương trình không thuần nhất, nếu $$ y_p $$ là một nghiệm riêng, thì nghiệm tổng quát là
 $$ y(t)=y_h(t)+y_p(t). $$
 
-## Những ý niệm cốt lõi cần nắm
+## Những ý niệm chính cần nắm
 Phương trình cấp hai mang theo ba tư tưởng xuyên suốt cả chương. Thứ nhất là nguyên lý chồng chất: tổ hợp tuyến tính của các nghiệm thuần nhất vẫn là nghiệm thuần nhất. Thứ hai là cơ sở nghiệm: chỉ cần hai nghiệm độc lập tuyến tính để sinh ra toàn bộ không gian nghiệm thuần nhất. Thứ ba là tách động học tự nhiên và động học cưỡng bức: nghiệm tổng quát gồm phần tự nhiên cộng với phần đáp ứng do ngoại lực.
 
 Một bài toán giá trị đầu điển hình có dạng
@@ -181,7 +181,7 @@ $$ x''+a x'+b x=f(t). $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Điểm cốt lõi của bài mở đầu chương là nhận ra bậc hai không chỉ thêm một đạo hàm mà còn thêm một bậc tự do cho trạng thái. Bài toán cấp một thường cần một điều kiện đầu; bài toán cấp hai cần hai điều kiện đầu vì hệ có hai bậc tự do cục bộ. Đây cũng là cầu nối trực tiếp sang chương hệ ODE: mọi phương trình cấp hai đều có thể viết lại thành hệ cấp một hai chiều bằng cách đặt $$ v=y' $$. Một hiểu lầm phổ biến là cho rằng nghiệm riêng và nghiệm tổng quát chỉ khác nhau ở độ dài biểu thức; thực chất chúng phản ánh hai thành phần động lực khác nhau là phần tự nhiên và phần cưỡng bức.
+Điểm phần chính của bài mở đầu chương là nhận ra bậc hai không chỉ thêm một đạo hàm mà còn thêm một bậc tự do cho trạng thái. Bài toán cấp một thường cần một điều kiện đầu; bài toán cấp hai cần hai điều kiện đầu vì hệ có hai bậc tự do cục bộ. Đây cũng là liên kết trực tiếp sang chương hệ ODE: mọi phương trình cấp hai đều có thể viết lại thành hệ cấp một hai chiều bằng cách đặt $$ v=y' $$. Một hiểu lầm phổ biến là cho rằng nghiệm riêng và nghiệm tổng quát chỉ khác nhau ở độ dài biểu thức; thực chất chúng phản ánh hai thành phần động lực khác nhau là phần tự nhiên và phần cưỡng bức.
 
 ### 3. Trực quan hóa bằng Python
 

@@ -20,7 +20,7 @@ Numerical analysis becomes much easier to retain when its abstractions are tied 
 
 ## How to Use This Lesson
 
-A good workflow is to revisit the gallery after reading a theorem or method from the main text. Use the visuals to ask what numerical quantity is actually being controlled: truncation error, amplification factor, stiffness response, mesh resolution, or weak versus strong approximation. This turns the gallery into a conceptual bridge between formulas and computational behavior.
+A good workflow is to revisit the gallery after reading a theorem or method from the main text. Use the visuals to ask what numerical quantity is actually being controlled: truncation error, amplification factor, stiffness response, mesh resolution, or weak versus strong approximation. This turns the gallery into a conceptual link between formulas and computational behavior.
 
 The page is also useful as a review sheet before students move from ODE solvers to PDE discretization, since it keeps the language of consistency, convergence, and stability in one place.
 

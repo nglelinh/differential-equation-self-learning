@@ -13,7 +13,7 @@ lesson_type: optional
 
 Đằng sau những mô hình Học máy Khoa học (Scientific Machine Learning) gây tiếng vang những năm 2020—như mạng nơ-ron tích hợp vật lý (PINN) hay Neural Operator—không phải là phép màu hộp đen, mà chính là các công cụ kinh điển của Chương 00: đạo hàm riêng, tích vô hướng $$L^2$$, chuẩn Sobolev và đạo hàm tự động (Autodiff). Khi bạn hiểu nền tảng giải tích và đại số tuyến tính ở mức độ hình học, bạn sẽ nhìn xuyên qua mọi kiến trúc AI vật lý hiện đại.
 
-## Kiến thức cần nhớ: Bốn trụ cột toán học của Học máy Khoa học hiện đại
+## Kiến thức cần nhớ: Bốn phần chính toán học của Học máy Khoa học hiện đại
 
 ![Nền tảng Giải tích – Đại số trong PINNs & Neural Operators]({{ site.imgurl }}/chapter_img/modern_apps/ma_00_foundations.svg)
 
@@ -40,7 +40,7 @@ Sinh viên cần nắm vững giới hạn, đạo hàm, giải tích nhiều bi
 
 ## Dẫn nhập
 
-Các công cụ cổ điển trong Chương 00 ban đầu được xây dựng để đặt nền móng chặt chẽ cho phương trình vi phân: tính liên tục phục vụ phép lấy giới hạn, đạo hàm mô tả tốc độ biến thiên, đại số tuyến tính giúp chéo hóa hệ phương trình, còn không gian hàm cho phép đo độ lớn và sai số của nghiệm. Hiện nay, chính những công cụ này đang định hình lĩnh vực học máy khoa học (SciML). Thay vì chỉ khớp đường cong qua một tập điểm rời rạc, các mô hình SciML hướng tới việc học quy luật động lực, toán tử nghiệm hoặc mô hình thay thế tôn trọng các ràng buộc vi phân.
+Các công cụ cổ điển trong Chương 00 ban đầu được xây dựng để xây dựng cơ sở chặt chẽ cho phương trình vi phân: tính liên tục phục vụ phép lấy giới hạn, đạo hàm mô tả tốc độ biến thiên, đại số tuyến tính giúp chéo hóa hệ phương trình, còn không gian hàm cho phép đo độ lớn và sai số của nghiệm. Hiện nay, chính những công cụ này đang định hình lĩnh vực học máy khoa học (SciML). Thay vì chỉ khớp đường cong qua một tập điểm rời rạc, các mô hình SciML hướng tới việc học quy luật động lực, toán tử nghiệm hoặc mô hình thay thế tôn trọng các ràng buộc vi phân.
 
 Hai câu hỏi cụ thể minh họa rõ mối liên hệ này. Thứ nhất, nếu một mạng dư (residual network) là một hệ động lực rời rạc, điều gì xảy ra khi bước rời rạc tiến về $$ 0 $$ và kiến trúc mạng trở thành một trường vector liên tục? Thứ hai, nếu một PDE xác định ánh xạ từ dữ liệu đầu vào $$a$$ sang nghiệm $$u$$, liệu ta có thể học ánh xạ đó như một toán tử giữa các không gian Banach thay vì chỉ như một vector giá trị tại các nút lưới? Cả hai câu hỏi đều đòi hỏi trực tiếp ngôn ngữ của chương này: điều kiện Lipschitz, ma trận Jacobi, tính đầy đủ và các chuẩn độc lập với phép rời rạc hóa lưới.
 
@@ -56,7 +56,7 @@ Giả sử ta dùng một mô hình đơn giản có 2 tham số $$u_\theta(t) =
    - Hàm mất mát tổng: $$\mathcal{L}(1, 1{,}5) = 0^2 + \frac{1}{2}\left[(-0{,}25)^2 + (-1)^2\right] = \frac{1{,}0625}{2} = \mathbf{0{,}53125}$$.
 4. **Tính gradient theo $$b$$**: $$\frac{\partial \mathcal{L}}{\partial b} = \frac{1}{2}\cdot 2(0{,}5b - a)(0{,}5) = 0{,}5(0{,}5b - a) = -0{,}125 < 0$$, báo cho thuật toán tối ưu cần **tăng $$b$$** (tiến gần hệ số góc trung bình của $$e^t$$ trên $[0,1]$ là $$e - 1 \approx 1{,}718$$).
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Đạo hàm tự động như giải tích tính toán
 
@@ -92,7 +92,7 @@ Luận án năm 2022 của Kidger, *On Neural Differential Equations* ([arXiv:22
 
 ## Phương pháp và kỹ thuật
 
-Điểm khác biệt cốt lõi về mặt phương pháp nằm ở việc thay đổi ẩn số cần tìm. Giải tích cổ điển tìm hàm $$u$$ thỏa mãn phương trình; SciML tìm vector tham số $$\theta$$ sao cho hàm $$u_\theta$$ hoặc toán tử $$\mathcal{G}_\theta$$ thỏa mãn gần đúng một phương trình hay một họ phương trình. Thuật toán tối ưu thường dùng các phương pháp gradient bậc nhất theo $$\theta$$, nhưng các đối tượng bên trong vẫn là đạo hàm, ma trận Jacobi và tích vô hướng quen thuộc.
+Điểm khác biệt chính về mặt phương pháp nằm ở việc thay đổi ẩn số cần tìm. Giải tích cổ điển tìm hàm $$u$$ thỏa mãn phương trình; SciML tìm vector tham số $$\theta$$ sao cho hàm $$u_\theta$$ hoặc toán tử $$\mathcal{G}_\theta$$ thỏa mãn gần đúng một phương trình hay một họ phương trình. Thuật toán tối ưu thường dùng các phương pháp gradient bậc nhất theo $$\theta$$, nhưng các đối tượng bên trong vẫn là đạo hàm, ma trận Jacobi và tích vô hướng quen thuộc.
 
 Có thể phân loại các cách tiếp cận thành ba nhóm chính:
 

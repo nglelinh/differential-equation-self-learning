@@ -27,7 +27,7 @@ Mọi toán tử vi phân truyền thống đều có hai "cái trần" không t
 
 ## Mục tiêu
 
-Bài học này mở đầu chương về toán tử giả vi phân bằng cách trả lời câu hỏi cốt lõi: vì sao cần mở rộng ra ngoài lớp toán tử vi phân cổ điển. Sau bài học, sinh viên cần nhận rõ giới hạn của toán tử vi phân, hiểu vai trò của tần số trong phân tích PDE, và nắm được lý do một toán tử cần được mô tả bằng dữ liệu phụ thuộc đồng thời vào vị trí $$ x $$ và tần số $$ \xi $$.
+Bài học này mở đầu chương về toán tử giả vi phân bằng cách trả lời câu hỏi chính: vì sao cần mở rộng ra ngoài lớp toán tử vi phân cổ điển. Sau bài học, sinh viên cần nhận rõ giới hạn của toán tử vi phân, hiểu vai trò của tần số trong phân tích PDE, và nắm được lý do một toán tử cần được mô tả bằng dữ liệu phụ thuộc đồng thời vào vị trí $$ x $$ và tần số $$ \xi $$.
 
 ## Kiến thức nền
 
@@ -65,7 +65,7 @@ Có thể biểu diễn hai miền song song:
 - không gian vật lý với biến vị trí $$ x $$;
 - không gian tần số với biến tần số $$ \xi $$.
 
-Hai miền này được nối với nhau qua biến đổi Fourier. Trong sơ đồ đó, phép lấy đạo hàm ở không gian vật lý chuyển thành phép nhân với $$ i\xi $$ ở không gian tần số. Điểm mấu chốt là một toán tử có thể được nhận diện qua cách nó tác động lên các sóng phẳng $$ e^{ix\cdot\xi} $$. Khi hệ số phụ thuộc vào vị trí, quy tắc lọc cũng thay đổi theo $$ x $$, dẫn đến khái niệm ký hiệu (symbol)
+Hai miền này được nối với nhau qua biến đổi Fourier. Trong sơ đồ đó, phép lấy đạo hàm ở không gian vật lý chuyển thành phép nhân với $$ i\xi $$ ở không gian tần số. Điểm chính là một toán tử có thể được nhận diện qua cách nó tác động lên các sóng phẳng $$ e^{ix\cdot\xi} $$. Khi hệ số phụ thuộc vào vị trí, quy tắc lọc cũng thay đổi theo $$ x $$, dẫn đến khái niệm ký hiệu (symbol)
 
 $$ p(x,\xi). $$
 
@@ -111,7 +111,7 @@ Cần nắm chắc cơ chế đạo hàm chuyển thành phép nhân bởi $$ i\
 
 ### Bước 2: Xem toán tử vi phân như một ký hiệu
 
-Chuyển góc nhìn từ “tổ hợp đạo hàm” sang “tác động lên từng tần số”.
+Chuyển cách nhìn từ “tổ hợp đạo hàm” sang “tác động lên từng tần số”.
 
 ### Bước 3: Mở rộng từ đa thức sang hàm tổng quát
 
@@ -166,7 +166,7 @@ làm suy giảm các thành phần tần số cao, tương tự một bộ lọc
 ## Bài toán ứng dụng
 
 1. Trong xử lý tín hiệu, bộ lọc cắt tần số cao tương ứng với loại toán tử giả vi phân nào?
-2. Trong phương trình elliptic, vì sao sự tồn tại của nghịch đảo xấp xỉ là chìa khóa cho tính chính quy?
+2. Trong phương trình elliptic, vì sao sự tồn tại của nghịch đảo xấp xỉ là điều quan trọng cho tính chính quy?
 3. Trong xử lý ảnh, một toán tử làm mờ hoặc làm sắc nét ảnh có thể được hiểu như cách điều chỉnh các mode tần số ra sao?
 
 ## Chiến lược dạy học tương tác
@@ -231,9 +231,9 @@ Trong vật lý vật liệu và tài chính định lượng, nhiều mô hình
 
 Khi vận tốc sóng hoặc thông số vật liệu thay đổi theo vị trí, cùng một mode tần số $$ \xi $$ sẽ chịu tác động khác nhau ở các vùng khác nhau. Khi đó, ta cần đến ký hiệu dạng $$ p(x,\xi) $$ thay vì chỉ $$ p(\xi) $$. Mô hình này xuất hiện phổ biến trong địa chấn học, âm học kiến trúc và quang học môi trường biến thiên chậm; gần biên phức tạp hoặc điểm kỳ dị hình học, ta cần bổ sung thêm các công cụ vi địa phương tinh hơn.
 
-## Trực giác sâu hơn
+## Trực giác hơn
 
-Ý tưởng cốt lõi của bài mở đầu này là nhiều hiện tượng PDE không chỉ được quyết định bởi giá trị của hàm tại một điểm, mà còn bởi cách các dao động ở nhiều thang tần số tương tác với nhau. Toán tử giả vi phân không phải một lớp đối tượng tách biệt khỏi thực tế; trái lại, nó hệ thống hóa những thao tác vốn xuất hiện liên tục khi giải PDE: lọc, khuếch đại, làm trơn và nghịch đảo xấp xỉ theo tần số.
+Ý chính của bài mở đầu này là nhiều hiện tượng PDE không chỉ được quyết định bởi giá trị của hàm tại một điểm, mà còn bởi cách các dao động ở nhiều thang tần số tương tác với nhau. Toán tử giả vi phân không phải một lớp đối tượng tách biệt khỏi thực tế; trái lại, nó hệ thống hóa những thao tác vốn xuất hiện liên tục khi giải PDE: lọc, khuếch đại, làm trơn và nghịch đảo xấp xỉ theo tần số.
 
 ## Trực quan hóa bằng Python
 

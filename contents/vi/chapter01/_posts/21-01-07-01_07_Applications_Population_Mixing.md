@@ -11,9 +11,9 @@ lesson_type: required
 ---
 
 
-Một quần thể vi khuẩn trong đĩa Petri hay nồng độ muối trong bể pha trộn công nghiệp trông có vẻ thuộc hai thế giới khác nhau, nhưng dưới lăng kính phương trình vi phân cấp một, chúng cùng tuân theo một nguyên lý kế toán duy nhất: **Tốc độ thay đổi = Tốc độ vào − Tốc độ ra**. Hiểu cách dịch ngôn ngữ thực tế sang phương trình vi phân sẽ biến toán học trừu tượng thành công cụ dự báo sống động.
+Một quần thể vi khuẩn trong đĩa Petri hay nồng độ muối trong bể pha trộn công nghiệp trông có vẻ thuộc hai thế giới khác nhau, nhưng theo cách nhìn phương trình vi phân cấp một, chúng cùng tuân theo một nguyên lý kế toán duy nhất: **Tốc độ thay đổi = Tốc độ vào − Tốc độ ra**. Hiểu cách dịch ngôn ngữ thực tế sang phương trình vi phân sẽ biến toán học trừu tượng thành công cụ dự báo sống động.
 
-## Kiến thức cần nhớ: Bốn mô hình ứng dụng cốt lõi của PTVP Cấp Một
+## Kiến thức cần nhớ: Bốn mô hình ứng dụng phần chính của PTVP Cấp Một
 
 1. **Mô hình Malthus ($$P' = rP$$) & Thời gian nhân đôi**:
    Tốc độ tăng trưởng tỷ lệ thuận với dân số hiện tại dẫn đến tăng trưởng hàm mũ $$P(t) = P_0 e^{rt}$$ với chu kỳ nhân đôi $$T_2 = \frac{\ln 2}{r}$$—chính xác trong giai đoạn đầu khi tài nguyên dồi dào.
@@ -80,8 +80,8 @@ $$
 
 Khi dung dịch trong bể được khuấy đều, tốc độ chảy ra bằng lưu lượng ra nhân với nồng độ tức thời trong bể.
 
-## Những ý tưởng mô hình hóa cốt lõi
-Bước đầu tiên và quan trọng nhất là chọn đúng biến trạng thái: với dân số là số cá thể $$ P(t) $$; với bể trộn thường là khối lượng chất tan $$ S(t) $$ (thay vì nồng độ, trừ khi chủ đích viết theo nồng độ). Sau đó thiết lập phương trình cân bằng tốc độ và kiểm tra tính nhất quán về đơn vị ở mọi số hạng.
+## Những ý tưởng mô hình hóa chính
+Bước đầu tiên và quan trọng nhất là chọn biến trạng thái: với dân số là số cá thể $$ P(t) $$; với bể trộn thường là khối lượng chất tan $$ S(t) $$ (thay vì nồng độ, trừ khi chủ đích viết theo nồng độ). Sau đó thiết lập phương trình cân bằng tốc độ và kiểm tra tính nhất quán về đơn vị ở mọi số hạng.
 
 ## Những ngộ nhận thường gặp
 - "Dân số luôn tăng theo hàm mũ." Sai. Mô hình mũ chỉ phù hợp ở giai đoạn đầu hoặc khi tài nguyên chưa bị giới hạn.
@@ -104,7 +104,7 @@ Viết tốc độ tăng thuần (sinh trừ chết) cho quần thể hoặc hi�
 Đọc giới hạn dài hạn, mức bão hòa và độ nhạy của nghiệm theo các tham số.
 
 ### Các checkpoint
-- Bạn có chọn đúng biến trạng thái cho từng bài toán không?
+- Bạn có chọn biến trạng thái cho từng bài toán không?
 - Bạn có viết đúng tốc độ ra của bể trộn bằng tích của lưu lượng ra và nồng độ tức thời không?
 - Bạn có phân biệt được ý nghĩa thực tế của mô hình mũ và mô hình logistic không?
 
@@ -275,7 +275,7 @@ Lượng muối trong bể tiến dần về $$ 10\text{ kg} $$ (tương ứng n
 
 ### 6. Phân tầng độ khó
 
-**Bậc đại học.** Chọn đúng biến trạng thái, thiết lập cân bằng tốc độ và diễn giải nghiệm theo đơn vị và ý nghĩa thực tế.
+**Bậc đại học.** Chọn biến trạng thái, thiết lập cân bằng tốc độ và diễn giải nghiệm theo đơn vị và ý nghĩa thực tế.
 
 **Bậc sau đại học.** Phân tích tính dương của nghiệm, ước lượng tham số từ dữ liệu, phi thứ nguyên hóa (nondimensionalization) và tính nhận dạng tham số của mô hình.
 

@@ -13,7 +13,7 @@ lesson_type: required
 
 Vật lý cổ điển đặt cược toàn bộ niềm tin vào tính **tất định (determinism)**: biết vị trí và vận tốc hôm nay thì tương lai phải được xác định duy nhất. Thế nhưng phương trình cực kỳ đơn giản $$y' = 2\sqrt{\vert y\vert},\; y(0) = 0$$ lại có **vô số nghiệm khác nhau** xuất phát từ cùng một điểm! **Định lý Tồn tại và Duy nhất Picard–Lindelöf** chính là bản án toán học phân định rạch ròi khi nào thế giới vận hành tất định và khi nào nghiệm có thể rẽ nhánh.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Định lý Tồn tại & Duy nhất
+## Kiến thức cần nhớ: Bốn phần chính của Định lý Tồn tại & Duy nhất
 
 1. **Điều kiện Tồn tại (Định lý Peano)**:
    Chỉ cần $$f(t, y)$$ **liên tục** trong hình chữ nhật $$R$$ quanh $$(t_0, y_0)$$ là đủ đảm bảo tồn tại ít nhất một nghiệm cục bộ—nhưng **chưa đủ** để đảm bảo duy nhất!
@@ -28,7 +28,7 @@ Vật lý cổ điển đặt cược toàn bộ niềm tin vào tính **tất �
 Bài học này giúp sinh viên nắm vững hai câu hỏi nền tảng đứng sau mọi kỹ thuật giải ODE: bài toán giá trị đầu có nghiệm hay không, và nếu có thì nghiệm đó có duy nhất hay không. Sinh viên cần phân biệt vai trò của tính liên tục với điều kiện Lipschitz, hiểu ý nghĩa của tính duy nhất đối với độ tin cậy của mô hình và phân tích được các phản ví dụ khi giả thiết bị vi phạm.
 
 ## Kiến thức nền
-Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý nghĩa của bài toán giá trị đầu $$ y(t_0)=y_0 $$ và trực giác về trường hướng (slope field). Việc quen với giá trị tuyệt đối và khái niệm ánh xạ co sẽ giúp tiếp cận ý tưởng chứng minh Picard dễ hơn, nhưng nội dung cốt lõi vẫn hoàn toàn theo dõi được từ góc nhìn trực quan.
+Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý nghĩa của bài toán giá trị đầu $$ y(t_0)=y_0 $$ và trực giác về trường hướng (slope field). Việc quen với giá trị tuyệt đối và khái niệm ánh xạ co sẽ giúp tiếp cận ý tưởng chứng minh Picard dễ hơn, nhưng nội dung chính vẫn hoàn toàn theo dõi được từ cách nhìn trực quan.
 
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 01-06 Định lý Tồn tại và Duy nhất]({{ site.imgurl }}/chapter_img/chapter01/01_06_existence_uniqueness.svg)
@@ -84,7 +84,7 @@ $$
 \lvert f(t,y_1)-f(t,y_2)\rvert\leq L\lvert y_1-y_2\rvert
 $$
 
-với mọi $$ (t,y_1) $$, $$ (t,y_2) $$ trong miền xét. Điều kiện này chặt hơn tính liên tục theo $$ y $$ và là giả thiết then chốt bảo đảm tính duy nhất.
+với mọi $$ (t,y_1) $$, $$ (t,y_2) $$ trong miền xét. Điều kiện này chặt hơn tính liên tục theo $$ y $$ và là giả thiết quan trọng bảo đảm tính duy nhất.
 
 ## Ý nghĩa toán học và mô hình hóa
 Tính liên tục của $$ f $$ đủ để bảo đảm sự tồn tại nghiệm cục bộ (định lý Peano), vì trường hướng không bị đứt gãy. Tuy nhiên, để bảo đảm chỉ có duy nhất một quỹ đạo đi qua $$ (t_0,y_0) $$, ta cần kiểm soát tốc độ biến thiên của $$ f $$ theo trạng thái $$ y $$ thông qua điều kiện Lipschitz.

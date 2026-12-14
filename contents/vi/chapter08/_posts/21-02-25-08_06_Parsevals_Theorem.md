@@ -219,7 +219,7 @@ Có thể yêu cầu sinh viên đối chiếu định lý Parseval với địn
 
 ## Tóm tắt dễ nhớ
 
-Định lý Parseval khẳng định rằng năng lượng của hàm trong miền gốc bằng tổng năng lượng của các mode Fourier. Phép khai triển Fourier không làm mất năng lượng mà chỉ phân bố lại năng lượng theo từng tần số, tạo cầu nối trực tiếp giữa phân tích phổ và chuẩn $$ L^2 $$.
+Định lý Parseval khẳng định rằng năng lượng của hàm trong miền gốc bằng tổng năng lượng của các mode Fourier. Phép khai triển Fourier không làm mất năng lượng mà chỉ phân bố lại năng lượng theo từng tần số, tạo liên kết trực tiếp giữa phân tích phổ và chuẩn $$ L^2 $$.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -249,7 +249,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Định lý Parseval cho thấy chuỗi Fourier không chỉ phân rã hình dạng mà còn phân rã năng lượng. Bình phương mỗi hệ số không phải là phép biến đổi hình thức, mà biểu thị đúng phần đóng góp năng lượng của mode tương ứng. Nội dung này đồng thời là cầu nối sang biến đổi Fourier.
+Định lý Parseval cho thấy chuỗi Fourier không chỉ phân rã hình dạng mà còn phân rã năng lượng. Bình phương mỗi hệ số không phải là phép biến đổi hình thức, mà biểu thị đúng phần đóng góp năng lượng của mode tương ứng. Nội dung này đồng thời là chuyển sang biến đổi Fourier.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -293,7 +293,7 @@ $$ \sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6}. $$
 
 **Bậc đại học.** Phát biểu định lý Parseval, vận dụng để tính tổng vô hạn và ước lượng sai số phổ.
 
-**Bậc sau đại học.** Nhấn mạnh chuẩn $$ L^2 $$, tính đẳng cự của ánh xạ Fourier và góc nhìn không gian Hilbert.
+**Bậc sau đại học.** Nhấn mạnh chuẩn $$ L^2 $$, tính đẳng cự của ánh xạ Fourier và cách nhìn không gian Hilbert.
 
 ## Video tham khảo
 

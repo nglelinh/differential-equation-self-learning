@@ -12,7 +12,7 @@ lesson_type: required
 
 Tại sao một sợi dây đàn guitar chiều dài $$L$$ chỉ phát ra đúng những nốt nhạc rời rạc (âm cơ bản và các họa âm bậc $$2, 3, \dots$$) chứ không rung ở bất kỳ tần số nào tùy thích? Tại sao một cây cột mảnh chỉ bị oằn gãy đột ngột ở đúng những mức tải trọng tới hạn nhất định (tải trọng Euler)? Câu trả lời toán học chung cho mọi hiện tượng cộng hưởng và lượng tử hóa trong tự nhiên chính là **Bài toán Trị riêng (Eigenvalue Problem)** cho toán tử vi phân!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán Trị riêng Vi phân
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán Trị riêng Vi phân
 
 1. **Nghiệm không tầm thường ($$y \not\equiv 0$$)**:
    Với bài toán biên thuần nhất $$y'' + \lambda y = 0$$, $$y \equiv 0$$ luôn là nghiệm tầm thường. Giá trị $$\lambda$$ làm xuất hiện nghiệm **khác không** gọi là **trị riêng (eigenvalue)**, và nghiệm tương ứng gọi là **hàm riêng (eigenfunction)**.
@@ -217,7 +217,7 @@ với hàm sóng triệt tiêu tại hai thành giếng.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Bài toán trị riêng của ODE là phiên bản vô hạn chiều của bài toán trị riêng ma trận. Điểm cốt lõi là ta không giải với mọi tham số tùy ý mà tìm tập tham số đặc biệt cho nghiệm không tầm thường. Cần tránh hai lỗi phổ biến: quên kiểm tra trường hợp $$ \lambda=0 $$ và tách rời hàm riêng khỏi ý nghĩa chế độ vật lý.
+Bài toán trị riêng của ODE là phiên bản vô hạn chiều của bài toán trị riêng ma trận. Điểm chính là ta không giải với mọi tham số tùy ý mà tìm tập tham số đặc biệt cho nghiệm không tầm thường. Cần tránh hai lỗi phổ biến: quên kiểm tra trường hợp $$ \lambda=0 $$ và tách rời hàm riêng khỏi ý nghĩa chế độ vật lý.
 
 ### 3. Trực quan hóa bằng Python
 

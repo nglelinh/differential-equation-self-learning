@@ -14,7 +14,7 @@ lesson_type: required
 
 Ghi nhớ cùng lúc ba công thức tách rời cho $$a_0, a_n, b_n$$ cùng các công thức tích lượng giác rườm rà sẽ trở nên hoàn toàn thừa thãi ngay khi bạn dùng **Công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$. **Chuỗi Fourier Phức** hợp nhất toàn bộ $$a_0, a_n, b_n$$ vào **một công thức duy nhất siêu gọn**—và là cây cầu trực tiếp dẫn sang Biến đổi Fourier và FFT!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Chuỗi Fourier Phức
+## Kiến thức cần nhớ: Bốn phần chính của Chuỗi Fourier Phức
 
 1. **Một công thức duy nhất cho mọi $$n \in \mathbb{Z}$$ (từ $$-\infty$$ đến $$+\infty$$)**:
    $$f(x) \sim \sum_{n=-\infty}^{\infty} c_n e^{i n\pi x / L}, \qquad c_n = \frac{1}{2L}\int_{-L}^{L} f(x)\, e^{-i n\pi x / L}\,dx.$$

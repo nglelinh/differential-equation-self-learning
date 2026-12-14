@@ -157,7 +157,7 @@ Advanced students can decompose arbitrary functions into even and odd parts and 
 
 ## Summary
 
-Parity is one of the simplest but most powerful ideas in Fourier analysis. It turns symmetry into computational efficiency and conceptual clarity, and it prepares the way for half-range expansions and PDE mode selection.
+Parity is one of the simplest but most useful ideas in Fourier analysis. It turns symmetry into computational efficiency and conceptual clarity, and it prepares the way for half-range expansions and PDE mode selection.
 
 ## Extended: Applications, Intuition, and Visualization
 

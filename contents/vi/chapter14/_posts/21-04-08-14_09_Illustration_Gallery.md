@@ -27,13 +27,13 @@ Toán tử Giả vi phân nghe có vẻ thuần túy trừu tượng, nhưng tr�
 
 Bài học bổ trợ này tập hợp toàn bộ minh họa của Chương 14 vào một không gian ôn tập trực quan chung. Toán tử giả vi phân thường là giai đoạn người học chuyển từ các kỹ thuật PDE cổ điển sang ngôn ngữ giải tích hiện đại hơn; bộ minh họa giúp quá trình chuyển tiếp đó diễn ra mạch lạc, có cấu trúc thay vì gây cảm giác đột ngột và nặng tính hình thức.
 
-Mạch nội dung cốt lõi của chương đi từ trực giác Fourier đến phép tính toán tử: ký hiệu (symbol) mã hóa phản ứng theo tần số, các lớp ký hiệu phân loại hành vi tiệm cận, parametrix giải thích cơ chế nghịch đảo xấp xỉ, và phần mở rộng lên đa tạp làm rõ bản chất hình học của toàn bộ lý thuyết. Trang này giúp người học nhìn lại cấu trúc chương như một chỉnh thể thống nhất thay vì chuỗi định nghĩa rời rạc.
+Mạch nội dung phần chính của chương đi từ trực giác Fourier đến phép tính toán tử: ký hiệu (symbol) mã hóa phản ứng theo tần số, các lớp ký hiệu phân loại hành vi tiệm cận, parametrix giải thích cơ chế nghịch đảo xấp xỉ, và phần mở rộng lên đa tạp làm rõ bản chất hình học của toàn bộ lý thuyết. Trang này giúp người học nhìn lại cấu trúc chương như một chỉnh thể thống nhất thay vì chuỗi định nghĩa rời rạc.
 
 ## Cách Sử Dụng Bài Này
 
 Nên xem lần lượt các minh họa theo đúng thứ tự bài học. Sau mỗi hình, hãy đối chiếu lại bài giảng tương ứng và tự đặt câu hỏi hình đó đang nhấn mạnh bước chuyển khái niệm nào: vượt ra ngoài công thức vi phân cục bộ, đọc toán tử qua miền tần số, phân loại ký hiệu theo tốc độ tăng trưởng, dựng toán tử từ ký hiệu, hay chứng minh tính chính quy bằng parametrix. Cách học này giúp ngôn ngữ hiện đại của chương luôn gắn chặt với động lực PDE quen thuộc.
 
-Trang này cũng tạo cầu nối tự nhiên sang Chương 15, nơi góc nhìn ký hiệu được phát triển sâu hơn theo hướng hình học và vi địa phương.
+Trang này cũng tạo liên kết tự nhiên sang Chương 15, nơi cách nhìn ký hiệu được phát triển sâu hơn theo hướng hình học và vi địa phương.
 
 
 #### Video ngắn: Thư Viện Tốc Độ Suy Giảm Ký Hiệu Bậc m
@@ -61,7 +61,7 @@ Chính sự chênh lệch khổng lồ này giải thích vì sao trong lý thuy
 
 ## Câu Hỏi Gợi Ý Khi Học
 
-1. Minh họa nào chủ yếu nhấn mạnh sự thay đổi góc nhìn, và minh họa nào tập trung vào công cụ kỹ thuật?
+1. Minh họa nào chủ yếu nhấn mạnh sự thay đổi cách nhìn, và minh họa nào tập trung vào công cụ kỹ thuật?
 2. Tại bước nào trực giác tần số phát triển thành một phép tính toán tử hoàn chỉnh?
 3. Minh họa về tính chính quy ở cuối chương diễn giải lại lý thuyết elliptic trước đó bằng ngôn ngữ ký hiệu như thế nào?
 

@@ -14,7 +14,7 @@ lesson_type: required
 
 Mọi tín hiệu lặp lại theo chu kỳ—từ sóng điện xoay chiều 50 Hz, nhịp tim điện tâm đồ ECG đến âm thanh một phím đàn—đều là **hàm tuần hoàn** thỏa $$f(x + T) = f(x)$$. Ý tưởng trung tâm của **Chuỗi Fourier** giống hệt lăng kính tách ánh sáng trắng thành cầu vồng: phân rã một sóng tuần hoàn phức tạp bất kỳ thành tổng các sóng sin và cosin tinh khiết ở các tần số bội nguyên $$\frac{n\pi}{L}$$!
 
-## Kiến thức cần nhớ: Bốn viên gạch đầu tiên của Chuỗi Fourier
+## Kiến thức cần nhớ: Bốn thành phần cơ bản của Chuỗi Fourier
 
 1. **Chu kỳ cơ bản $$T = 2L$$ & Tần số góc cơ bản $$\omega_0 = \frac{2\pi}{T} = \frac{\pi}{L}$$**:
    Nếu $$f(x + T) = f(x)$$ với mọi $$x$$, tích phân trên bất kỳ đoạn độ dài $$T$$ nào (như $$[-L, L]$$ hay $$[0, 2L]$$) đều có giá trị y hệt nhau.
@@ -102,7 +102,7 @@ Thay vì chỉ coi sin và cos là các hàm lượng giác quen thuộc, hãy n
 
 ### Bước 4: Kết nối với tính trực giao
 
-Ý tưởng phép chiếu trực giao là bản chất cốt lõi của bài học.
+Ý tưởng phép chiếu trực giao là bản chất phần chính của bài học.
 
 ### Các điểm kiểm tra
 
@@ -187,7 +187,7 @@ Có thể yêu cầu sinh viên liên hệ chuỗi Fourier với cơ sở trực
 
 ## Tóm tắt dễ nhớ
 
-Chuỗi Fourier biểu diễn một hàm tuần hoàn dưới dạng tổng các mode sin và cos, giúp chuyển góc nhìn từ miền hình dạng sang miền tần số. Ý tưởng cốt lõi không nằm ở việc ghi nhớ công thức, mà ở phép chiếu một hàm lên hệ dao động cơ bản trực giao.
+Chuỗi Fourier biểu diễn một hàm tuần hoàn dưới dạng tổng các mode sin và cos, giúp chuyển cách nhìn từ miền hình dạng sang miền tần số. Ý chính không nằm ở việc ghi nhớ công thức, mà ở phép chiếu một hàm lên hệ dao động cơ bản trực giao.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

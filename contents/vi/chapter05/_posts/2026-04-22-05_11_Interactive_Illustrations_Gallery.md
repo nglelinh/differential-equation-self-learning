@@ -13,7 +13,7 @@ lesson_type: optional
 
 Động lực học phi tuyến là thế giới của những cú nhảy bất ngờ: chỉ cần xoay nhẹ một tham số điều khiển, một điểm cân bằng ổn định bỗng biến mất, một **chu trình giới hạn (limit cycle)** tự bừng nở như nhịp tim đập, hay quỹ đạo của hệ Lorenz đột ngột bước vào **hỗn loạn (chaos)** nhạy cảm đến từng chữ số thập phân! Bộ minh họa tương tác Chương 05 biến toàn bộ những hiện tượng hình học kỳ diệu đó thành một phòng thí nghiệm trực quan sống động.
 
-## Kiến thức cần nhớ: Bốn hiện tượng phi tuyến cốt lõi trong Bộ Minh họa Chương 05
+## Kiến thức cần nhớ: Bốn hiện tượng phi tuyến chính trong Bộ Minh họa Chương 05
 
 1. **Tuyến tính hóa cục bộ vs. Bức tranh toàn cục (Con lắc phi tuyến)**:
    Gần điểm cân bằng $(0, 0)$, con lắc phi tuyến giống hệt tâm tuyến tính; nhưng nhìn toàn cục, nó xuất hiện đường **separatrix** nối các điểm yên ngựa $$(\pm\pi, 0)$$ phân tách dao động lắc qua lại với chuyển động quay tròn!

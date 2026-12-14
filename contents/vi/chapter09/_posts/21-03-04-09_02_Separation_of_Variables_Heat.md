@@ -32,7 +32,7 @@ Bài học này trình bày phương pháp tách biến cho phương trình nhi�
 
 ## Kiến thức nền
 
-Sinh viên cần nắm phương trình nhiệt, chuỗi Fourier, bài toán trị riêng Sturm-Liouville và điều kiện biên thuần nhất. Đây là bài học cầu nối trực tiếp giữa chương chuỗi Fourier và chương phương trình nhiệt.
+Sinh viên cần nắm phương trình nhiệt, chuỗi Fourier, bài toán trị riêng Sturm-Liouville và điều kiện biên thuần nhất. Đây là bài học liên kết trực tiếp giữa chương chuỗi Fourier và chương phương trình nhiệt.
 
 ## Dẫn nhập
 

@@ -24,7 +24,7 @@ Students should know pseudodifferential operators, wave front sets, and the idea
 
 ## Key ideas: Oscillatory Integrals, Phase Functions, and Canonical Relations
 
-Four geometric pillars govern Fourier Integral Operators $$(Au)(x) = (2\pi)^{-n}\iint e^{i\phi(x,y,\xi)} a(x,y,\xi) u(y)\,dy\,d\xi$$:
+Four geometric main parts govern Fourier Integral Operators $$(Au)(x) = (2\pi)^{-n}\iint e^{i\phi(x,y,\xi)} a(x,y,\xi) u(y)\,dy\,d\xi$$:
 
 1. **Non-Degenerate Phase Functions $$\phi(x,y,\xi)$$:** Homogeneous of degree $1$ in $$\xi$$ with no critical points in $$(x,y,\xi)$$ ($$\nabla\phi \neq 0$$), generalizing the flat $$\Psi\text{DO}$$ phase $$(x-y)\cdot\xi$$ to curved wave fronts.
 2. **Stationary Phase and the Canonical Relation $$C_\phi$$:** Integration by parts kills the integral away from the stationary set $$\Sigma_\phi = \{\nabla_\xi \phi = 0\}$$. Mapping $$(x,y,\xi) \in \Sigma_\phi$$ to $$\big((x, \nabla_x\phi),\; (y, -\nabla_y\phi)\big)$$ defines a Lagrangian submanifold $$C_\phi \subset (T^*X \setminus 0) \times (T^*Y \setminus 0)$$—the **canonical relation**.
@@ -294,7 +294,7 @@ Students should study phase nondegeneracy, canonical relations, composition theo
 #### Tomography and backprojection
 - Problem: Radon-type measurement operators and reconstruction operators carry singularities from the object to the data and back.
 - Model: Such operators are often Fourier integral operators (FIOs), mapping wave front sets by canonical relations.
-- Assumptions and limitations: The geometry of measurement and visibility is crucial.
+- Assumptions and limitations: The geometry of measurement and visibility is important.
 - Interpretation: FIOs are the right language for transporting singularities rather than merely filtering them.
 
 #### Wave propagators

@@ -20,7 +20,7 @@ The main lessons move through geometry, source terms, qualitative principles, re
 
 ## How to Use This Lesson
 
-Work through the gallery in lesson order. After each figure, return to the corresponding lecture and ask what mathematical structure the image is emphasizing: boundary control, coordinate adaptation, forcing, harmonic rigidity, Green-function response, or physical interpretation. This turns the page into a bridge between formal elliptic theory and geometric understanding.
+Work through the gallery in lesson order. After each figure, return to the corresponding lecture and ask what mathematical structure the image is emphasizing: boundary control, coordinate adaptation, forcing, harmonic rigidity, Green-function response, or physical interpretation. This turns the page into a link between formal elliptic theory and geometric understanding.
 
 The lesson also serves as a good review before Chapter 12, because it clarifies what aspects of elliptic PDEs will later be reformulated in functional-analytic language.
 

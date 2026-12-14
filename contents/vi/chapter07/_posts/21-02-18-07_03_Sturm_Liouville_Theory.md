@@ -25,7 +25,7 @@ Trong đại số tuyến tính, ma trận đối xứng thực $$A = A^T$$ sở
 
 ## Mục tiêu
 
-Bài học này trình bày lý thuyết Sturm–Liouville như khuôn khổ thống nhất của bài toán trị riêng vi phân. Sau bài học, sinh viên cần nhận diện được dạng Sturm–Liouville chuẩn, hiểu ý nghĩa của tính tự liên hợp, giải thích được vì sao các trị riêng là số thực và các hàm riêng ứng với trị riêng khác nhau trực giao theo trọng số, đồng thời thấy rõ cầu nối giữa ODE, chuỗi Fourier tổng quát và các PDE tách biến.
+Bài học này trình bày lý thuyết Sturm–Liouville như khuôn khổ thống nhất của bài toán trị riêng vi phân. Sau bài học, sinh viên cần nhận diện được dạng Sturm–Liouville chuẩn, hiểu ý nghĩa của tính tự liên hợp, giải thích được vì sao các trị riêng là số thực và các hàm riêng ứng với trị riêng khác nhau trực giao theo trọng số, đồng thời thấy rõ liên kết giữa ODE, chuỗi Fourier tổng quát và các PDE tách biến.
 
 ## Kiến thức nền
 
@@ -107,7 +107,7 @@ Thực hiện cẩn thận phép tích phân từng phần (đồng nhất thứ
 
 ### Bước 5: Diễn giải các hệ quả phổ
 
-Ghi nhớ bộ tính chất cốt lõi: trị riêng thực, hàm riêng trực giao và thứ tự tăng dần của số nút.
+Ghi nhớ bộ tính chất chính: trị riêng thực, hàm riêng trực giao và thứ tự tăng dần của số nút.
 
 ### Các điểm kiểm tra
 

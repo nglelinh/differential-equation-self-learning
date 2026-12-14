@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Push a child on a swing at a random rhythm and the swing responds at your pushing frequency; push at the swing's *exact natural frequency* and the amplitude grows linearly with every cycle. The method of undetermined coefficients captures this exact physics algebraically: constant-coefficient linear operators map polynomials, exponentials, and sinusoids back into the *same finite-dimensional families*, letting us find particular solutions by solving a small system of linear algebraic equations—with one crucial resonance twist.
+Push a child on a swing at a random rhythm and the swing responds at your pushing frequency; push at the swing's *exact natural frequency* and the amplitude grows linearly with every cycle. The method of undetermined coefficients captures this exact physics algebraically: constant-coefficient linear operators map polynomials, exponentials, and sinusoids back into the *same finite-dimensional families*, letting us find particular solutions by solving a small system of linear algebraic equations—with one important resonance twist.
 
 ## Key ideas: Why Guessing Works (and When to Multiply by $$t^s$$)
 

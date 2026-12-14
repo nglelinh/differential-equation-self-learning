@@ -42,7 +42,7 @@ $$y(t) + \int_0^t (t - \tau)\,y(\tau)\,d\tau = t.$$
 ## Learning Objectives
 This lesson helps students understand convolution as a way to describe the output of a linear system based on accumulating responses to past inputs, learn to state and use the theorem
 $$ \mathcal{L}\{f*g\}=FG, $$
-and see that convolution is precisely the bridge between ODEs, impulse response, and the systems viewpoint.
+and see that convolution is precisely the link between ODEs, impulse response, and the systems viewpoint.
 
 ## Prerequisites
 Students need to master Laplace, delta, Heaviside, and basic impulse response ideas. The skill of changing the order of integration is helpful, but this lesson can be approached very well with systems intuition first then formulas.
@@ -68,7 +68,7 @@ The convolution theorem states:
 $$ \mathcal{L}\{f*g\}=F(s)G(s). $$
 Conversely,
 $$ \mathcal{L}^{-1}\{F(s)G(s)\}=f*g. $$
-This is an extremely powerful tool when taking the inverse Laplace directly is difficult.
+This is an very useful tool when taking the inverse Laplace directly is difficult.
 
 ## Common Misconceptions
 - "Convolution is just a new integration technique." Wrong. It carries very deep systems meaning.

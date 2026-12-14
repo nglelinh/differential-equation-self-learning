@@ -16,7 +16,7 @@ lesson_type: optional
 
 ## Objectives
 
-This optional lesson introduces spectral asymptotics, especially Weyl's law, as the bridge between high-energy spectra, geometry, and microlocal analysis. After the lesson, students should understand the meaning of the eigenvalue counting function, the intuition behind Weyl's law, and why large spectra reflect phase-space volume rather than just a list of numbers.
+This optional lesson introduces spectral asymptotics, especially Weyl's law, as the link between high-energy spectra, geometry, and microlocal analysis. After the lesson, students should understand the meaning of the eigenvalue counting function, the intuition behind Weyl's law, and why large spectra reflect phase-space volume rather than just a list of numbers.
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ Students should know eigenvalue problems, the Laplacian, Hilbert spaces, and the
 
 ## Key ideas: Counting Eigenvalues via Phase-Space Volume
 
-Four pillars connect the spectrum $$0 < \lambda_1 \le \lambda_2 \le \dots$$ of $$-\Delta$$ on a bounded domain $$\Omega \subset \mathbb{R}^d$$ to its geometry:
+Four main parts connect the spectrum $$0 < \lambda_1 \le \lambda_2 \le \dots$$ of $$-\Delta$$ on a bounded domain $$\Omega \subset \mathbb{R}^d$$ to its geometry:
 
 1. **Eigenvalue Counting Function $$N(\lambda) = \#\{k : \lambda_k \le \lambda\}$$:** Weyl's leading law states $$N(\lambda) \sim (2\pi)^{-d}\omega_d \operatorname{Vol}(\Omega)\,\lambda^{d/2}$$ as $$\lambda \to \infty$$ (where $$\omega_d$$ is the unit ball volume in $$\mathbb{R}^d$$)—matching the semiclassical heuristic "one quantum state per $$(2\pi)^d$$ of phase-space volume $$\{\vert \xi\vert ^2 \le \lambda\}$$."
 2. **Dirichlet–Neumann Bracketing (Courant's Variational Proof):** Tiling $$\Omega$$ by tiny cubes and sandwiching $$-\Delta$$ between Dirichlet (lower bound) and Neumann (upper bound) subproblems proves Weyl's leading term elementarily without microlocal machinery.

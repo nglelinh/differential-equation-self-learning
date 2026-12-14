@@ -24,7 +24,7 @@ Students should know Hilbert spaces, continuous linear functionals, bilinear for
 
 ## Key ideas: The Machinery Behind Lax–Milgram
 
-Four Hilbert-space pillars explain both why Lax–Milgram works and how it delivers instant stability bounds:
+Four Hilbert-space main parts explain both why Lax–Milgram works and how it delivers instant stability bounds:
 
 1. **Bilinear Forms and Linear Functionals on Hilbert Space $$H$$:** A weak PDE reads $$B[u,v] = F(v)$$ for all $$v \in H$$, where $$F \in H^*$$ encodes the forcing and $$B: H \times H \to \mathbb{R}$$ encodes the differential operator.
 2. **Continuity (Boundedness) vs. Coercivity (Ellipticity):** Continuity ($$\vert B[u,v]\vert  \le M\|u\|\|v\|$$) ensures $$B$$ defines a bounded linear operator $$A: H \to H$$ via Riesz Representation ($$B[u,v] = \langle Au, v\rangle$$); coercivity ($$B[u,u] \ge \alpha\|u\|^2$$, $$\alpha > 0$$) prevents $$A$$ from collapsing any direction to zero.
@@ -235,7 +235,7 @@ $$
 
 ### 2. Additional Intuition and Connections
 
-Lax-Milgram is the bridge between functional analysis and energy-based physics. If the bilinear form is bounded and coercive, the energy functional has a unique minimizer and therefore the PDE has a unique weak solution. A common pitfall is to think boundedness alone is enough; coercivity is the decisive ingredient.
+Lax-Milgram is the link between functional analysis and energy-based physics. If the bilinear form is bounded and coercive, the energy functional has a unique minimizer and therefore the PDE has a unique weak solution. A common pitfall is to think boundedness alone is enough; coercivity is the decisive ingredient.
 
 ### 3. Python Visualization
 

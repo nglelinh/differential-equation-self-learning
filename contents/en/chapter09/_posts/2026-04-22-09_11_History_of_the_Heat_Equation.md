@@ -75,7 +75,7 @@ It also shows how a single model can travel. The same equation describes metal r
 ## Suggested Answers to the Discussion Prompts
 1. Fourier's theory met resistance because it leapt quickly from physical intuition to very broad claims about representing functions by trigonometric series. Many contemporaries saw that the method worked, but they doubted whether the conceptual foundations and convergence arguments were yet secure enough.
 2. The heat kernel is one of the central explicit functions in analysis because it is both the fundamental solution and a model of smoothing, diffusion, and semigroup behavior. It also became a template for ideas that now connect PDE, probability, and geometry.
-3. The heat equation teaches that physics and rigor are partners rather than rivals. A physically compelling model can arrive first and then force mathematics to invent the definitions, estimates, and theorems needed to explain why that intuition was so powerful.
+3. The heat equation teaches that physics and rigor are partners rather than rivals. A physically compelling model can arrive first and then force mathematics to invent the definitions, estimates, and theorems needed to explain why that intuition was so useful.
 
 ## References
 - Evans, *Partial Differential Equations*. A strong modern account of the analytical theory.

@@ -12,7 +12,7 @@ lesson_type: optional
 
 Mạng tích chập CNN truyền thống chỉ nhìn thấy các điểm ảnh lân cận trong cửa sổ $$3 \times 3$$—và nếu huấn luyện trên lưới $$64 \times 64$$ thì khi đổi sang lưới $$256 \times 256$$, mạng vỡ hoàn toàn. **Fourier Neural Operator (FNO)** (Li et al., 2021) đã tạo nên cuộc cách mạng trong AI mô phỏng vật lý bằng đúng một định lý Chương 8: **tích chập toàn cục trong không gian chính là phép nhân từng điểm trong miền tần số Fourier**!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Fourier Neural Operator (FNO)
+## Kiến thức cần nhớ: Bốn phần chính của Fourier Neural Operator (FNO)
 
 ![Chuỗi Fourier & Toán tử Nơ-ron Fourier (FNO)]({{ site.imgurl }}/chapter_img/modern_apps/ma_08_fourier_fno.svg)
 
@@ -56,7 +56,7 @@ Kiến thức của Chương 08 giúp đọc hiểu trực tiếp các công tr�
   3. iFFT ngược: $10.240$ phép tính.
   - **Tổng cộng**: $$\approx \mathbf{20.496}$$ phép tính — nhanh hơn hơn **$$51\times$$** ngay ở 1D (và nhanh hơn hàng chục nghìn lần ở 2D/3D!).
 
-## Khái niệm then chốt
+## Khái niệm quan trọng
 
 ### Biểu tượng phổ học được
 
@@ -82,11 +82,11 @@ Bài tùy chọn trước đó của chương đã trình bày bước chuyển 
 4. Đánh giá mô hình trên lưới mịn hơn lưới huấn luyện để kiểm chứng tính bất biến theo độ phân giải rời rạc.
 5. Kiểm tra các biểu tượng phổ học được $$R_n$$: với bài toán tuyến tính hệ số hằng, chúng cần tiệm cận biểu tượng phổ chính xác của toán tử nghịch đảo.
 
-Các biến thể xử lý hình học phức tạp bổ sung phép biến dạng học được (Geo-FNO) hoặc chuyển sang họ hàm điều hòa khác (SFNO). Trong mọi trường hợp, câu hỏi thiết kế cốt lõi vẫn là câu hỏi của chương này: hệ hàm trực giao nào tương thích với miền bài toán?
+Các biến thể xử lý hình học phức tạp bổ sung phép biến dạng học được (Geo-FNO) hoặc chuyển sang họ hàm điều hòa khác (SFNO). Trong mọi trường hợp, câu hỏi thiết kế chính vẫn là câu hỏi của chương này: hệ hàm trực giao nào tương thích với miền bài toán?
 
 ## Ví dụ
 
-### Ví dụ 1: Phép đạo hàm dưới góc nhìn lớp FNO
+### Ví dụ 1: Phép đạo hàm dưới cách nhìn lớp FNO
 
 Phép lấy đạo hàm trên đường tròn tương ứng với nhân tử $$m_n=in$$. Một lớp FNO đơn kênh không có hàm kích hoạt phi tuyến cần khôi phục lại dãy hệ số này nếu được huấn luyện trên đủ nhiều cặp hàm trơn $$(u,u')$$. Việc vẽ đồ thị $$\operatorname{Im}(R_n)$$ theo $$n$$ là một bài tập kiểm chứng trực tiếp về hệ số Fourier.
 
@@ -138,7 +138,7 @@ Câu hỏi suy ngẫm: nếu biểu tượng phổ học được $$R_n$$ không
 
 4. **Thí nghiệm tính toán.** Cài đặt một lớp nhân tử Fourier tuyến tính đơn lẻ và huấn luyện ánh xạ $$u \mapsto u_{xx}$$ trên đường tròn. Vẽ đồ thị biểu tượng phổ học được và đối chiếu với $$-n^2$$.
 
-5. **Tìm hiểu mở rộng.** Đọc bài báo của Li và cộng sự (ICLR 2021) cùng FourCastNet (2022) hoặc Bonev và cộng sự (ICML 2023). Viết một trang phân tích xem yếu tố Fourier nào — tính tuần hoàn, hàm điều hòa cầu hay phép biến dạng học được — đóng vai trò cốt lõi trong bài báo đó.
+5. **Tìm hiểu mở rộng.** Đọc bài báo của Li và cộng sự (ICLR 2021) cùng FourCastNet (2022) hoặc Bonev và cộng sự (ICML 2023). Viết một trang phân tích xem yếu tố Fourier nào — tính tuần hoàn, hàm điều hòa cầu hay phép biến dạng học được — đóng vai trò quan trọng trong bài báo đó.
 
 ## Tài liệu
 
