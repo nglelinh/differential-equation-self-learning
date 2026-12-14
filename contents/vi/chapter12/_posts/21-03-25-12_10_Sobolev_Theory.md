@@ -14,7 +14,7 @@ lesson_type: optional
 
 Một hàm nằm trong không gian Sobolev $$W^{1,p}(\Omega)$$ có bị chặn hay liên tục hay không? Câu trả lời hóa ra phụ thuộc kịch tính vào **cuộc đua giữa số bậc tích phân $$p$$ và số chiều không gian $$n$$**! Trong 1 chiều ($$n = 1$$), mọi hàm $$H^1$$ đều liên tục; nhưng sang 2 chiều và 3 chiều, một hàm $$H^1$$ có thể tiến ra vô cực tại một điểm (như $$\ln\vert \ln r\vert $$ ở 2D)! **Lý thuyết Nhúng Sobolev** (Gagliardo–Nirenberg–Sobolev, Morrey và Rellich–Kondrachov) lập nên bản đồ chính xác cho cuộc đua kỳ thú ấy.
 
-## Kiến thức cần nhớ: Bốn định lý phần chính của Lý thuyết Sobolev
+## Kiến thức cần nhớ: Bốn định lý chính của Lý thuyết Sobolev
 
 1. **Chế độ dưới tới hạn ($$p < n$$) — Nhúng Gagliardo–Nirenberg–Sobolev**:
    $$W^{1,p}(\mathbb{R}^n) \hookrightarrow L^{p^*}(\mathbb{R}^n)$$ với số mũ liên hợp Sobolev $$p^* = \frac{np}{n - p} > p$$. Có đạo hàm trong $$L^p$$ giúp hàm **tăng bậc khả tích** lên tận $$L^{p^*}$$, nhưng chưa đủ để liên tục!

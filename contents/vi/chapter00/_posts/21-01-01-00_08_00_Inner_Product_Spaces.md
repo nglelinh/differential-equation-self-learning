@@ -108,7 +108,7 @@ Làm quen với tích vô hướng tích phân và cách tính trên các hàm s
 
 ### Bước 3: Nắm vững Cauchy–Schwarz và tính trực giao
 
-Sử dụng hai công cụ này làm phần chính cho hình học trong không gian tích vô hướng.
+Sử dụng hai công cụ này làm nền cho hình học trong không gian tích vô hướng.
 
 ### Bước 4: Tiếp cận phép chiếu trực giao và không gian Hilbert
 

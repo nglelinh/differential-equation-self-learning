@@ -27,7 +27,7 @@ Một sơ đồ sai phân trông hoàn hảo trên giấy, nhất quán bậc ha
 
 ## Mục tiêu
 
-Bài học này trình bày ba khái niệm phần chính trong phân tích lược đồ số: tính nhất quán (consistency), tính ổn định (stability) và sự hội tụ (convergence). Sau bài học, sinh viên cần giải thích được mối liên hệ giữa ba khái niệm này qua định lý tương đương Lax, nắm trực giác vật lý của điều kiện CFL, và hiểu vì sao một lược đồ số đáng tin cậy phải đồng thời xấp xỉ đúng phương trình và kiểm soát được sự lan truyền sai số.
+Bài học này trình bày ba khái niệm chính trong phân tích lược đồ số: tính nhất quán (consistency), tính ổn định (stability) và sự hội tụ (convergence). Sau bài học, sinh viên cần giải thích được mối liên hệ giữa ba khái niệm này qua định lý tương đương Lax, nắm trực giác vật lý của điều kiện CFL, và hiểu vì sao một lược đồ số đáng tin cậy phải đồng thời xấp xỉ đúng phương trình và kiểm soát được sự lan truyền sai số.
 
 ## Kiến thức nền
 
