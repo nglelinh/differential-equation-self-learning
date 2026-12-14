@@ -96,7 +96,7 @@ Chính sự liên kết lịch sử này giải thích vì sao nội dung của 
 
 ## Tóm tắt kiến thức toán học
 - ODE tuyến tính bậc cao xuất hiện khi mô hình cần phản ánh quán tính, dao động và đáp ứng của hệ trước lực cưỡng bức.
-- Công cụ Điểm chính là phương trình đặc trưng, vì các nghiệm của nó quyết định hệ tăng trưởng, tắt dần hay dao động.
+- Công cụ quan trọng là phương trình đặc trưng, vì các nghiệm của nó quyết định hệ tăng trưởng, tắt dần hay dao động.
 - Trong ví dụ $$x'' + 2\beta x' + \omega^2 x = 0$$, việc nghiệm đặc trưng là thực hay phức dẫn đến các dạng chuyển động hoàn toàn khác nhau.
 
 ## Tài liệu tham khảo

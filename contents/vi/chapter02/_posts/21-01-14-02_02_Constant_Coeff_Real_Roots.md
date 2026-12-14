@@ -156,7 +156,7 @@ Nên cho sinh viên làm theo quy trình bốn bước cố định: viết phư
 Yêu cầu sinh viên chứng minh trực tiếp rằng $$ te^{rt} $$ là nghiệm khi $$ r $$ là nghiệm kép, hoặc liên hệ bội của nghiệm đặc trưng với số nghiệm độc lập tuyến tính cần xây dựng.
 
 ## Tóm tắt dễ nhớ
-Với ODE cấp hai hệ số hằng thuần nhất, bước Điểm chính là thử $$ e^{rt} $$ để chuyển về phương trình đặc trưng. Hai nghiệm thực phân biệt cho hai thành phần hàm mũ độc lập; nghiệm kép cho dạng $$ \left(c_1+c_2t\right)e^{rt} $$. Dấu của nghiệm đặc trưng cho biết hệ tăng trưởng hay suy giảm.
+Với ODE cấp hai hệ số hằng thuần nhất, bước quan trọng là thử $$ e^{rt} $$ để chuyển về phương trình đặc trưng. Hai nghiệm thực phân biệt cho hai thành phần hàm mũ độc lập; nghiệm kép cho dạng $$ \left(c_1+c_2t\right)e^{rt} $$. Dấu của nghiệm đặc trưng cho biết hệ tăng trưởng hay suy giảm.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
