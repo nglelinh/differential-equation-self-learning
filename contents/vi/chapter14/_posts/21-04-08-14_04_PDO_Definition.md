@@ -244,7 +244,7 @@ Khi cần dựng ứng viên nghịch đảo cho một toán tử elliptic, côn
 
 ## Trực giác hơn
 
-Điểm phần chính của định nghĩa không nằm ở hình thức tích phân kép, mà ở quy trình: phân tích tín hiệu thành các dao động, gán trọng số cho từng dao động theo một quy tắc phụ thuộc vị trí và tần số, rồi tổng hợp lại. Chính sự phụ thuộc theo biến $$ x $$ tạo nên khả năng biểu diễn rộng rãi của ΨDO so với bộ nhân Fourier cổ điển.
+Điểm chính của định nghĩa không nằm ở hình thức tích phân kép, mà ở quy trình: phân tích tín hiệu thành các dao động, gán trọng số cho từng dao động theo một quy tắc phụ thuộc vị trí và tần số, rồi tổng hợp lại. Chính sự phụ thuộc theo biến $$ x $$ tạo nên khả năng biểu diễn rộng rãi của ΨDO so với bộ nhân Fourier cổ điển.
 
 ## Trực quan hóa bằng Python
 

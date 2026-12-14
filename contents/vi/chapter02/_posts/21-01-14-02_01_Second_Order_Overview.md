@@ -181,7 +181,7 @@ $$ x''+a x'+b x=f(t). $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Điểm phần chính của bài mở đầu chương là nhận ra bậc hai không chỉ thêm một đạo hàm mà còn thêm một bậc tự do cho trạng thái. Bài toán cấp một thường cần một điều kiện đầu; bài toán cấp hai cần hai điều kiện đầu vì hệ có hai bậc tự do cục bộ. Đây cũng là liên kết trực tiếp sang chương hệ ODE: mọi phương trình cấp hai đều có thể viết lại thành hệ cấp một hai chiều bằng cách đặt $$ v=y' $$. Một hiểu lầm phổ biến là cho rằng nghiệm riêng và nghiệm tổng quát chỉ khác nhau ở độ dài biểu thức; thực chất chúng phản ánh hai thành phần động lực khác nhau là phần tự nhiên và phần cưỡng bức.
+Điểm chính của bài mở đầu chương là nhận ra bậc hai không chỉ thêm một đạo hàm mà còn thêm một bậc tự do cho trạng thái. Bài toán cấp một thường cần một điều kiện đầu; bài toán cấp hai cần hai điều kiện đầu vì hệ có hai bậc tự do cục bộ. Đây cũng là liên kết trực tiếp sang chương hệ ODE: mọi phương trình cấp hai đều có thể viết lại thành hệ cấp một hai chiều bằng cách đặt $$ v=y' $$. Một hiểu lầm phổ biến là cho rằng nghiệm riêng và nghiệm tổng quát chỉ khác nhau ở độ dài biểu thức; thực chất chúng phản ánh hai thành phần động lực khác nhau là phần tự nhiên và phần cưỡng bức.
 
 ### 3. Trực quan hóa bằng Python
 

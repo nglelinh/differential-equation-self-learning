@@ -45,7 +45,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Ở các chương trước, ta thường biết trạng thái của hệ tại một thời điểm ban đầu rồi dùng phương trình để xác định diễn biến tiếp theo — đó là bài toán giá trị đầu (IVP). Tuy nhiên, trong nhiều bài toán vật lý, thông tin cho trước lại là ràng buộc tại hai đầu không gian: một dây đàn cố định hai đầu, một thanh kim loại được giữ nhiệt độ tại hai mép hay một dầm đàn hồi được gối ở hai đầu. Những tình huống đó dẫn đến **bài toán giá trị biên** (BVP).
 
-Đặc điểm phần chính của BVP là nghiệm mang tính toàn cục: ta không thể giải tuần tự từ đầu trái rồi mặc nhiên khớp đầu phải, mà nghiệm phải thỏa mãn đồng thời phương trình vi phân và các ràng buộc ở cả hai đầu biên. Chính đặc điểm này mở đường sang các khái niệm trị riêng, hàm riêng và hàm Green.
+Đặc điểm chính của BVP là nghiệm mang tính toàn cục: ta không thể giải tuần tự từ đầu trái rồi mặc nhiên khớp đầu phải, mà nghiệm phải thỏa mãn đồng thời phương trình vi phân và các ràng buộc ở cả hai đầu biên. Chính đặc điểm này mở đường sang các khái niệm trị riêng, hàm riêng và hàm Green.
 
 ### Giải thích: Giải làm từng bước bài toán độ võng dầm $$y'' = -12x,\; y(0) = 0,\; y(1) = 0$$
 

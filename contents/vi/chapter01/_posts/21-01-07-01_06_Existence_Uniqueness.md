@@ -28,7 +28,7 @@ Vật lý cổ điển đặt cược toàn bộ niềm tin vào tính **tất �
 Bài học này giúp sinh viên nắm vững hai câu hỏi nền tảng đứng sau mọi kỹ thuật giải ODE: bài toán giá trị đầu có nghiệm hay không, và nếu có thì nghiệm đó có duy nhất hay không. Sinh viên cần phân biệt vai trò của tính liên tục với điều kiện Lipschitz, hiểu ý nghĩa của tính duy nhất đối với độ tin cậy của mô hình và phân tích được các phản ví dụ khi giả thiết bị vi phạm.
 
 ## Kiến thức nền
-Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý nghĩa của bài toán giá trị đầu $$ y(t_0)=y_0 $$ và trực giác về trường hướng (slope field). Việc quen với giá trị tuyệt đối và khái niệm ánh xạ co sẽ giúp tiếp cận ý tưởng chứng minh Picard dễ hơn, nhưng nội dung chính vẫn hoàn toàn theo dõi được từ cách nhìn trực quan.
+Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý nghĩa của bài toán giá trị đầu $$ y(t_0)=y_0 $$ và trực giác về trường hướng (slope field). Việc quen với giá trị tuyệt đối và khái niệm ánh xạ co sẽ giúp tiếp cận ý tưởng chứng minh Picard dễ hơn, nhưng nội dung chính vẫn hoàn toàn theo dõi được theo cách nhìn trực quan.
 
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 01-06 Định lý Tồn tại và Duy nhất]({{ site.imgurl }}/chapter_img/chapter01/01_06_existence_uniqueness.svg)

@@ -26,7 +26,7 @@ Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô
 
 ## Mục tiêu
 
-Bài học này mở đầu chương về hệ phương trình vi phân, giúp sinh viên hiểu vì sao nhiều hiện tượng không thể mô tả đầy đủ bằng một ẩn duy nhất, biết cách biểu diễn trạng thái dưới dạng vector, và nắm mối liên hệ giữa phương trình bậc cao với hệ bậc nhất. Qua đó, sinh viên chuyển từ cách nhìn "một hàm theo thời gian" sang "toàn bộ vector trạng thái tiến hóa theo thời gian".
+Bài học này mở đầu chương về hệ phương trình vi phân, giúp sinh viên hiểu vì sao nhiều hiện tượng không thể mô tả đầy đủ bằng một ẩn duy nhất, biết cách biểu diễn trạng thái dưới dạng vector, và nắm mối liên hệ giữa phương trình bậc cao với hệ bậc nhất. Qua đó, sinh viên chuyển theo cách nhìn "một hàm theo thời gian" sang "toàn bộ vector trạng thái tiến hóa theo thời gian".
 
 ## Kiến thức nền
 

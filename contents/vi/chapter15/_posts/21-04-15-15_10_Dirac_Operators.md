@@ -70,7 +70,7 @@ $$
 
 trong đó $$\Delta_H$$ là toán tử Laplace–Hodge. Khi hình học spin phát triển, mô hình này được tổng quát hóa lên bó spinor với phép nhân Clifford, tạo nên toán tử Dirac hình học của hình học vi phân hiện đại.
 
-Dưới cách nhìn PDE, toán tử Dirac chính là lời giải cho bài toán phân tích nhân tử toán tử bậc hai trong khi vẫn bảo toàn tính elliptic và tích hợp thêm cấu trúc hình học.
+Theo cách nhìn PDE, toán tử Dirac chính là lời giải cho bài toán phân tích nhân tử toán tử bậc hai trong khi vẫn bảo toàn tính elliptic và tích hợp thêm cấu trúc hình học.
 
 
 ### Giải thích: Tự tay kiểm chứng $$D^2 = -\Delta\,I$$ bằng hai ma trận Pauli $$2 \times 2$$

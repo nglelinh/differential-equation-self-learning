@@ -24,7 +24,7 @@ Tại sao một đoàn binh phải bước đi lệch nhịp khi qua cầu treo,
    Biên độ xác lập $$A(\omega) = \frac{F_0}{\sqrt{(k - m\omega^2)^2 + (c\omega)^2}}$$ đạt đỉnh cực đại tại $$\omega_{\text{res}} = \sqrt{\omega_0^2 - \frac{c^2}{2m^2}}$$ (khi $$c$$ nhỏ); nếu $$c = 0$$ và $$\omega = \omega_0$$, biên độ tăng vô hạn theo $$t$$!
 
 ## Mục tiêu
-Bài học này áp dụng các kỹ thuật của Chương 02 vào một mô hình vật lý trọng tâm: hệ khối lượng - lò xo - giảm chấn. Sinh viên sẽ học cách thiết lập phương trình, phân biệt dao động tự do với dao động cưỡng bức, nhận diện ba chế độ quá tắt dần, tắt dần tới hạn và dưới tắt dần, đồng thời hiểu hiện tượng cộng hưởng dưới cách nhìn cơ học.
+Bài học này áp dụng các kỹ thuật của Chương 02 vào một mô hình vật lý trọng tâm: hệ khối lượng - lò xo - giảm chấn. Sinh viên sẽ học cách thiết lập phương trình, phân biệt dao động tự do với dao động cưỡng bức, nhận diện ba chế độ quá tắt dần, tắt dần tới hạn và dưới tắt dần, đồng thời hiểu hiện tượng cộng hưởng theo cách nhìn cơ học.
 
 ## Kiến thức nền
 Sinh viên cần nắm phương trình tuyến tính cấp hai hệ số hằng, nghiệm thực, nghiệm phức và phương trình không thuần nhất. Về vật lý, chỉ cần các kiến thức cơ bản: định luật Newton, lực đàn hồi Hooke và lực cản nhớt tuyến tính.

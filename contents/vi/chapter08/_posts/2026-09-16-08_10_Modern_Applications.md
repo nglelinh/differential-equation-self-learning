@@ -86,7 +86,7 @@ Các biến thể xử lý hình học phức tạp bổ sung phép biến dạn
 
 ## Ví dụ
 
-### Ví dụ 1: Phép đạo hàm dưới cách nhìn lớp FNO
+### Ví dụ 1: Phép đạo hàm theo cách nhìn lớp FNO
 
 Phép lấy đạo hàm trên đường tròn tương ứng với nhân tử $$m_n=in$$. Một lớp FNO đơn kênh không có hàm kích hoạt phi tuyến cần khôi phục lại dãy hệ số này nếu được huấn luyện trên đủ nhiều cặp hàm trơn $$(u,u')$$. Việc vẽ đồ thị $$\operatorname{Im}(R_n)$$ theo $$n$$ là một bài tập kiểm chứng trực tiếp về hệ số Fourier.
 

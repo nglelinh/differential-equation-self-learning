@@ -204,7 +204,7 @@ $$ u=Qf-Ru. $$
 
 ## Ghi nhớ nhanh
 
-Tính chính quy elliptic dưới cách nhìn phép tính giả vi phân có thể gói gọn trong một ý tưởng: toán tử elliptic có parametrix bậc âm, nên nghiệm thu được bằng cách áp một toán tử nâng bậc trơn lên dữ liệu nguồn cộng với một phần dư làm trơn vô hạn.
+Tính chính quy elliptic theo cách nhìn phép tính giả vi phân có thể gói gọn trong một ý tưởng: toán tử elliptic có parametrix bậc âm, nên nghiệm thu được bằng cách áp một toán tử nâng bậc trơn lên dữ liệu nguồn cộng với một phần dư làm trơn vô hạn.
 
 ---
 

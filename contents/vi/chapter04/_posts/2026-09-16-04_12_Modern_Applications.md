@@ -136,7 +136,7 @@ Một câu hỏi đáng suy nghĩ: nếu hai hệ ẩn có cùng phổ trị ri�
 
 2. **Khả năng quan sát từ đầu ra vô hướng.** Với hệ $$\mathbf{x}'=A\mathbf{x}$$ và đầu ra $$y=c^\top\mathbf{x}$$, giải thích điều kiện để một tín hiệu quan sát vô hướng vẫn khôi phục được phổ của $$A$$, và liên hệ với khái niệm tính quan sát được (observability).
 
-3. **Biến thiên hằng số dưới cách nhìn giải mã.** Viết công thức nghiệm của $$\mathbf{z}'=A\mathbf{z}+B\mathbf{u}(t)$$ và đối chiếu số hạng $$B\mathbf{u}(t)$$ với gia số điều khiển trong Neural CDE. Toán tử $$e^{A(t-s)}$$ đóng vai trò gì?
+3. **Biến thiên hằng số theo cách nhìn giải mã.** Viết công thức nghiệm của $$\mathbf{z}'=A\mathbf{z}+B\mathbf{u}(t)$$ và đối chiếu số hạng $$B\mathbf{u}(t)$$ với gia số điều khiển trong Neural CDE. Toán tử $$e^{A(t-s)}$$ đóng vai trò gì?
 
 4. **Thử nghiệm tính toán.** Huấn luyện một latent ODE tuyến tính hai chiều trên dữ liệu từ hệ hai bể pha trộn khi chỉ quan sát bể thứ hai. So sánh các trị riêng học được với trị riêng thực qua năm lần khởi tạo ngẫu nhiên khác nhau.
 

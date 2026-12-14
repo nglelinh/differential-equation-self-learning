@@ -189,7 +189,7 @@ Khi $$ \hbar $$ rất nhỏ, các gói sóng của phương trình Schrödinger 
 ### Thử thách cho sinh viên khá giỏi
 
 - Liên hệ với toán tử resolvent và hàm Green.
-- Tìm hiểu nguyên lý bất định dưới cách nhìn không gian pha.
+- Tìm hiểu nguyên lý bất định theo cách nhìn không gian pha.
 - Khảo sát vai trò của giới hạn bán cổ điển trong hỗn loạn lượng tử.
 
 ## Ghi nhớ nhanh
