@@ -9,7 +9,7 @@ categories:
 - chapter10
 ---
 
-Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộc về **âm thanh, ánh sáng và sự truyền tin**: **Phương trình Sóng** $$u_{tt} = c^2 u_{xx}$$ là phương trình đạo hàm riêng **đầu tiên trong lịch sử nhân loại** được viết ra và giải thành công bởi Jean le Rond d'Alembert năm 1747! Cuộc tranh luận kịch tính suốt 50 năm sau đó giữa d'Alembert, Euler và Daniel Bernoulli về sợi dây đàn rung đã làm cơ sở cho toàn bộ lý thuyết PDE, giải tích Fourier và cả phương trình Maxwell về sóng điện từ!
+Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộc về **âm thanh, ánh sáng và sự truyền tin**: **Phương trình Sóng** $$u_{tt} = c^2 u_{xx}$$ là phương trình đạo hàm riêng **đầu tiên trong lịch sử nhân loại** được viết ra và giải thành công bởi Jean le Rond d'Alembert năm 1747! Cuộc tranh luận kịch tính suốt 50 năm sau đó giữa d'Alembert, Euler và Daniel Bernoulli về sợi dây đàn rung đã mở đường cho toàn bộ lý thuyết PDE, giải tích Fourier và cả phương trình Maxwell về sóng điện từ!
 
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử vĩ đại của Phương trình Sóng
 
@@ -66,7 +66,7 @@ Từ nền tảng đó, lý thuyết mở rộng sang nhiều nhánh: phương t
 2. **Nghiệm d'Alembert.** Công thức $$ u(x,t) = f(x-ct) + g(x+ct) $$ đưa ra hình ảnh hiện đại về sóng chạy, thể hiện tính định hướng, bảo lưu dạng xung và tốc độ lan truyền hữu hạn.
 3. **Phương pháp tách biến.** Trên miền hữu hạn, khai triển theo các mode kiểu Fourier xuất hiện tự nhiên, gắn kết chặt chẽ lịch sử phương trình sóng với Chương 08.
 4. **Sóng nhiều chiều.** Công thức của Poisson, biểu diễn của Kirchhoff và sau này là các công trình của Hadamard làm rõ ảnh hưởng của số chiều và hình học miền lên quá trình lan truyền sóng.
-5. **Năng lượng và tính duy nhất.** Định luật bảo toàn năng lượng trở thành đặc trưng cấu trúc chính, làm cơ sở cho phương pháp năng lượng tiêu chuẩn trong lý thuyết PDE hyperbolic.
+5. **Năng lượng và tính duy nhất.** Định luật bảo toàn năng lượng trở thành đặc trưng cấu trúc chính, mở đường cho phương pháp năng lượng tiêu chuẩn trong lý thuyết PDE hyperbolic.
 6. **Phản xạ và truyền qua.** Các nghiên cứu về quang học và âm học, tiêu biểu là Fresnel, thúc đẩy việc khảo sát mặt phân cách môi trường và các điều kiện ghép biên.
 7. **Tán sắc và tiêu tán.** Môi trường thực tế thường sai khác so với phương trình sóng lý tưởng; Stokes, Kelvin và các mô hình kỹ thuật sau này bổ sung hiệu ứng tắt dần và tốc độ lan truyền phụ thuộc tần số.
 8. **Ứng dụng trong âm học và điện từ học.** Công trình âm học của Helmholtz và lý thuyết điện từ của Maxwell đưa phương trình sóng từ bài toán dây đàn trở thành mô hình phổ quát của vật lý hiện đại.

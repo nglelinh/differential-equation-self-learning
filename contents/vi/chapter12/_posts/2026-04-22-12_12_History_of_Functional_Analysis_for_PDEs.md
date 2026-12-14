@@ -75,7 +75,7 @@ Tiến trình phát triển của chủ đề này đi từ phương trình tíc
 ## Những cảnh đáng nhớ
 Tích phân theo độ đo Lebesgue đã thay đổi khái niệm khả tích: một hàm không còn phải trơn hay liên tục từng khúc theo nghĩa Riemann mới có thể tham gia vào giải tích. Trên nền tảng đó, Fréchet, Hilbert, Riesz và Banach xây dựng ngôn ngữ không gian trừu tượng, đưa chuẩn, tính đầy đủ và toán tử trở thành đối tượng trung tâm thay cho từng phép tính đạo hàm riêng lẻ.
 
-Tiếp đó, các bài toán PDE buộc ngôn ngữ này phải xử lý các nghiệm không trơn. Sobolev và Schwartz định nghĩa lại đạo hàm và số hạng nguồn theo nghĩa yếu, giúp những đối tượng như $$\vert x\vert $$ hay hàm delta Dirac được khảo sát chính thống. Lax và Milgram đưa ra định lý tồn tại trừu tượng ngắn gọn: đặt bài toán vào đúng không gian và kiểm tra tính cưỡng bức, ta thu được nghiệm duy nhất. Lý thuyết chính quy giữa thế kỷ XX hoàn thiện chuyển từ nghiệm yếu sang nghiệm trơn, khiến nghiệm yếu trở thành điểm khởi đầu chuẩn mực cho phân tích PDE.
+Tiếp đó, các bài toán PDE buộc ngôn ngữ này phải xử lý các nghiệm không trơn. Sobolev và Schwartz định nghĩa lại đạo hàm và số hạng nguồn theo nghĩa yếu, giúp những đối tượng như $$\vert x\vert $$ hay hàm delta Dirac được khảo sát chính thống. Lax và Milgram đưa ra định lý tồn tại trừu tượng ngắn gọn: đặt bài toán vào đúng không gian và kiểm tra tính cưỡng bức, ta thu được nghiệm duy nhất. Lý thuyết chính quy giữa thế kỷ XX hoàn thiện bước chuyển từ nghiệm yếu sang nghiệm trơn, khiến nghiệm yếu trở thành điểm khởi đầu chuẩn mực cho phân tích PDE.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 12 đánh dấu thời điểm lý thuyết PDE bước vào giai đoạn hiện đại, cho thấy việc chọn không gian hàm quan trọng ngang với bản thân phương trình.

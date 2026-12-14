@@ -20,7 +20,7 @@ Một lò xo rung lên xuống hoàn toàn thực trong phòng thí nghiệm, v�
 1. **Dạng đại số & Dạng cực ($$z = a + bi = r e^{i\theta}$$)**:
    Phép cộng là tịnh tiến vector trên mặt phẳng Argand, còn phép nhân $$z_1 z_2 = r_1 r_2 e^{i(\theta_1 + \theta_2)}$$ là **co giãn theo môđun $$r$$ kết hợp quay theo góc pha $$\theta$$**.
 2. **Công thức Euler ($$e^{i\theta} = \cos\theta + i\sin\theta$$)**:
-   Liên kết vàng giữa hàm mũ và hàm lượng giác: $$\cos\theta = \frac{e^{i\theta}+e^{-i\theta}}{2}$$ và $$\sin\theta = \frac{e^{i\theta}-e^{-i\theta}}{2i}$$.
+   Mối liên hệ đẹp giữa hàm mũ và hàm lượng giác: $$\cos\theta = \frac{e^{i\theta}+e^{-i\theta}}{2}$$ và $$\sin\theta = \frac{e^{i\theta}-e^{-i\theta}}{2i}$$.
 3. **Hàm mũ phức $$e^{(\alpha + i\beta)t} = e^{\alpha t}(\cos\beta t + i\sin\beta t)$$**:
    Phần thực $$\alpha$$ quyết định biên độ **tăng trưởng ($$\alpha > 0$$) hay tắt dần ($$\alpha < 0$$)**; phần ảo $$\beta$$ quyết định **tần số góc dao động**.
 4. **Tính bảo toàn phép đạo hàm**:

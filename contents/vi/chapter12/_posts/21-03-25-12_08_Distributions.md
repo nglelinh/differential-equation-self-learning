@@ -113,7 +113,7 @@ Xác định rõ $$ \varphi\in C_c^\infty(\Omega) $$ đóng vai trò là các "�
 
 ### Bước 2: Xem mọi hàm khả tích địa phương như một phân phối
 
-Thiết lập chuyển từ khái niệm hàm quen thuộc sang khái niệm phân phối.
+Thiết lập bước chuyển từ khái niệm hàm quen thuộc sang khái niệm phân phối.
 
 ### Bước 3: Khảo sát phân phối delta Dirac
 

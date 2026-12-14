@@ -73,7 +73,7 @@ Có thể hình dung Green bên cối xay gió ở Nottingham khi ông xét mộ
 8. **Dòng chảy chất lưu.** Lý thuyết dòng chảy thế gắn hàm điều hòa với chuyển động không nén được và không xoáy, mở ra một lĩnh vực ứng dụng lớn khác bên cạnh tĩnh điện.
 
 ## Những cảnh đáng nhớ
-Công trình của Laplace trong cơ học thiên thể làm cơ sở cho lý thuyết thế cổ điển: thay vì chỉ mô tả lực hút tác dụng từ xa, trường hấp dẫn và thế năng được biểu diễn thông qua một phương trình cân bằng trong không gian. Poisson tiếp tục mở rộng phương trình ấy bằng cách đưa vào số hạng nguồn, giúp mật độ khối lượng hoặc điện tích xuất hiện tường minh thay vì chỉ xét miền không nguồn.
+Công trình của Laplace trong cơ học thiên thể mở đường cho lý thuyết thế cổ điển: thay vì chỉ mô tả lực hút tác dụng từ xa, trường hấp dẫn và thế năng được biểu diễn thông qua một phương trình cân bằng trong không gian. Poisson tiếp tục mở rộng phương trình ấy bằng cách đưa vào số hạng nguồn, giúp mật độ khối lượng hoặc điện tích xuất hiện tường minh thay vì chỉ xét miền không nguồn.
 
 Bước tiến tiếp theo là nghiên cứu vai trò của biên và tính tồn tại nghiệm. Gauss và Green đưa vào các đồng nhất thức tích phân và phương pháp biên, chứng tỏ giá trị nghiệm bên trong miền có thể được tính từ dữ liệu trên bề mặt. Trong thế kỷ XIX, nguyên lý Dirichlet định hình lại bài toán tồn tại khi chuyển việc tìm hàm điều hòa thành bài toán cực tiểu hóa năng lượng. Sau đó, Maxwell và Kelvin phát triển sâu lý thuyết thế trong vật lý, đưa cặp phương trình Laplace–Poisson thành ngôn ngữ chung cho điện, từ và nhiều trường cân bằng khác.
 

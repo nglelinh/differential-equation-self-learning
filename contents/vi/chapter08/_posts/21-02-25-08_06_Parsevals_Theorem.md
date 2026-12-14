@@ -249,7 +249,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Định lý Parseval cho thấy chuỗi Fourier không chỉ phân rã hình dạng mà còn phân rã năng lượng. Bình phương mỗi hệ số không phải là phép biến đổi hình thức, mà biểu thị đúng phần đóng góp năng lượng của mode tương ứng. Nội dung này đồng thời là chuyển sang biến đổi Fourier.
+Định lý Parseval cho thấy chuỗi Fourier không chỉ phân rã hình dạng mà còn phân rã năng lượng. Bình phương mỗi hệ số không phải là phép biến đổi hình thức, mà biểu thị đúng phần đóng góp năng lượng của mode tương ứng. Nội dung này đồng thời là bước chuyển sang biến đổi Fourier.
 
 ### 3. Trực quan hóa bằng Python
 

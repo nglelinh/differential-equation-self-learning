@@ -12,7 +12,7 @@ lesson_type: optional
 
 ![21 03 11 10 07 Dispersion Dissipation]({{ site.imgurl }}/chapter_img/chapter10/07_dispersion_dissipation.svg)
 
-Phương trình sóng lý tưởng $$u_{tt} = c^2 u_{xx}$$ đưa mọi xung sóng đi xa mãi mãi mà không hề méo dạng hay yếu đi. Thế nhưng ngoài đời thực, một xung ánh sáng đi theo cách nhìn thủy tinh bị tách thành cầu vồng (sóng đỏ chạy nhanh hơn sóng tím!), còn tiếng hô trong rừng cứ yếu dần rồi tắt hẳn. Hai cơ chế vật lý làm thay đổi hình dạng và biên độ sóng đó chính là **Tán sắc (Dispersion)** và **Hấp thụ / Tiêu tán (Dissipation)**—được đọc trọn vẹn chỉ từ một biểu thức đại số duy nhất: **Hệ thức Tán sắc $$\omega(k)$$**!
+Phương trình sóng lý tưởng $$u_{tt} = c^2 u_{xx}$$ đưa mọi xung sóng đi xa mãi mãi mà không hề méo dạng hay yếu đi. Thế nhưng ngoài đời thực, một xung ánh sáng đi qua lăng kính thủy tinh bị tách thành cầu vồng (sóng đỏ chạy nhanh hơn sóng tím!), còn tiếng hô trong rừng cứ yếu dần rồi tắt hẳn. Hai cơ chế vật lý làm thay đổi hình dạng và biên độ sóng đó chính là **Tán sắc (Dispersion)** và **Hấp thụ / Tiêu tán (Dissipation)**—được đọc trọn vẹn chỉ từ một biểu thức đại số duy nhất: **Hệ thức Tán sắc $$\omega(k)$$**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Hệ thức Tán sắc $$\omega(k)$$
 

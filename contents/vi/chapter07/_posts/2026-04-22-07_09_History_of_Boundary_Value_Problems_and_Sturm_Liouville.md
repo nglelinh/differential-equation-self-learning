@@ -9,7 +9,7 @@ categories:
 - chapter07
 ---
 
-Đầu thế kỷ 19, hàng loạt bài toán tưởng chừng không liên quan—dây đàn rung, thanh kim loại truyền nhiệt, màng trống tròn, trường hấp dẫn cầu—đều dẫn tới cùng một câu hỏi bí ẩn: *tại sao các tần số tự nhiên lại rời rạc và các hàm dao động riêng lại trực giao với nhau?* Năm 1836, hai người bạn thân Charles-François Sturm và Joseph Liouville đã khám phá ra một khuôn khổ toán học thống nhất trả lời trọn vẹn bí ẩn đó, xây dựng cơ sở trực tiếp cho giải tích hàm và cơ học lượng tử thế kỷ 20!
+Đầu thế kỷ 19, hàng loạt bài toán tưởng chừng không liên quan—dây đàn rung, thanh kim loại truyền nhiệt, màng trống tròn, trường hấp dẫn cầu—đều dẫn tới cùng một câu hỏi bí ẩn: *tại sao các tần số tự nhiên lại rời rạc và các hàm dao động riêng lại trực giao với nhau?* Năm 1836, hai người bạn thân Charles-François Sturm và Joseph Liouville đã khám phá ra một khuôn khổ toán học thống nhất trả lời trọn vẹn bí ẩn đó, mở đường trực tiếp cho giải tích hàm và cơ học lượng tử thế kỷ 20!
 
 ## Kiến thức cần nhớ: Bốn dấu mốc lịch sử của Lý thuyết Bài toán Biên
 

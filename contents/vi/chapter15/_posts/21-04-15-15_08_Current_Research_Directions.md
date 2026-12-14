@@ -27,7 +27,7 @@ Kết thúc một hành trình dài từ phương trình vi phân cấp 1 đến
 
 ## Mục tiêu
 
-Bài học này mở ra chuyển từ giáo trình sang các hướng nghiên cứu đương đại. Sau bài học, sinh viên cần nhận diện được một số mảng nghiên cứu phát triển từ giải tích vi địa phương, lý thuyết phổ, giải tích bán cổ điển và bài toán ngược; hiểu vì sao các lĩnh vực này tiếp tục được quan tâm; và có một bản đồ khái niệm để tự tìm đọc sâu hơn sau khóa học.
+Bài học này mở ra bước chuyển từ giáo trình sang các hướng nghiên cứu đương đại. Sau bài học, sinh viên cần nhận diện được một số mảng nghiên cứu phát triển từ giải tích vi địa phương, lý thuyết phổ, giải tích bán cổ điển và bài toán ngược; hiểu vì sao các lĩnh vực này tiếp tục được quan tâm; và có một bản đồ khái niệm để tự tìm đọc sâu hơn sau khóa học.
 
 ## Kiến thức nền
 

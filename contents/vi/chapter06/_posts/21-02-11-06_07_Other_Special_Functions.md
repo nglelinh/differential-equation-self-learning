@@ -21,7 +21,7 @@ Bessel và Legendre mới chỉ là hai đỉnh núi đầu tiên trong "hệ si
 3. **Đa thức Laguerre $$L_n(x)$$** trên $$[0, +\infty)$$ với trọng số $$w(x) = e^{-x}$$:
    Nghiệm của $$xy'' + (1 - x)y' + ny = 0$$, xuất hiện trực tiếp trong phần bán kính của **nguyên tử Hydro**!
 4. **Hàm Gamma $$\Gamma(z) = \int_0^\infty t^{z-1} e^{-t}\,dt$$**:
-   Thỏa $$\Gamma(z+1) = z\Gamma(z)$$, $$\Gamma(n+1) = n!$$ và $$\Gamma(1/2) = \sqrt{\pi}$$—chiếc cách cho mọi hệ số trong chuỗi Bessel và thống kê!
+   Thỏa $$\Gamma(z+1) = z\Gamma(z)$$, $$\Gamma(n+1) = n!$$ và $$\Gamma(1/2) = \sqrt{\pi}$$—công cụ để tính mọi hệ số trong chuỗi Bessel và thống kê!
 
 ## Mục tiêu
 

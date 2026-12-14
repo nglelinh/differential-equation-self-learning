@@ -12,7 +12,7 @@ lesson_type: required
 
 Trước khi giải phương trình vi phân bằng chuỗi vô hạn, bạn cần sử dụng thành thạo "bộ cờ lê đại số" của **chuỗi lũy thừa** $$\sum_{n=0}^{\infty} a_n (x - x_0)^n$$: tìm bán kính hội tụ để biết nghiệm có nghĩa ở đâu, lấy đạo hàm từng số hạng, và đặc biệt là kỹ thuật **dịch chỉ số (index shifting)** để cộng gộp các tổng có lũy thừa lệch nhau về cùng một mẫu $$x^k$$.
 
-## Kiến thức cần nhớ: Bốn thao tác phần chính với Chuỗi Lũy thừa
+## Kiến thức cần nhớ: Bốn thao tác chính với Chuỗi Lũy thừa
 
 1. **Bán kính hội tụ $$R$$ (Tiêu chuẩn D'Alembert / Cauchy)**:
    $$R = \lim_{n\to\infty} \left\vert \frac{a_n}{a_{n+1}} \right\vert$$. Chuỗi hội tụ tuyệt đối khi $$\vert x - x_0 \vert < R$$ và phân kỳ khi $$\vert x - x_0 \vert > R$$.

@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Phần chính của bạn đập đều đặn khoảng 70 nhịp/phút; đồng hồ thạch anh dao động với biên độ không đổi; mạch điện tử Van der Pol tự duy trì sóng đều dù ban đầu điện áp nhỏ li ti hay quá lớn. Hệ tuyến tính không thể tạo ra hành vi tự duy trì biên độ đó (dao động tuyến tính phụ thuộc hoàn toàn vào biên độ ban đầu). Chỉ **hệ phi tuyến** mới sinh ra **Chu trình giới hạn (Limit Cycle)**—những quỹ đạo đóng cô lập tự hút hoặc tự đẩy mọi quỹ đạo lân cận!
+Trái tim của bạn đập đều đặn khoảng 70 nhịp/phút; đồng hồ thạch anh dao động với biên độ không đổi; mạch điện tử Van der Pol tự duy trì sóng đều dù ban đầu điện áp nhỏ li ti hay quá lớn. Hệ tuyến tính không thể tạo ra hành vi tự duy trì biên độ đó (dao động tuyến tính phụ thuộc hoàn toàn vào biên độ ban đầu). Chỉ **hệ phi tuyến** mới sinh ra **Chu trình giới hạn (Limit Cycle)**—những quỹ đạo đóng cô lập tự hút hoặc tự đẩy mọi quỹ đạo lân cận!
 
 ## Kiến thức cần nhớ: Bốn công cụ phân tích Chu trình Giới hạn
 

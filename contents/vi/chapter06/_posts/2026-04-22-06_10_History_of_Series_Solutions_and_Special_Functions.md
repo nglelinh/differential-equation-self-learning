@@ -73,7 +73,7 @@ Câu chuyện bắt đầu từ chuỗi lũy thừa (power series) — một cô
 8. **Ứng dụng vật lý.** Helmholtz, Maxwell, Rayleigh và Schrödinger đều nghiên cứu các bài toán mà hàm đặc biệt là ngôn ngữ tự nhiên của phương pháp tách biến. Các ứng dụng vật lý đã củng cố vững chắc vị trí chuẩn mực của những họ hàm này.
 
 ## Những cảnh đáng nhớ
-Lịch sử nghiệm chuỗi khởi nguồn từ rất sớm. Newton và Taylor làm cơ sở cho khai triển chuỗi trong giải tích, còn Euler mở rộng mạnh mẽ các thao tác chuỗi suốt thế kỷ XVIII. Khi nghiệm đóng không tồn tại, nhà toán học vẫn nắm được hệ thức truy hồi, dãy hệ số và bán kính hội tụ. Công trình năm 1873 của Frobenius về điểm kỳ dị chính quy hoàn thiện khung lý thuyết cổ điển của chương: ngay cả tại nơi chuỗi lũy thừa thông thường không áp dụng được, chuỗi Frobenius vẫn xây dựng được nghiệm.
+Lịch sử nghiệm chuỗi khởi nguồn từ rất sớm. Newton và Taylor mở đường cho khai triển chuỗi trong giải tích, còn Euler mở rộng mạnh mẽ các thao tác chuỗi suốt thế kỷ XVIII. Khi nghiệm đóng không tồn tại, nhà toán học vẫn nắm được hệ thức truy hồi, dãy hệ số và bán kính hội tụ. Công trình năm 1873 của Frobenius về điểm kỳ dị chính quy hoàn thiện khung lý thuyết cổ điển của chương: ngay cả tại nơi chuỗi lũy thừa thông thường không áp dụng được, chuỗi Frobenius vẫn xây dựng được nghiệm.
 
 Từ thiên văn học đến cơ học lượng tử, các họ hàm mang tên riêng bước ra trực tiếp từ những khai triển chuỗi ấy. Bessel và Legendre gắn liền với thiên văn học và lý thuyết thế năng, còn cơ học lượng tử thế kỷ XX tiếp tục mở rộng vai trò trung tâm của các hàm đặc biệt.
 

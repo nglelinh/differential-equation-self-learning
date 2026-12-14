@@ -78,7 +78,7 @@ Tiếp theo, phép tính ký hiệu của Hörmander và các chuyên khảo sau
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 14 đánh dấu bước mở rộng quan trọng về ý nghĩa của việc “giải” hay “nghịch đảo” một toán tử vi phân. Thay vì tìm nghịch đảo chính xác, ta làm việc với nghịch đảo ký hiệu modulo các toán tử làm trơn, và đó thường là mức độ mô tả phù hợp nhất trong giải tích.
 
-Về mặt lịch sử, chương này cũng làm cơ sở cho giải tích vi địa phương. Nếu không có ngôn ngữ toán tử giả vi phân, nhiều kết quả quan trọng của Chương 15 thậm chí chưa thể được phát biểu một cách chính xác.
+Về mặt lịch sử, chương này cũng mở đường cho giải tích vi địa phương. Nếu không có ngôn ngữ toán tử giả vi phân, nhiều kết quả quan trọng của Chương 15 thậm chí chưa thể được phát biểu một cách chính xác.
 
 ## Câu hỏi thảo luận
 1. Vì sao chỉ làm việc trong lớp các toán tử vi phân cổ điển là chưa đủ?

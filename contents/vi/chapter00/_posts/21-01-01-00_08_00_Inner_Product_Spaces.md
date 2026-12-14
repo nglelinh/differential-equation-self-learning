@@ -46,7 +46,7 @@ $$
 
 Không gian định chuẩn cho phép đo độ lớn, nhưng chưa cung cấp khái niệm góc. Trong nhiều bài toán toán học và vật lý, ta không chỉ cần biết một vector hay một hàm lớn bao nhiêu mà còn cần biết hai đối tượng tương quan hay vuông góc với nhau ra sao. Tích vô hướng ra đời để đáp ứng đúng nhu cầu đó.
 
-Trong ODE và PDE, khái niệm trực giao là điều quan trọng của chuỗi Fourier, bài toán Sturm–Liouville, khai triển theo hàm riêng (eigenfunctions) và phương pháp bình phương tối thiểu. Bài học này nối giữa hình học tuyến tính sơ cấp sang giải tích hàm và lý thuyết phổ.
+Trong ODE và PDE, khái niệm trực giao là khái niệm quan trọng của chuỗi Fourier, bài toán Sturm–Liouville, khai triển theo hàm riêng (eigenfunctions) và phương pháp bình phương tối thiểu. Bài học này nối giữa hình học tuyến tính sơ cấp sang giải tích hàm và lý thuyết phổ.
 
 ### Giải thích: Trực giao hóa Gram–Schmidt cho $$\{1, x, x^2\}$$ trên $[-1, 1]$ để tự sinh ra đa thức Legendre!
 

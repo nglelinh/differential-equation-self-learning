@@ -17,7 +17,7 @@ categories:
 1. **Leonhard Euler (1743) — Đa thức đặc trưng**:
    Euler phát hiện rằng thử $$y = e^{rt}$$ biến phương trình vi phân hệ số hằng bậc $$n$$ thành một phương trình đại số bậc $$n$$—và dùng công thức $$e^{i\theta} = \cos\theta + i\sin\theta$$ thống nhất nghiệm phức với dao động thực.
 2. **Jean le Rond d'Alembert (1760s) — Hạ bậc & Nghiệm bội**:
-   Giải quyết triệt để trường hợp nghiệm đặc trưng bội (sinh ra nhân tử $$t e^{rt}$$) và làm cơ sở cho kỹ thuật hạ bậc khi biết trước một nghiệm.
+   Giải quyết triệt để trường hợp nghiệm đặc trưng bội (sinh ra nhân tử $$t e^{rt}$$) và mở đường cho kỹ thuật hạ bậc khi biết trước một nghiệm.
 3. **Joseph-Louis Lagrange (1774) — Biến thiên hằng số**:
    Xuất phát từ bài toán nhiễu loạn quỹ đạo hành tinh, Lagrange cho hằng số $$c_1, c_2$$ biến thiên thành hàm $$u_1(t), u_2(t)$$—tạo ra công thức giải mọi phương trình không thuần nhất.
 4. **Józef Hoene-Wroński & Abel (Thế kỷ XIX) — Cấu trúc không gian nghiệm**:

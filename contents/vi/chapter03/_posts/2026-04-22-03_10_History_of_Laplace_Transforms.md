@@ -74,7 +74,7 @@ Lịch sử của chương là cuộc gặp gỡ giữa hai truyền thống v�
 8. **Hàm truyền và hệ thống.** Từ Maxwell và Heaviside đến Nyquist và Bode, biến đổi tích phân đã đưa phương trình vi phân thành công cụ thiết kế hệ thống trong miền tần số — một minh họa rõ nét cho việc giải tích định hình công nghệ.
 
 ## Những cảnh đáng nhớ
-Lịch sử biến đổi tích phân khởi nguồn từ cuối thế kỷ XVIII, khi các công trình của Laplace trong xác suất và cơ học làm cơ sở cho việc mã hóa một hàm theo thời gian bằng tích phân có trọng số mũ. Trong thập niên 1880–1890, phép tính toán tử của Heaviside đưa tư duy này vào kỹ thuật điện để xử lý các mạch đóng-ngắt và đường dây truyền tải. Đến đầu thế kỷ XX, Bromwich thiết lập công thức nghịch đảo chặt chẽ, hoàn thiện liên kết giữa trực giác kỹ thuật và chứng minh giải tích.
+Lịch sử biến đổi tích phân khởi nguồn từ cuối thế kỷ XVIII, khi các công trình của Laplace trong xác suất và cơ học mở đường cho việc mã hóa một hàm theo thời gian bằng tích phân có trọng số mũ. Trong thập niên 1880–1890, phép tính toán tử của Heaviside đưa tư duy này vào kỹ thuật điện để xử lý các mạch đóng-ngắt và đường dây truyền tải. Đến đầu thế kỷ XX, Bromwich thiết lập công thức nghịch đảo chặt chẽ, hoàn thiện liên kết giữa trực giác kỹ thuật và chứng minh giải tích.
 
 Hai dấu mốc tiếp theo hoàn chỉnh bức tranh: ký hiệu delta của Dirac giúp biểu diễn gọn tác động xung, còn lý thuyết điều khiển thế kỷ XX đưa hàm truyền thành ngôn ngữ thiết kế chuẩn. Từ biến đổi Laplace đến hàm truyền, hệ tuyến tính không chỉ được giải từng bài toán riêng lẻ mà còn được phân tích như một bộ biến đổi tín hiệu.
 
