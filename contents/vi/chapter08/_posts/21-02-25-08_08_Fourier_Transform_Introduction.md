@@ -249,6 +249,7 @@ Vì giữ nguyên dạng hàm qua biến đổi Fourier, hàm Gaussian xuất hi
 - Xem trước: [But what is the Fourier Transform?  A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, tiếng Anh. Giới thiệu trực quan ý tưởng và hình ảnh của biến đổi Fourier.
 - [Solving the Heat Equation with the Fourier Transform](https://www.youtube.com/watch?v=7haZCrQDHpA) — Steve Brunton, tiếng Anh. Minh họa cách dùng biến đổi Fourier để giải phương trình nhiệt trên toàn trục thực.
 - [The more general uncertainty principle, regarding Fourier transforms](https://www.youtube.com/watch?v=MBnnXbOM5S4) — 3Blue1Brown, tiếng Anh. Giải thích nguyên lý bất định như một hệ quả trực tiếp của biến đổi Fourier.
+- [The Remarkable Story Behind The Most Important Algorithm Of All Time](https://www.facebook.com/veritasium/videos/1234127054568606/): câu chuyện ra đời của thuật toán biến đổi Fourier nhanh (FFT) và vì sao nó tính nhanh hơn nhiều so với cách tính trực tiếp.
 
 ## Tài liệu tham khảo
 
