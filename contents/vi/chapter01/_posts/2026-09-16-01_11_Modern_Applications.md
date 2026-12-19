@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "01-11 Ứng dụng hiện đại: Neural ODE và mạng độ sâu liên tục"
+title: "01-12 Ứng dụng hiện đại: Neural ODE và mạng độ sâu liên tục"
 chapter: '01'
-order: 11
+order: 12
 owner: Course Team
 lang: vi
 categories:
@@ -67,7 +67,7 @@ Video dài khoảng 15 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ### Mạng dư như phép rời rạc hóa Euler
 
-Một khối mạng dư $$h_{n+1}=h_n+\Delta t\,f_\theta(h_n)$$ chính là sơ đồ Euler hiện cho phương trình $$h'=f_\theta(h)$$. Lấy giới hạn liên tục khi $$\Delta t \to 0$$ hoàn toàn tương tự bước chuyển từ thương sai phân sang đạo hàm. Mô hình Augmented Neural ODE (Dupont, Doucet và Teh, NeurIPS 2019) bổ sung thêm chiều cho không gian trạng thái để các quỹ đạo có thể tránh cắt nhau, qua đó mở rộng khả năng biểu diễn so với dòng cấp một thuần trên không gian gốc—đúng như tính chất không cắt nhau của các quỹ đạo nghiệm đã thấy trên đường pha của phương trình tự trị một chiều.
+Một khối mạng dư $$h_{n+1}=h_n+\Delta t\,f_\theta(h_n)$$ chính là sơ đồ Euler hiện cho phương trình $$h'=f_\theta(h)$$. Lấy giới hạn liên tục khi $$\Delta t \to 0$$ hòan toàn tương tự bước chuyển từ thương sai phân sang đạo hàm. Mô hình Augmented Neural ODE (Dupont, Doucet và Teh, NeurIPS 2019) bổ sung thêm chiều cho không gian trạng thái để các quỹ đạo có thể tránh cắt nhau, qua đó mở rộng khả năng biểu diễn so với dòng cấp một thuần trên không gian gốc—đúng như tính chất không cắt nhau của các quỹ đạo nghiệm đã thấy trên đường pha của phương trình tự trị một chiều.
 
 ### Phương pháp liên hợp (adjoint method)
 
@@ -91,7 +91,7 @@ Sau khi nội suy đường dẫn $$X(t)$$, phương trình có thể viết l�
 
 ### Hệ sinh thái phần mềm giai đoạn 2022–2026
 
-Hai thư viện tiêu biểu trong thực hành hiện nay là `torchdiffeq` (cài đặt các bộ giải ODE bước thích nghi và phương pháp liên hợp trên PyTorch) và Diffrax (Kidger, 2021–2022; [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)), cung cấp giao diện thống nhất cho ODE, CDE và SDE trên JAX. Cả hai đều xem bộ giải vi phân như một thành phần cơ sở khả vi (differentiable primitive), biến phương trình vi phân cấp một thành một tầng mạng hoàn chỉnh.
+Hai thư viện tiêu biểu trong thực hành hiện nay là `torchdiffeq` (cài đặt các bộ giải ODE bước thích nghi và phương pháp liên hợp trên PyTorch) và Diffrax (Kidger, 2021–2022; [https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)), cung cấp giao diện thống nhất cho ODE, CDE và SDE trên JAX. Cả hai đều xem bộ giải vi phân như một thành phần cơ sở khả vi (differentiable primitive), biến phương trình vi phân cấp một thành một tầng mạng hòan chỉnh.
 
 ## Phương pháp và kỹ thuật
 

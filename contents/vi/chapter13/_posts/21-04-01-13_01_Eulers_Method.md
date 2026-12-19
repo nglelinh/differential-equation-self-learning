@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Euler"
 chapter: '13'
 order: 1
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![Trực giác của phương pháp Euler tiến và Euler lùi]({{ site.imgurl }}/chapter_img/chapter13/01_eulers_method.svg)
 
-Nếu bạn đang lái xe trong sương mù dày đặc và chỉ thấy độ dốc mặt đường ngay dưới bánh xe hiện tại, chiến lược đơn giản nhất là giữ nguyên hướng lái ấy đi thẳng một quãng ngắn $$h$$, rồi dừng lại đo độ dốc mới và lặp lại. Đó chính là **Phương pháp Euler (1768)**: $$y_{n+1} = y_n + h f(t_n, y_n)$$—thuật toán giải ODE lâu đời nhất, dễ hiểu nhất, và cũng là phòng thí nghiệm hoàn hảo nhất để tận mắt thấy hiện tượng mất ổn định số!
+Nếu bạn đang lái xe trong sương mù dày đặc và chỉ thấy độ dốc mặt đường ngay dưới bánh xe hiện tại, chiến lược đơn giản nhất là giữ nguyên hướng lái ấy đi thẳng một quãng ngắn $$h$$, rồi dừng lại đo độ dốc mới và lặp lại. Đó chính là **Phương pháp Euler (1768)**: $$y_{n+1} = y_n + h f(t_n, y_n)$$—thuật toán giải ODE lâu đời nhất, dễ hiểu nhất, và cũng là phòng thí nghiệm hòan hảo nhất để tận mắt thấy hiện tượng mất ổn định số!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Euler
 
@@ -31,7 +31,7 @@ Bài học này giới thiệu phương pháp Euler như điểm xuất phát c�
 
 ## Kiến thức nền
 
-Sinh viên cần nắm khái niệm đạo hàm, khai triển Taylor, bài toán giá trị ban đầu $$ y'=f(t,y),\qquad y(t_0)=y_0 $$ và trực giác rằng nghiệm ODE là đường cong có hệ số góc tiếp tuyến cho bởi $$ f $$. Các nội dung này đã được ôn tập trong Bài 13.00.
+Sinh viên cần nắm khái niệm đạo hàm, khai triển Taylor, bài toán giá trị ban đầu $$ y'=f(t,y),\qquad y(t_0)=y_0 $$ và trực giác rằng nghiệm ODE là đường cong có hệ số góc tiếp tuyến cho bởi $$ f $$. Các nội dung này đã được ôn tập trong Bài 13-00.
 
 ## Dẫn nhập
 
@@ -56,7 +56,7 @@ Xét bài toán $$y' = -2y$$, $$y(0) = 1$$ (nghiệm đúng $$y(t) = e^{-2t}$$, 
 2. **Bước lớn vượt ngưỡng $$h = 1{,}2 > 1$$** (hệ số $$1 + h\lambda = 1 - 2{,}4 = -1{,}4$$):
    - $$y_1 = 1 + 1{,}2(-2)(1) = \mathbf{-1{,}40}$$ (âm vô lý!).
    - $$y_2 = (-1{,}40) \times (-1{,}4) = \mathbf{+1{,}96}$$, $$y_3 = \mathbf{-2{,}744} \to \pm\infty$$!
-   Chỉ vì vượt ngưỡng $$h = 1{,}0$$, nghiệm số đã phản bội hoàn toàn nghiệm thật đang tắt êm ái về $0$!
+   Chỉ vì vượt ngưỡng $$h = 1{,}0$$, nghiệm số đã phản bội hòan toàn nghiệm thật đang tắt êm ái về $0$!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -87,7 +87,7 @@ Euler tiến tính trực tiếp $$ y_{n+1} $$ từ dữ liệu đã biết, cò
 
 ### “Euler luôn cho nghiệm tốt miễn là viết đúng công thức”
 
-Sai. Ngay cả khi công thức đúng hoàn toàn, bước $$ h $$ quá lớn vẫn có thể gây sai số lớn hoặc mất ổn định.
+Sai. Ngay cả khi công thức đúng hòan toàn, bước $$ h $$ quá lớn vẫn có thể gây sai số lớn hoặc mất ổn định.
 
 ### “Sai số cục bộ nhỏ thì sai số toàn cục cũng nhỏ cùng bậc”
 
@@ -95,7 +95,7 @@ Không đúng. Sai số tích lũy qua nhiều bước khiến sai số toàn c�
 
 ### “Euler lùi chỉ là đổi chỉ số so với Euler tiến”
 
-Sai. Việc đánh giá độ dốc ở cuối bước làm thay đổi hoàn toàn miền ổn định của lược đồ.
+Sai. Việc đánh giá độ dốc ở cuối bước làm thay đổi hòan toàn miền ổn định của lược đồ.
 
 ### “Kết quả số sai nghĩa là mô hình vi phân sai”
 

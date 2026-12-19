@@ -19,7 +19,7 @@ Biến đổi Laplace bảo toàn phép cộng, nhưng **tuyệt đối không**
 2. **Định lý Tích chập ($$\mathcal{L}\{f * g\} = F(s)\cdot G(s)$$)**:
    Chiều xuôi giúp tính nhanh biến đổi Laplace của tích phân tích chập; chiều ngược $$\mathcal{L}^{-1}\{F(s)G(s)\} = (f * g)(t)$$ giúp giải PTVP với **mọi** ngoại lực $$g(t)$$ kể cả khi không có công thức tường minh cho $$G(s)$$!
 3. **Các tính chất đại số đẹp mắt**:
-   Giao hoán ($$f * g = g * f$$), kết hợp và phân phối—và đặc biệt hàm xung Dirac $$\delta(t)$$ chính là **phần tử đơn vị**: $$(f * \delta)(t) = f(t)$$!
+   Giao hóan ($$f * g = g * f$$), kết hợp và phân phối—và đặc biệt hàm xung Dirac $$\delta(t)$$ chính là **phần tử đơn vị**: $$(f * \delta)(t) = f(t)$$!
 4. **Giải phương trình tích phân Volterra**:
    Phương trình dạng $$y(t) + \int_0^t k(t - \tau)y(\tau)\,d\tau = g(t)$$ lập tức trở thành phương trình đại số $$Y(s) + K(s)Y(s) = G(s)$$ trong miền Laplace!
 
@@ -47,7 +47,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Chọn $$F(s) = \frac{1}{s} \leftrightarrow f(t) = 1$$ và $$G(s) = \frac{1}{s^2 + 1} \leftrightarrow g(t) = \sin t$$:
 1. **Áp dụng Định lý Tích chập**:
    $$\mathcal{L}^{-1}\!\left\{\frac{1}{s}\cdot\frac{1}{s^2 + 1}\right\} = (1 * \sin)(t) = \int_0^t 1 \cdot \sin(t - \tau)\,d\tau.$$
-2. **Tính tích phân** (đổi biến $$u = t - \tau$$, hoặc dùng giao hoán $$\int_0^t \sin\tau\,d\tau$$):
+2. **Tính tích phân** (đổi biến $$u = t - \tau$$, hoặc dùng giao hóan $$\int_0^t \sin\tau\,d\tau$$):
    $$\int_0^t \sin\tau\,d\tau = \big[-\cos\tau\big]_0^t = \mathbf{1 - \cos t}.$$
 3. **Đối chiếu với tách phân thức**:
    $$\frac{1}{s(s^2+1)} = \frac{1}{s} - \frac{s}{s^2+1} \implies \mathcal{L}^{-1} = \mathbf{1 - \cos t}$$—khớp từng ký tự! Đặc biệt, nhân $$G(s)$$ với $$\frac{1}{s}$$ trong miền Laplace luôn tương đương với **lấy tích phân $$\int_0^t g(\tau)\,d\tau$$** trong miền thời gian!
@@ -70,7 +70,7 @@ Công thức này đặc biệt hữu ích khi cần biến đổi ngược mộ
 
 ## Những ngộ nhận thường gặp
 - "Tích chập chỉ là một phép tính tích phân mới." Sai: nó biểu diễn trực tiếp cơ chế đáp ứng của hệ tuyến tính có bộ nhớ.
-- "Vì $$ f*g = g*f $$ nên vai trò hai hàm luôn hoàn toàn giống nhau." Đúng về mặt đại số, nhưng trong ứng dụng ta thường phân biệt rõ một hàm là tín hiệu đầu vào và hàm kia là đáp ứng xung của hệ.
+- "Vì $$ f*g = g*f $$ nên vai trò hai hàm luôn hòan toàn giống nhau." Đúng về mặt đại số, nhưng trong ứng dụng ta thường phân biệt rõ một hàm là tín hiệu đầu vào và hàm kia là đáp ứng xung của hệ.
 - "Có tích chập rồi thì không cần biến đổi Laplace." Không đúng: hai công cụ bổ trợ chặt chẽ cho nhau.
 - "Dùng tích chập luôn tính nhanh hơn phân thức đơn." Không hẳn: đôi khi tích chập mạnh hơn ở khía cạnh biểu diễn tổng quát và diễn giải khái niệm.
 
@@ -96,7 +96,7 @@ Phép tích chập trong miền thời gian tương ứng với phép nhân thô
 ### Ví dụ 1: Tính tích chập trực tiếp
 Cho $$ f(t)=1 $$ và $$ g(t)=t $$. Theo định nghĩa:
 $$ (f*g)(t)=\int_0^t 1\cdot (t-\tau)\,d\tau=\left[t\tau-\frac{\tau^2}{2}\right]_0^t=\frac{t^2}{2}. $$
-Kiểm tra lại bằng biến đổi Laplace: $$ \mathcal{L}\{1\}=\frac{1}{s} $$ và $$ \mathcal{L}\{t\}=\frac{1}{s^2} $$, nên $$ F(s)G(s)=\frac{1}{s^3} $$, cho kết quả biến đổi ngược $$ \mathcal{L}^{-1}\left\{\frac{1}{s^3}\right\}=\frac{t^2}{2} $$, trùng khớp hoàn toàn.
+Kiểm tra lại bằng biến đổi Laplace: $$ \mathcal{L}\{1\}=\frac{1}{s} $$ và $$ \mathcal{L}\{t\}=\frac{1}{s^2} $$, nên $$ F(s)G(s)=\frac{1}{s^3} $$, cho kết quả biến đổi ngược $$ \mathcal{L}^{-1}\left\{\frac{1}{s^3}\right\}=\frac{t^2}{2} $$, trùng khớp hòan toàn.
 
 ### Ví dụ 2: Biến đổi ngược bằng định lý tích chập
 Tính $$ \mathcal{L}^{-1}\left\{\frac{1}{s(s+1)}\right\} $$. Nhận thấy $$ \frac{1}{s(s+1)}=\frac{1}{s}\cdot \frac{1}{s+1} $$, ta có
@@ -115,7 +115,7 @@ Ta có $$ f*\delta=f $$, cho thấy $$ \delta $$ đóng vai trò phần tử đ�
 ## Câu hỏi khái niệm
 1. Vì sao tích chập mô tả tự nhiên đầu ra của một hệ có bộ nhớ?
 2. Vì sao phép nhân trong miền $$ s $$ lại tương ứng với tích chập trong miền thời gian?
-3. Dù tích chập có tính giao hoán, vì sao trong ứng dụng vẫn cần phân biệt hàm đầu vào và đáp ứng xung?
+3. Dù tích chập có tính giao hóan, vì sao trong ứng dụng vẫn cần phân biệt hàm đầu vào và đáp ứng xung?
 
 ## Bài toán ứng dụng
 1. Một cảm biến có phản ứng mờ dần theo thời gian sau mỗi kích thích nhỏ. Vì sao đầu ra tổng là tích chập giữa tín hiệu vào và hàm suy giảm của cảm biến?

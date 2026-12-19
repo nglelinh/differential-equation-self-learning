@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "06-10 Modern Applications: Spectral Bases and Operator Learning"
+title: "06-11 Modern Applications: Spectral Bases and Operator Learning"
 chapter: '06'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Viết từng dòng $$x_1' = a_{11}x_1 + a_{12}x_2 + \dots$$ không chỉ dài dòng mà còn che lấp hoàn toàn cấu trúc hình học của hệ. Khi đưa vào ngôn ngữ **ma trận và ma trận cơ bản (fundamental matrix) $$\Phi(t)$$**, toàn bộ lý thuyết không gian nghiệm $$n$$ chiều, nguyên lý chồng chất, định thức Wronskian và công thức nghiệm cho mọi điều kiện đầu $$\mathbf{x}(t) = \Phi(t)\Phi(t_0)^{-1}\mathbf{x}_0$$ lập tức hiện ra trong suốt như pha lê!
+Viết từng dòng $$x_1' = a_{11}x_1 + a_{12}x_2 + \dots$$ không chỉ dài dòng mà còn che lấp hòan toàn cấu trúc hình học của hệ. Khi đưa vào ngôn ngữ **ma trận và ma trận cơ bản (fundamental matrix) $$\Phi(t)$$**, toàn bộ lý thuyết không gian nghiệm $$n$$ chiều, nguyên lý chồng chất, định thức Wronskian và công thức nghiệm cho mọi điều kiện đầu $$\mathbf{x}(t) = \Phi(t)\Phi(t_0)^{-1}\mathbf{x}_0$$ lập tức hiện ra trong suốt như pha lê!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Ma trận & Hệ Tuyến tính
 

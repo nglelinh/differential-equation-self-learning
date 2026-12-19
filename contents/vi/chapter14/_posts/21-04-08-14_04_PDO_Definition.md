@@ -3,7 +3,7 @@ layout: post
 title: "Định Nghĩa Toán Tử Giả Vi Phân"
 chapter: '14'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter14
@@ -50,7 +50,7 @@ Xét toán tử giả vi phân $$P = \operatorname{Op}(p)$$ với ký hiệu $$p
 1. **Biến đổi Fourier của $$u$$**: Trong $$\mathcal{S}'(\mathbb{R})$$, $$\widehat{u}(\xi) = 2\pi\,\delta(\xi - 2)$$.
 2. **Thay vào định nghĩa $$\operatorname{Op}(p)$$**:
    $$(Pu)(x) = \frac{1}{2\pi}\int_{-\infty}^{+\infty} e^{ix\xi}\frac{x}{1 + \xi^2}\,2\pi\delta(\xi - 2)\,d\xi = \frac{x}{1 + 2^2}e^{2ix} = \mathbf{\frac{x}{5}e^{2ix}}.$$
-3. **Nhận xét quan trọng về thứ tự tác động**: Trong lượng tử hóa trái (Kohn–Nirenberg), $$P$$ **áp dụng bộ nhân tần số $$(1 + D_x^2)^{-1}$$ trước** (biến $$e^{2ix}$$ thành $$\frac{1}{5}e^{2ix}$$), rồi **mới nhân hàm $$x$$ ở ngoài cùng**! Nếu đổi ngược thứ tự $$(1 + D_x^2)^{-1}(x e^{2ix})$$, kết quả sẽ khác hẳn do tính không giao hoán!
+3. **Nhận xét quan trọng về thứ tự tác động**: Trong lượng tử hóa trái (Kohn–Nirenberg), $$P$$ **áp dụng bộ nhân tần số $$(1 + D_x^2)^{-1}$$ trước** (biến $$e^{2ix}$$ thành $$\frac{1}{5}e^{2ix}$$), rồi **mới nhân hàm $$x$$ ở ngoài cùng**! Nếu đổi ngược thứ tự $$(1 + D_x^2)^{-1}(x e^{2ix})$$, kết quả sẽ khác hẳn do tính không giao hóan!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -108,7 +108,7 @@ Không hẳn. Điểm mở rộng chính là ký hiệu phụ thuộc đồng th
 
 ### “Toán tử giả vi phân luôn tương đương với phép nhân trực tiếp trong miền Fourier”
 
-Điều này chỉ đúng hoàn toàn khi ký hiệu không phụ thuộc vào biến vị trí $$ x $$.
+Điều này chỉ đúng hòan toàn khi ký hiệu không phụ thuộc vào biến vị trí $$ x $$.
 
 ### “Không gian Schwartz chỉ là lựa chọn phụ”
 
@@ -166,7 +166,7 @@ Xét ký hiệu
 
 $$ a(\xi)=\frac{1}{(1+\lvert \xi\rvert^2)^{1/2}}. $$
 
-Toán tử tương ứng là $$ (1-\Delta)^{-1/2} $$, có bậc $$ -1 $$. Đây không phải toán tử vi phân nhưng hoàn toàn thuộc khuôn khổ giả vi phân.
+Toán tử tương ứng là $$ (1-\Delta)^{-1/2} $$, có bậc $$ -1 $$. Đây không phải toán tử vi phân nhưng hòan toàn thuộc khuôn khổ giả vi phân.
 
 ### Ví dụ 4: Toán tử có hệ số biến thiên
 
@@ -186,7 +186,7 @@ toán tử vừa lọc tần số cao vừa nhân trọng số theo vị trí. �
 
 1. Nếu một toán tử làm trơn tín hiệu bằng cách cắt giảm cao tần, ký hiệu của nó có dạng tổng quát như thế nào?
 2. Trong bài toán nghịch đảo cho toán tử elliptic, vì sao lớp toán tử giả vi phân là môi trường phù hợp cho nghịch đảo xấp xỉ?
-3. Trong mô hình môi trường không đồng nhất, việc ký hiệu phụ thuộc vào vị trí phản ánh đặc trưng vật lý nào?
+3. Trong mô hình môi trường không thuần nhất, việc ký hiệu phụ thuộc vào vị trí phản ánh đặc trưng vật lý nào?
 
 ## Chiến lược dạy học tương tác
 
@@ -232,9 +232,9 @@ Toán tử giả vi phân được xây dựng từ ký hiệu thông qua một 
 
 ### 1. Bộ lọc thay đổi theo vị trí trong xử lý ảnh
 
-Trong ảnh thực tế, mức nhiễu ở vùng tối, vùng sáng hoặc vùng biên thường không giống nhau. Một toán tử với ký hiệu dạng $$ a(x,\xi) $$ cho phép điều chỉnh quy tắc lọc theo từng vị trí thay vì áp dụng đồng nhất trên toàn ảnh. Mô hình này hữu ích cho khử nhiễu thích nghi và khử mờ không đồng nhất, dù ảnh số thực tế còn chịu ảnh hưởng của các yếu tố phi tuyến.
+Trong ảnh thực tế, mức nhiễu ở vùng tối, vùng sáng hoặc vùng biên thường không giống nhau. Một toán tử với ký hiệu dạng $$ a(x,\xi) $$ cho phép điều chỉnh quy tắc lọc theo từng vị trí thay vì áp dụng đồng nhất trên toàn ảnh. Mô hình này hữu ích cho khử nhiễu thích nghi và khử mờ không thuần nhất, dù ảnh số thực tế còn chịu ảnh hưởng của các yếu tố phi tuyến.
 
-### 2. Môi trường vật liệu không đồng nhất
+### 2. Môi trường vật liệu không thuần nhất
 
 Trong âm học và cơ học vật liệu, cùng một mode tần số có thể bị hấp thụ hoặc khuếch đại khác nhau tùy vùng không gian. Tính chất này được mô tả tự nhiên bởi ký hiệu phụ thuộc cả $$ x $$ lẫn $$ \xi $$ dưới giả thiết môi trường biến thiên đủ trơn. Công thức lượng tử hóa chuyển “luật tác động cục bộ theo vị trí và tần số” thành một toán tử cụ thể tác động lên nghiệm.
 

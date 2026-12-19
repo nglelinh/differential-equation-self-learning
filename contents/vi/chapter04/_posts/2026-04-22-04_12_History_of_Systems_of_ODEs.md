@@ -15,7 +15,7 @@ Khi Newton và Lagrange nghiên cứu chuyển động đồng thời của Mặ
 ## Kiến thức cần nhớ: Bốn cột mốc lịch sử của Hệ PTVP Thường
 
 1. **Lagrange & Bài toán Dao động nhỏ (1760s–1788)**:
-   Khi nghiên cứu chuỗi hạt nối lò xo và nhiễu loạn hành tinh, Lagrange phát hiện các "tần số riêng" (trị riêng) giúp tách rời hoàn toàn hệ phương trình ghép nối.
+   Khi nghiên cứu chuỗi hạt nối lò xo và nhiễu loạn hành tinh, Lagrange phát hiện các "tần số riêng" (trị riêng) giúp tách rời hòan toàn hệ phương trình ghép nối.
 2. **Cayley & Sylvester (1850s) — Ngôn ngữ Ma trận**:
    Đưa ra ký hiệu ma trận và định lý Cayley–Hamilton, cho phép viết gọn hệ $$n$$ phương trình vi phân thành một dòng duy nhất $$\mathbf{x}' = A\mathbf{x}$$.
 3. **Camille Jordan (1870) — Dạng chuẩn tắc Jordan**:
@@ -68,7 +68,7 @@ Do đó, Chương 04 là nơi hợp nhất giữa đại số tuyến tính và 
 2. **Ma trận và hệ tuyến tính.** Ký hiệu ma trận phát triển mạnh trong thế kỷ XIX đã cung cấp ngôn ngữ chuẩn cho các định luật tuyến tính ghép. Cayley và Sylvester xác lập ma trận như đối tượng toán học độc lập thay vì chỉ là bảng ghi hệ số.
 3. **Trị riêng thực phân biệt.** Phân tích theo các chế độ dao động nhỏ đã xuất hiện sớm trong cơ học của Lagrange. Các trị riêng phân biệt cho cách tách gọn các phương chuyển động độc lập.
 4. **Trị riêng phức.** Chuyển động xoắn ốc và dao động tắt dần trở nên rõ ràng khi lý thuyết trị riêng gắn với hình học mặt phẳng pha, nối nghiệm đại số với hình thái quỹ đạo thực tế.
-5. **Trị riêng lặp.** Dạng chuẩn Jordan làm rõ cấu trúc khi ma trận không chéo hóa được. Vector riêng suy rộng giúp giữ lại cấu trúc hoàn chỉnh cho những trường hợp suy biến này.
+5. **Trị riêng lặp.** Dạng chuẩn Jordan làm rõ cấu trúc khi ma trận không chéo hóa được. Vector riêng suy rộng giúp giữ lại cấu trúc hòan chỉnh cho những trường hợp suy biến này.
 6. **Hàm mũ ma trận.** Biểu thức $$ e^{At} $$ kết tinh nhiều thành tựu thế kỷ XIX và đầu thế kỷ XX về toán tử tuyến tính, lý thuyết Lie và tiến hóa tuyến tính, trở thành chuẩn mực khi ma trận và chuỗi lũy thừa được xử lý thống nhất.
 7. **Chân dung pha.** Lý thuyết định tính của Henri Poincaré trong thập niên 1880 đưa không gian pha trở thành khái niệm trung tâm của động lực học hiện đại, với các dạng điểm cân bằng như nút (node), yên ngựa (saddle) và xoắn ốc (spiral).
 8. **Hệ không thuần nhất.** Phương pháp biến thiên hằng số được mở rộng từ ODE vô hướng sang hệ vector thông qua ma trận nghiệm cơ bản, liên kết tác động cưỡng bức với sự tiến hóa trạng thái.

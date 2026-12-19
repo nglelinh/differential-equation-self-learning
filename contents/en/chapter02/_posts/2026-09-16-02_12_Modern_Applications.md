@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "02-12 Modern Applications: Hamiltonian and Second-Order Neural Models"
+title: "02-13 Modern Applications: Hamiltonian and Second-Order Neural Models"
 chapter: '02'
-order: 12
+order: 13
 owner: Course Team
 lang: en
 categories:

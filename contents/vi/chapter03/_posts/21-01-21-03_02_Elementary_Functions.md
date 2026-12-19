@@ -57,7 +57,7 @@ Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Hằng số và đa thức tạo ra biến đổi Laplace có cực tại $$ s=0 $$. Hàm mũ $$ e^{at} $$ dịch chuyển cực sang vị trí $$ s=a $$. Dao động sin-cos biên độ không đổi tạo ra mẫu số bậc hai vì đạo hàm hai lần quay lại dạng ban đầu.
 
 ### Cách nhìn hình ảnh
-Trong miền thời gian, $$ 1 $$, $$ t $$, $$ e^{at} $$ và $$ \sin bt $$ có hình dạng rất khác nhau, nhưng trong miền Laplace chúng đều chuyển thành các phân thức hữu tỉ gọn gàng. Chính sự cô đọng này giúp ta đọc nhanh tính chất của tín hiệu thông qua vị trí cực và hệ số.
+Trong miền thời gian, $$ 1 $$, $$ t $$, $$ e^{at} $$ và $$ \sin bt $$ có hình dạng rất khác nhau, nhưng trong miền Laplace chúng đều chuyển thành các phân thức hữu tỷ gọn gàng. Chính sự cô đọng này giúp ta đọc nhanh tính chất của tín hiệu thông qua vị trí cực và hệ số.
 
 ### Cách nhìn hình thức
 Các công thức nền tảng gồm:
@@ -71,7 +71,7 @@ Năm công thức này là cơ sở cho phần lớn các bài toán đầu chư
 ## Những ngộ nhận thường gặp
 - "Phải thuộc lòng toàn bộ bảng ngay lập tức." Sai: chỉ cần nắm các mẫu gốc và quy tắc biến đổi để tự suy ra.
 - "Các công thức trong bảng không liên quan đến nhau." Sai: chúng phản ánh trực tiếp cấu trúc đạo hàm và tốc độ tăng trưởng của hàm.
-- "Sin và cos có công thức hoàn toàn tách biệt." Sai: cả hai đều có chung mẫu số $$ s^2+b^2 $$.
+- "Sin và cos có công thức hòan toàn tách biệt." Sai: cả hai đều có chung mẫu số $$ s^2+b^2 $$.
 - "Biến đổi của đa thức chỉ là quy tắc thay ký hiệu." Sai: nó thu được từ phép tích phân từng phần lặp lại.
 
 ## Tiến trình học tập đề xuất
@@ -192,7 +192,7 @@ plt.grid(alpha=0.3)
 plt.show()
 ```
 
-Đồ thị cho thấy các tín hiệu có hình dạng rất khác nhau trong miền thời gian đều trở thành những hàm hữu tỉ gọn trong miền $$ s $$.
+Đồ thị cho thấy các tín hiệu có hình dạng rất khác nhau trong miền thời gian đều trở thành những hàm hữu tỷ gọn trong miền $$ s $$.
 
 ### 4. Gợi ý tìm thêm mô phỏng
 

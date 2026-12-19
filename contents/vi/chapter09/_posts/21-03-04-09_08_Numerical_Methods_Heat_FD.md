@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Số: Sai Phân Hữu Hạn"
 chapter: '09'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -44,7 +44,7 @@ Video dài khoảng 9 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh�
 
 Ngay cả khi đã nắm các phương pháp giải tích, nhiều bài toán thực tế vẫn đòi hỏi mô phỏng số do dữ liệu ban đầu phức tạp, miền hình học không chuẩn hoặc nhu cầu tính toán nhanh. Phương pháp sai phân hữu hạn là công cụ nhập môn trực tiếp nhất cho phương trình nhiệt.
 
-Bài học này không chỉ dừng ở việc thay đạo hàm bằng tỉ số sai phân, mà nhấn mạnh một nguyên tắc quan trọng: một sơ đồ số đáng tin cậy phải phản ánh đúng bản chất vật lý của phương trình gốc. Với phương trình nhiệt, điều đó đòi hỏi sơ đồ phải ổn định, có tính làm mượt và không sinh ra dao động phi vật lý khi bước lưới được chọn hợp lý.
+Bài học này không chỉ dừng ở việc thay đạo hàm bằng tỷ số sai phân, mà nhấn mạnh một nguyên tắc quan trọng: một sơ đồ số đáng tin cậy phải phản ánh đúng bản chất vật lý của phương trình gốc. Với phương trình nhiệt, điều đó đòi hỏi sơ đồ phải ổn định, có tính làm mượt và không sinh ra dao động phi vật lý khi bước lưới được chọn hợp lý.
 
 ### Giải thích: Chạy tay 1 bước FTCS thấy tận mắt sự khác biệt giữa $$r = 0{,}25$$ (ổn định) và $$r = 1{,}0$$ (nổ dao động!)
 
@@ -100,7 +100,7 @@ $$ u_j^{n+1}=u_j^n+r(u_{j+1}^n-2u_j^n+u_{j-1}^n). $$
 - "Phương pháp sai phân chỉ là thay đạo hàm bằng hiệu nên luôn hội tụ về nghiệm đúng." Sai; cần kiểm tra tính tương thích, tính ổn định và sự hội tụ.
 - "Sơ đồ tường minh dễ cài đặt hơn nên luôn tốt hơn." Không hẳn; sơ đồ tường minh chịu điều kiện ổn định rất chặt về bước thời gian.
 - "Nếu nghiệm chính xác trơn thì nghiệm số cũng tự động trơn." Không đúng; chọn bước lưới vi phạm điều kiện ổn định sẽ tạo ra dao động phi vật lý tăng nhanh.
-- "Sơ đồ ẩn luôn vượt trội về mọi mặt." Không hoàn toàn; sơ đồ ẩn ổn định không điều kiện nhưng đòi hỏi giải hệ phương trình tuyến tính ở mỗi bước thời gian.
+- "Sơ đồ ẩn luôn vượt trội về mọi mặt." Không hòan toàn; sơ đồ ẩn ổn định không điều kiện nhưng đòi hỏi giải hệ phương trình tuyến tính ở mỗi bước thời gian.
 
 ## Tiến trình học tập đề xuất
 

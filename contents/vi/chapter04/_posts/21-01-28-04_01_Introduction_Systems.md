@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô lập: số lượng thỏ ảnh hưởng đến số lượng cáo, dòng điện ở nhánh mạch này cảm ứng sang nhánh kia, và chuyển động của con lắc kéo theo phản lực lên điểm treo. **Hệ phương trình vi phân thường** gom tất cả những mối tương tác đan xen đó vào một vector trạng thái duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$—và đáng kinh ngạc hơn nữa, **mọi** phương trình vi phân bậc $$n$$ bất kỳ đều quy đổi tương đương hoàn toàn về một hệ bậc một!
+Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô lập: số lượng thỏ ảnh hưởng đến số lượng cáo, dòng điện ở nhánh mạch này cảm ứng sang nhánh kia, và chuyển động của con lắc kéo theo phản lực lên điểm treo. **Hệ phương trình vi phân thường** gom tất cả những mối tương tác đan xen đó vào một vector trạng thái duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$—và đáng kinh ngạc hơn nữa, **mọi** phương trình vi phân bậc $$n$$ bất kỳ đều quy đổi tương đương hòan toàn về một hệ bậc một!
 
 ## Kiến thức cần nhớ: Bốn thành phần cơ bản của Hệ PTVP
 
@@ -236,7 +236,7 @@ x_1'=x_2,\\
 x_2'=-2x_2-5x_1.
 \end{cases}
 $$
-- Giả thiết và giới hạn: Chỉ thay đổi dạng biểu diễn, giữ nguyên hoàn toàn nội dung động học.
+- Giả thiết và giới hạn: Chỉ thay đổi dạng biểu diễn, giữ nguyên hòan toàn nội dung động học.
 - Diễn giải: Là bước chuẩn bị trực tiếp cho toàn bộ Chương 04.
 
 ### 2. Trực giác bổ sung và các kết nối

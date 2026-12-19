@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "07-09 Ứng dụng hiện đại: PINN cho bài toán biên"
+title: "07-10 Ứng dụng hiện đại: PINN cho bài toán biên"
 chapter: '07'
-order: 9
+order: 10
 owner: Course Team
 lang: vi
 categories:

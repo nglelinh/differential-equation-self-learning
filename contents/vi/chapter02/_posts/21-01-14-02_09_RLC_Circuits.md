@@ -16,7 +16,7 @@ Mỗi khi bạn xoay núm dò đài radio hoặc khi điện thoại lọc lấy
 
 1. **Định luật điện áp Kirchhoff ($$L q'' + R q' + \frac{1}{C} q = E(t)$$)**:
    Tổng độ sụt áp qua cuộn cảm ($$L i'$$), điện trở ($$R i$$) và tụ điện ($$q/C$$) bằng sức điện động nguồn $$E(t)$$, với dòng điện $$i(t) = q'(t)$$.
-2. **Từ điển tương đương Cơ – Điện hoàn hảo**:
+2. **Từ điển tương đương Cơ – Điện hòan hảo**:
    Độ tự cảm $$L \leftrightarrow$$ khối lượng $$m$$ (quán tính dòng); điện trở $$R \leftrightarrow$$ lực cản $$c$$ (tỏa nhiệt); nghịch đảo điện dung $$1/C \leftrightarrow$$ độ cứng lò xo $$k$$ (tích trữ thế năng).
 3. **Trở kháng phức $$Z(\omega) = R + i\left(\omega L - \frac{1}{\omega C}\right)$$**:
    Trong chế độ xoay chiều $$E(t) = E_0\cos(\omega t)$$, biên độ dòng điện xác lập gọn đẹp thành $$I_0 = \frac{E_0}{\vert Z(\omega)\vert} = \frac{E_0}{\sqrt{R^2 + (\omega L - 1/(\omega C))^2}}$$.
@@ -58,7 +58,7 @@ Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nếu trong cơ học khối lượng cản trở sự thay đổi đột ngột của vận tốc, thì trong mạch điện cuộn cảm cản trở sự thay đổi đột ngột của dòng điện. Tụ điện tích trữ năng lượng điện trường tương tự lò xo tích trữ thế năng đàn hồi, còn điện trở tiêu tán năng lượng dưới dạng nhiệt giống như ma sát.
 
 ### Cách nhìn hình ảnh
-Tùy vào giá trị các phần tử, điện tích hoặc dòng điện trong mạch RLC có thể dao động tắt dần, suy giảm không dao động hoặc cộng hưởng dưới nguồn xoay chiều. Đồ thị tín hiệu theo thời gian mang hình dạng tương tự hoàn toàn với đồ thị dao động cơ học.
+Tùy vào giá trị các phần tử, điện tích hoặc dòng điện trong mạch RLC có thể dao động tắt dần, suy giảm không dao động hoặc cộng hưởng dưới nguồn xoay chiều. Đồ thị tín hiệu theo thời gian mang hình dạng tương tự hòan toàn với đồ thị dao động cơ học.
 
 ### Cách nhìn hình thức
 Theo định luật điện áp Kirchhoff cho mạch RLC nối tiếp:
@@ -107,7 +107,7 @@ Xét phương trình $$ q''+3q'+2q=10 $$. Nghiệm thuần nhất là $$ q_h=c_1
 $$ q(t)=c_1e^{-t}+c_2e^{-2t}+5. $$
 Về dài hạn, điện tích trên tụ tiến dần về giá trị ổn định bằng 5.
 
-### Ví dụ 4: Nguồn tuần hoàn và cộng hưởng
+### Ví dụ 4: Nguồn tuần hòan và cộng hưởng
 Xét mạch lý tưởng không điện trở $$ q''+q=\cos t $$, trong đó tần số nguồn trùng tần số riêng của mạch. Nghiệm riêng có dạng cộng hưởng $$ q_p=\frac{1}{2}t\sin t $$, nên
 $$ q(t)=c_1\cos t+c_2\sin t+\frac{1}{2}t\sin t. $$
 Biên độ tăng tuyến tính theo thời gian, minh họa hiện tượng cộng hưởng điện học không cản.
@@ -115,7 +115,7 @@ Biên độ tăng tuyến tính theo thời gian, minh họa hiện tượng c�
 ## Câu hỏi khái niệm
 1. Vì sao mạch RLC nối tiếp và hệ khối lượng - lò xo có cùng cấu trúc phương trình vi phân?
 2. Điện trở tác động đến tín hiệu tương tự lực cản cơ học theo cách nào?
-3. Trong mạch có nguồn tuần hoàn, vì sao cần tách thành phần quá độ khỏi thành phần ổn định?
+3. Trong mạch có nguồn tuần hòan, vì sao cần tách thành phần quá độ khỏi thành phần ổn định?
 
 ## Bài toán ứng dụng
 1. Một mạch lọc tín hiệu cần triệt tiêu nhanh dao động quá độ. Hãy giải thích vai trò của điện trở trong thiết kế.
@@ -214,7 +214,7 @@ Dòng điện $$ i(t)=q'(t) $$ cũng tắt dần về 0. Đây là đáp ứng q
 
 - Xem trước: [PHYS 102 &#124; RLC Circuits 1 - The Differential Equation for the RLC Circuit](https://www.youtube.com/watch?v=gmjyBJ9nyZU) — Professor Hafner, tiếng Anh. Xây dựng phương trình vi phân cấp hai cho mạch RLC nối tiếp, tương đồng với dao động có cản.
 - [Lecture 20 - RLC circuits and resonance](https://www.youtube.com/watch?v=JSiTC1tCLBg) — Thomas Carr - Math Lectures, tiếng Anh. Phân tích hiện tượng cộng hưởng từ phương trình mạch RLC.
-- [Forced Oscillations &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=xJz3NZap1lw) — MIT OpenCourseWare, tiếng Anh. Phân tích dao động cưỡng bức và đáp ứng tuần hoàn ổn định, áp dụng tương tự cho mạch điện chịu nguồn xoay chiều.
+- [Forced Oscillations &#124; MIT 18.03SC Differential Equations, Fall 2011](https://www.youtube.com/watch?v=xJz3NZap1lw) — MIT OpenCourseWare, tiếng Anh. Phân tích dao động cưỡng bức và đáp ứng tuần hòan ổn định, áp dụng tương tự cho mạch điện chịu nguồn xoay chiều.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ sự tương đồng giữa mạch RLC và dao động cơ học.

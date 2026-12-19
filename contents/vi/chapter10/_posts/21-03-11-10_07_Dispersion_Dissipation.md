@@ -3,7 +3,7 @@ layout: post
 title: "Tán Sắc và Hấp Thụ"
 chapter: '10'
 order: 7
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -24,7 +24,7 @@ Phương trình sóng lý tưởng $$u_{tt} = c^2 u_{xx}$$ đưa mọi xung són
 3. **Hấp thụ / Tiêu tán ($$\operatorname{Im}(\omega) < 0$$)**:
    Khi $$\omega(k) = \omega_R - i\gamma$$ ($$\gamma > 0$$), nhân tử thời gian trở thành $$e^{-i\omega t} = e^{-\gamma t} e^{-i\omega_R t}$$ — biên độ suy giảm hàm mũ theo thời gian (ví dụ phương trình điện báo có cản $$u_{tt} + 2\beta u_t = c^2 u_{xx}$$)!
 4. **Cân bằng Tán sắc – Phi tuyến (Soliton)**:
-   Khi tán sắc (làm bè xung sóng) cân bằng hoàn hảo với phi tuyến (làm dốc xung sóng) trong phương trình KdV, ta thu được **sóng cô lập (Soliton)** đi hàng nghìn km không biến dạng—nền tảng của truyền dẫn cáp quang tốc độ cao!
+   Khi tán sắc (làm bè xung sóng) cân bằng hòan hảo với phi tuyến (làm dốc xung sóng) trong phương trình KdV, ta thu được **sóng cô lập (Soliton)** đi hàng nghìn km không biến dạng—nền tảng của truyền dẫn cáp quang tốc độ cao!
 
 ## Mục tiêu
 
@@ -200,7 +200,7 @@ $$ u_{tt}+\gamma u_t=c^2u_{xx}. $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Tán sắc làm biến dạng sóng do các thành phần Fourier di chuyển không đồng tốc, còn tiêu tán làm giảm biên độ do năng lượng bị mất đi. Tuy thường đi kèm trong thực tế, hai hiện tượng này có cơ chế toán học hoàn toàn tách biệt.
+Tán sắc làm biến dạng sóng do các thành phần Fourier di chuyển không đồng tốc, còn tiêu tán làm giảm biên độ do năng lượng bị mất đi. Tuy thường đi kèm trong thực tế, hai hiện tượng này có cơ chế toán học hòan toàn tách biệt.
 
 ### 3. Trực quan hóa bằng Python
 

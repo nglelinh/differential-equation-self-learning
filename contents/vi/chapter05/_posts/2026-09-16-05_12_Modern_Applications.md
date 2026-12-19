@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "05-12 Ứng dụng hiện đại: Hàm Lyapunov nơ-ron và chứng chỉ học được"
+title: "05-13 Ứng dụng hiện đại: Hàm Lyapunov nơ-ron và chứng chỉ học được"
 chapter: '05'
-order: 12
+order: 13
 owner: Course Team
 lang: vi
 categories:

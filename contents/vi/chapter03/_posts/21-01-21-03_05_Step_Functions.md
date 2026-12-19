@@ -22,7 +22,7 @@ lesson_type: required
 3. **Mẹo đồng bộ tham số $$g(t) \mapsto g(t - c + c)$$**:
    Khi gặp $$u_c(t)\,g(t)$$ (chưa ở dạng $$f(t - c)$$), ta dùng công thức tương đương $$\mathcal{L}\{u_c(t)\,g(t)\} = e^{-cs}\mathcal{L}\{g(t + c)\}$$—tránh sai lầm phổ biến nhất của sinh viên!
 4. **Tính trơn của nghiệm dù lực gián đoạn**:
-   Với PTVP cấp hai $$y'' + py' + qy = u_c(t)$$, đạo hàm cấp hai $$y''$$ có bước nhảy tại $$t = c$$, nhưng cả $$y(t)$$ lẫn $$y'(t)$$ vẫn hoàn toàn **liên tục** tại $$t = c$$.
+   Với PTVP cấp hai $$y'' + py' + qy = u_c(t)$$, đạo hàm cấp hai $$y''$$ có bước nhảy tại $$t = c$$, nhưng cả $$y(t)$$ lẫn $$y'(t)$$ vẫn hòan toàn **liên tục** tại $$t = c$$.
 
 ## Mục tiêu
 Bài học này hướng dẫn cách dùng hàm bước Heaviside để mô tả các tín hiệu bật/tắt đột ngột, nắm định lý dịch thời gian trong biến đổi Laplace, và giải các phương trình vi phân có vế phải từng khúc mà không cần chia nhỏ lời giải thủ công theo từng khoảng.
@@ -229,7 +229,7 @@ Ta viết gọn $$ f(t)=3u(t-2) $$ và thu được $$ \mathcal{L}\{f(t)\}=3\fra
 
 **Bậc đại học.** Thành thạo viết hàm từng khúc bằng Heaviside và áp dụng định lý dịch thời gian xuôi và ngược.
 
-**Bậc sau đại học.** Xử lý tín hiệu nhiều bậc, nhiều lần đóng-ngắt và phân tích đáp ứng của hệ với đầu vào tuần hoàn từng khúc.
+**Bậc sau đại học.** Xử lý tín hiệu nhiều bậc, nhiều lần đóng-ngắt và phân tích đáp ứng của hệ với đầu vào tuần hòan từng khúc.
 
 ## Video tham khảo
 

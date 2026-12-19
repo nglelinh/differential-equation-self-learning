@@ -3,7 +3,7 @@ layout: post
 title: "Liên Kết Với Cơ Học Lượng Tử"
 chapter: '15'
 order: 7
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -19,9 +19,9 @@ Nhiều người bất ngờ khi biết rằng hàng loạt khái niệm chính 
 1. **Không gian Trạng thái $$L^2(\mathbb{R}^n)$$ và Diễn giải Xác suất Born**:
    Hàm sóng $$\psi(x, t) \in L^2$$ với $$\|\psi\|_{L^2} = 1$$ mã hóa mật độ xác suất $$|\psi(x, t)|^2$$ tìm thấy hạt tại vị trí $$x$$. Tính **tự liên hợp** của Hamilton $$\hat{H} = -\frac{\hbar^2}{2m}\Delta + V(x)$$ đảm bảo toán tử tiến hóa $$U(t) = e^{-it\hat{H}/\hbar}$$ là **toán tử unita** (Định lý Stone), nên tổng xác suất $$\int |\psi|^2\,dx = 1$$ được bảo toàn vĩnh viễn!
 2. **Đại lượng Đo được = Toán tử Tự liên hợp & Phổ = Kết quả Đo**:
-   Vị trí $$\hat{x} = x$$, động lượng $$\hat{p} = -i\hbar\nabla$$, năng lượng $$\hat{H}$$. Phổ rời rạc (giá trị riêng) tương ứng **trạng thái liên kết** (như mức năng lượng rời rạc của nguyên tử Hydro), còn phổ liên tục tương ứng **trạng thái tán xạ** tự do!
-3. **Giao hoán tử $$[\hat{x}, \hat{p}] = i\hbar$$ và Nguyên lý Bất định Heisenberg**:
-   Chính tính không giao hoán giữa phép nhân $$x$$ và đạo hàm $$-i\hbar\partial_x$$ (cùng nguồn gốc với công thức hợp thành $$\Psi$$DO!) dẫn trực tiếp tới bất đẳng thức Cauchy–Schwarz nổi tiếng nhất vật lý: $$\Delta x \cdot \Delta p \ge \frac{\hbar}{2}$$!
+   Vị trí $$\hat{x} = x$$, động lượng $$\hat{p} = -i\hbar\nabla$$, năng lượng $$\hat{H}$$. Phổ rời rạc (trị riêng) tương ứng **trạng thái liên kết** (như mức năng lượng rời rạc của nguyên tử Hydro), còn phổ liên tục tương ứng **trạng thái tán xạ** tự do!
+3. **Giao hóan tử $$[\hat{x}, \hat{p}] = i\hbar$$ và Nguyên lý Bất định Heisenberg**:
+   Chính tính không giao hóan giữa phép nhân $$x$$ và đạo hàm $$-i\hbar\partial_x$$ (cùng nguồn gốc với công thức hợp thành $$\Psi$$DO!) dẫn trực tiếp tới bất đẳng thức Cauchy–Schwarz nổi tiếng nhất vật lý: $$\Delta x \cdot \Delta p \ge \frac{\hbar}{2}$$!
 4. **Liên kết Lượng tử $$\leftrightarrow$$ Cổ điển qua Lượng tử hóa Weyl & Egorov**:
    Biến đổi hàm Hamilton cổ điển $$H(x, p) = \frac{|p|^2}{2m} + V(x)$$ thành toán tử $$\hat{H}$$ chính là phép lượng tử hóa $$\Psi$$DO với tham số $$h = \hbar$$!
 
@@ -33,7 +33,7 @@ Bài học tùy chọn này kết nối các ý tưởng của Chương 15 với
 
 Sinh viên nên nắm không gian Hilbert, bài toán trị riêng, toán tử tự liên hợp và phương trình Schrödinger cơ bản. Kiến thức về giải tích bán cổ điển và tiệm cận phổ từ các bài trước sẽ giúp liên kết nội dung bài học thành một bức tranh thống nhất.
 
-### Video ngắn: Cơ Học Lượng Tử & Giao Hoán Tử [x̂, p̂] = iħ
+### Video ngắn: Cơ Học Lượng Tử & Giao Hóan Tử [x̂, p̂] = iħ
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1507-quantum-mechanics-commutator.mp4"></video>
 
@@ -44,14 +44,14 @@ Cơ học lượng tử là lĩnh vực mà lý thuyết toán tử không chỉ
 Bài học này không nhằm trình bày toàn bộ vật lý lượng tử mà tập trung làm rõ mối liên hệ mật thiết giữa PDE hiện đại và cơ học lượng tử.
 
 
-### Giải thích: Tính tay Giao hoán tử Chính tắc $$[\hat{x}, \hat{p}] = i\hbar$$ và ý nghĩa Bất định
+### Giải thích: Tính tay Giao hóan tử Chính tắc $$[\hat{x}, \hat{p}] = i\hbar$$ và ý nghĩa Bất định
 
 Cho hai toán tử vị trí $$(\hat{x}\psi)(x) = x\psi(x)$$ và động lượng $$(\hat{p}\psi)(x) = -i\hbar\psi'(x)$$ tác động lên hàm sóng trơn $$\psi \in \mathcal{S}(\mathbb{R})$$:
 1. **Tính từng thứ tự tác động**:
    - $$(\hat{x}\hat{p}\psi)(x) = x\big(-i\hbar\psi'(x)\big) = -i\hbar\,x\psi'(x)$$.
    - $$(\hat{p}\hat{x}\psi)(x) = -i\hbar\frac{d}{dx}\big(x\psi(x)\big) = -i\hbar\big(\psi(x) + x\psi'(x)\big) = -i\hbar\psi(x) - i\hbar\,x\psi'(x)$$.
 2. **Lấy hiệu $$[\hat{x}, \hat{p}]\psi = (\hat{x}\hat{p} - \hat{p}\hat{x})\psi$$**:
-   Hai số hạng $$-i\hbar x\psi'(x)$$ triệt tiêu nhau hoàn toàn, chỉ còn lại:
+   Hai số hạng $$-i\hbar x\psi'(x)$$ triệt tiêu nhau hòan toàn, chỉ còn lại:
    $$[\hat{x}, \hat{p}]\psi(x) = \mathbf{i\hbar\,\psi(x)} \implies [\hat{x}, \hat{p}] = \mathbf{i\hbar\,I}.$$
 3. **Hệ quả bất định**: Theo bất đẳng thức Robertson $$\Delta A\,\Delta B \ge \frac{1}{2}\vert \langle [A, B] \rangle\vert $$, ta thu được ngay $$\Delta x \cdot \Delta p \ge \mathbf{\frac{\hbar}{2}}$$—không phải do thiết bị đo kém chính xác, mà là hệ quả toán học tất yếu của Biến đổi Fourier!
 ## Khái niệm theo ba cách
@@ -94,7 +94,7 @@ Sai. Trong cơ học lượng tử, phổ mang ý nghĩa vật lý trực tiếp
 
 Không đúng. Tính tự liên hợp bảo đảm năng lượng là số thực và sự tiến hóa theo thời gian có tính đơn vị.
 
-### “Giới hạn bán cổ điển biến cơ học lượng tử thành cơ học cổ điển hoàn toàn”
+### “Giới hạn bán cổ điển biến cơ học lượng tử thành cơ học cổ điển hòan toàn”
 
 Không. Giới hạn bán cổ điển cung cấp liên kết định lượng mạnh mẽ, nhưng các hiệu ứng lượng tử tinh vi vẫn tồn tại.
 

@@ -18,7 +18,7 @@ Trong thực tế kỹ thuật, hệ mạch điện nhiều nhánh hay chuỗi n
 1. **Cấu trúc nghiệm tổng quát ($$\mathbf{x}(t) = \Phi(t)\mathbf{c} + \mathbf{x}_p(t)$$)**:
    Mọi nghiệm là tổng của nghiệm thuần nhất $$\mathbf{x}_h$$ và một nghiệm riêng $$\mathbf{x}_p$$.
 2. **Phương pháp Chéo hóa ($$\mathbf{x} = P\mathbf{y}$$)**:
-   Khi $$A = PDP^{-1}$$, đổi biến sang $$\mathbf{y} = P^{-1}\mathbf{x}$$ biến hệ ghép nối thành $$n$$ phương trình cấp một **hoàn toàn độc lập** $$y_i' = \lambda_i y_i + h_i(t)$$ (với $$\mathbf{h} = P^{-1}\mathbf{g}$$), giải từng dòng bằng thừa số tích phân Chương 01!
+   Khi $$A = PDP^{-1}$$, đổi biến sang $$\mathbf{y} = P^{-1}\mathbf{x}$$ biến hệ ghép nối thành $$n$$ phương trình cấp một **hòan toàn độc lập** $$y_i' = \lambda_i y_i + h_i(t)$$ (với $$\mathbf{h} = P^{-1}\mathbf{g}$$), giải từng dòng bằng thừa số tích phân Chương 01!
 3. **Biến thiên hằng số vector (Công thức Duhamel)**:
    Đặt $$\mathbf{x}_p(t) = \Phi(t)\mathbf{u}(t)$$ dẫn đến $$\Phi(t)\mathbf{u}'(t) = \mathbf{g}(t)$$, cho công thức tổng quát dùng được cho **mọi** $$A(t)$$ và **mọi** $$\mathbf{g}(t)$$:
    $$\mathbf{x}_p(t) = \Phi(t)\int \Phi(s)^{-1}\mathbf{g}(s)\,ds.$$
@@ -38,7 +38,7 @@ Sinh viên cần nắm cách giải hệ thuần nhất, ma trận nghiệm cơ 
 
 ![Hệ tuyến tính không thuần nhất với lực cưỡng bức]({{ site.imgurl }}/chapter_img/chapter04/08_nonhomogeneous_systems.svg)
 
-Các hệ thực tế hiếm khi tiến hóa hoàn toàn cô lập mà thường chịu tác động từ nguồn ngoài, dòng vào, tín hiệu điều khiển hoặc nhiễu. Khi đó, thay vì $$ \mathbf{x}'=A\mathbf{x} $$, ta có hệ không thuần nhất
+Các hệ thực tế hiếm khi tiến hóa hòan toàn cô lập mà thường chịu tác động từ nguồn ngoài, dòng vào, tín hiệu điều khiển hoặc nhiễu. Khi đó, thay vì $$ \mathbf{x}'=A\mathbf{x} $$, ta có hệ không thuần nhất
 $$ \mathbf{x}'=A\mathbf{x}+\mathbf{g}(t). $$
 Nghiệm của hệ không chỉ phụ thuộc vào các thành phần tự do mà còn tích lũy ảnh hưởng của toàn bộ lịch sử ngoại lực $$ \mathbf{g}(t) $$.
 
@@ -83,7 +83,7 @@ $$
 
 ## Những ngộ nhận thường gặp
 
-- "Ngoại lực chỉ gây nhiễu nhỏ lên nghiệm thuần nhất." Sai: ngoại lực có thể làm thay đổi hoàn toàn trạng thái cân bằng và hành vi dài hạn.
+- "Ngoại lực chỉ gây nhiễu nhỏ lên nghiệm thuần nhất." Sai: ngoại lực có thể làm thay đổi hòan toàn trạng thái cân bằng và hành vi dài hạn.
 - "Biến thiên hằng số cho hệ chỉ là viết dài hơn công thức một ẩn." Không chỉ vậy: dạng ma trận làm nổi bật cơ chế truyền tác động của ngoại lực qua toán tử tiến hóa.
 - "Nếu $$ \mathbf{g}(t) $$ có biên độ nhỏ thì luôn bỏ qua được." Sai: một tác động nhỏ nhưng kéo dài (hoặc gần cộng hưởng) có thể tích lũy thành ảnh hưởng lớn.
 - "Nghiệm riêng không liên quan đến hệ thuần nhất." Sai: ma trận nghiệm cơ bản $$ \Phi(t) $$ trực tiếp chi phối cấu trúc của nghiệm riêng.
@@ -188,13 +188,13 @@ Trong tích phân $$ \int_{t_0}^t e^{A(t-s)}\mathbf{g}(s)\,ds $$, tác động t
 
 1. Vì sao nghiệm riêng của hệ không thuần nhất vẫn phụ thuộc vào ma trận nghiệm cơ bản của hệ thuần nhất?
 2. Hai số hạng trong công thức Duhamel mang ý nghĩa vật lý khác nhau như thế nào?
-3. Vì sao ngoại lực có thể quyết định hoàn toàn trạng thái dài hạn ngay cả khi hệ thuần nhất suy giảm về 0?
+3. Vì sao ngoại lực có thể quyết định hòan toàn trạng thái dài hạn ngay cả khi hệ thuần nhất suy giảm về 0?
 
 ## Bài toán ứng dụng
 
 1. Một hệ điều khiển nhận tín hiệu đặt (tham chiếu) liên tục từ bên ngoài. Vì sao phần cưỡng bức quyết định trạng thái mong muốn ở chế độ xác lập?
 2. Một hệ ngăn chứa có dòng cấp vào không đổi. Hãy diễn giải ý nghĩa của điểm cân bằng mới do dòng vào này tạo ra.
-3. Một hệ dao động chịu lực tuần hoàn nhỏ nhưng duy trì lâu. Vì sao tác động tích lũy vẫn có thể đáng kể?
+3. Một hệ dao động chịu lực tuần hòan nhỏ nhưng duy trì lâu. Vì sao tác động tích lũy vẫn có thể đáng kể?
 
 ## Chiến lược giảng dạy tương tác
 
@@ -211,7 +211,7 @@ Bắt đầu từ trường hợp ngoại lực hằng hoặc đơn giản để
 
 ### Thử thách cho sinh viên khá giỏi
 
-Yêu cầu sinh viên chứng minh công thức biến thiên hằng số và công thức Duhamel từ phép đặt $$ \mathbf{x}(t)=\Phi(t)\mathbf{u}(t) $$, hoặc khảo sát điều kiện cộng hưởng cho hệ hai chiều chịu lực tuần hoàn.
+Yêu cầu sinh viên chứng minh công thức biến thiên hằng số và công thức Duhamel từ phép đặt $$ \mathbf{x}(t)=\Phi(t)\mathbf{u}(t) $$, hoặc khảo sát điều kiện cộng hưởng cho hệ hai chiều chịu lực tuần hòan.
 
 ## Tóm tắt dễ nhớ
 

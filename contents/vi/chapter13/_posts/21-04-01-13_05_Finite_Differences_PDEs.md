@@ -3,7 +3,7 @@ layout: post
 title: "Sai Phân Hữu Hạn Cho PDEs"
 chapter: '13'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13

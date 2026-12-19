@@ -3,7 +3,7 @@ layout: post
 title: "Toán Tử Tích Phân Fourier"
 chapter: '15'
 order: 3
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -227,7 +227,7 @@ Các đường biên và cấu trúc địa hình (kỳ dị của hàm phản x
 
 Sự truyền ánh sáng qua thấu kính hay gương là mô hình vật lý trực tiếp của FIO, trong đó hàm pha biểu diễn độ lệch pha tích lũy dọc mỗi tia sáng còn biên độ mô tả sự thay đổi cường độ. Trong thiết kế quang học tự do (freeform optics), bài toán dựng mặt thấu kính từ yêu cầu mặt sóng đầu ra chính là bài toán ngược xác định hàm pha phù hợp.
 
-### 4. Lan truyền sóng đàn hồi trong môi trường không đồng nhất
+### 4. Lan truyền sóng đàn hồi trong môi trường không thuần nhất
 
 Trong vật liệu composite hay môi trường địa chất có vận tốc biến thiên liên tục, toán tử tiến hóa của phương trình sóng $$ u_{tt} = c(x)^2 \Delta u $$ trong thời gian ngắn có thể xấp xỉ bởi một FIO có hàm pha thỏa phương trình eikonal $$ \lvert \nabla_x \phi\rvert^2 = 1/c(x)^2 $$, làm cơ sở cho nhiều phương pháp tính toán sóng cao tần hiệu quả.
 
@@ -463,10 +463,10 @@ $$ WF(Tu) \subset C \circ WF(u). $$
 | Khái niệm | Kết nối với FIO |
 |---|---|
 | ΨDO (Ch. 14) | ΨDO là trường hợp riêng của FIO với hàm pha tuyến tính |
-| Tập mặt sóng (Bài 15.01) | FIO ánh xạ tập mặt sóng theo quan hệ chính tắc của hàm pha |
-| Lan truyền kỳ dị (Bài 15.02) | Toán tử tiến hóa của PDE hyperbolic là FIO |
+| Tập mặt sóng (Bài 15-01) | FIO ánh xạ tập mặt sóng theo quan hệ chính tắc của hàm pha |
+| Lan truyền kỳ dị (Bài 15-02) | Toán tử tiến hóa của PDE hyperbolic là FIO |
 | Phương trình Hamilton–Jacobi (Ch. 10) | Hàm pha thỏa phương trình eikonal $$ \lvert \nabla\phi\rvert^2 = p(x,\xi) $$ |
-| Bài toán ngược (Bài 15.06) | Toán tử chiếu ngược trong CT và địa chấn là FIO |
+| Bài toán ngược (Bài 15-06) | Toán tử chiếu ngược trong CT và địa chấn là FIO |
 
 > Xem toàn bộ minh họa tương tác của chương tại: [Bộ Minh họa tương tác Chương 15]({{ site.baseurl }}/contents/vi/chapter15/15_10_Interactive_Gallery/)
 

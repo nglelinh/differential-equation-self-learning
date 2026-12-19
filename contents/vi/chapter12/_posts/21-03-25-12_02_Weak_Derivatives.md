@@ -3,7 +3,7 @@ layout: post
 title: "Đạo Hàm Yếu"
 chapter: '12'
 order: 2
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter12
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![Đạo hàm yếu được hiểu qua tích phân từng phần]({{ site.imgurl }}/chapter_img/chapter12/02_weak_derivatives.svg)
 
-Một sợi dây đàn bị gảy kéo căng thành hình tam giác nhọn tại giữa dây: rõ ràng nó là trạng thái vật lý hoàn toàn hợp lệ, nhưng tại đỉnh tam giác, đạo hàm cổ điển $$u'(x)$$ **không tồn tại**! Làm sao giải phương trình sóng hay phương trình đàn hồi cho những hình dạng có góc gãy như thế? Sergei Sobolev đã nghĩ ra một cú xoay chuyển tuyệt diệu: thay vì lấy giới hạn tỷ số sai phân tại từng điểm, hãy **đẩy phép đạo hàm sang một hàm thử trơn vô hạn $$\varphi$$** thông qua công thức tích phân từng phần!
+Một sợi dây đàn bị gảy kéo căng thành hình tam giác nhọn tại giữa dây: rõ ràng nó là trạng thái vật lý hòan toàn hợp lệ, nhưng tại đỉnh tam giác, đạo hàm cổ điển $$u'(x)$$ **không tồn tại**! Làm sao giải phương trình sóng hay phương trình đàn hồi cho những hình dạng có góc gãy như thế? Sergei Sobolev đã nghĩ ra một cú xoay chuyển tuyệt diệu: thay vì lấy giới hạn tỷ số sai phân tại từng điểm, hãy **đẩy phép đạo hàm sang một hàm thử trơn vô hạn $$\varphi$$** thông qua công thức tích phân từng phần!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Đạo hàm Yếu (Weak Derivative)
 
@@ -86,7 +86,7 @@ Khi đó ta viết $$ v=\partial_i u $$ theo nghĩa yếu. Nếu $$ u\in C^1(\Om
 
 ### “Đạo hàm yếu là khái niệm xấp xỉ, kém chính xác hơn”
 
-Sai. Đạo hàm yếu là định nghĩa toán học hoàn toàn chặt chẽ, chỉ khác ở cách đo qua tích phân với hàm thử, và là công cụ phù hợp cho các nghiệm không trơn.
+Sai. Đạo hàm yếu là định nghĩa toán học hòan toàn chặt chẽ, chỉ khác ở cách đo qua tích phân với hàm thử, và là công cụ phù hợp cho các nghiệm không trơn.
 
 ### “Không có đạo hàm cổ điển thì chắc chắn không có đạo hàm yếu”
 

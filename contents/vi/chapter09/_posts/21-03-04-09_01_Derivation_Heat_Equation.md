@@ -3,7 +3,7 @@ layout: post
 title: "Suy Ra Phương Trình Nhiệt"
 chapter: '09'
 order: 1
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -61,7 +61,7 @@ Nếu một điểm trên thanh kim loại nóng hơn vùng lân cận, nhiệt 
 
 ### Cách nhìn hình ảnh
 
-Hãy xét đồ thị phân bố nhiệt độ dọc theo một thanh. Tại một đỉnh nhọn, nhiệt thoát ra hai phía khiến đỉnh hạ thấp dần; tại một vùng lõm, nhiệt từ hai bên tràn vào làm vùng lõm nâng lên. Vì vậy, phương trình nhiệt có xu hướng làm phẳng đồ thị theo thời gian: các đỉnh bị hạ xuống, các hõm được lấp đầy và các dao động tần số cao tắt nhanh hơn nhiều so với biến thiên chậm.
+Hãy xét đồ thị phân bố nhiệt độ dọc theo một thanh. Tại một đỉnh nhọn, nhiệt thóat ra hai phía khiến đỉnh hạ thấp dần; tại một vùng lõm, nhiệt từ hai bên tràn vào làm vùng lõm nâng lên. Vì vậy, phương trình nhiệt có xu hướng làm phẳng đồ thị theo thời gian: các đỉnh bị hạ xuống, các hõm được lấp đầy và các dao động tần số cao tắt nhanh hơn nhiều so với biến thiên chậm.
 
 ### Cách nhìn hình thức
 
@@ -126,7 +126,7 @@ Giả sử $$ Q=0 $$ và các hệ số $$ k,\rho,c $$ đều là hằng số. K
 
 $$ \rho c\,u_t=k u_{xx}. $$
 
-Chia hai vế cho $$ \rho c $$, ta thu được phương trình nhiệt chuẩn $$ u_t=\alpha^2u_{xx} $$. Đây là dạng cơ bản nhất cần nắm vững trước khi xét nguồn nhiệt hoặc vật liệu không đồng nhất.
+Chia hai vế cho $$ \rho c $$, ta thu được phương trình nhiệt chuẩn $$ u_t=\alpha^2u_{xx} $$. Đây là dạng cơ bản nhất cần nắm vững trước khi xét nguồn nhiệt hoặc vật liệu không thuần nhất.
 
 ### Ví dụ 2: Thanh có nguồn nhiệt đều
 
@@ -138,7 +138,7 @@ Về mặt vật lý, ngoài quá trình khuếch tán, toàn bộ miền còn �
 
 ### Ví dụ 3: Hệ số dẫn nhiệt biến thiên
 
-Với vật liệu không đồng nhất, ta không thể viết đơn giản thành $$ k u_{xx} $$, mà phải giữ nguyên dạng $$ \rho c\,u_t=(k(x)u_x)_x+Q $$. Ví dụ này cho thấy dạng của PDE phản ánh trực tiếp tính chất không đồng nhất của môi trường.
+Với vật liệu không thuần nhất, ta không thể viết đơn giản thành $$ k u_{xx} $$, mà phải giữ nguyên dạng $$ \rho c\,u_t=(k(x)u_x)_x+Q $$. Ví dụ này cho thấy dạng của PDE phản ánh trực tiếp tính chất không thuần nhất của môi trường.
 
 ### Ví dụ 4: Cơ chế làm mượt của đạo hàm bậc hai
 
@@ -154,7 +154,7 @@ Giả sử phân bố nhiệt độ ban đầu có một đỉnh cực đại c�
 
 1. Một thanh kim loại được nung nóng cục bộ ở chính giữa. Hãy giải thích bằng lời vì sao vùng nóng sẽ lan rộng đồng thời đỉnh nhiệt độ hạ dần xuống.
 2. Trong sinh học, nếu $$ u $$ là nồng độ một chất đang khuếch tán, định luật tương tự định luật Fourier mang ý nghĩa vật lý gì?
-3. Trong vật liệu không đồng nhất, vì sao hệ số dẫn nhiệt phụ thuộc vị trí khiến phương trình có dạng $$ (k(x)u_x)_x $$ thay vì $$ k u_{xx} $$?
+3. Trong vật liệu không thuần nhất, vì sao hệ số dẫn nhiệt phụ thuộc vị trí khiến phương trình có dạng $$ (k(x)u_x)_x $$ thay vì $$ k u_{xx} $$?
 
 ## Chiến lược giảng dạy tương tác
 

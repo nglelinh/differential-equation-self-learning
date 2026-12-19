@@ -3,7 +3,7 @@ layout: post
 title: "Ổn Định và Hội Tụ (CFL)"
 chapter: '13'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![Trực giác về ổn định, hội tụ và điều kiện CFL]({{ site.imgurl }}/chapter_img/chapter13/06_stability_convergence_cfl.svg)
 
-Một sơ đồ sai phân trông hoàn hảo trên giấy, nhất quán bậc hai hẳn hoi, nhưng khi bấm chạy thì chỉ sau 15 bước thời gian toàn bộ màn hình biến thành răng cưa dao động $10^{30}$! Vì sao? Vì **Nhất quán một mình không bao giờ đủ cho Hội tụ**! Định lý Tương đương Lax–Richtmyer và điều kiện CFL là bộ đôi định luật tối cao giải mã trọn vẹn bí ẩn quan trọng này của mô phỏng PDE.
+Một sơ đồ sai phân trông hòan hảo trên giấy, nhất quán bậc hai hẳn hoi, nhưng khi bấm chạy thì chỉ sau 15 bước thời gian toàn bộ màn hình biến thành răng cưa dao động $10^{30}$! Vì sao? Vì **Nhất quán một mình không bao giờ đủ cho Hội tụ**! Định lý Tương đương Lax–Richtmyer và điều kiện CFL là bộ đôi định luật tối cao giải mã trọn vẹn bí ẩn quan trọng này của mô phỏng PDE.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Ổn định, Hội tụ và Điều kiện CFL
 
@@ -100,7 +100,7 @@ trong đó $$ c $$ là tốc độ lan truyền đặc trưng của bài toán.
 
 ### “Chỉ cần tính nhất quán là đủ”
 
-Sai. Một lược đồ nhất quán vẫn có thể bùng nổ hoàn toàn nếu không ổn định.
+Sai. Một lược đồ nhất quán vẫn có thể bùng nổ hòan toàn nếu không ổn định.
 
 ### “Ổn định nghĩa là nghiệm số đứng yên không thay đổi”
 
@@ -174,13 +174,13 @@ Một lược đồ có thể có sai số cắt cụt rất nhỏ trên từng 
 
 1. Trong dự báo thời tiết, vì sao không thể chọn bước thời gian $$ \Delta t $$ độc lập với kích thước lưới không gian $$ \Delta x $$?
 2. Trong mô phỏng dòng giao thông, điều gì xảy ra với lược đồ tường minh nếu xe di chuyển qua nhiều hơn một ô lưới trong một bước thời gian?
-3. Trong mô phỏng sóng xung kích, vì sao vi phạm điều kiện CFL dẫn đến nghiệm hoàn toàn phi vật lý?
+3. Trong mô phỏng sóng xung kích, vì sao vi phạm điều kiện CFL dẫn đến nghiệm hòan toàn phi vật lý?
 
 ## Chiến lược dạy học tương tác
 
 ### Câu hỏi nên hỏi trên lớp
 
-- Nếu một lược đồ xấp xỉ rất sát PDE trong một bước, vì sao nó vẫn có thể thất bại hoàn toàn sau nhiều bước?
+- Nếu một lược đồ xấp xỉ rất sát PDE trong một bước, vì sao nó vẫn có thể thất bại hòan toàn sau nhiều bước?
 - "Tính ổn định" trong bài này nói về sự ổn định của đại lượng nào?
 - Điều kiện CFL chỉ là ràng buộc đại số hay còn phản ánh bản chất vật lý của bài toán?
 

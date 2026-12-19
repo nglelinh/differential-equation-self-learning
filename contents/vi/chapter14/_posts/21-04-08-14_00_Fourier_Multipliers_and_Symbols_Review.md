@@ -3,7 +3,7 @@ layout: post
 title: "Ôn Tập Nền Tảng: Bộ Nhân Fourier, Symbol, và Trực Giác Elliptic"
 chapter: '14'
 order: 0
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter14
@@ -35,7 +35,7 @@ Chương 14 thường gây khó khăn không phải vì toán tử giả vi phâ
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững biến đổi Fourier ở mức độ Chương 08, các toán tử vi phân cổ điển từ những chương PDE trước đó, cùng ý tưởng cơ bản về tính elliptic qua phương trình Laplace và Poisson. Bài học này không đòi hỏi người học phải biết trước phép tính ký hiệu đầy đủ; ngược lại, nó đóng vai trò chuẩn bị cho Bài 14.01 và 14.02.
+Sinh viên cần nắm vững biến đổi Fourier ở mức độ Chương 08, các toán tử vi phân cổ điển từ những chương PDE trước đó, cùng ý tưởng cơ bản về tính elliptic qua phương trình Laplace và Poisson. Bài học này không đòi hỏi người học phải biết trước phép tính ký hiệu đầy đủ; ngược lại, nó đóng vai trò chuẩn bị cho Bài 14-01 và 14.02.
 
 
 #### Video ngắn: Nhân Tử Fourier & Tác Động Của Toán Tử Helmholtz
@@ -136,7 +136,7 @@ $$ m(\xi)=\frac{1}{1+\lvert \xi\rvert^2}, $$
 
 thì $$ T $$ có tính chất của một toán tử nghịch đảo elliptic; còn nếu $$ m(\xi)=\lvert \xi\rvert^s $$, thì $$ T $$ đóng vai trò của một đạo hàm phân số.
 
-Những ví dụ này cho thấy nhu cầu xây dựng một lý thuyết rộng hơn là hoàn toàn thực chất. Lớp toán tử nảy sinh tự nhiên từ PDE bao gồm cả toán tử làm trơn, toán tử nghịch đảo và lũy thừa phân số — chúng là thành phần chính chứ không phải các ví dụ ngoại lệ.
+Những ví dụ này cho thấy nhu cầu xây dựng một lý thuyết rộng hơn là hòan toàn thực chất. Lớp toán tử nảy sinh tự nhiên từ PDE bao gồm cả toán tử làm trơn, toán tử nghịch đảo và lũy thừa phân số — chúng là thành phần chính chứ không phải các ví dụ ngoại lệ.
 
 ### Vì sao tính không địa phương xuất hiện
 
@@ -300,7 +300,7 @@ Từ những phân tích trên, lộ trình vào Chương 14 hiện ra theo trì
 4. Hệ số biến thiên buộc ta cho phép ký hiệu phụ thuộc cả $$ x $$ lẫn $$ \xi $$.
 5. Phép tính ký hiệu trở thành ngôn ngữ thích hợp cho phép hợp thành, toán tử liên hợp, tính elliptic và parametrix.
 
-Bài 14.01 sử dụng bức tranh này để làm rõ động lực mở rộng lớp toán tử, còn Bài 14.02 bắt đầu hình thức hóa mối liên hệ giữa biến đổi Fourier và ký hiệu. Mục tiêu của bài ôn tập này không phải là thay thế các bài học chính, mà giúp logic phát triển của chúng trở nên mạch lạc hơn.
+Bài 14-01 sử dụng bức tranh này để làm rõ động lực mở rộng lớp toán tử, còn Bài 14-02 bắt đầu hình thức hóa mối liên hệ giữa biến đổi Fourier và ký hiệu. Mục tiêu của bài ôn tập này không phải là thay thế các bài học chính, mà giúp logic phát triển của chúng trở nên mạch lạc hơn.
 
 ## Video tham khảo
 

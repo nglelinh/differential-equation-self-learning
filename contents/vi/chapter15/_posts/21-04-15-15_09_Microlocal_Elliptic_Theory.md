@@ -3,7 +3,7 @@ layout: post
 title: "Lý Thuyết Elliptic Vi Địa Phương"
 chapter: '15'
 order: 9
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -12,14 +12,14 @@ lesson_type: optional
 
 ![Lý thuyết elliptic vi địa phương]({{ site.imgurl }}/chapter_img/chapter15/09_microlocal_elliptic_theory.svg)
 
-Ở Chương 14, nếu ký hiệu chính $$p_m(x, \xi)$$ triệt tiêu dù chỉ theo *một* hướng $$\xi$$ duy nhất, ta buộc phải gán nhãn toàn bộ toán tử là "không elliptic" và bỏ cuộc! **Lý thuyết Elliptic Vi địa phương (Microlocal Elliptic Theory)** cứu vãn tình thế một cách đầy tinh tế: một toán tử hoàn toàn có thể **elliptic theo hướng này** và **không elliptic theo hướng kia** ngay tại cùng một điểm $$x_0$$—và tại mọi hướng elliptic, ta vẫn dựng được parametrix vi địa phương để khóa chặt kỳ dị ra khỏi vùng đó!
+Ở Chương 14, nếu ký hiệu chính $$p_m(x, \xi)$$ triệt tiêu dù chỉ theo *một* hướng $$\xi$$ duy nhất, ta buộc phải gán nhãn toàn bộ toán tử là "không elliptic" và bỏ cuộc! **Lý thuyết Elliptic Vi địa phương (Microlocal Elliptic Theory)** cứu vãn tình thế một cách đầy tinh tế: một toán tử hòan toàn có thể **elliptic theo hướng này** và **không elliptic theo hướng kia** ngay tại cùng một điểm $$x_0$$—và tại mọi hướng elliptic, ta vẫn dựng được parametrix vi địa phương để khóa chặt kỳ dị ra khỏi vùng đó!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Elliptic Vi địa phương
 
 1. **Tập Elliptic $$\operatorname{Ell}(P)$$ và Tập Đặc trưng $$\operatorname{Char}(P)$$**:
    Điểm $$(x_0, \xi_0) \in T^*M \setminus 0$$ thuộc $$\operatorname{Ell}(P)$$ nếu $$|p(x, \xi)| \ge c\langle\xi\rangle^m$$ trong một lân cận nón quanh $$(x_0, \xi_0)$$. Phần bù $$\operatorname{Char}(P) = (T^*M \setminus 0) \setminus \operatorname{Ell}(P)$$ là nơi duy nhất kỳ dị được phép trú ngụ!
 2. **Parametrix Vi địa phương (Microlocal Parametrix)**:
-   Nếu $$A \in \Psi^0$$ có giá vi cục bộ $$\operatorname{WF}'(A) \subset \operatorname{Ell}(P)$$, tồn tại $$Q \in \Psi^{-m}$$ sao cho $$QP = A \pmod{\Psi^{-\infty}}$$! Nói nôm na: $$P$$ vẫn **khả nghịch hoàn hảo** khi ta chỉ nhìn qua "kính lọc góc" $$A$$ hướng vào vùng elliptic!
+   Nếu $$A \in \Psi^0$$ có giá vi cục bộ $$\operatorname{WF}'(A) \subset \operatorname{Ell}(P)$$, tồn tại $$Q \in \Psi^{-m}$$ sao cho $$QP = A \pmod{\Psi^{-\infty}}$$! Nói nôm na: $$P$$ vẫn **khả nghịch hòan hảo** khi ta chỉ nhìn qua "kính lọc góc" $$A$$ hướng vào vùng elliptic!
 3. **Định lý Tính Chính quy Elliptic Vi địa phương**:
    Với *mọi* $$\Psi$$DO $$P$$ (kể cả phương trình sóng hay nhiệt, không cần elliptic toàn cục!):
    $$\operatorname{WF}(u) \subset \operatorname{WF}(Pu) \cup \operatorname{Char}(P).$$
@@ -33,7 +33,7 @@ Bài học tùy chọn này trình bày lý thuyết elliptic ở cấp độ vi
 
 ## Kiến thức nền
 
-Sinh viên nên nắm vững ký hiệu chính của toán tử vi phân và toán tử giả vi phân, tập đặc trưng (characteristic set), tập mặt sóng và trực giác về tính chính quy vi địa phương từ Bài 15.01 và 15.02. Kiến thức về PDE elliptic cổ điển ở Chương 11 và Chương 14 sẽ giúp đối chiếu rõ bước mở rộng sang ngôn ngữ vi địa phương.
+Sinh viên nên nắm vững ký hiệu chính của toán tử vi phân và toán tử giả vi phân, tập đặc trưng (characteristic set), tập mặt sóng và trực giác về tính chính quy vi địa phương từ Bài 15-01 và 15.02. Kiến thức về PDE elliptic cổ điển ở Chương 11 và Chương 14 sẽ giúp đối chiếu rõ bước mở rộng sang ngôn ngữ vi địa phương.
 
 ### Video ngắn: Lý Thuyết Elliptic Vi Địa Phương
 
@@ -101,7 +101,7 @@ Không nhất thiết. Thông thường ta chỉ dựng được parametrix — 
 
 ### “Nếu $$ Pu $$ trơn thì $$ u $$ luôn trơn”
 
-Chỉ đúng ngoài tập đặc trưng. Tại các hướng thuộc tập đặc trưng, $$ u $$ vẫn có thể chứa kỳ dị dù $$ Pu $$ hoàn toàn trơn.
+Chỉ đúng ngoài tập đặc trưng. Tại các hướng thuộc tập đặc trưng, $$ u $$ vẫn có thể chứa kỳ dị dù $$ Pu $$ hòan toàn trơn.
 
 ## Tiến trình học
 
@@ -221,7 +221,7 @@ Trong mô hình tĩnh điện hoặc bài toán dẫn điện gần dừng $$ \n
 
 ## Trực giác hơn
 
-Tính elliptic có nghĩa là không hướng tần số quan trọng nào bị toán tử xóa mất, nhờ đó có thể dựng parametrix để khôi phục đầu vào đúng đến sai số làm trơn. Trong bài toán tính chính quy, sai số làm trơn không tạo thêm phần tử mới cho tập mặt sóng nên hoàn toàn đủ mạnh để kết luận.
+Tính elliptic có nghĩa là không hướng tần số quan trọng nào bị toán tử xóa mất, nhờ đó có thể dựng parametrix để khôi phục đầu vào đúng đến sai số làm trơn. Trong bài toán tính chính quy, sai số làm trơn không tạo thêm phần tử mới cho tập mặt sóng nên hòan toàn đủ mạnh để kết luận.
 
 ## Trực quan hóa bằng Python
 
@@ -322,7 +322,7 @@ Nếu
 $$ (I-\Delta)u=f $$
 và $$ f \in H^s $$, thì tính chính quy elliptic cho
 $$ u \in H^{s+2}. $$
-Ở cấp vi địa phương, vì ký hiệu $$ 1+\lvert \xi\rvert^2 $$ không triệt tiêu tại mọi hướng $$ \xi_0\neq 0 $$, tính chính quy của $$ u $$ theo hướng đó được quyết định hoàn toàn bởi tính chính quy của $$ f $$.
+Ở cấp vi địa phương, vì ký hiệu $$ 1+\lvert \xi\rvert^2 $$ không triệt tiêu tại mọi hướng $$ \xi_0\neq 0 $$, tính chính quy của $$ u $$ theo hướng đó được quyết định hòan toàn bởi tính chính quy của $$ f $$.
 
 ### 6. Phân tầng độ khó
 

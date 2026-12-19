@@ -29,7 +29,7 @@ Bài học này giúp sinh viên hiểu phân nhánh như sự thay đổi cấu
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững khái niệm điểm cân bằng, tính ổn định và trực giác mặt phẳng pha. Kiến thức về chu trình giới hạn cũng rất hữu ích vì phân nhánh Hopf nối giữa điểm cân bằng và dao động tuần hoàn.
+Sinh viên cần nắm vững khái niệm điểm cân bằng, tính ổn định và trực giác mặt phẳng pha. Kiến thức về chu trình giới hạn cũng rất hữu ích vì phân nhánh Hopf nối giữa điểm cân bằng và dao động tuần hòan.
 
 ## Dẫn nhập
 
@@ -41,7 +41,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Bifurcation diagram cho hệ tham số]({{ site.imgurl }}/chapter_img/chapter05/06_bifurcations.svg)
 
-Một hệ động lực không chỉ phụ thuộc vào điều kiện đầu mà còn phụ thuộc vào các tham số của mô hình. Thông thường, thay đổi rất nhỏ ở tham số chỉ làm quỹ đạo dịch chuyển nhẹ. Tuy nhiên, tại một số giá trị ngưỡng, một thay đổi rất nhỏ của tham số có thể làm thay đổi số lượng điểm cân bằng, đảo ngược tính ổn định hoặc làm xuất hiện một dao động tuần hoàn mới. Hiện tượng đó được gọi là **phân nhánh** (bifurcation).
+Một hệ động lực không chỉ phụ thuộc vào điều kiện đầu mà còn phụ thuộc vào các tham số của mô hình. Thông thường, thay đổi rất nhỏ ở tham số chỉ làm quỹ đạo dịch chuyển nhẹ. Tuy nhiên, tại một số giá trị ngưỡng, một thay đổi rất nhỏ của tham số có thể làm thay đổi số lượng điểm cân bằng, đảo ngược tính ổn định hoặc làm xuất hiện một dao động tuần hòan mới. Hiện tượng đó được gọi là **phân nhánh** (bifurcation).
 
 Lý thuyết phân nhánh cung cấp ngôn ngữ toán học để phân tích các giá trị ngưỡng, sự chuyển trạng thái và cơ chế mất ổn định. Thay vì chỉ hỏi hệ đang vận hành ra sao ở một bộ tham số cố định, ta còn đánh giá xem cấu trúc động học của hệ có biến đổi định tính khi điều kiện môi trường thay đổi hay không.
 
@@ -82,7 +82,7 @@ cho phân nhánh pitchfork (chạc ba) siêu tới hạn.
 - "Phân nhánh chỉ đơn thuần là vẽ đồ thị theo tham số." Sai. Nó phản ánh sự thay đổi thực sự về cấu trúc định tính của động lực học.
 - "Tham số phải thay đổi rất lớn mới gây ra phân nhánh." Không đúng. Chỉ cần tham số đi qua giá trị ngưỡng tới hạn.
 - "Mọi sự thay đổi về số lượng điểm cân bằng đều giống nhau." Sai. Mỗi dạng phân nhánh có cơ chế hình học và ý nghĩa mô hình hóa riêng.
-- "Phân nhánh chỉ xảy ra ở hệ một chiều." Sai. Ở hệ từ hai chiều trở lên còn có phân nhánh Hopf, nơi dao động tuần hoàn xuất hiện từ điểm cân bằng.
+- "Phân nhánh chỉ xảy ra ở hệ một chiều." Sai. Ở hệ từ hai chiều trở lên còn có phân nhánh Hopf, nơi dao động tuần hòan xuất hiện từ điểm cân bằng.
 
 ## Tiến trình học tập đề xuất
 
@@ -138,7 +138,7 @@ $$ x=\pm \sqrt{\mu}. $$
 
 ### Ví dụ 4: Phân nhánh Hopf
 
-Trong hệ hai chiều, khi tham số biến thiên làm một cặp trị riêng phức liên hợp của ma trận Jacobian cắt qua trục ảo, một chu trình giới hạn có thể hình thành hoặc biến mất. Đây là phân nhánh Hopf, cho thấy phân nhánh không chỉ tạo ra các điểm cân bằng mới mà còn có thể sinh ra dao động tuần hoàn.
+Trong hệ hai chiều, khi tham số biến thiên làm một cặp trị riêng phức liên hợp của ma trận Jacobian cắt qua trục ảo, một chu trình giới hạn có thể hình thành hoặc biến mất. Đây là phân nhánh Hopf, cho thấy phân nhánh không chỉ tạo ra các điểm cân bằng mới mà còn có thể sinh ra dao động tuần hòan.
 
 ## Câu hỏi khái niệm
 
@@ -150,7 +150,7 @@ Trong hệ hai chiều, khi tham số biến thiên làm một cặp trị riên
 
 1. Một quần thể sinh học có ngưỡng mật độ tối thiểu để duy trì tồn tại. Hãy giải thích vì sao phân nhánh saddle-node là mô hình phù hợp.
 2. Trong dịch tễ học, trạng thái không có dịch và trạng thái có dịch lưu hành trao đổi tính ổn định khi tham số lây truyền vượt ngưỡng. Hãy liên hệ hiện tượng này với phân nhánh transcritical.
-3. Một cơ hệ tự kích bắt đầu dao động tuần hoàn khi một tham số điều khiển vượt qua ngưỡng. Hãy diễn giải hiện tượng này theo phân nhánh Hopf.
+3. Một cơ hệ tự kích bắt đầu dao động tuần hòan khi một tham số điều khiển vượt qua ngưỡng. Hãy diễn giải hiện tượng này theo phân nhánh Hopf.
 
 ## Chiến lược giảng dạy tương tác
 
@@ -171,7 +171,7 @@ Có thể yêu cầu sinh viên xác định điều kiện phổ gợi ý phân
 
 ## Tóm tắt dễ nhớ
 
-Phân nhánh xảy ra khi cấu trúc định tính của hệ thay đổi lúc tham số đi qua giá trị ngưỡng. Các cơ chế chính bao gồm sinh–hủy điểm cân bằng (saddle-node), trao đổi ổn định (transcritical), phá vỡ đối xứng (pitchfork) và hình thành dao động tuần hoàn (Hopf).
+Phân nhánh xảy ra khi cấu trúc định tính của hệ thay đổi lúc tham số đi qua giá trị ngưỡng. Các cơ chế chính bao gồm sinh–hủy điểm cân bằng (saddle-node), trao đổi ổn định (transcritical), phá vỡ đối xứng (pitchfork) và hình thành dao động tuần hòan (Hopf).
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 

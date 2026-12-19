@@ -122,7 +122,7 @@ Suy ra $$ v=C\ln t + D $$. Chọn phần độc lập $$ v=\ln t $$, ta nhận �
 $$ y_2=t\ln t. $$
 
 ### Ví dụ 3: Kiểm tra độc lập tuyến tính
-Với hai nghiệm $$ y_1=t $$ và $$ y_2=t\ln t $$, tỉ số
+Với hai nghiệm $$ y_1=t $$ và $$ y_2=t\ln t $$, tỷ số
 $$ \frac{y_2}{y_1}=\ln t $$
 không phải hằng số, nên $$ y_2 $$ không phải bội hằng của $$ y_1 $$. Hai nghiệm này độc lập tuyến tính trên khoảng $$ t>0 $$.
 
@@ -135,7 +135,7 @@ Khi gặp phương trình có hệ số biến thiên không thể dùng phươn
 3. Vì sao phương pháp hạ bậc đặc biệt hữu ích khi phương trình có hệ số biến thiên?
 
 ## Bài toán ứng dụng
-1. Trong một mô hình vật lý có tính đối xứng cho sẵn một nghiệm hiển nhiên, vì sao hạ bậc là bước tự nhiên để hoàn thiện không gian nghiệm?
+1. Trong một mô hình vật lý có tính đối xứng cho sẵn một nghiệm hiển nhiên, vì sao hạ bậc là bước tự nhiên để hòan thiện không gian nghiệm?
 2. Một hệ cơ học có một thành phần nghiệm đã biết do điều kiện đặc biệt. Hãy giải thích vì sao vẫn cần nghiệm thứ hai để mô tả mọi trạng thái ban đầu.
 3. Trong bài toán sóng hoặc dao động, việc thiếu một nghiệm độc lập sẽ làm mất khả năng mô tả loại chuyển động nào?
 
@@ -174,14 +174,14 @@ Hạ bậc chuyển thông tin từ một nghiệm đã biết thành toàn bộ
 - Diễn giải: Hàm $$ v(t) $$ bù phần tự do còn thiếu để tạo ra hướng nghiệm độc lập thứ hai.
 
 #### Chuyển tới cơ học lượng tử và bài toán Sturm-Liouville
-- Bài toán: Nhiều bài toán giá trị riêng cho trước một nghiệm đặc biệt và cần xây dựng nghiệm thứ hai.
+- Bài toán: Nhiều bài toán trị riêng cho trước một nghiệm đặc biệt và cần xây dựng nghiệm thứ hai.
 - Mô hình: Phương pháp hạ bậc cho ODE tuyến tính cấp hai.
 - Giả thiết và giới hạn: Khi điều kiện biên hoặc điểm kỳ dị phức tạp, cần bổ sung các công cụ lý thuyết sâu hơn.
 - Diễn giải: Đây là bước đệm tự nhiên trước khi học định thức Wronskian và biến thiên hằng số.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Hạ bậc cho thấy cách tái sử dụng cấu trúc đã biết: thay vì tìm nghiệm thứ hai độc lập hoàn toàn từ đầu, ta biểu diễn nó thông qua sự sai khác theo thời gian so với nghiệm thứ nhất. Phương pháp này cũng làm nổi bật vai trò thực chất của tính độc lập tuyến tính và nối thẳng sang định thức Wronskian — công cụ kiểm tra điều kiện độc lập đó.
+Hạ bậc cho thấy cách tái sử dụng cấu trúc đã biết: thay vì tìm nghiệm thứ hai độc lập hòan toàn từ đầu, ta biểu diễn nó thông qua sự sai khác theo thời gian so với nghiệm thứ nhất. Phương pháp này cũng làm nổi bật vai trò thực chất của tính độc lập tuyến tính và nối thẳng sang định thức Wronskian — công cụ kiểm tra điều kiện độc lập đó.
 
 ### 3. Trực quan hóa bằng Python
 

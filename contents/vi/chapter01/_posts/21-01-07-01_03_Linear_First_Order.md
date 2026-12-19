@@ -150,7 +150,7 @@ $$
 y(t)=e^{-t}.
 $$
 
-Ví dụ này cho thấy trong một số trường hợp, điều kiện đầu có thể làm triệt tiêu hoàn toàn thành phần thuần nhất.
+Ví dụ này cho thấy trong một số trường hợp, điều kiện đầu có thể làm triệt tiêu hòan toàn thành phần thuần nhất.
 
 ### Ví dụ 2: Hệ số biến thiên theo thời gian
 Giải phương trình
@@ -262,7 +262,7 @@ L\frac{di}{dt}+Ri=E_0.
 $$
 
 - Giả thiết và giới hạn: Bỏ qua điện dung ký sinh, điện trở không đổi theo nhiệt độ và nguồn áp lý tưởng.
-- Diễn giải: Nghiệm xuất hiện hằng số thời gian đặc trưng $$ \tau = L/R $$. Khi tỉ số này lớn, hệ có quán tính lớn hơn và đáp ứng chậm hơn.
+- Diễn giải: Nghiệm xuất hiện hằng số thời gian đặc trưng $$ \tau = L/R $$. Khi tỷ số này lớn, hệ có quán tính lớn hơn và đáp ứng chậm hơn.
 
 #### Khoản vay có trả góp đều
 - Bài toán: Một doanh nghiệp vay vốn chịu lãi liên tục và trả nợ với tốc độ đều theo thời gian.
@@ -332,7 +332,7 @@ Số hạng $$ 80 $$ là nhiệt độ cân bằng dài hạn, còn $$ -58e^{-0.
 
 ## Video tham khảo
 
-- Xem trước: [Phương trình vi phân Tuyến tính cấp 1 (Bài 13.2) &#124; Vi tích phân 2/Toán C](https://www.youtube.com/watch?v=m8BFHJQrLSM) — Nguyễn Văn Thùy, tiếng Việt. Bài giảng tiếng Việt về phương trình tuyến tính cấp một và nhân tử tích phân.
+- Xem trước: [Phương trình vi phân Tuyến tính cấp 1 (Bài 13-02) &#124; Vi tích phân 2/Toán C](https://www.youtube.com/watch?v=m8BFHJQrLSM) — Nguyễn Văn Thùy, tiếng Việt. Bài giảng tiếng Việt về phương trình tuyến tính cấp một và nhân tử tích phân.
 - [Linear Differential Equations & the Method of Integrating Factors](https://www.youtube.com/watch?v=2H6BZHlD_3g) — Dr. Trefor Bazett, tiếng Anh. Giải thích vì sao nhân tử $$ e^{\int p} $$ đưa phương trình tuyến tính về dạng đạo hàm của một tích.
 - [The Method of Integrating Factors for Linear 1st Order ODEs **full example**](https://www.youtube.com/watch?v=20x2dNVztlU) — Dr. Trefor Bazett, tiếng Anh. Trình bày trọn vẹn một ví dụ giải bằng nhân tử tích phân kèm điều kiện đầu.
 

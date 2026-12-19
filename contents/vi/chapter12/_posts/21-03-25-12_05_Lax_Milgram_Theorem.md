@@ -3,7 +3,7 @@ layout: post
 title: "Định Lý Lax-Milgram"
 chapter: '12'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter12
@@ -218,7 +218,7 @@ trên toàn bộ $$ H^1(0,1) $$ thay vì $$ H^1_0(0,1) $$. Với mọi hàm hằ
 
 ### 1. Ứng dụng thực tế
 
-#### Dẫn nhiệt trong môi trường không đồng nhất
+#### Dẫn nhiệt trong môi trường không thuần nhất
 - Bài toán: Khảo sát truyền nhiệt qua vật liệu có hệ số dẫn nhiệt thay đổi theo vị trí.
 - Mô hình: Tìm $$ u \in H_0^1(\Omega) $$ sao cho
 $$

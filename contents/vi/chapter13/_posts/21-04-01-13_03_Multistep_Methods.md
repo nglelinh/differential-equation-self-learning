@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Đa Bước"
 chapter: '13'
 order: 3
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13

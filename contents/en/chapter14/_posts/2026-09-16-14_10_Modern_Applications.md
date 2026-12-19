@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "14-10 Modern Applications: Neural Operators as Learned Symbols"
+title: "14-11 Modern Applications: Neural Operators as Learned Symbols"
 chapter: '14'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "11-10 Ứng dụng hiện đại: Neural operator cho bài elliptic"
+title: "11-11 Ứng dụng hiện đại: Neural operator cho bài elliptic"
 chapter: '11'
-order: 10
+order: 11
 owner: Course Team
 lang: vi
 categories:
@@ -50,7 +50,7 @@ Tĩnh điện và dòng chảy không nén được, không xoáy — vốn đã
 
 ### Giải thích: Tại sao FNO cắt bỏ tần số cao vẫn xấp xỉ cực tốt nghiệm phương trình Poisson?
 
-Xét phương trình Poisson tuần hoàn $$-\Delta u = f$$ trên miền $$[0, 2\pi]^2$$. Trong miền Fourier, đạo hàm trở thành phép nhân đại số:
+Xét phương trình Poisson tuần hòan $$-\Delta u = f$$ trên miền $$[0, 2\pi]^2$$. Trong miền Fourier, đạo hàm trở thành phép nhân đại số:
 $$|k|^2 \hat{u}(k) = \hat{f}(k) \implies \hat{u}(k) = \frac{\hat{f}(k)}{k_1^2 + k_2^2}.$$
 So sánh hai mode nguồn có cùng biên độ $$|\hat{f}(k)| = 1$$:
 - **Mode tần số thấp** $$k = (1, 0)$$: biên độ nghiệm là $$\vert \hat{u}(1, 0)\vert  = \frac{1}{1^2 + 0^2} = \mathbf{1{,}00}$$.

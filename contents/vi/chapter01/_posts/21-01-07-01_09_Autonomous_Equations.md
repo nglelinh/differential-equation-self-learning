@@ -63,7 +63,7 @@ Xét hai kịch bản khai thác $$h = 3$$ và $$h = 4$$:
 Hãy hình dung một hạt chuyển động trên một đường thẳng: tại mỗi vị trí, ta biết hạt đang bị đẩy sang phải hay sang trái. Những vị trí mà hạt đứng yên là các điểm cân bằng. Nếu các mũi tên hai bên đều hướng vào điểm cân bằng thì điểm đó ổn định; nếu hướng ra xa thì không ổn định.
 
 ### Cách nhìn hình ảnh
-Trên trục thẳng đứng biểu diễn biến trạng thái $$ y $$, chiều biến thiên của nghiệm phương trình $$ y'=f(y) $$ được xác định hoàn toàn bởi dấu của $$ f(y) $$:
+Trên trục thẳng đứng biểu diễn biến trạng thái $$ y $$, chiều biến thiên của nghiệm phương trình $$ y'=f(y) $$ được xác định hòan toàn bởi dấu của $$ f(y) $$:
 
 - Nếu $$ f(y)>0 $$, nghiệm tăng (mũi tên hướng lên).
 - Nếu $$ f(y)<0 $$, nghiệm giảm (mũi tên hướng xuống).
@@ -163,7 +163,7 @@ $$
 \frac{dy}{dt}=y(1-y)-h,
 $$
 
-trong đó $$ h>0 $$ là mức thu hoạch không đổi. Khi thay đổi tham số $$ h $$, số lượng và vị trí các điểm cân bằng có thể thay đổi (khi $$ h $$ vượt quá $$ 1/4 $$, hai điểm cân bằng biến mất hoàn toàn). Ví dụ này mở đầu trực quan cho khái niệm phân nhánh (bifurcation): một thay đổi nhỏ ở tham số có thể làm đổi hẳn cấu trúc định tính của hệ.
+trong đó $$ h>0 $$ là mức thu hoạch không đổi. Khi thay đổi tham số $$ h $$, số lượng và vị trí các điểm cân bằng có thể thay đổi (khi $$ h $$ vượt quá $$ 1/4 $$, hai điểm cân bằng biến mất hòan toàn). Ví dụ này mở đầu trực quan cho khái niệm phân nhánh (bifurcation): một thay đổi nhỏ ở tham số có thể làm đổi hẳn cấu trúc định tính của hệ.
 
 ## Câu hỏi khái niệm
 1. Vì sao chỉ cần dấu của $$ f(y) $$ là đủ xác định chiều chuyển động trên đường pha?

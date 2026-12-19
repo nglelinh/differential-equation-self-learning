@@ -19,7 +19,7 @@ Khi một loại virus mới xuất hiện trong thành phố 1 triệu dân, l�
 2. **Hệ phương trình $$\dot{S} = -\frac{\beta}{N}SI,\; \dot{I} = \frac{\beta}{N}SI - \gamma I,\; \dot{R} = \gamma I$$**:
    $$\beta$$ là tốc độ lây truyền trung bình/ngày; $$\gamma$$ là tốc độ hồi phục ($$1/\gamma$$ là thời gian nhiễm bệnh trung bình tính theo ngày).
 3. **Hệ số lây nhiễm cơ bản $$R_0 = \beta / \gamma$$**:
-   Số ca nhiễm thứ cấp trung bình do 1 ca bệnh gây ra trong quần thể hoàn toàn nhạy cảm ($$S_0 \approx N$$). Dịch bùng phát khi và chỉ khi $$\dot{I}(0) > 0 \iff R_0 \frac{S_0}{N} > 1$$!
+   Số ca nhiễm thứ cấp trung bình do 1 ca bệnh gây ra trong quần thể hòan toàn nhạy cảm ($$S_0 \approx N$$). Dịch bùng phát khi và chỉ khi $$\dot{I}(0) > 0 \iff R_0 \frac{S_0}{N} > 1$$!
 4. **Ngưỡng miễn dịch cộng đồng ($$p_c = 1 - 1/R_0$$)**:
    Nếu tiêm vaccine cho tỷ lệ $$p > 1 - 1/R_0$$ dân số để kéo $$S_0/N < 1/R_0$$, thì ngay lập tức $$\dot{I}(0) < 0$$—dịch tự tắt mà không cần tiêm 100% dân số!
 
@@ -146,7 +146,7 @@ Từ thời điểm này trở đi, số ca đang nhiễm suy giảm dần. Đâ
 
 ### Ví dụ 4: Giới hạn của mô hình
 
-Mô hình SIR cơ bản chưa xét đến thời kỳ ủ bệnh, cấu trúc độ tuổi, sự không đồng nhất trong tiếp xúc, khả năng tái nhiễm hay biến động sinh–tử. Tuy vậy, mục tiêu của mô hình không phải là thay thế mọi mô hình dịch tễ phức tạp, mà là cung cấp ngôn ngữ toán học nền tảng để phân tích cơ chế lây truyền.
+Mô hình SIR cơ bản chưa xét đến thời kỳ ủ bệnh, cấu trúc độ tuổi, sự không thuần nhất trong tiếp xúc, khả năng tái nhiễm hay biến động sinh–tử. Tuy vậy, mục tiêu của mô hình không phải là thay thế mọi mô hình dịch tễ phức tạp, mà là cung cấp ngôn ngữ toán học nền tảng để phân tích cơ chế lây truyền.
 
 ## Câu hỏi khái niệm
 

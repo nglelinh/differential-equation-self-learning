@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 08"
 chapter: '08'
 order: 9
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -21,7 +21,7 @@ Chuỗi Fourier là một trong những khái niệm trực quan đẹp nhất t
 
 ## Mục Đích Của Bài Hỗ Trợ
 
-Bài học này tập hợp toàn bộ hình minh họa của Chương 08 vào một không gian trực quan chung, giúp sinh viên liên kết liền mạch giữa lý thuyết Fourier và trực giác hình học. Thay vì xem từng hình rời rạc trong từng bài riêng lẻ, người học có thể quan sát trên cùng một trang các khái niệm chính: khai triển tuần hoàn, phổ hệ số, sự hội tụ, tính đối xứng, khai triển nửa khoảng, bảo toàn năng lượng theo định lý Parseval, các mode phức và bước chuyển từ chuỗi Fourier sang biến đổi Fourier.
+Bài học này tập hợp toàn bộ hình minh họa của Chương 08 vào một không gian trực quan chung, giúp sinh viên liên kết liền mạch giữa lý thuyết Fourier và trực giác hình học. Thay vì xem từng hình rời rạc trong từng bài riêng lẻ, người học có thể quan sát trên cùng một trang các khái niệm chính: khai triển tuần hòan, phổ hệ số, sự hội tụ, tính đối xứng, khai triển nửa khoảng, bảo toàn năng lượng theo định lý Parseval, các mode phức và bước chuyển từ chuỗi Fourier sang biến đổi Fourier.
 
 Bài hỗ trợ này không thay thế các bài học chính mà đóng vai trò như một không gian quan sát trực quan cho Chương 08. Nhiều ý tưởng của giải tích Fourier trở nên rõ ràng hơn khi đặt cạnh nhau đồ thị trong miền không gian, phổ trong miền tần số và các tổng riêng ở những bậc xấp xỉ khác nhau.
 
@@ -42,7 +42,7 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Khi kéo thanh trượt số hạng $$N$$ trong bộ minh họa sóng vuông $$f(x) = \pm 1$$:
 - Tại $$N = 1$$: biên độ đỉnh là $$\frac{4}{\pi} \approx 1{,}273$$ (sai số cực đại $$27{,}3\%$$).
 - Tại $$N = 9$$: gần $$x = 0^+$$ xuất hiện tai Gibbs cao $$\approx 1{,}18$$ (vọt lố $$\approx 9\%$$ của bước nhảy độ cao $2$).
-- Khi tăng lên $$N = 99$$: ở giữa khoảng $$(0{,}2, \pi - 0{,}2)$$ sóng phẳng gần như hoàn hảo ($$\pm 0{,}006$$), nhưng ngay sát $$x = 0^+$$ tai Gibbs vẫn giữ nguyên chiều cao $$\approx \mathbf{1{,}179}$$!
+- Khi tăng lên $$N = 99$$: ở giữa khoảng $$(0{,}2, \pi - 0{,}2)$$ sóng phẳng gần như hòan hảo ($$\pm 0{,}006$$), nhưng ngay sát $$x = 0^+$$ tai Gibbs vẫn giữ nguyên chiều cao $$\approx \mathbf{1{,}179}$$!
 
 ## Gallery Nhúng Trực Tiếp
 
@@ -61,7 +61,7 @@ Khi kéo thanh trượt số hạng $$N$$ trong bộ minh họa sóng vuông $$f
 
 ## Liên Kết Tới Các Bài Học Chính
 
-- [08.01 Hàm tuần hoàn và chuỗi Fourier]({{ site.baseurl }}/contents/vi/chapter08/08_01_Periodic_Functions_Fourier_Series/)
+- [08.01 Hàm tuần hòan và chuỗi Fourier]({{ site.baseurl }}/contents/vi/chapter08/08_01_Periodic_Functions_Fourier_Series/)
 - [08.02 Hệ số Fourier]({{ site.baseurl }}/contents/vi/chapter08/08_02_Fourier_Coefficients/)
 - [08.03 Hội tụ của chuỗi Fourier]({{ site.baseurl }}/contents/vi/chapter08/08_03_Convergence_Fourier_Series/)
 - [08.04 Hàm chẵn và hàm lẻ]({{ site.baseurl }}/contents/vi/chapter08/08_04_Even_Odd_Functions/)

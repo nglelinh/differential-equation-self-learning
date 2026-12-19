@@ -3,7 +3,7 @@ layout: post
 title: "Nghiệm Cơ Bản và Hàm Green"
 chapter: '09'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -61,7 +61,7 @@ Với $$y > 0$$ cố định, kiểm tra 3 điều kiện bắt buộc của Hà
 
 ### Cách nhìn trực quan
 
-Hãy hình dung việc chạm đầu mỏ hàn nóng vào đúng một điểm trên một thanh kim loại rất dài trong khoảng thời gian rất ngắn. Ban đầu nhiệt lượng tập trung gần như hoàn toàn tại điểm tiếp xúc, sau đó lan tỏa dần sang hai phía. Nghiệm cơ bản chính là biểu thức toán học mô tả quá trình lan tỏa này.
+Hãy hình dung việc chạm đầu mỏ hàn nóng vào đúng một điểm trên một thanh kim loại rất dài trong khoảng thời gian rất ngắn. Ban đầu nhiệt lượng tập trung gần như hòan toàn tại điểm tiếp xúc, sau đó lan tỏa dần sang hai phía. Nghiệm cơ bản chính là biểu thức toán học mô tả quá trình lan tỏa này.
 
 ### Cách nhìn hình ảnh
 
@@ -135,7 +135,7 @@ ta có
 
 $$ \int_{\mathbb R}\Phi(x,t)\,dx=1. $$
 
-Đẳng thức này khẳng định tổng nhiệt lượng của xung ban đầu được bảo toàn hoàn toàn trong quá trình khuếch tán.
+Đẳng thức này khẳng định tổng nhiệt lượng của xung ban đầu được bảo toàn hòan toàn trong quá trình khuếch tán.
 
 ### Ví dụ 2: Nghiệm từ điều kiện ban đầu
 

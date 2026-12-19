@@ -223,7 +223,7 @@ Xét bộ giảm chấn đơn giản
 $$ x''+4x'+3x=0,\qquad x(0)=1,\qquad x'(0)=0. $$
 Phương trình đặc trưng là $$ r^2+4r+3=0=(r+1)(r+3) $$, nên $$ x(t)=c_1e^{-t}+c_2e^{-3t} $$. Áp dụng điều kiện đầu, ta thu được
 $$ x(t)=\frac{3}{2}e^{-t}-\frac{1}{2}e^{-3t}. $$
-Nghiệm cho thấy hệ không dao động, và về dài hạn thành phần $$ e^{-t} $$ chi phối hoàn toàn. Đây là trực giác quan trọng khi phân tích đáp ứng quá độ trong kỹ thuật.
+Nghiệm cho thấy hệ không dao động, và về dài hạn thành phần $$ e^{-t} $$ chi phối hòan toàn. Đây là trực giác quan trọng khi phân tích đáp ứng quá độ trong kỹ thuật.
 
 ### 6. Phân tầng độ khó
 

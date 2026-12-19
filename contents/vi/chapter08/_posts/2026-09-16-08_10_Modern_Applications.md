@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "08-10 Ứng dụng hiện đại: Fourier neural operator"
+title: "08-11 Ứng dụng hiện đại: Fourier neural operator"
 chapter: '08'
-order: 10
+order: 11
 owner: Course Team
 lang: vi
 categories:
@@ -10,7 +10,7 @@ categories:
 lesson_type: optional
 ---
 
-Mạng tích chập CNN truyền thống chỉ nhìn thấy các điểm ảnh lân cận trong cửa sổ $$3 \times 3$$—và nếu huấn luyện trên lưới $$64 \times 64$$ thì khi đổi sang lưới $$256 \times 256$$, mạng vỡ hoàn toàn. **Fourier Neural Operator (FNO)** (Li et al., 2021) đã tạo nên cuộc cách mạng trong AI mô phỏng vật lý bằng đúng một định lý Chương 8: **tích chập toàn cục trong không gian chính là phép nhân từng điểm trong miền tần số Fourier**!
+Mạng tích chập CNN truyền thống chỉ nhìn thấy các điểm ảnh lân cận trong cửa sổ $$3 \times 3$$—và nếu huấn luyện trên lưới $$64 \times 64$$ thì khi đổi sang lưới $$256 \times 256$$, mạng vỡ hòan toàn. **Fourier Neural Operator (FNO)** (Li et al., 2021) đã tạo nên cuộc cách mạng trong AI mô phỏng vật lý bằng đúng một định lý Chương 8: **tích chập toàn cục trong không gian chính là phép nhân từng điểm trong miền tần số Fourier**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Fourier Neural Operator (FNO)
 
@@ -41,7 +41,7 @@ Sinh viên cần nắm chuỗi Fourier lượng giác và phức, phép mở r�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quy trình FFT → lọc trọng số mode thấp → iFFT giúp giải PDE bất biến lưới.
 
-Chuỗi Fourier biểu diễn một hàm tuần hoàn qua một tập rời rạc các họa âm. Một nhân tử Fourier (Fourier multiplier) tác động lên các họa âm đó theo quy tắc $$c_n\mapsto m_n c_n$$. Lý thuyết PDE cổ điển sử dụng cơ chế này thường xuyên: phép đạo hàm trở thành phép nhân với $$in$$, còn toán tử vi phân hệ số hằng tương ứng với một biểu tượng phổ (symbol). Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya, Stuart và Anandkumar (*Fourier Neural Operator for Parametric Partial Differential Equations*, ICLR 2021; [arXiv:2010.08895](https://arxiv.org/abs/2010.08895)) đã biến nhân tử đó thành tham số có thể học được. Mỗi lớp FNO thực hiện biến đổi Fourier, nhân một tensor phức huấn luyện được trên một dải mode tần số thấp, biến đổi ngược về miền không gian rồi cộng thêm thành phần phi tuyến cục bộ.
+Chuỗi Fourier biểu diễn một hàm tuần hòan qua một tập rời rạc các họa âm. Một nhân tử Fourier (Fourier multiplier) tác động lên các họa âm đó theo quy tắc $$c_n\mapsto m_n c_n$$. Lý thuyết PDE cổ điển sử dụng cơ chế này thường xuyên: phép đạo hàm trở thành phép nhân với $$in$$, còn toán tử vi phân hệ số hằng tương ứng với một biểu tượng phổ (symbol). Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya, Stuart và Anandkumar (*Fourier Neural Operator for Parametric Partial Differential Equations*, ICLR 2021; [arXiv:2010.08895](https://arxiv.org/abs/2010.08895)) đã biến nhân tử đó thành tham số có thể học được. Mỗi lớp FNO thực hiện biến đổi Fourier, nhân một tensor phức huấn luyện được trên một dải mode tần số thấp, biến đổi ngược về miền không gian rồi cộng thêm thành phần phi tuyến cục bộ.
 
 Công trình trên *JMLR* năm 2023 của Kovachki và cộng sự chứng minh rằng các mạng toán tử (neural operator) dạng này có thể xấp xỉ các ánh xạ liên tục giữa các không gian hàm, đồng thời dùng chung một bộ tham số trên nhiều độ phân giải lưới khác nhau. Pathak và cộng sự (*FourCastNet*, 2022; [arXiv:2202.11214](https://arxiv.org/abs/2202.11214)) sử dụng kiến trúc nền tảng kiểu FNO cho dự báo thời tiết toàn cầu. Li, Huang, Huang và Anandkumar (*Fourier Neural Operator with Learned Deformations*, *J. Comput. Phys.* 2023) mở rộng phương pháp cho các miền hình học không đều. Bonev, Kurth, Hundt, Kossaifi, Kashinath và Anandkumar (*Spherical Fourier Neural Operators*, ICML 2023) thay thế biến đổi FFT phẳng bằng hàm điều hòa cầu để giữ đúng cấu trúc giải tích Fourier trên mặt cầu.
 
@@ -60,7 +60,7 @@ Kiến thức của Chương 08 giúp đọc hiểu trực tiếp các công tr�
 
 ### Biểu tượng phổ học được
 
-Một nhân tử tuần hoàn vô hướng được xác định bởi dãy $$m_n$$. Trong lớp FNO, dãy này được thay bằng biểu tượng phổ dạng ma trận $$R_n$$ tác động lên vector kênh. Sinh viên đã quen với chuỗi phức $$u=\sum c_n e^{inx}$$ đã nắm rõ cả ánh xạ thuận và ngược. Điểm mới là các ma trận $$R_n$$ được huấn luyện từ các cặp hàm đầu vào–đầu ra, giúp lớp mạng xấp xỉ toàn bộ toán tử nghiệm thay vì chỉ một PDE tuyến tính riêng lẻ.
+Một nhân tử tuần hòan vô hướng được xác định bởi dãy $$m_n$$. Trong lớp FNO, dãy này được thay bằng biểu tượng phổ dạng ma trận $$R_n$$ tác động lên vector kênh. Sinh viên đã quen với chuỗi phức $$u=\sum c_n e^{inx}$$ đã nắm rõ cả ánh xạ thuận và ngược. Điểm mới là các ma trận $$R_n$$ được huấn luyện từ các cặp hàm đầu vào–đầu ra, giúp lớp mạng xấp xỉ toàn bộ toán tử nghiệm thay vì chỉ một PDE tuyến tính riêng lẻ.
 
 ### Định lý Parseval và năng lượng mode
 
@@ -112,7 +112,7 @@ Một lớp FNO vận hành theo đúng cấu trúc của đoạn mã trên, tro
 
 ## Ứng dụng
 
-FNO và các kiến trúc mở rộng được ứng dụng làm mô hình thay thế (surrogate model) cho phương trình Navier–Stokes, dòng chảy Darcy và mô phỏng thời tiết–khí hậu. FourCastNet (2022) cho thấy kiến trúc nền Fourier sau khi huấn luyện có thể tạo dự báo thời tiết toàn cầu hạn trung nhanh hơn nhiều bậc độ lớn so với các mô hình hoàn lưu chung (GCM) truyền thống. Spherical FNO (2023) mở rộng ý tưởng này theo đúng hình học cầu cho dữ liệu hành tinh. Trong kỹ thuật, các nhân tử Fourier học được còn được dùng để xây dựng bản sao số (digital twin) theo thời gian thực cho các hệ thống tuần hoàn hoặc đồng nhất thống kê.
+FNO và các kiến trúc mở rộng được ứng dụng làm mô hình thay thế (surrogate model) cho phương trình Navier–Stokes, dòng chảy Darcy và mô phỏng thời tiết–khí hậu. FourCastNet (2022) cho thấy kiến trúc nền Fourier sau khi huấn luyện có thể tạo dự báo thời tiết toàn cầu hạn trung nhanh hơn nhiều bậc độ lớn so với các mô hình hòan lưu chung (GCM) truyền thống. Spherical FNO (2023) mở rộng ý tưởng này theo đúng hình học cầu cho dữ liệu hành tinh. Trong kỹ thuật, các nhân tử Fourier học được còn được dùng để xây dựng bản sao số (digital twin) theo thời gian thực cho các hệ thống tuần hòan hoặc đồng nhất thống kê.
 
 Phép mở rộng chẵn và lẻ của chương cũng xuất hiện trong các cài đặt hiện đại: điều kiện biên trên đoạn hữu hạn thường được tích hợp bằng cách dùng biến đổi sin hoặc biến đổi cos rời rạc thay cho FFT phức đầy đủ, tương ứng trực tiếp với khai triển nửa khoảng.
 
@@ -138,7 +138,7 @@ Câu hỏi suy ngẫm: nếu biểu tượng phổ học được $$R_n$$ không
 
 4. **Thí nghiệm tính toán.** Cài đặt một lớp nhân tử Fourier tuyến tính đơn lẻ và huấn luyện ánh xạ $$u \mapsto u_{xx}$$ trên đường tròn. Vẽ đồ thị biểu tượng phổ học được và đối chiếu với $$-n^2$$.
 
-5. **Tìm hiểu mở rộng.** Đọc bài báo của Li và cộng sự (ICLR 2021) cùng FourCastNet (2022) hoặc Bonev và cộng sự (ICML 2023). Viết một trang phân tích xem yếu tố Fourier nào — tính tuần hoàn, hàm điều hòa cầu hay phép biến dạng học được — đóng vai trò quan trọng trong bài báo đó.
+5. **Tìm hiểu mở rộng.** Đọc bài báo của Li và cộng sự (ICLR 2021) cùng FourCastNet (2022) hoặc Bonev và cộng sự (ICML 2023). Viết một trang phân tích xem yếu tố Fourier nào — tính tuần hòan, hàm điều hòa cầu hay phép biến dạng học được — đóng vai trò quan trọng trong bài báo đó.
 
 ## Tài liệu
 

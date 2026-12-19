@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Sóng Trong Chiều Cao Hơn"
 chapter: '10'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -259,7 +259,7 @@ $$
 Với $$R = 1$$: $$u(0,y,0,t) = \dfrac{1 - (t-d)^2}{4d}$$ khi $$d - 1 < t < d + 1$$ và bằng $$0$$ ngoài khoảng đó. Nếu $$P$$ nằm trong quả cầu ($$d < R$$) thì thêm giai đoạn đầu $$0 < t \le R - d$$, khi cả mặt cầu $$S(P,t)$$ nằm trong $$B$$: diện tích là $$4\pi t^2$$ và $$u = t$$. Hai công thức khớp nhau tại $$t = R - d$$ vì $$\dfrac{R^2 - (R-2d)^2}{4d} = R - d$$.
 
 <div class="textbook-statement" markdown="1">
-**Đọc kết quả.** Với $$d > R$$, tại $$P$$ sóng bắt đầu tới lúc $$t = d - R$$ (mặt đầu chạm điểm gần nhất của $$B$$), đạt cực đại $$\dfrac{R^2}{4d}$$ lúc $$t = d$$, và **tắt hẳn** từ $$t = d + R$$ (mặt đuôi rời điểm xa nhất của $$B$$) — đúng **nguyên lý Huygens mạnh** trong 3D. Nguồn $$F$$ lẻ theo $$x$$ hoàn toàn "vô hình" trên mặt phẳng đối xứng $$x = 0$$. Vì $$\chi_B$$ không liên tục, $$u$$ ở đây là nghiệm suy rộng; công thức trên vẫn là giới hạn của các nghiệm cổ điển với dữ liệu trơn xấp xỉ $$\chi_B$$. Với vận tốc truyền $$c$$ tổng quát, thay $$t$$ bằng $$ct$$ trong công thức diện tích và nhận được $$u = \dfrac{R^2 - (ct-d)^2}{4cd}$$.
+**Đọc kết quả.** Với $$d > R$$, tại $$P$$ sóng bắt đầu tới lúc $$t = d - R$$ (mặt đầu chạm điểm gần nhất của $$B$$), đạt cực đại $$\dfrac{R^2}{4d}$$ lúc $$t = d$$, và **tắt hẳn** từ $$t = d + R$$ (mặt đuôi rời điểm xa nhất của $$B$$) — đúng **nguyên lý Huygens mạnh** trong 3D. Nguồn $$F$$ lẻ theo $$x$$ hòan toàn "vô hình" trên mặt phẳng đối xứng $$x = 0$$. Vì $$\chi_B$$ không liên tục, $$u$$ ở đây là nghiệm suy rộng; công thức trên vẫn là giới hạn của các nghiệm cổ điển với dữ liệu trơn xấp xỉ $$\chi_B$$. Với vận tốc truyền $$c$$ tổng quát, thay $$t$$ bằng $$ct$$ trong công thức diện tích và nhận được $$u = \dfrac{R^2 - (ct-d)^2}{4cd}$$.
 </div>
 
 ## Câu hỏi khái niệm

@@ -3,7 +3,7 @@ layout: post
 title: "Ứng Dụng: Tính Chính Quy Elliptic"
 chapter: '14'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter14
@@ -95,7 +95,7 @@ Sai. Độ trơn của nghiệm vẫn phụ thuộc vào độ trơn của vế 
 
 Không đúng. Ưu điểm của khuôn khổ ΨDO là cung cấp cùng một cơ chế chứng minh cho cả họ rộng các toán tử elliptic.
 
-### “Cách tiếp cận bằng parametrix thay thế hoàn toàn phương pháp cổ điển”
+### “Cách tiếp cận bằng parametrix thay thế hòan toàn phương pháp cổ điển”
 
 Không hẳn. Các phương pháp cổ điển vẫn rất cần thiết, nhất là với hệ số không trơn hoặc miền có biên phức tạp, còn phép tính giả vi phân cung cấp một khung lý thuyết thống nhất và khái quát hơn.
 

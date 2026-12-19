@@ -3,7 +3,7 @@ layout: post
 title: "Lý Thuyết Sobolev"
 chapter: '12'
 order: 10
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter12
@@ -56,7 +56,7 @@ Hãy xem cùng một không gian $$H^1 = W^{1,2}$$ thay đổi mạnh mẽ ra sa
 3. **Chiều $$n = 3$$ ($$p = 2 < n = 3$$, chế độ dưới tới hạn)**:
    Tính số mũ Sobolev $2^*$:
    $$2^* = \frac{n p}{n - p} = \frac{3 \times 2}{3 - 2} = \mathbf{6} \implies H^1(\mathbb{R}^3) \hookrightarrow L^6(\mathbb{R}^3)!$$
-   Nhờ vậy, các số hạng phi tuyến bậc 3 hay bậc 5 (như $$|u|^4 u$$ trong phương trình Schrödinger phi tuyến 3D) vẫn kiểm soát được hoàn toàn bằng chuẩn $$H^1$$!
+   Nhờ vậy, các số hạng phi tuyến bậc 3 hay bậc 5 (như $$|u|^4 u$$ trong phương trình Schrödinger phi tuyến 3D) vẫn kiểm soát được hòan toàn bằng chuẩn $$H^1$$!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -179,7 +179,7 @@ $$
 \lVert u\rVert_{L^2(0,1)}\le C\lVert u'\rVert_{L^2(0,1)}.
 $$
 
-Ý nghĩa chính ở đây là khi hàm bị ghim bằng 0 tại hai đầu mút, độ lớn bên trong hoàn toàn bị khống chế bởi đạo hàm.
+Ý nghĩa chính ở đây là khi hàm bị ghim bằng 0 tại hai đầu mút, độ lớn bên trong hòan toàn bị khống chế bởi đạo hàm.
 
 ### Ví dụ 3: Vì sao bị chặn trong $$ L^2 $$ chưa đủ cho tính compact
 
@@ -265,7 +265,7 @@ Lý thuyết Sobolev cho thấy việc kiểm soát đạo hàm yếu không ch�
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Nếu Chương 12 mở đầu bằng không gian $$ L^p $$ và đạo hàm yếu, thì lý thuyết Sobolev là hệ thống hoàn chỉnh kết nối các công cụ đó lại. Một sai sót phổ biến là bỏ qua vai trò của số chiều không gian: cùng một chỉ số Sobolev nhưng hệ quả định tính có thể thay đổi đáng kể khi số chiều thay đổi.
+Nếu Chương 12 mở đầu bằng không gian $$ L^p $$ và đạo hàm yếu, thì lý thuyết Sobolev là hệ thống hòan chỉnh kết nối các công cụ đó lại. Một sai sót phổ biến là bỏ qua vai trò của số chiều không gian: cùng một chỉ số Sobolev nhưng hệ quả định tính có thể thay đổi đáng kể khi số chiều thay đổi.
 
 ### 3. Trực quan hóa bằng Python
 

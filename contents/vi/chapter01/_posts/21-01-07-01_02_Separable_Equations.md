@@ -95,7 +95,7 @@ Trong thực hành, cần luôn kiểm tra ba câu hỏi: phương trình có th
 ## Những ngộ nhận thường gặp
 - "Cứ thấy cả $$ y $$ và $$ t $$ là có thể chuyển hết về hai vế." Sai. Chỉ thực hiện được khi vế phải phân tích thành tích $$ g(t)h(y) $$.
 - "Chia cho $$ h(y) $$ rồi tích phân là đủ." Chưa đủ. Cần kiểm tra riêng các nghiệm $$ h(y)=0 $$ để tránh bỏ sót nghiệm cân bằng.
-- "Giải xong bắt buộc phải cô lập được $$ y(t) $$." Sai. Trong nhiều bài toán, nghiệm ở dạng ẩn là hoàn toàn hợp lệ và đầy đủ.
+- "Giải xong bắt buộc phải cô lập được $$ y(t) $$." Sai. Trong nhiều bài toán, nghiệm ở dạng ẩn là hòan toàn hợp lệ và đầy đủ.
 - "Điều kiện đầu chỉ dùng ở bước cuối để tìm hằng số $$ C $$." Chưa đủ. Điều kiện đầu còn quyết định đúng nhánh nghiệm (khi bỏ dấu giá trị tuyệt đối hoặc khai căn) và xác định khoảng tồn tại của nghiệm.
 
 ## Tiến trình học tập đề xuất
@@ -187,7 +187,7 @@ $$
 y+\frac{y^3}{3}=\frac{t^2}{2}.
 $$
 
-Ta không cần giải công thức bậc ba để cô lập $$ y $$ mới coi là hoàn chỉnh; hệ thức ẩn này xác định duy nhất một hàm $$ y(t) $$ trên toàn $$ \mathbb{R} $$ (vì vế trái đồng biến chặt theo $$ y $$).
+Ta không cần giải công thức bậc ba để cô lập $$ y $$ mới coi là hòan chỉnh; hệ thức ẩn này xác định duy nhất một hàm $$ y(t) $$ trên toàn $$ \mathbb{R} $$ (vì vế trái đồng biến chặt theo $$ y $$).
 
 ## Câu hỏi khái niệm
 1. Vì sao phải kiểm tra các nghiệm cân bằng trước khi chia hai vế cho $$ h(y) $$?

@@ -52,7 +52,7 @@ Giả sử máy CT góc hạn chế chỉ chiếu tia X theo các phương tạo
 1. **Điều kiện nhìn thấy vi cục bộ (Định lý Quinto)**: Một bờ cạnh có vector pháp tuyến $$\xi$$ chỉ hiện rõ nét nếu có ít nhất một tia X song song với bờ cạnh (tức $$\theta_{\text{tia}} \perp \xi$$).
 2. **Kiểm tra hai bờ cạnh cụ thể**:
    - **Bờ cạnh nằm ngang** (chạy dọc $$Ox$$, góc $$0^\circ \in [-60^\circ, 60^\circ]$$): có tia X chạy dọc theo đúng bờ cạnh $$\implies$$ **NHÌN THẤY RÕ NÉT**!
-   - **Bờ cạnh thẳng đứng** (chạy dọc $$Oy$$, góc $$90^\circ \notin [-60^\circ, 60^\circ]$$): không có bất kỳ tia X nào đi tiếp tuyến với bờ cạnh $$\implies$$ **BỊ MÙ (nhòe mờ hoàn toàn trong FBP)**!
+   - **Bờ cạnh thẳng đứng** (chạy dọc $$Oy$$, góc $$90^\circ \notin [-60^\circ, 60^\circ]$$): không có bất kỳ tia X nào đi tiếp tuyến với bờ cạnh $$\implies$$ **BỊ MÙ (nhòe mờ hòan toàn trong FBP)**!
 3. **Ý nghĩa ứng dụng**: Đây chính là lý do prior vi cục bộ được thiết kế tập trung vào việc nội suy các hướng sóng bị thiếu quanh $$90^\circ$$ mà giữ nguyên dữ liệu đo ở vùng $$[-60^\circ, 60^\circ]$$!
 ## Khái niệm quan trọng
 

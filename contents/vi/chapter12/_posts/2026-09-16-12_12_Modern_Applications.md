@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "12-12 Ứng dụng hiện đại: Học toán tử trong không gian Sobolev"
+title: "12-13 Ứng dụng hiện đại: Học toán tử trong không gian Sobolev"
 chapter: '12'
-order: 12
+order: 13
 owner: Course Team
 lang: vi
 categories:
@@ -45,7 +45,7 @@ Mạng nơ-ron trên lưới chỉ là ánh xạ giữa các không gian hữu h
 
 Lanthaler, Mishra và Karniadakis (*Error estimates for DeepONets*, *Transactions of Mathematics and Its Applications*, 2022) đưa ra các ước lượng tốc độ sai số định lượng theo kích thước mạng trunk và branch trong chuẩn vô hạn chiều. De Hoop, Kovachki, Nelsen và Stuart (*Convergence rates for learning linear operators from noisy data*, *SIAM/ASA JUQ*, 2023; [arXiv:2108.12515](https://arxiv.org/abs/2108.12515)) khảo sát trường hợp tuyến tính như bài toán ngược thống kê trên không gian Hilbert. Tài liệu tổng quan năm 2023 của Boullé và Townsend hệ thống hóa các kết quả này theo ngôn ngữ giải tích.
 
-Chương 12 chính là nền tảng mà các công trình đó sử dụng. Khái niệm đạo hàm yếu cho thấy một mô hình có thể hội tụ trong $$L^2$$ nhưng gradient vẫn sai lệch hoàn toàn. Định lý Lax–Milgram khẳng định toán tử nghiệm thực bị chặn từ $$H^{-1}$$ vào $$H^1_0$$; do đó một toán tử học được chỉ bị chặn trên không gian vector nút $$\ell^2$$ thực chất đang trả lời một câu hỏi khác.
+Chương 12 chính là nền tảng mà các công trình đó sử dụng. Khái niệm đạo hàm yếu cho thấy một mô hình có thể hội tụ trong $$L^2$$ nhưng gradient vẫn sai lệch hòan toàn. Định lý Lax–Milgram khẳng định toán tử nghiệm thực bị chặn từ $$H^{-1}$$ vào $$H^1_0$$; do đó một toán tử học được chỉ bị chặn trên không gian vector nút $$\ell^2$$ thực chất đang trả lời một câu hỏi khác.
 
 
 ### Giải thích: Một nhiễu nhỏ $$1\%$$ trong $$L^2$$ có thể phá nát đạo hàm trong $$H^1$$ như thế nào?

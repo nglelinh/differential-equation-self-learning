@@ -3,7 +3,7 @@ layout: post
 title: "Giới Thiệu Giải Tích Bán Cổ Điển"
 chapter: '15'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -84,9 +84,9 @@ Ta khảo sát các họ toán tử phụ thuộc tham số nhỏ $$ h $$, tiêu
 
 Không đúng. Trong giải tích toán học, đây còn là công cụ nền tảng cho các bài toán tần số cao và bước sóng ngắn.
 
-### “Khi $$ h\to 0 $$ thì sóng biến mất hoàn toàn, chỉ còn hạt”
+### “Khi $$ h\to 0 $$ thì sóng biến mất hòan toàn, chỉ còn hạt”
 
-Không hoàn toàn. Bản chất sóng vẫn tồn tại, nhưng cấu trúc định xứ và lan truyền của sóng phản ánh chặt chẽ động lực học cổ điển.
+Không hòan toàn. Bản chất sóng vẫn tồn tại, nhưng cấu trúc định xứ và lan truyền của sóng phản ánh chặt chẽ động lực học cổ điển.
 
 ### “Giải tích bán cổ điển chỉ là phép đổi ký hiệu”
 
@@ -226,7 +226,7 @@ Phương trình sóng Maxwell
 $$
 \frac{\partial^2 \mathbf{E}}{\partial t^2} = c^2 \Delta \mathbf{E}
 $$
-trong môi trường có chiết suất biến thiên $$ n(x) $$ chứa tham số nhỏ tự nhiên là tỉ số $$ \lambda/L $$ (bước sóng chia cho kích thước đặc trưng). Khi $$ \lambda/L \to 0 $$, sóng điện từ tập trung dọc theo các tia sáng — chính là đường song đặc trưng của phương trình eikonal:
+trong môi trường có chiết suất biến thiên $$ n(x) $$ chứa tham số nhỏ tự nhiên là tỷ số $$ \lambda/L $$ (bước sóng chia cho kích thước đặc trưng). Khi $$ \lambda/L \to 0 $$, sóng điện từ tập trung dọc theo các tia sáng — chính là đường song đặc trưng của phương trình eikonal:
 $$ \lvert \nabla S\rvert^2 = n(x)^2. $$
 Đây là nền tảng của quang học hình học, từ thiết kế kính thiên văn không gian đến kỹ thuật quang khắc (lithography) trong chế tạo vi mạch.
 
@@ -236,7 +236,7 @@ Trong thăm dò địa chấn, sóng tần số cao (chu kỳ $$ T $$ rất nh�
 
 ### 4. Vật lý laser và quang học lượng tử
 
-Trong buồng cộng hưởng laser, các mode dao động là trị riêng của toán tử Maxwell. Giải tích bán cổ điển dự đoán phân bố tần số mode thông qua các quỹ đạo ánh sáng tuần hoàn trong buồng, làm cơ sở cho laser Fabry–Pérot và nhiều hệ quang học hiện đại.
+Trong buồng cộng hưởng laser, các mode dao động là trị riêng của toán tử Maxwell. Giải tích bán cổ điển dự đoán phân bố tần số mode thông qua các quỹ đạo ánh sáng tuần hòan trong buồng, làm cơ sở cho laser Fabry–Pérot và nhiều hệ quang học hiện đại.
 
 ---
 
@@ -414,7 +414,7 @@ plt.show()
 **Thông điệp chính:** Khi bước sóng rất ngắn, sóng hành xử gần như hạt cổ điển, và giải tích bán cổ điển định lượng chính xác quá trình chuyển tiếp này.
 
 **Điều cần nhớ:**
-- Tham số $$ h $$ đo tỉ số giữa bước sóng và thang kích thước đặc trưng của bài toán.
+- Tham số $$ h $$ đo tỷ số giữa bước sóng và thang kích thước đặc trưng của bài toán.
 - Dạng nghiệm thử WKB: $$ \psi_h \approx A(x) e^{iS(x)/h} $$ gồm pha dao động nhanh và biên độ biến thiên chậm.
 - Ký hiệu bán cổ điển $$ p(x,\xi) = \lvert \xi\rvert^2 + V(x) $$ chính là hàm Hamilton cổ điển.
 - Quỹ đạo cổ điển hiện ra như đường đi của tâm gói sóng khi $$ h \to 0 $$.
@@ -452,9 +452,9 @@ nghĩa là toán tử tiến hóa lượng tử làm biến đổi đại lượ
 |---|---|
 | Phương pháp WKB (Ch. 6) | Dạng nghiệm thử WKB là trường hợp riêng của giải tích bán cổ điển |
 | Phương trình Hamilton–Jacobi | Hàm pha WKB thỏa phương trình Hamilton–Jacobi |
-| FIO (Bài 15.03) | Toán tử tiến hóa bán cổ điển là một FIO |
-| Tiệm cận phổ (Bài 15.05) | Trị riêng năng lượng cao tương ứng với tham số bán cổ điển nhỏ |
-| Cơ học lượng tử (Bài 15.07) | Nguyên lý tương ứng được phát biểu chặt chẽ qua định lý Egorov |
+| FIO (Bài 15-03) | Toán tử tiến hóa bán cổ điển là một FIO |
+| Tiệm cận phổ (Bài 15-05) | Trị riêng năng lượng cao tương ứng với tham số bán cổ điển nhỏ |
+| Cơ học lượng tử (Bài 15-07) | Nguyên lý tương ứng được phát biểu chặt chẽ qua định lý Egorov |
 
 > Xem toàn bộ minh họa tương tác của chương tại: [Bộ Minh họa tương tác Chương 15]({{ site.baseurl }}/contents/vi/chapter15/15_10_Interactive_Gallery/)
 

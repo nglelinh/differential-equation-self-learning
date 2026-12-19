@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "10-10 Ứng dụng hiện đại: Lan truyền sóng nơ-ron và ảnh địa chấn"
+title: "10-11 Ứng dụng hiện đại: Lan truyền sóng nơ-ron và ảnh địa chấn"
 chapter: '10'
-order: 10
+order: 11
 owner: Course Team
 lang: vi
 categories:

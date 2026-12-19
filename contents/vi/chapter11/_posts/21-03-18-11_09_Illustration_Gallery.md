@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 11"
 chapter: '11'
 order: 9
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -49,7 +49,7 @@ $$\frac{u_{i+1,j} + u_{i-1,j} + u_{i,j+1} + u_{i,j-1} - 4u_{i,j}}{h^2} = 0 \iff 
 Giả sử một nút lưới bên trong có 4 nút lân cận mang nhiệt độ lần lượt là $$10^\circ\text{C}$$, $$20^\circ\text{C}$$, $$30^\circ\text{C}$$ và $$60^\circ\text{C}$$:
 - Nhiệt độ cân bằng tại nút giữa bắt buộc là:
   $$u_{i,j} = \frac{10 + 20 + 30 + 60}{4} = \mathbf{30^\circ\text{C}}.$$
-- Nhận xét ngay: $$10 < \mathbf{30} < 60$$! Chính quy tắc trung bình 4 lân cận giản dị này giải thích hoàn hảo vì sao không một nút bên trong nào có thể nóng hơn tất cả lân cận của nó!
+- Nhận xét ngay: $$10 < \mathbf{30} < 60$$! Chính quy tắc trung bình 4 lân cận giản dị này giải thích hòan hảo vì sao không một nút bên trong nào có thể nóng hơn tất cả lân cận của nó!
 ## Gallery Nhúng Trực Tiếp
 
 {% include interactive-frame.html

@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Trong thế giới thực, một cây cầu chịu gió thổi tuần hoàn hay một mạch điện cắm vào nguồn xoay chiều $$g(t)$$ đều là **phương trình không thuần nhất** $$ay'' + by' + cy = g(t)$$. Nếu vế phải $$g(t)$$ thuộc "câu lạc bộ khép kín dưới phép đạo hàm"—gồm đa thức, hàm mũ, $$\sin/\cos$$ và tích của chúng—thì **phương pháp Hệ số bất định** cho phép ta đoán chính xác hình dáng của nghiệm riêng $$y_p$$ rồi giải một hệ đại số tuyến tính nhỏ để tìm hệ số!
+Trong thế giới thực, một cây cầu chịu gió thổi tuần hòan hay một mạch điện cắm vào nguồn xoay chiều $$g(t)$$ đều là **phương trình không thuần nhất** $$ay'' + by' + cy = g(t)$$. Nếu vế phải $$g(t)$$ thuộc "câu lạc bộ khép kín dưới phép đạo hàm"—gồm đa thức, hàm mũ, $$\sin/\cos$$ và tích của chúng—thì **phương pháp Hệ số bất định** cho phép ta đoán chính xác hình dáng của nghiệm riêng $$y_p$$ rồi giải một hệ đại số tuyến tính nhỏ để tìm hệ số!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Hệ số Bất định
 
@@ -132,7 +132,7 @@ $$ y(t)=c_1\cos 2t+c_2\sin 2t+\frac{1}{3}\cos t. $$
 3. Về mặt vật lý, hiện tượng cộng hưởng đại số tương ứng với điều gì?
 
 ## Bài toán ứng dụng
-1. Một hệ cơ học chịu tác động của lực tuần hoàn. Hãy giải thích vì sao vế phải lượng giác dẫn đến nghiệm riêng lượng giác.
+1. Một hệ cơ học chịu tác động của lực tuần hòan. Hãy giải thích vì sao vế phải lượng giác dẫn đến nghiệm riêng lượng giác.
 2. Một mạch điện nhận tín hiệu tăng theo hàm mũ. Hãy giải thích vì sao đáp ứng cưỡng bức thường thuộc cùng họ hàm.
 3. Một hệ rung được kích thích đúng theo chế độ dao động tự nhiên. Hãy phân tích vì sao nghiệm xuất hiện số hạng nhân thêm $$ t $$.
 
@@ -157,7 +157,7 @@ Phương pháp hệ số bất định áp dụng khi vế phải thuộc họ h
 ### 1. Ứng dụng thực tế
 
 #### Dao động cưỡng bức trong cơ học
-- Bài toán: Một hệ lò xo chịu tác động của ngoại lực tuần hoàn hoặc không đổi.
+- Bài toán: Một hệ lò xo chịu tác động của ngoại lực tuần hòan hoặc không đổi.
 - Mô hình: $$ m x''+c x'+k x=F_0\cos \omega t $$ hoặc $$ m x''+c x'+k x=P_0 $$.
 - Giả thiết và giới hạn: Hệ số hằng và hàm ngoại lực thuộc họ đóng dưới phép đạo hàm.
 - Diễn giải: Nghiệm riêng được chọn cùng họ với ngoại lực, trừ trường hợp cộng hưởng cần nhân thêm lũy thừa của $$ t $$.

@@ -10,7 +10,7 @@ categories:
 lesson_type: optional
 ---
 
-Năm 1961, nhà khí tượng học Edward Lorenz nhập lại một con số vào mô hình dự báo thời tiết đơn giản chỉ có **3 phương trình vi phân xác định**—làm tròn `0.506127` thành `0.506`—và sửng sốt thấy sau vài tuần mô phỏng, thời tiết rẽ sang một trạng thái hoàn toàn trái ngược! Phát hiện ấy khai sinh **Lý thuyết Hỗn loạn (Chaos Theory)**: một hệ hoàn toàn xác định (không hề có nhiễu ngẫu nhiên) vẫn có thể bất khả dự báo trong dài hạn!
+Năm 1961, nhà khí tượng học Edward Lorenz nhập lại một con số vào mô hình dự báo thời tiết đơn giản chỉ có **3 phương trình vi phân xác định**—làm tròn `0.506127` thành `0.506`—và sửng sốt thấy sau vài tuần mô phỏng, thời tiết rẽ sang một trạng thái hòan toàn trái ngược! Phát hiện ấy khai sinh **Lý thuyết Hỗn loạn (Chaos Theory)**: một hệ hòan toàn xác định (không hề có nhiễu ngẫu nhiên) vẫn có thể bất khả dự báo trong dài hạn!
 
 ## Kiến thức cần nhớ: Bốn đặc trưng định nghĩa Hỗn loạn Xác định
 
@@ -25,7 +25,7 @@ Năm 1961, nhà khí tượng học Edward Lorenz nhập lại một con số v�
 
 ## Mục tiêu
 
-Bài học này giới thiệu khái niệm hỗn loạn tất định, giúp sinh viên phân biệt hỗn loạn với ngẫu nhiên, hiểu cơ chế phụ thuộc nhạy vào điều kiện đầu và nhận thấy vì sao một hệ phi tuyến hoàn toàn xác định vẫn có thể không dự báo được trong dài hạn.
+Bài học này giới thiệu khái niệm hỗn loạn tất định, giúp sinh viên phân biệt hỗn loạn với ngẫu nhiên, hiểu cơ chế phụ thuộc nhạy vào điều kiện đầu và nhận thấy vì sao một hệ phi tuyến hòan toàn xác định vẫn có thể không dự báo được trong dài hạn.
 
 ## Kiến thức nền
 
@@ -41,7 +41,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Cấu trúc hỗn loạn và độ nhạy điều kiện đầu]({{ site.imgurl }}/chapter_img/chapter05/09_introduction_chaos.svg)
 
-Trong đời sống hằng ngày, từ "hỗn loạn" thường bị đồng nhất với sự ngẫu nhiên hoàn toàn và không theo quy luật nào. Tuy nhiên, trong động lực học, hỗn loạn mang ý nghĩa khác hẳn: hệ hoàn toàn tuân theo các phương trình tất định, không hề có yếu tố ngẫu nhiên, nhưng vẫn rất khó dự báo dài hạn do độ nhạy rất lớn đối với sai số ở điều kiện đầu.
+Trong đời sống hằng ngày, từ "hỗn loạn" thường bị đồng nhất với sự ngẫu nhiên hòan toàn và không theo quy luật nào. Tuy nhiên, trong động lực học, hỗn loạn mang ý nghĩa khác hẳn: hệ hòan toàn tuân theo các phương trình tất định, không hề có yếu tố ngẫu nhiên, nhưng vẫn rất khó dự báo dài hạn do độ nhạy rất lớn đối với sai số ở điều kiện đầu.
 
 Bài học này mang lại một nhận thức quan trọng cho toàn khóa học: sở hữu một mô hình toán học chính xác và tất định không đồng nghĩa với khả năng dự báo vô hạn trong tương lai. Động lực học phi tuyến có thể khuếch đại những sai lệch ban đầu cực nhỏ đến mức dự báo dài hạn mất ý nghĩa thực tiễn.
 
@@ -81,16 +81,16 @@ $$ \dot{z}=xy-bz. $$
 
 ## Những ngộ nhận thường gặp
 
-- "Hỗn loạn có nghĩa là hoàn toàn ngẫu nhiên." Sai. Hệ hỗn loạn vẫn tuân theo phương trình tất định.
+- "Hỗn loạn có nghĩa là hòan toàn ngẫu nhiên." Sai. Hệ hỗn loạn vẫn tuân theo phương trình tất định.
 - "Hệ hỗn loạn không có bất kỳ quy luật nào." Sai. Hệ vẫn có cấu trúc hình học toàn cục rõ nét, chẳng hạn tập hút lạ (strange attractor).
-- "Không dự báo được dài hạn chứng tỏ mô hình bị sai." Không nhất thiết. Mô hình có thể hoàn toàn đúng nhưng quá nhạy với sai số đo ở điều kiện đầu.
+- "Không dự báo được dài hạn chứng tỏ mô hình bị sai." Không nhất thiết. Mô hình có thể hòan toàn đúng nhưng quá nhạy với sai số đo ở điều kiện đầu.
 - "Mọi hệ phi tuyến đều hỗn loạn." Sai. Hỗn loạn chỉ xuất hiện trong những điều kiện nhất định, không phải tính chất mặc định của mọi hệ phi tuyến.
 
 ## Tiến trình học tập đề xuất
 
 ### Bước 1: Phân biệt tính tất định và khả năng dự báo
 
-Làm rõ vì sao hai khái niệm này không đồng nhất với nhau.
+Làm rõ vì sao hai khái niệm này không thuần nhất với nhau.
 
 ### Bước 2: Hiểu sự phụ thuộc nhạy vào điều kiện đầu
 
@@ -126,7 +126,7 @@ Sai lệch đã tăng lên rất lớn so với ban đầu. Ví dụ này cho th
 
 Với bộ tham số kinh điển
 $$ \sigma=10,\qquad r=28,\qquad b=\frac{8}{3}, $$
-các quỹ đạo của hệ Lorenz bị hút vào một cấu trúc hình cánh bướm không tuần hoàn. Đây là ví dụ mẫu mực để giới thiệu khái niệm tập hút lạ.
+các quỹ đạo của hệ Lorenz bị hút vào một cấu trúc hình cánh bướm không tuần hòan. Đây là ví dụ mẫu mực để giới thiệu khái niệm tập hút lạ.
 
 ### Ví dụ 3: Hỗn loạn không phải ngẫu nhiên
 
@@ -144,13 +144,13 @@ Khí quyển được mô tả bằng các phương trình vật lý tất đị
 
 ## Bài toán ứng dụng
 
-1. Trong khí tượng học, vì sao việc nâng cao độ chính xác của dữ liệu đo ban đầu rất có ích nhưng vẫn không thể loại bỏ hoàn toàn giới hạn dự báo?
+1. Trong khí tượng học, vì sao việc nâng cao độ chính xác của dữ liệu đo ban đầu rất có ích nhưng vẫn không thể loại bỏ hòan toàn giới hạn dự báo?
 2. Một hệ sinh học có tương tác phi tuyến mạnh. Hãy giải thích vì sao một mô hình tất định vẫn có thể sinh ra dữ liệu thực nghiệm trông khó đoán.
 3. Trong kỹ thuật, vì sao việc phát hiện sớm độ nhạy với điều kiện đầu đôi khi quan trọng hơn việc tìm nghiệm tường minh?
 
 ## Chiến lược giảng dạy tương tác
 
-- Mở đầu bằng câu hỏi: một hệ hoàn toàn xác định có thể không dự báo được dài hạn hay không?
+- Mở đầu bằng câu hỏi: một hệ hòan toàn xác định có thể không dự báo được dài hạn hay không?
 - Yêu cầu sinh viên so sánh bằng lời giữa hỗn loạn tất định và nhiễu ngẫu nhiên.
 - Sử dụng hình ảnh tập hút Lorenz để thảo luận về sự tồn tại của cấu trúc trật tự bên trong hỗn loạn.
 - Khuyến khích sinh viên diễn đạt mối liên hệ giữa sai số đo và chân trời dự báo bằng ngôn ngữ thường ngày trước khi đưa vào công thức số mũ Lyapunov.
@@ -185,14 +185,14 @@ $$
 - Diễn giải: Quỹ đạo nằm gọn trên một cấu trúc hình học giới hạn nhưng sai số đầu nhỏ bị khuếch đại rất nhanh.
 
 #### Mạch điện và dao động phi tuyến
-- Bài toán: Một hệ kỹ thuật tất định vẫn có thể tạo ra tín hiệu phức tạp, không tuần hoàn và khó dự báo.
+- Bài toán: Một hệ kỹ thuật tất định vẫn có thể tạo ra tín hiệu phức tạp, không tuần hòan và khó dự báo.
 - Mô hình: Các bộ dao động phi tuyến chịu lực cưỡng bức hoặc mạch điện tử công suất có thể biểu hiện động học hỗn loạn.
 - Giả thiết và giới hạn: Hệ thực tế còn chịu ảnh hưởng của nhiễu và các đặc tính phần cứng.
 - Diễn giải: Tính phức tạp của tín hiệu không nhất thiết đến từ nhiễu ngẫu nhiên mà có thể xuất phát từ độ nhạy với điều kiện đầu.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Hỗn loạn tất định cho thấy việc biết chính xác phương trình không đồng nghĩa với dự báo được tương lai xa. Cần tránh đồng nhất hỗn loạn với nhiễu ngẫu nhiên: quỹ đạo hỗn loạn tuân theo quy luật hoàn toàn xác định nhưng khuếch đại sai số đo ban đầu. Bài học này mở rộng động lực học phi tuyến từ mặt phẳng pha hai chiều sang không gian trạng thái nhiều chiều.
+Hỗn loạn tất định cho thấy việc biết chính xác phương trình không đồng nghĩa với dự báo được tương lai xa. Cần tránh đồng nhất hỗn loạn với nhiễu ngẫu nhiên: quỹ đạo hỗn loạn tuân theo quy luật hòan toàn xác định nhưng khuếch đại sai số đo ban đầu. Bài học này mở rộng động lực học phi tuyến từ mặt phẳng pha hai chiều sang không gian trạng thái nhiều chiều.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -232,7 +232,7 @@ Nếu hai trạng thái ban đầu chỉ lệch nhau khoảng $$ 10^{-4} $$ như
 $$
 \lvert \delta(t)\rvert\approx \lvert \delta(0)\rvert e^{\lambda t}
 $$
-với $$ \lambda>0 $$, thì sau một khoảng thời gian đủ dài, hai dự báo sẽ tách xa nhau hoàn toàn. Đây là bản chất toán học của giới hạn dự báo trong khí tượng học.
+với $$ \lambda>0 $$, thì sau một khoảng thời gian đủ dài, hai dự báo sẽ tách xa nhau hòan toàn. Đây là bản chất toán học của giới hạn dự báo trong khí tượng học.
 
 ### 6. Phân tầng độ khó
 

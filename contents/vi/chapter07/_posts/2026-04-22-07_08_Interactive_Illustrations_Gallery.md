@@ -53,7 +53,7 @@ Bài học bổ sung này tập hợp toàn bộ các minh họa JavaScript củ
 Hãy tự thử 3 giá trị $$(\lambda, B)$$ để thấy sự mong manh đặc trưng của bài toán biên:
 - **$$\lambda = 2,\; B = 0$$** (không phải trị riêng): $$y = c_2\sin(\sqrt{2}x)$$, mà $$\sin(\sqrt{2}\pi) \neq 0 \implies c_2 = 0$$ → **duy nhất nghiệm tầm thường $$y \equiv 0$$**.
 - **$$\lambda = 4,\; B = 0$$** (trùng trị riêng $$n = 2$$): $$y = c_2\sin(2x)$$ thỏa $$y(\pi) = 0$$ với **mọi $$c_2 \in \mathbb{R}$$** → **vô số nghiệm**!
-- **$$\lambda = 4,\; B = 1$$**: $$y(0) = 0 \implies y = c_2\sin(2x) \implies y(\pi) = 0 \neq 1$$ → **vô nghiệm hoàn toàn**!
+- **$$\lambda = 4,\; B = 1$$**: $$y(0) = 0 \implies y = c_2\sin(2x) \implies y(\pi) = 0 \neq 1$$ → **vô nghiệm hòan toàn**!
 
 ## Video tham khảo
 

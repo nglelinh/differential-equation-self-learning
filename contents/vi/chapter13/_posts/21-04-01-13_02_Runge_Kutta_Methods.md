@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Runge-Kutta"
 chapter: '13'
 order: 2
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13
@@ -163,7 +163,7 @@ k_3=1+\frac h2+\frac{h^2}{4},
 k_4=1+h+\frac{h^2}{2}+\frac{h^3}{4}.
 $$
 
-Thay vào công thức RK4 cho biểu thức khớp hoàn toàn với khai triển Taylor của $$ e^h $$ đến bậc bốn. Đây là lý do RK4 đạt độ chính xác cao trên các bài toán trơn.
+Thay vào công thức RK4 cho biểu thức khớp hòan toàn với khai triển Taylor của $$ e^h $$ đến bậc bốn. Đây là lý do RK4 đạt độ chính xác cao trên các bài toán trơn.
 
 ### Ví dụ 3: So sánh Euler và RK4
 

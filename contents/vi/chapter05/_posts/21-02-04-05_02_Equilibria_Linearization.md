@@ -15,11 +15,11 @@ Nếu phóng to một đường cong trơn bất kỳ dưới kính hiển vi, n
 ## Kiến thức cần nhớ: Bốn phần chính của Điểm Cân bằng & Tuyến tính hóa
 
 1. **Điểm cân bằng (Equilibrium / Fixed Point)**:
-   Nghiệm đại số của hệ $$f(x^*, y^*) = 0$$ và $$g(x^*, y^*) = 0$$—nơi vận tốc triệt tiêu hoàn toàn.
+   Nghiệm đại số của hệ $$f(x^*, y^*) = 0$$ và $$g(x^*, y^*) = 0$$—nơi vận tốc triệt tiêu hòan toàn.
 2. **Ma trận Jacobian $$J(x^*, y^*)$$**:
    Khai triển Taylor bậc nhất quanh $$(x^*, y^*)$$ với độ lệch $$\mathbf{u} = (x - x^*, y - y^*)^T$$ cho hệ tuyến tính hóa $$\dot{\mathbf{u}} \approx J(x^*, y^*)\mathbf{u}$$, trong đó $$J = \begin{pmatrix} f_x & f_y \\ g_x & g_y \end{pmatrix}$$.
 3. **Định lý Hartman–Grobman & Điểm Hyperbolic**:
-   Nếu mọi trị riêng của $$J(x^*, y^*)$$ đều có **phần thực khác 0** ($$\operatorname{Re}(\lambda) \neq 0$$, gọi là điểm *hyperbolic*), thì bức chân dung pha của hệ phi tuyến lân cận $$(x^*, y^*)$$ tương đương topo hoàn toàn với hệ tuyến tính hóa!
+   Nếu mọi trị riêng của $$J(x^*, y^*)$$ đều có **phần thực khác 0** ($$\operatorname{Re}(\lambda) \neq 0$$, gọi là điểm *hyperbolic*), thì bức chân dung pha của hệ phi tuyến lân cận $$(x^*, y^*)$$ tương đương topo hòan toàn với hệ tuyến tính hóa!
 4. **Trường hợp biên (Non-hyperbolic — $$\operatorname{Re}(\lambda) = 0$$)**:
    Khi trị riêng thuần ảo (tâm tuyến tính) hoặc bằng $0$, các số hạng bậc cao (bậc 2, bậc 3) có thể phá vỡ quỹ đạo đóng thành xoáy hút hoặc xoáy đẩy—tuyến tính hóa không đủ kết luận!
 

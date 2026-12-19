@@ -3,7 +3,7 @@ layout: post
 title: "Ôn Tập Nền Tảng: Rời Rạc Hóa, Xấp Xỉ Taylor, và Trực Giác Ổn Định"
 chapter: '13'
 order: 0
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13
@@ -117,7 +117,7 @@ Bài toán kiểm thử chuẩn là $$ y'=\lambda y $$ với $$ \operatorname{Re
 
 Từ đây rút ra bài học chính đầu tiên về ổn định số:
 
-> Một phương trình vi phân đặt chỉnh vẫn có thể sinh ra hành vi số sai lệch hoàn toàn về định tính nếu bước thời gian và lược đồ không tương thích.
+> Một phương trình vi phân đặt chỉnh vẫn có thể sinh ra hành vi số sai lệch hòan toàn về định tính nếu bước thời gian và lược đồ không tương thích.
 
 ## 5. Vì Sao Xuất Hiện Bài Toán Cứng
 
@@ -221,7 +221,7 @@ Mạch logic của toàn chương có thể tóm gọn trong 5 ý:
 4. Tính ổn định quyết định sai số có được kiểm soát theo thời gian hay không.
 5. Các phương pháp nâng cao được thiết kế nhằm tăng bậc chính xác, mở rộng miền ổn định, hoặc kết hợp cả hai.
 
-Bài 13.01 bắt đầu với phương pháp Euler — hiện thân trực tiếp đầu tiên của cả năm nguyên lý trên — trước khi các bài tiếp theo mở rộng sang phương pháp bậc cao, nhiều bước, bài toán cứng và giải số PDE.
+Bài 13-01 bắt đầu với phương pháp Euler — hiện thân trực tiếp đầu tiên của cả năm nguyên lý trên — trước khi các bài tiếp theo mở rộng sang phương pháp bậc cao, nhiều bước, bài toán cứng và giải số PDE.
 
 ## Video tham khảo
 

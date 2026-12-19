@@ -3,7 +3,7 @@ layout: post
 title: "Toán Tử Elliptic và Parametrix"
 chapter: '14'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter14
@@ -17,14 +17,14 @@ Làm sao nghịch đảo một toán tử vi phân elliptic hệ số biến thi
 ## Kiến thức cần nhớ: Bốn phần chính của Toán tử Elliptic và Xây dựng Parametrix
 
 1. **Điều kiện Elliptic Toàn cục của Ký hiệu $$p \in S^m$$**:
-   Tồn tại hằng số $$c > 0$$ và $$R > 0$$ sao cho $$|p(x, \xi)| \ge c\langle\xi\rangle^m$$ với mọi $$|\xi| \ge R$$. Điều kiện này đảm bảo $$1/p(x, \xi)$$ hoàn toàn trơn và thuộc $$S^{-m}$$ ở vùng tần số cao $$|\xi| \ge R$$!
+   Tồn tại hằng số $$c > 0$$ và $$R > 0$$ sao cho $$|p(x, \xi)| \ge c\langle\xi\rangle^m$$ với mọi $$|\xi| \ge R$$. Điều kiện này đảm bảo $$1/p(x, \xi)$$ hòan toàn trơn và thuộc $$S^{-m}$$ ở vùng tần số cao $$|\xi| \ge R$$!
 2. **Thuật toán Xây dựng Parametrix bằng Truy hồi Đại số (Neumann Series trong $$\Psi$$DO)**:
    - Bước 0: chọn $$q_0(x, \xi) = \chi(\xi)/p(x, \xi) \in S^{-m}$$ (với hàm cắt $$\chi(\xi) = 0$$ khi $$\vert \xi\vert  \le R$$ và $1$ khi $$\vert \xi\vert  \ge 2R$$). Khi đó $$P Q_0 = I - E$$ với sai số $$E \in \Psi^{-1}$$!
    - Bước nâng cấp: dùng chuỗi Neumann hình thức $$(I - E)^{-1} \sim I + E + E^2 + \dots$$ (mỗi lũy thừa $$E^k \in \Psi^{-k}$$ giảm thêm $1$ bậc!) rồi cộng tiệm cận bằng Định lý Borel để thu được $$Q \sim Q_0(I + E + E^2 + \dots)$$ với $$PQ - I \in \Psi^{-\infty}$$!
 3. **Hai hệ quả lập tức: Tính Trơn Elliptic & Tính Fredholm**:
    Vì $$QP = I + R$$ với $$R$$ làm trơn vô hạn, mọi kỳ dị của $$u$$ đều đến từ $$Pu$$ (nếu $$Pu \in C^\infty$$ thì $$u \in C^\infty$$!). Trên đa tạp compact, $$R$$ còn là toán tử **compact**, chứng minh ngay $$P$$ là **toán tử Fredholm** (hạt nhân và đối hạt nhân hữu hạn chiều!).
 4. **So sánh Parametrix với Hàm Green Chính xác**:
-   Hàm Green đòi hỏi biết chính xác điều kiện biên toàn cục và khó tính đóng; Parametrix dễ xây dựng hoàn toàn bằng đạo hàm đại số trên ký hiệu nhưng đã nắm bắt **100% cấu trúc kỳ dị cục bộ** của nghiệm!
+   Hàm Green đòi hỏi biết chính xác điều kiện biên toàn cục và khó tính đóng; Parametrix dễ xây dựng hòan toàn bằng đạo hàm đại số trên ký hiệu nhưng đã nắm bắt **100% cấu trúc kỳ dị cục bộ** của nghiệm!
 
 ## Mục tiêu
 
@@ -60,7 +60,7 @@ Xét toán tử elliptic bậc $2$ trên $$\mathbb{R}$$: $$P = D_x^2 + x D_x + 1
 
 ### Cách trực giác
 
-Hãy hình dung việc mở một cánh cửa nặng: ta không nhất thiết phải có chiếc chìa khóa hoàn hảo ngay từ đầu, chỉ cần một công cụ đủ tốt để giải quyết phần chính, còn phần dư lại rất nhỏ và dễ kiểm soát. Parametrix đóng vai trò tương tự đối với toán tử elliptic: nó không nghịch đảo chính xác toàn bộ toán tử, nhưng nghịch đảo đủ chính xác ở tần số cao để phần sai lệch chỉ còn là một toán tử làm trơn.
+Hãy hình dung việc mở một cánh cửa nặng: ta không nhất thiết phải có chiếc chìa khóa hòan hảo ngay từ đầu, chỉ cần một công cụ đủ tốt để giải quyết phần chính, còn phần dư lại rất nhỏ và dễ kiểm soát. Parametrix đóng vai trò tương tự đối với toán tử elliptic: nó không nghịch đảo chính xác toàn bộ toán tử, nhưng nghịch đảo đủ chính xác ở tần số cao để phần sai lệch chỉ còn là một toán tử làm trơn.
 
 ### Cách hình ảnh
 
@@ -84,7 +84,7 @@ Toán tử $$ Q $$ được gọi là parametrix của $$ P $$.
 
 ## Ngộ nhận thường gặp
 
-### “Elliptic nghĩa là khả nghịch hoàn toàn”
+### “Elliptic nghĩa là khả nghịch hòan toàn”
 
 Không đúng. Tính elliptic chủ yếu bảo đảm khả năng nghịch đảo ở vùng tần số cao.
 
@@ -206,7 +206,7 @@ Nếu một toán tử đo hoặc làm mờ có ký hiệu không triệt tiêu 
 
 $$ \widehat{Ku}(\xi)=a(\xi)\widehat{u}(\xi), $$
 
-khi $$ a(\xi)\neq 0 $$ ở dải tần quan trọng, ta thu được parametrix có ký hiệu gần $$ 1/a(\xi) $$. Tuy nhiên, với dữ liệu thực có nhiễu hoặc các giá trị gần bằng không của $$ a(\xi) $$, phép nghịch đảo trở nên kém ổn định. Về mặt ý nghĩa, tính elliptic diễn đạt điều kiện thông tin tần số cao không bị triệt tiêu hoàn toàn.
+khi $$ a(\xi)\neq 0 $$ ở dải tần quan trọng, ta thu được parametrix có ký hiệu gần $$ 1/a(\xi) $$. Tuy nhiên, với dữ liệu thực có nhiễu hoặc các giá trị gần bằng không của $$ a(\xi) $$, phép nghịch đảo trở nên kém ổn định. Về mặt ý nghĩa, tính elliptic diễn đạt điều kiện thông tin tần số cao không bị triệt tiêu hòan toàn.
 
 ### 2. Bài toán dẫn nhiệt trạng thái dừng
 
@@ -278,7 +278,7 @@ với $$ R $$ là toán tử làm trơn.
 - Diễn giải: Parametrix đóng vai trò nghịch đảo vi địa phương, đủ để truyền tải tính trơn.
 
 #### Ảnh địa chấn và tán xạ ngược
-- Bài toán: Thay vì tìm nghịch đảo toàn cục hoàn hảo, mục tiêu thực tế là khôi phục chính xác các điểm kỳ dị chủ yếu của tín hiệu.
+- Bài toán: Thay vì tìm nghịch đảo toàn cục hòan hảo, mục tiêu thực tế là khôi phục chính xác các điểm kỳ dị chủ yếu của tín hiệu.
 - Mô hình: Sử dụng tính elliptic và parametrix để nghịch đảo xấp xỉ toán tử đo.
 - Giả thiết và giới hạn: Khả năng khôi phục chỉ bảo đảm ở các vùng không gian pha nơi ký hiệu không suy biến.
 - Diễn giải: Nhờ đó, parametrix trở thành công cụ thiết yếu trong các bài toán ngược.

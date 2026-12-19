@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Hàm Tuần Hoàn và Chuỗi Fourier"
+title: "Hàm Tuần Hòan và Chuỗi Fourier"
 chapter: '08'
 order: 1
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![21 02 25 08 01 Periodic Functions Fourier Series]({{ site.imgurl }}/chapter_img/chapter08/01_periodic_functions_fourier_series.svg)
 
-Mọi tín hiệu lặp lại theo chu kỳ—từ sóng điện xoay chiều 50 Hz, nhịp tim điện tâm đồ ECG đến âm thanh một phím đàn—đều là **hàm tuần hoàn** thỏa $$f(x + T) = f(x)$$. Ý tưởng trung tâm của **Chuỗi Fourier** giống hệt lăng kính tách ánh sáng trắng thành cầu vồng: phân rã một sóng tuần hoàn phức tạp bất kỳ thành tổng các sóng sin và cosin tinh khiết ở các tần số bội nguyên $$\frac{n\pi}{L}$$!
+Mọi tín hiệu lặp lại theo chu kỳ—từ sóng điện xoay chiều 50 Hz, nhịp tim điện tâm đồ ECG đến âm thanh một phím đàn—đều là **hàm tuần hòan** thỏa $$f(x + T) = f(x)$$. Ý tưởng trung tâm của **Chuỗi Fourier** giống hệt lăng kính tách ánh sáng trắng thành cầu vồng: phân rã một sóng tuần hòan phức tạp bất kỳ thành tổng các sóng sin và cosin tinh khiết ở các tần số bội nguyên $$\frac{n\pi}{L}$$!
 
 ## Kiến thức cần nhớ: Bốn thành phần cơ bản của Chuỗi Fourier
 
@@ -28,7 +28,7 @@ Mọi tín hiệu lặp lại theo chu kỳ—từ sóng điện xoay chiều 50
 
 ## Mục tiêu
 
-Bài học này mở đầu chương về chuỗi Fourier bằng cách giải thích vì sao một hàm tuần hoàn có thể được biểu diễn thành tổng của các dao động điều hòa cơ bản. Sau bài học, sinh viên cần nắm vững khái niệm hàm tuần hoàn, nhận ra vai trò của các mode $$ \sin(nx),\quad \cos(nx) $$, hiểu chuỗi Fourier như một phép chiếu lên hệ trực giao và thấy được vì sao đây là công cụ nền tảng cho phương trình nhiệt, phương trình sóng cũng như phân tích tín hiệu.
+Bài học này mở đầu chương về chuỗi Fourier bằng cách giải thích vì sao một hàm tuần hòan có thể được biểu diễn thành tổng của các dao động điều hòa cơ bản. Sau bài học, sinh viên cần nắm vững khái niệm hàm tuần hòan, nhận ra vai trò của các mode $$ \sin(nx),\quad \cos(nx) $$, hiểu chuỗi Fourier như một phép chiếu lên hệ trực giao và thấy được vì sao đây là công cụ nền tảng cho phương trình nhiệt, phương trình sóng cũng như phân tích tín hiệu.
 
 ## Kiến thức nền
 
@@ -36,13 +36,13 @@ Sinh viên cần nắm vững tích phân xác định, các tính chất cơ b�
 
 ## Dẫn nhập
 
-### Video ngắn: Hàm Tuần Hoàn & Phân Tích Sóng Răng Cưa Bằng Chuỗi Fourier
+### Video ngắn: Hàm Tuần Hòan & Phân Tích Sóng Răng Cưa Bằng Chuỗi Fourier
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0801-periodic-fourier.mp4"></video>
 
-Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp các sóng sin cơ bản dựng nên sóng răng cưa tuần hoàn.
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp các sóng sin cơ bản dựng nên sóng răng cưa tuần hòan.
 
-Một tín hiệu âm thanh, một dao động cơ học hay một nhiệt độ biên biến thiên tuần hoàn theo thời gian thường có dạng phức tạp nếu chỉ quan sát trực tiếp trong miền không gian hoặc thời gian. Tuy nhiên, nhiều tín hiệu như vậy có thể được phân tách thành tổng của những dao động điều hòa đơn giản hơn. Chuỗi Fourier là công cụ giúp thực hiện phép phân tách này một cách có hệ thống.
+Một tín hiệu âm thanh, một dao động cơ học hay một nhiệt độ biên biến thiên tuần hòan theo thời gian thường có dạng phức tạp nếu chỉ quan sát trực tiếp trong miền không gian hoặc thời gian. Tuy nhiên, nhiều tín hiệu như vậy có thể được phân tách thành tổng của những dao động điều hòa đơn giản hơn. Chuỗi Fourier là công cụ giúp thực hiện phép phân tách này một cách có hệ thống.
 
 Đây là một trong những ý tưởng trọng tâm của toàn bộ học phần. Chuỗi Fourier không chỉ giải thích cách phân tích tín hiệu theo tần số mà còn chuẩn bị trực tiếp cho phương pháp tách biến khi giải phương trình đạo hàm riêng (PDE). Nói ngắn gọn, khai triển Fourier chuyển một hàm có hình dạng phức tạp thành tổ hợp của các mode cơ bản dễ phân tích hơn.
 
@@ -58,20 +58,20 @@ Chính sự triệt tiêu tuyệt đối khi $$m \neq n$$ giúp ta "lọc" riên
 
 ### Cách nhìn trực quan
 
-Hãy nghĩ đến một hợp âm trên đàn piano. Tai người nghe một âm thanh tổng hợp, nhưng thực chất đó là sự chồng chất của nhiều tần số riêng biệt. Chuỗi Fourier thực hiện điều tương tự với hàm số: tách một tín hiệu tuần hoàn phức tạp thành những thành phần cơ bản là các hàm sin và cos.
+Hãy nghĩ đến một hợp âm trên đàn piano. Tai người nghe một âm thanh tổng hợp, nhưng thực chất đó là sự chồng chất của nhiều tần số riêng biệt. Chuỗi Fourier thực hiện điều tương tự với hàm số: tách một tín hiệu tuần hòan phức tạp thành những thành phần cơ bản là các hàm sin và cos.
 
 ### Cách nhìn hình ảnh
 
-Khi vẽ một hàm tuần hoàn phức tạp rồi lần lượt cộng thêm các mode $$\cos x,\quad \sin x,\quad \cos 2x,\quad \sin 2x,\ldots$$, đồ thị của tổng riêng sẽ dần tái hiện hình dạng ban đầu từ thô đến tinh. Các mode tần số thấp định hình dáng tổng thể, còn các mode tần số cao tinh chỉnh các chi tiết nhỏ hơn. Cách nhìn này cho thấy Fourier vừa mang ý nghĩa hình học vừa mang ý nghĩa phổ tần số.
+Khi vẽ một hàm tuần hòan phức tạp rồi lần lượt cộng thêm các mode $$\cos x,\quad \sin x,\quad \cos 2x,\quad \sin 2x,\ldots$$, đồ thị của tổng riêng sẽ dần tái hiện hình dạng ban đầu từ thô đến tinh. Các mode tần số thấp định hình dáng tổng thể, còn các mode tần số cao tinh chỉnh các chi tiết nhỏ hơn. Cách nhìn này cho thấy Fourier vừa mang ý nghĩa hình học vừa mang ý nghĩa phổ tần số.
 
 ### Cách nhìn hình thức
 
-Một hàm $$ f $$ được gọi là tuần hoàn với chu kỳ $$ T>0 $$ nếu
+Một hàm $$ f $$ được gọi là tuần hòan với chu kỳ $$ T>0 $$ nếu
 
 $$ f(x+T)=f(x)
 \qquad \text{với mọi } x. $$
 
-Với hàm tuần hoàn chu kỳ $$ 2\pi $$, chuỗi Fourier có dạng
+Với hàm tuần hòan chu kỳ $$ 2\pi $$, chuỗi Fourier có dạng
 
 $$
 f(x)\sim \frac{a_0}{2}+\sum_{n=1}^{\infty}\bigl(a_n\cos(nx)+b_n\sin(nx)\bigr).
@@ -81,14 +81,14 @@ Ký hiệu $$ \sim $$ nhấn mạnh rằng đây là sự biểu diễn theo m�
 
 ## Những ngộ nhận thường gặp
 
-- "Chuỗi Fourier chỉ dành cho hàm lượng giác." Sai; chuỗi Fourier biểu diễn được nhiều lớp hàm tuần hoàn rất khác nhau.
+- "Chuỗi Fourier chỉ dành cho hàm lượng giác." Sai; chuỗi Fourier biểu diễn được nhiều lớp hàm tuần hòan rất khác nhau.
 - "Nếu hàm không trơn thì chuỗi Fourier vô dụng." Không đúng; ngay cả những hàm có bước nhảy vẫn có chuỗi Fourier hữu ích.
-- "Các hàm sin và cos được chọn một cách tùy ý." Sai; chúng tạo thành hệ mode trực giao tự nhiên trên đoạn tuần hoàn.
+- "Các hàm sin và cos được chọn một cách tùy ý." Sai; chúng tạo thành hệ mode trực giao tự nhiên trên đoạn tuần hòan.
 - "Chuỗi Fourier luôn hội tụ đúng bằng giá trị của hàm tại mọi điểm." Không đúng; tính hội tụ còn phụ thuộc vào tính liên tục của hàm và loại hội tụ đang xét.
 
 ## Tiến trình học tập đề xuất
 
-### Bước 1: Hiểu hàm tuần hoàn
+### Bước 1: Hiểu hàm tuần hòan
 
 Sinh viên cần phân biệt rõ chu kỳ, chu kỳ cơ bản và ý nghĩa lặp lại của đồ thị.
 
@@ -106,7 +106,7 @@ Thay vì chỉ coi sin và cos là các hàm lượng giác quen thuộc, hãy n
 
 ### Các điểm kiểm tra
 
-- Sinh viên có giải thích được bằng lời vì sao một hàm tuần hoàn có thể gắn với các thành phần tần số hay không.
+- Sinh viên có giải thích được bằng lời vì sao một hàm tuần hòan có thể gắn với các thành phần tần số hay không.
 - Sinh viên có nhận ra vai trò khác nhau giữa mode tần số thấp và mode tần số cao hay không.
 - Sinh viên có hiểu chuỗi Fourier là một phép chiếu trực giao chứ không phải mẹo đoán công thức hay không.
 
@@ -144,7 +144,7 @@ $$ f(x)=x,
 \qquad
 -\pi<x<\pi, $$
 
-rồi mở rộng tuần hoàn với chu kỳ $$ 2\pi $$. Vì hàm lẻ nên mọi hệ số cos đều bằng 0. Kết quả khai triển là
+rồi mở rộng tuần hòan với chu kỳ $$ 2\pi $$. Vì hàm lẻ nên mọi hệ số cos đều bằng 0. Kết quả khai triển là
 
 $$
 x\sim 2\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(nx).
@@ -154,17 +154,17 @@ Ví dụ này minh họa rằng một hàm có đồ thị hình học đơn gi�
 
 ### Ví dụ 4: Sóng vuông
 
-Xét hàm tuần hoàn nhận giá trị $$ 1 $$ trên nửa chu kỳ dương và $$ -1 $$ trên nửa chu kỳ âm. Chuỗi Fourier của nó chỉ chứa các mode sin bậc lẻ. Ví dụ này cho thấy dạng phổ phản ánh trực tiếp cấu trúc đối xứng của hàm ban đầu.
+Xét hàm tuần hòan nhận giá trị $$ 1 $$ trên nửa chu kỳ dương và $$ -1 $$ trên nửa chu kỳ âm. Chuỗi Fourier của nó chỉ chứa các mode sin bậc lẻ. Ví dụ này cho thấy dạng phổ phản ánh trực tiếp cấu trúc đối xứng của hàm ban đầu.
 
 ## Câu hỏi khái niệm
 
-1. Vì sao một hàm tuần hoàn có thể được nghiên cứu thông qua tần số thay vì chỉ quan sát trực tiếp đồ thị?
+1. Vì sao một hàm tuần hòan có thể được nghiên cứu thông qua tần số thay vì chỉ quan sát trực tiếp đồ thị?
 2. Chuỗi Fourier giống và khác ý tưởng khai triển theo hàm riêng ở chương Sturm-Liouville ở điểm nào?
 3. Vì sao các mode tần số thấp thường mô tả hình dáng tổng thể, còn các mode tần số cao mô tả các chi tiết nhỏ?
 
 ## Bài toán ứng dụng
 
-1. Trong âm học, vì sao một âm thanh tuần hoàn phức tạp có thể được phân tích thành các họa âm cơ bản?
+1. Trong âm học, vì sao một âm thanh tuần hòan phức tạp có thể được phân tích thành các họa âm cơ bản?
 2. Trong cơ học, vì sao dao động của dây đàn hoặc màng đàn thường được mô tả bằng các mode điều hòa?
 3. Trong xử lý tín hiệu, vì sao việc biết tín hiệu tập trung nhiều năng lượng ở tần số thấp hay tần số cao lại có ý nghĩa quan trọng?
 
@@ -187,30 +187,30 @@ Có thể yêu cầu sinh viên liên hệ chuỗi Fourier với cơ sở trực
 
 ## Tóm tắt dễ nhớ
 
-Chuỗi Fourier biểu diễn một hàm tuần hoàn dưới dạng tổng các mode sin và cos, giúp chuyển cách nhìn từ miền hình dạng sang miền tần số. Ý chính không nằm ở việc ghi nhớ công thức, mà ở phép chiếu một hàm lên hệ dao động cơ bản trực giao.
+Chuỗi Fourier biểu diễn một hàm tuần hòan dưới dạng tổng các mode sin và cos, giúp chuyển cách nhìn từ miền hình dạng sang miền tần số. Ý chính không nằm ở việc ghi nhớ công thức, mà ở phép chiếu một hàm lên hệ dao động cơ bản trực giao.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
 ### 1. Ứng dụng thực tế
 
 #### Tín hiệu điện xoay chiều
-- Bài toán: Dòng điện hoặc điện áp tuần hoàn trong thực tế thường không phải dạng sin thuần túy, nhưng vẫn có thể phân tích thành các họa âm.
+- Bài toán: Dòng điện hoặc điện áp tuần hòan trong thực tế thường không phải dạng sin thuần túy, nhưng vẫn có thể phân tích thành các họa âm.
 - Mô hình:
 $$
 f(x)\sim \frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos(nx)+b_n\sin(nx)\right).
 $$
-- Giả thiết và giới hạn: Tín hiệu được xem là tuần hoàn và đủ điều kiện khả tích trên một chu kỳ.
+- Giả thiết và giới hạn: Tín hiệu được xem là tuần hòan và đủ điều kiện khả tích trên một chu kỳ.
 - Diễn giải: Chuỗi Fourier phân tách tín hiệu phức tạp thành tổ hợp các thành phần tần số đơn giản hơn.
 
 #### Sóng và dao động cơ học lặp lại
 - Bài toán: Một chuyển động lặp theo chu kỳ đo được từ thực nghiệm nhưng có dạng không trơn hoặc bị méo.
-- Mô hình: Sử dụng chuỗi Fourier để biểu diễn dạng hàm tuần hoàn.
+- Mô hình: Sử dụng chuỗi Fourier để biểu diễn dạng hàm tuần hòan.
 - Giả thiết và giới hạn: Biểu diễn mang tính toàn cục trên cả chu kỳ; sự hội tụ từng điểm có thể trở nên tinh tế gần các điểm gián đoạn.
 - Diễn giải: Mỗi mode sin-cos tương ứng với một thành phần dao động riêng của tín hiệu.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Chuỗi Fourier là sự mở rộng tự nhiên của ý tưởng khai triển theo hàm riêng, trong đó cơ sở sin-cos xuất hiện trực tiếp từ tính tuần hoàn. Một ngộ nhận phổ biến là coi chuỗi Fourier chỉ là một kỹ thuật xấp xỉ; thực tế, đây là ngôn ngữ mode nền tảng cho nhiều bài toán PDE và xử lý tín hiệu. Bài học này nối tiếp trực tiếp Chương 7, nơi ta đã làm quen với việc khai triển hàm theo các hàm riêng phù hợp.
+Chuỗi Fourier là sự mở rộng tự nhiên của ý tưởng khai triển theo hàm riêng, trong đó cơ sở sin-cos xuất hiện trực tiếp từ tính tuần hòan. Một ngộ nhận phổ biến là coi chuỗi Fourier chỉ là một kỹ thuật xấp xỉ; thực tế, đây là ngôn ngữ mode nền tảng cho nhiều bài toán PDE và xử lý tín hiệu. Bài học này nối tiếp trực tiếp Chương 7, nơi ta đã làm quen với việc khai triển hàm theo các hàm riêng phù hợp.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -243,7 +243,7 @@ plt.show()
 
 ### 5. Bài toán mẫu có bối cảnh thực
 
-Cho sóng vuông tuần hoàn lẻ
+Cho sóng vuông tuần hòan lẻ
 $$
 f(x)=
 \begin{cases}
@@ -267,7 +267,7 @@ $$
 
 ### 6. Phân tầng độ khó
 
-**Bậc đại học.** Nắm ý tưởng biểu diễn hàm tuần hoàn bằng các hàm sin, cos và tính được một số hệ số cơ bản.
+**Bậc đại học.** Nắm ý tưởng biểu diễn hàm tuần hòan bằng các hàm sin, cos và tính được một số hệ số cơ bản.
 
 **Bậc sau đại học.** Nhấn mạnh cấu trúc không gian $$ L^2 $$, tính trực giao trong không gian Hilbert và quan điểm phổ của toán tử đạo hàm bậc hai trên đường tròn.
 

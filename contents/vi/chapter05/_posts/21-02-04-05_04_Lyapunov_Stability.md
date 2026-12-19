@@ -61,7 +61,7 @@ Bây giờ áp dụng hàm năng lượng Lyapunov $$V(x, y) = \frac{1}{2}(x^2 +
 
 ### Cách nhìn trực quan
 
-Hãy hình dung $$ V(x,y) $$ như độ cao của một bề mặt năng lượng có đáy tại điểm cân bằng. Nếu quỹ đạo của hệ luôn đi xuống hoặc giữ nguyên độ cao trên bề mặt đó, hệ không thể tự thoát lên các vùng cao hơn. Nếu quỹ đạo luôn đi xuống, hệ sẽ tiến về đáy.
+Hãy hình dung $$ V(x,y) $$ như độ cao của một bề mặt năng lượng có đáy tại điểm cân bằng. Nếu quỹ đạo của hệ luôn đi xuống hoặc giữ nguyên độ cao trên bề mặt đó, hệ không thể tự thóat lên các vùng cao hơn. Nếu quỹ đạo luôn đi xuống, hệ sẽ tiến về đáy.
 
 ### Cách nhìn hình ảnh
 

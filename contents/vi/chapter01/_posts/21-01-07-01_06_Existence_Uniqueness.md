@@ -22,13 +22,13 @@ Vật lý cổ điển đặt cược toàn bộ niềm tin vào tính **tất �
 3. **Phép lặp Picard ($$y_{n+1}(t) = y_0 + \int_{t_0}^t f(s, y_n(s))\,ds$$)**:
    Cơ chế chứng minh xây dựng nghiệm bằng cách lặp toán tử tích phân co trên không gian Banach $$C([t_0-h, t_0+h])$$.
 4. **Cục bộ vs. Toàn cục (Hiện tượng bùng nổ hữu hạn)**:
-   Định lý chỉ hứa hẹn nghiệm **cục bộ** gần $$t_0$$; nghiệm phi tuyến vẫn có thể thoát ra vô cùng trong thời gian hữu hạn (blow-up) nếu $$f$$ tăng nhanh hơn tuyến tính theo $$y$$.
+   Định lý chỉ hứa hẹn nghiệm **cục bộ** gần $$t_0$$; nghiệm phi tuyến vẫn có thể thóat ra vô cùng trong thời gian hữu hạn (blow-up) nếu $$f$$ tăng nhanh hơn tuyến tính theo $$y$$.
 
 ## Mục tiêu
 Bài học này giúp sinh viên nắm vững hai câu hỏi nền tảng đứng sau mọi kỹ thuật giải ODE: bài toán giá trị đầu có nghiệm hay không, và nếu có thì nghiệm đó có duy nhất hay không. Sinh viên cần phân biệt vai trò của tính liên tục với điều kiện Lipschitz, hiểu ý nghĩa của tính duy nhất đối với độ tin cậy của mô hình và phân tích được các phản ví dụ khi giả thiết bị vi phạm.
 
 ## Kiến thức nền
-Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý nghĩa của bài toán giá trị đầu $$ y(t_0)=y_0 $$ và trực giác về trường hướng (slope field). Việc quen với giá trị tuyệt đối và khái niệm ánh xạ co sẽ giúp tiếp cận ý tưởng chứng minh Picard dễ hơn, nhưng nội dung chính vẫn hoàn toàn theo dõi được theo cách nhìn trực quan.
+Sinh viên cần nắm dạng phương trình cấp một $$ y'=f(t,y) $$, ý nghĩa của bài toán giá trị đầu $$ y(t_0)=y_0 $$ và trực giác về trường hướng (slope field). Việc quen với giá trị tuyệt đối và khái niệm ánh xạ co sẽ giúp tiếp cận ý tưởng chứng minh Picard dễ hơn, nhưng nội dung chính vẫn hòan toàn theo dõi được theo cách nhìn trực quan.
 
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 01-06 Định lý Tồn tại và Duy nhất]({{ site.imgurl }}/chapter_img/chapter01/01_06_existence_uniqueness.svg)
@@ -67,7 +67,7 @@ $$
 y'=y^{1/3},\qquad y(0)=0,
 $$
 
-có vô số quỹ đạo cùng đi qua gốc tọa độ: nghiệm hằng $$ y\equiv 0 $$, nghiệm rời khỏi gốc ngay lập tức, hoặc nghiệm nằm yên trên trục hoành một khoảng thời gian rồi mới tách lên.
+có vô số quỹ đạo cùng đi qua gốc tọa độ: nghiệm hằng $$ y\equiv 0 $$, nghiệm rời khỏi gốc ngay lập tức, hoặc nghiệm nằm yên trên trục hòanh một khoảng thời gian rồi mới tách lên.
 
 ### Cách nhìn hình thức
 **Định lý Picard–Lindelöf**: Nếu hàm $$ f(t,y) $$ liên tục trên một hình chữ nhật đóng chứa điểm $$ \left(t_0,y_0\right) $$ ở phần trong và thỏa mãn điều kiện Lipschitz theo biến $$ y $$ trên hình chữ nhật đó, thì bài toán giá trị đầu
@@ -232,7 +232,7 @@ $$
 $$
 
 - Giả thiết và giới hạn: ODE xác định bỏ qua yếu tố ngẫu nhiên và sai số đo; với quần thể nhỏ hoặc nhiễu lớn cần mô hình ngẫu nhiên.
-- Diễn giải: Tồn tại và duy nhất không bảo đảm mô hình khớp hoàn hảo với thực tế, nhưng bảo đảm mô hình nhất quán về mặt toán học.
+- Diễn giải: Tồn tại và duy nhất không bảo đảm mô hình khớp hòan hảo với thực tế, nhưng bảo đảm mô hình nhất quán về mặt toán học.
 
 ### 2. Trực giác bổ sung và các kết nối
 

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "10-10 Modern Applications: Neural Wave Propagation and Seismic Imaging"
+title: "10-11 Modern Applications: Neural Wave Propagation and Seismic Imaging"
 chapter: '10'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

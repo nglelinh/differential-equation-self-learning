@@ -18,7 +18,7 @@ Khi ta nghịch đảo một phương trình vi phân elliptic đơn giản như
 2. **Kohn–Nirenberg (1965) — Khai sinh tên gọi "Toán tử Giả vi phân"**:
    Định nghĩa đại số các toán tử qua biến đổi Fourier và ký hiệu $$p(x, \xi)$$, chứng minh quy tắc hợp thành (composition) và toán tử liên hợp (adjoint) bằng khai triển tiệm cận.
 3. **Lars Hörmander (1965–1971) — Các lớp Ký hiệu $$S^m_{\rho,\delta}$$**:
-   Chuẩn hóa hoàn hảo ngôn ngữ lớp ký hiệu $$S^m_{\rho, \delta}$$ với ước lượng đạo hàm theo $$x$$ và $$\xi$$, biến việc chứng minh tính trơn elliptic thành bài toán đại số thuần túy trên ký hiệu!
+   Chuẩn hóa hòan hảo ngôn ngữ lớp ký hiệu $$S^m_{\rho, \delta}$$ với ước lượng đạo hàm theo $$x$$ và $$\xi$$, biến việc chứng minh tính trơn elliptic thành bài toán đại số thuần túy trên ký hiệu!
 4. **Atiyah–Singer (1963–1968) — Định lý Chỉ số trên Đa tạp**:
    Toán tử giả vi phân trở thành công cụ không thể thiếu để kết nối giải tích PDE với tôpô đại số trên các đa tạp cong, định hình toàn bộ giải tích hình học hiện đại!
 
@@ -65,7 +65,7 @@ Sự phát triển của chủ đề này đi từ các bộ nhân Fourier và t
 3. **Biến đổi Fourier và phép tính ký hiệu.** Khi đạo hàm trở thành phép nhân theo tần số, phân tích theo ký hiệu là bước phát triển tự nhiên, giúp chuyển nhiều bài toán PDE cục bộ thành bài toán đại số trong miền tần số.
 4. **Các lớp ký hiệu.** Hệ phân cấp lớp ký hiệu của Hörmander kiểm soát đồng thời tốc độ tăng trưởng và độ trơn theo cả biến vị trí lẫn biến tần số, tạo nên ngôn ngữ chuẩn mực cho toàn bộ lý thuyết.
 5. **Định nghĩa toán tử giả vi phân.** Kohn và Nirenberg cụ thể hóa khái niệm bằng cách biểu diễn toán tử thông qua tích phân dao động với ký hiệu tổng quát, thống nhất nhiều xây dựng rời rạc trước đó.
-6. **Phép hợp thành và liên hợp.** Một phép tính hoàn chỉnh phải đóng dưới các thao tác tự nhiên; các công thức khai triển tiệm cận cho phép hợp thành và toán tử liên hợp giúp lý thuyết thực sự vận hành được.
+6. **Phép hợp thành và liên hợp.** Một phép tính hòan chỉnh phải đóng dưới các thao tác tự nhiên; các công thức khai triển tiệm cận cho phép hợp thành và toán tử liên hợp giúp lý thuyết thực sự vận hành được.
 7. **Toán tử elliptic và parametrix.** Parametrix giả vi phân trở thành công cụ trọng tâm trong nghiên cứu tính chính quy elliptic và lý thuyết chỉ số, cho phép nghịch đảo “đúng đến sai số làm trơn” thay vì đòi hỏi nghịch đảo chính xác.
 8. **Toán tử trên đa tạp.** Lý thuyết chỉ số Atiyah–Singer và giải tích hình học đòi hỏi phiên bản bất biến tọa độ của phép tính này, và toán tử giả vi phân đáp ứng được yêu cầu chuyển dịch đó.
 9. **Nhìn lại tính chính quy elliptic.** Chương 14 quay lại bài toán tính chính quy bằng các công cụ ký hiệu sắc bén hơn, mang lại sự thống nhất khái niệm trên nhiều nhánh của lý thuyết PDE.

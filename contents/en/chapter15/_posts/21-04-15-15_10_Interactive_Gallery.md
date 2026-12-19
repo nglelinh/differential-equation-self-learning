@@ -2,7 +2,7 @@
 layout: post
 title: "Chapter 15 Interactive Gallery"
 chapter: '15'
-order: 10
+order: 13
 owner: Course Team
 lang: en
 categories:

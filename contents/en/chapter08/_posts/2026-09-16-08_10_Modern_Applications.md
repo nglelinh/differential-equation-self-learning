@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "08-10 Modern Applications: Fourier Neural Operators"
+title: "08-11 Modern Applications: Fourier Neural Operators"
 chapter: '08'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

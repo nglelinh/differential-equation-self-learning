@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Nhiệt Trên Miền Vô Hạn"
 chapter: '09'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -91,7 +91,7 @@ $$
 
 ## Những ngộ nhận thường gặp
 
-- "Miền vô hạn chỉ đơn giản là trường hợp miền hữu hạn khi cho $$ L\to\infty $$." Không hoàn toàn như vậy; khi lấy giới hạn này, phổ chuyển từ rời rạc sang liên tục.
+- "Miền vô hạn chỉ đơn giản là trường hợp miền hữu hạn khi cho $$ L\to\infty $$." Không hòan toàn như vậy; khi lấy giới hạn này, phổ chuyển từ rời rạc sang liên tục.
 - "Không có biên thì bài toán đơn giản hơn về mọi mặt." Không đúng; bài toán thuận tiện hơn cho biến đổi Fourier nhưng đòi hỏi trực giác mới về tích phân phổ và điều kiện ở vô cực.
 - "Hàm Gaussian xuất hiện chỉ nhờ sự trùng hợp trong tính toán." Sai; đây là hạt nhân tự nhiên của quá trình khuếch tán tự do.
 - "Tần số thấp và tần số cao suy giảm với tốc độ như nhau." Không đúng; tần số càng cao càng bị triệt tiêu nhanh theo bậc hai của $$ \xi $$.

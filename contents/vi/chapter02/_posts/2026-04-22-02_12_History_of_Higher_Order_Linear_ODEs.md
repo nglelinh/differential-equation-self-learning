@@ -32,7 +32,7 @@ Sinh viên nên nắm các kỹ thuật giải của Chương 02. Mục tiêu c�
 ## Câu chuyện mở màn
 Turin, năm 1788. Joseph-Louis Lagrange đang nghiên cứu các hệ dao động nhỏ trong cơ học. Một vật nặng gắn lò xo, một con lắc lệch khỏi vị trí cân bằng hay một hệ nhiều khối nối với nhau đều có chung một đặc điểm: trạng thái của chúng không chỉ phụ thuộc vào tốc độ thay đổi tức thời mà còn chịu ảnh hưởng của quán tính. Bài toán vật lý lúc này đòi hỏi một khuôn khổ mới, vì phương trình cấp một không còn đủ để mô tả đầy đủ chuyển động.
 
-Khi tuyến tính hóa các dao động nhỏ, Lagrange gặp những phương trình dạng $$x'' + \omega^2 x = 0$$. Nếu bổ sung lực cản nhẹ, phương trình trở thành $$x'' + 2\beta x' + \omega^2 x = 0$$. Chỉ một thay đổi nhỏ ở các hệ số cũng làm thay đổi hoàn toàn hành vi vật lý: nghiệm có thể dao động tuần hoàn, tắt dần hoặc tiến về cân bằng mà không dao động. Chẳng hạn, với phương trình đặc trưng $$r^2 + 2r + 5 = 0$$, nghiệm có phần ảo khác không và hệ dao động tắt dần; còn với $$r^2 - 3r + 2 = 0$$, hai nghiệm thực dương khiến chuyển động tăng không bị chặn thay vì ổn định. Chính nhu cầu phân biệt các dạng hành vi động học này đã đưa phương trình đặc trưng, nghiệm phức và nguyên lý chồng chất trở thành nội dung trung tâm của Chương 02.
+Khi tuyến tính hóa các dao động nhỏ, Lagrange gặp những phương trình dạng $$x'' + \omega^2 x = 0$$. Nếu bổ sung lực cản nhẹ, phương trình trở thành $$x'' + 2\beta x' + \omega^2 x = 0$$. Chỉ một thay đổi nhỏ ở các hệ số cũng làm thay đổi hòan toàn hành vi vật lý: nghiệm có thể dao động tuần hòan, tắt dần hoặc tiến về cân bằng mà không dao động. Chẳng hạn, với phương trình đặc trưng $$r^2 + 2r + 5 = 0$$, nghiệm có phần ảo khác không và hệ dao động tắt dần; còn với $$r^2 - 3r + 2 = 0$$, hai nghiệm thực dương khiến chuyển động tăng không bị chặn thay vì ổn định. Chính nhu cầu phân biệt các dạng hành vi động học này đã đưa phương trình đặc trưng, nghiệm phức và nguyên lý chồng chất trở thành nội dung trung tâm của Chương 02.
 
 ### Giải thích: Tái hiện phép lấy giới hạn tuyệt đẹp của d'Alembert để thấy nhân tử $$t e^{rt}$$ từ đâu chui ra!
 
@@ -53,7 +53,7 @@ Xét phương trình $$y'' - 2r y' + r^2 y = 0$$ có nghiệm kép $$r$$. Hãy x
 ## Mạch truyện lớn
 Nội dung chương đi từ cơ học cổ điển đến cách phân tích theo các thành phần nghiệm cơ bản. Trong thế kỷ XVIII và XIX, Euler, d'Alembert, Lagrange và các nhà toán học kế tiếp đã chuyển các bài toán chuyển động thành phương trình tuyến tính hệ số hằng, rồi nhận ra rằng hành vi nghiệm được quyết định bởi phương trình đặc trưng và các nghiệm của nó. Nhờ đó, nghiệm thực phân biệt, nghiệm kép và nghiệm phức không còn là ba trường hợp đại số rời rạc, mà tương ứng với ba dạng hành vi động học khác nhau.
 
-Phần tiếp theo của tiến trình lịch sử này là sự hoàn thiện của nguyên lý chồng chất. Thông qua việc xử lý lực cưỡng bức, hạ bậc và xây dựng định thức Wronskian, toán học dần tách được một chuyển động phức tạp thành các thành phần cơ bản rồi tổng hợp lại một cách có hệ thống. Vì vậy, Chương 02 gắn kết chặt chẽ giữa trực giác cơ học và cấu trúc đại số tuyến tính.
+Phần tiếp theo của tiến trình lịch sử này là sự hòan thiện của nguyên lý chồng chất. Thông qua việc xử lý lực cưỡng bức, hạ bậc và xây dựng định thức Wronskian, toán học dần tách được một chuyển động phức tạp thành các thành phần cơ bản rồi tổng hợp lại một cách có hệ thống. Vì vậy, Chương 02 gắn kết chặt chẽ giữa trực giác cơ học và cấu trúc đại số tuyến tính.
 
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Chủ đề này xuất phát từ cơ học và lý thuyết dao động. Một vật có quán tính, một lò xo bị kéo rồi thả, một mạch RLC hay một hệ đàn hồi đều có trạng thái phụ thuộc không chỉ vào vị trí mà còn vào vận tốc, gia tốc và lực cưỡng bức. Euler, d'Alembert, Lagrange và các nhà cơ học thế kỷ XVIII–XIX là những người đầu tiên nghiên cứu có hệ thống lớp bài toán này.
@@ -97,7 +97,7 @@ Chính sự liên kết lịch sử này giải thích vì sao nội dung của 
 ## Tóm tắt kiến thức toán học
 - ODE tuyến tính bậc cao xuất hiện khi mô hình cần phản ánh quán tính, dao động và đáp ứng của hệ trước lực cưỡng bức.
 - Công cụ quan trọng là phương trình đặc trưng, vì các nghiệm của nó quyết định hệ tăng trưởng, tắt dần hay dao động.
-- Trong ví dụ $$x'' + 2\beta x' + \omega^2 x = 0$$, việc nghiệm đặc trưng là thực hay phức dẫn đến các dạng chuyển động hoàn toàn khác nhau.
+- Trong ví dụ $$x'' + 2\beta x' + \omega^2 x = 0$$, việc nghiệm đặc trưng là thực hay phức dẫn đến các dạng chuyển động hòan toàn khác nhau.
 
 ## Tài liệu tham khảo
 - Boyce và DiPrima, *Elementary Differential Equations and Boundary Value Problems*. Trình bày đầy đủ lý thuyết tuyến tính cổ điển cùng các ứng dụng.

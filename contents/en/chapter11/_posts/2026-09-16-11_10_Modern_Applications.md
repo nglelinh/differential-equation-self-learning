@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "11-10 Modern Applications: Neural Operators for Elliptic Problems"
+title: "11-11 Modern Applications: Neural Operators for Elliptic Problems"
 chapter: '11'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

@@ -18,7 +18,7 @@ Vào cuối thập niên 1960, hai trường phái toán học độc lập ở 
 2. **Hörmander & Duistermaat (1971–1972) — Toán tử Tích phân Fourier (FIO) & Lan truyền Kỳ dị**:
    Chứng minh định lý kiệt xuất: kỳ dị của nghiệm phương trình sóng hay PDE hyperbolic không lan tỏa ngẫu nhiên mà **trượt chính xác dọc theo các đường lưỡng đặc trưng (bicharacteristics)**—tức các tia sáng của quang học hình học!
 3. **Weyl (1911) $$\to$$ Hörmander (1968) & Duistermaat–Guillemin (1975) — Tiệm cận Phổ**:
-   Dùng FIO cho toán tử sóng $$e^{it\sqrt{-\Delta}}$$ để chứng minh công thức Weyl sắc bén với phần dư tối ưu, kết nối phổ giá trị riêng với độ dài các đường trắc địa tuần hoàn ("Liệu có nghe được hình dáng của cái trống không?").
+   Dùng FIO cho toán tử sóng $$e^{it\sqrt{-\Delta}}$$ để chứng minh công thức Weyl sắc bén với phần dư tối ưu, kết nối phổ trị riêng với độ dài các đường trắc địa tuần hòan ("Liệu có nghe được hình dáng của cái trống không?").
 4. **Calderón (1980), Uhlmann & Kỷ nguyên Bài toán Ngược Vi cục bộ**:
    Ứng dụng phân tích vi địa phương vào chụp ảnh y khoa CT, địa chấn và bài toán Calderón (EIT), xác định chính xác ranh giới mô nào nhìn thấy được hay bị mù trong ảnh cắt lớp!
 
@@ -44,7 +44,7 @@ Xét ảnh đen–trắng 2D có một bờ cạnh thẳng đứng dọc trục 
 1. **Giá kỳ dị cổ điển ($$\operatorname{sing\,supp}(u)$$)**:
    Chỉ nói được rằng hàm không trơn trên toàn đường thẳng $$x_1 = 0$$: $$\operatorname{sing\,supp}(u) = \{(0, x_2) : x_2 \in \mathbb{R}\}$$.
 2. **Tập Mặt sóng vi địa phương ($$\operatorname{WF}(u)$$)**:
-   Theo hướng dọc $$x_2$$, hàm $$u$$ hoàn toàn hằng số (trơn vô hạn!), nên biến đổi Fourier tắt siêu nhanh theo mọi hướng có $$\xi_2 \neq 0$$. Kỳ dị **chỉ xảy ra theo hướng ngang vuông góc với bờ cạnh**:
+   Theo hướng dọc $$x_2$$, hàm $$u$$ hòan toàn hằng số (trơn vô hạn!), nên biến đổi Fourier tắt siêu nhanh theo mọi hướng có $$\xi_2 \neq 0$$. Kỳ dị **chỉ xảy ra theo hướng ngang vuông góc với bờ cạnh**:
    $$\operatorname{WF}(u) = \big\{((0, x_2),\; (\xi_1, 0)) : x_2 \in \mathbb{R},\; \xi_1 \neq 0\big\}!$$
    Chỉ một dòng ký hiệu đã ghi lại trọn vẹn cả **vị trí** lẫn **pháp tuyến của cạnh ảnh**!
 ## Mạch truyện lớn
@@ -57,7 +57,7 @@ Thay vì chỉ hỏi “hàm này trơn ở đâu?”, giải tích vi địa ph
 
 **Bài toán cần giải quyết.** Mục tiêu của họ là theo dõi sự lan truyền của điểm kỳ dị, hiểu quan hệ chính tắc (canonical relation) của toán tử tích phân Fourier, liên kết quỹ đạo cổ điển với hiện tượng sóng cao tần, và xác định xem dữ liệu đo trong bài toán ngược có thể “nhìn thấy” những cấu trúc ẩn nào. Tập mặt sóng, tính elliptic vi địa phương và giải tích bán cổ điển đều là câu trả lời trực tiếp cho yêu cầu đó.
 
-**Khó khăn và nút thắt.** Hạn chế của lý thuyết phân bố cổ điển là chỉ xác định được giá (support) hoặc giá kỳ dị (singular support) mà bỏ qua hoàn toàn thông tin về hướng. Để vượt qua rào cản này, các nhà toán học phải xây dựng giải tích ngay trên không gian pha, nơi yếu tố hình học và biến tần số gắn chặt với nhau. Đây là một bước chuyển khái niệm lớn, mở rộng cách đặt câu hỏi về cấu trúc nghiệm PDE.
+**Khó khăn và nút thắt.** Hạn chế của lý thuyết phân bố cổ điển là chỉ xác định được giá (support) hoặc giá kỳ dị (singular support) mà bỏ qua hòan toàn thông tin về hướng. Để vượt qua rào cản này, các nhà toán học phải xây dựng giải tích ngay trên không gian pha, nơi yếu tố hình học và biến tần số gắn chặt với nhau. Đây là một bước chuyển khái niệm lớn, mở rộng cách đặt câu hỏi về cấu trúc nghiệm PDE.
 
 ## Những bước ngoặt của câu chuyện
 1. **Ôn tập kiến thức nền vi địa phương.** Giải tích Fourier và toán tử giả vi phân cung cấp ngôn ngữ nền tảng mà Chương 15 kế thừa trực tiếp.
@@ -73,7 +73,7 @@ Thay vì chỉ hỏi “hàm này trơn ở đâu?”, giải tích vi địa ph
 11. **Tổng hợp trực quan và tương tác.** Các sơ đồ hiện đại về tập mặt sóng, tia truyền và quan hệ chính tắc cho thấy mức độ gắn kết sâu sắc giữa hình học và giải tích.
 
 ## Những cảnh đáng nhớ
-Các phương pháp WKB đã chuẩn bị trực giác tiệm cận cho giải tích bán cổ điển, coi sóng bước sóng ngắn như gắn với quỹ đạo cổ điển ngay cả trước khi ngôn ngữ không gian pha hoàn chỉnh ra đời. Công trình của Hörmander về tập mặt sóng và sự lan truyền điểm kỳ dị làm thay đổi căn bản cách tiếp cận PDE khi gắn cho mỗi kỳ dị cả vị trí lẫn hướng.
+Các phương pháp WKB đã chuẩn bị trực giác tiệm cận cho giải tích bán cổ điển, coi sóng bước sóng ngắn như gắn với quỹ đạo cổ điển ngay cả trước khi ngôn ngữ không gian pha hòan chỉnh ra đời. Công trình của Hörmander về tập mặt sóng và sự lan truyền điểm kỳ dị làm thay đổi căn bản cách tiếp cận PDE khi gắn cho mỗi kỳ dị cả vị trí lẫn hướng.
 
 Lý thuyết Duistermaat–Hörmander đưa toán tử tích phân Fourier vào vị trí trung tâm, thiết lập phép tính cho sự lan truyền thông qua quan hệ chính tắc. Weyl, Gutzwiller và các nhà giải tích bán cổ điển nối phổ toán tử với động lực học cổ điển, biến các trị riêng bậc cao thành cửa sổ khảo sát không gian pha. Trong khi đó, Radon và Calderón mở đường kết nối tư duy vi địa phương với bài toán ngược hiện đại, biến giải tích vi địa phương thành ngôn ngữ chuẩn cho tính khả kiến trong ảnh học và tái tạo độ dẫn điện.
 

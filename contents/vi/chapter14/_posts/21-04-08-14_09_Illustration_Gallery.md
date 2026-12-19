@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 14"
 chapter: '14'
 order: 9
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter14
@@ -49,7 +49,7 @@ Hãy đánh giá hai ký hiệu tại hai mốc tần số $$\vert \xi\vert  = 1
 2. **Ký hiệu Làm trơn $$S^{-\infty}$$**: $$r(\xi) = e^{-\vert \xi\vert ^2}$$:
    - Tại $$\vert \xi\vert  = 10$$: $$r(10) = e^{-100} \approx \mathbf{3{,}7 \times 10^{-44}}$$.
    - Tại $$\vert \xi\vert  = 100$$: $$r(100) = e^{-10.000} \approx \mathbf{10^{-4.343}}$$ (gần như bằng $0$ tuyệt đối!).
-Chính sự chênh lệch khổng lồ này giải thích vì sao trong lý thuyết $$\Psi$$DO ta hoàn toàn có quyền bỏ qua các sai số thuộc $$S^{-\infty}$$ khi phân tích kỳ dị!
+Chính sự chênh lệch khổng lồ này giải thích vì sao trong lý thuyết $$\Psi$$DO ta hòan toàn có quyền bỏ qua các sai số thuộc $$S^{-\infty}$$ khi phân tích kỳ dị!
 ## Gallery Nhúng Trực Tiếp
 
 {% include interactive-frame.html
@@ -62,7 +62,7 @@ Chính sự chênh lệch khổng lồ này giải thích vì sao trong lý thuy
 ## Câu Hỏi Gợi Ý Khi Học
 
 1. Minh họa nào chủ yếu nhấn mạnh sự thay đổi cách nhìn, và minh họa nào tập trung vào công cụ kỹ thuật?
-2. Tại bước nào trực giác tần số phát triển thành một phép tính toán tử hoàn chỉnh?
+2. Tại bước nào trực giác tần số phát triển thành một phép tính toán tử hòan chỉnh?
 3. Minh họa về tính chính quy ở cuối chương diễn giải lại lý thuyết elliptic trước đó bằng ngôn ngữ ký hiệu như thế nào?
 
 ## Liên Kết Tới Các Bài Học Chính

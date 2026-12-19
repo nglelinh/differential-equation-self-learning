@@ -19,7 +19,7 @@ Tại sao một đoàn binh phải bước đi lệch nhịp khi qua cầu treo,
 2. **Tỷ số cản $$\zeta = \frac{c}{2\sqrt{mk}}$$ & Ba chế độ dao động tự do**:
    $$\zeta < 1$$ (tắt dần yếu—dao động với $$\omega_d = \omega_0\sqrt{1-\zeta^2}$$), $$\zeta = 1$$ (tắt dần tới hạn—hồi vị nhanh nhất không dao động), $$\zeta > 1$$ (tắt dần mạnh—ì ạch).
 3. **Dao động cưỡng bức: Trạng thái quá độ (Transient) vs. Xác lập (Steady-State)**:
-   Khi $$c > 0$$, phần $$y_h(t) \to 0$$ theo hàm mũ; sau một thời gian ngắn, hệ hoàn toàn bị dẫn dắt bởi đáp ứng xác lập $$y_p(t) = A(\omega)\cos(\omega t - \delta)$$.
+   Khi $$c > 0$$, phần $$y_h(t) \to 0$$ theo hàm mũ; sau một thời gian ngắn, hệ hòan toàn bị dẫn dắt bởi đáp ứng xác lập $$y_p(t) = A(\omega)\cos(\omega t - \delta)$$.
 4. **Hiện tượng Phách & Cộng hưởng (Resonance)**:
    Biên độ xác lập $$A(\omega) = \frac{F_0}{\sqrt{(k - m\omega^2)^2 + (c\omega)^2}}$$ đạt đỉnh cực đại tại $$\omega_{\text{res}} = \sqrt{\omega_0^2 - \frac{c^2}{2m^2}}$$ (khi $$c$$ nhỏ); nếu $$c = 0$$ và $$\omega = \omega_0$$, biên độ tăng vô hạn theo $$t$$!
 
@@ -32,7 +32,7 @@ Sinh viên cần nắm phương trình tuyến tính cấp hai hệ số hằng,
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 02-08 Dao động Cơ học]({{ site.imgurl }}/chapter_img/chapter02/02_08_mechanical_vibrations.svg)
 
-Dao động cơ học là ứng dụng tiêu biểu của ODE cấp hai vì mỗi hệ số trong phương trình đều mang ý nghĩa vật lý trực tiếp: khối lượng $$ m $$ đại diện cho quán tính, độ cứng lò xo $$ k $$ tạo lực hồi phục, còn hệ số cản $$ c $$ biểu diễn sự tiêu tán năng lượng. Từ ba tham số này, mô hình tái hiện được nhiều hiện tượng quen thuộc như dao động điều hòa, tắt dần, quay về cân bằng nhanh nhất không dao động và cộng hưởng dưới ngoại lực tuần hoàn.
+Dao động cơ học là ứng dụng tiêu biểu của ODE cấp hai vì mỗi hệ số trong phương trình đều mang ý nghĩa vật lý trực tiếp: khối lượng $$ m $$ đại diện cho quán tính, độ cứng lò xo $$ k $$ tạo lực hồi phục, còn hệ số cản $$ c $$ biểu diễn sự tiêu tán năng lượng. Từ ba tham số này, mô hình tái hiện được nhiều hiện tượng quen thuộc như dao động điều hòa, tắt dần, quay về cân bằng nhanh nhất không dao động và cộng hưởng dưới ngoại lực tuần hòan.
 
 Bài học cũng nhấn mạnh kỹ năng diễn giải nghiệm: mỗi dấu và tham số trả lời trực tiếp một câu hỏi cơ học như hệ có dao động không, dao động kéo dài bao lâu, trở về cân bằng theo cách nào và khi nào ngoại lực gây ra cộng hưởng.
 
@@ -53,7 +53,7 @@ Hệ có $$m = 1,\; c = 0{,}4,\; k = 4,\; F_0 = 2 \implies$$ tần số riêng $
 
 ## Khái niệm theo ba cách
 ### Cách nhìn trực quan
-Khi kéo lệch một vật gắn lò xo rồi thả ra, lò xo kéo vật về vị trí cân bằng. Nếu không có ma sát, vật vượt qua vị trí cân bằng và dao động mãi; nếu có lực cản, biên độ dao động giảm dần. Khi có ngoại lực tuần hoàn, vật có thể dao động mạnh nếu tần số kích thích gần tần số riêng của hệ.
+Khi kéo lệch một vật gắn lò xo rồi thả ra, lò xo kéo vật về vị trí cân bằng. Nếu không có ma sát, vật vượt qua vị trí cân bằng và dao động mãi; nếu có lực cản, biên độ dao động giảm dần. Khi có ngoại lực tuần hòan, vật có thể dao động mạnh nếu tần số kích thích gần tần số riêng của hệ.
 
 ### Cách nhìn hình ảnh
 Ba chế độ tắt dần thể hiện rõ trên đồ thị:
@@ -61,7 +61,7 @@ Ba chế độ tắt dần thể hiện rõ trên đồ thị:
 - Tắt dần tới hạn: vật trở về vị trí cân bằng nhanh nhất mà không dao động.
 - Dưới tắt dần: vật dao động quanh cân bằng với biên độ giảm dần.
 
-Khi có ngoại lực tuần hoàn, đồ thị kết hợp phần quá độ suy giảm dần và phần cưỡng bức ổn định theo tần số của nguồn kích thích.
+Khi có ngoại lực tuần hòan, đồ thị kết hợp phần quá độ suy giảm dần và phần cưỡng bức ổn định theo tần số của nguồn kích thích.
 
 ### Cách nhìn hình thức
 Với chuyển vị $$ x(t) $$ đo quanh vị trí cân bằng, mô hình chuẩn là
@@ -82,7 +82,7 @@ Viết phương trình cân bằng lực với tổng lực bằng $$ mx'' $$.
 Xác định chế độ tắt dần dựa vào dấu của biệt thức $$ c^2-4mk $$.
 
 ### Bước 3: Tìm nghiệm riêng khi có ngoại lực
-Thường xét trường hợp ngoại lực tuần hoàn hoặc không đổi.
+Thường xét trường hợp ngoại lực tuần hòan hoặc không đổi.
 
 ### Bước 4: Diễn giải vật lý
 Phân biệt phần quá độ và phần đáp ứng cưỡng bức dài hạn.
@@ -108,7 +108,7 @@ Xét phương trình $$ x''+6x'+9x=0 $$. Ta có $$ r^2+6r+9=\left(r+3\right)^2=0
 $$ x(t)=\left(c_1+c_2t\right)e^{-3t}. $$
 Hệ trở về cân bằng mà không dao động — đây là trường hợp tắt dần tới hạn.
 
-### Ví dụ 4: Dao động cưỡng bức tuần hoàn có cộng hưởng
+### Ví dụ 4: Dao động cưỡng bức tuần hòan có cộng hưởng
 Xét phương trình $$ x''+x=\cos t $$. Nghiệm thuần nhất là $$ x_h=c_1\cos t+c_2\sin t $$. Do vế phải trùng tần số riêng của hệ, ta thử $$ x_p=At\sin t $$ (hoặc tổng quát $$ t(A\cos t+B\sin t) $$). Thay vào phương trình thu được $$ A=\frac{1}{2} $$, nên
 $$ x(t)=c_1\cos t+c_2\sin t+\frac{1}{2}t\sin t. $$
 Biên độ tăng tuyến tính theo thời gian vì tần số kích thích trùng đúng tần số riêng của hệ không cản.
@@ -120,7 +120,7 @@ Biên độ tăng tuyến tính theo thời gian vì tần số kích thích tr�
 
 ## Bài toán ứng dụng
 1. Hệ thống treo của xe máy nên thiết kế gần chế độ nào trong ba chế độ tắt dần, và vì sao?
-2. Một tòa nhà cao tầng chịu tải trọng gió tuần hoàn. Hãy giải thích vì sao kỹ sư phải khảo sát tần số riêng của công trình.
+2. Một tòa nhà cao tầng chịu tải trọng gió tuần hòan. Hãy giải thích vì sao kỹ sư phải khảo sát tần số riêng của công trình.
 3. Một thiết bị đo rung cần dập tắt dao động nhanh nhất mà không vượt quá vị trí cân bằng. Hãy liên hệ yêu cầu này với chế độ tắt dần tới hạn.
 
 ## Chiến lược giảng dạy tương tác
@@ -152,7 +152,7 @@ $$ m x''+c x'+k x=F(t). $$
 - Giả thiết và giới hạn: Mô hình một bậc tự do là phép xấp xỉ; hệ treo thực có nhiều khối lượng và yếu tố phi tuyến.
 - Diễn giải: Sự lựa chọn giữa dưới tắt dần, quá tắt dần và tắt dần tới hạn ảnh hưởng trực tiếp đến độ êm và độ bám đường.
 
-#### Tòa nhà chịu kích thích tuần hoàn
+#### Tòa nhà chịu kích thích tuần hòan
 - Bài toán: Gió hoặc rung động nền kích thích công trình gần tần số riêng.
 - Mô hình:
 $$ m x''+c x'+k x=F_0\cos \omega t. $$
@@ -213,7 +213,7 @@ Hệ vẫn dao động với biên độ suy giảm theo $$ e^{-t} $$, mô tả 
 
 **Bậc đại học.** Thiết lập mô hình và phân biệt chính xác ba chế độ tắt dần từ biệt thức.
 
-**Bậc sau đại học.** Khảo sát biên độ trạng thái ổn định dưới ngoại lực tuần hoàn, cộng hưởng có cản và hàm truyền cơ học.
+**Bậc sau đại học.** Khảo sát biên độ trạng thái ổn định dưới ngoại lực tuần hòan, cộng hưởng có cản và hàm truyền cơ học.
 
 ## Video tham khảo
 

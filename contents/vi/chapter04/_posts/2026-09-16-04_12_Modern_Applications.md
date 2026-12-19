@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "04-12 Ứng dụng hiện đại: Latent ODE và hệ tuyến tính học được"
+title: "04-13 Ứng dụng hiện đại: Latent ODE và hệ tuyến tính học được"
 chapter: '04'
-order: 12
+order: 13
 owner: Course Team
 lang: vi
 categories:

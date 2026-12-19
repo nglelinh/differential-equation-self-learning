@@ -47,7 +47,7 @@ Một bể chứa sẵn $$100\text{ L}$$ nước tinh khiết ($$A(0) = 0$$). N�
 2. **Giải với thừa số tích phân $$\mu(t) = e^{0{,}02 t}$$**:
    $$\frac{d}{dt}\big(e^{0{,}02 t}A\big) = e^{0{,}02 t} \implies A(t) = 50 + C e^{-0{,}02 t}.$$
 3. **Ghim điều kiện $$A(0) = 0$$**: $$C = -50 \implies A(t) = \mathbf{50(1 - e^{-0{,}02 t})}\text{ kg}$$.
-4. **Kiểm tra trực giác vật lý**: Sau $$t = 50$$ phút, $$A(50) = 50(1 - e^{-1}) \approx \mathbf{31{,}61\text{ kg}}$$; khi $$t \to \infty$$, $$A(t) \to 50\text{ kg}$$ (tương ứng nồng độ $$50/100 = 0{,}5\text{ kg/L}$$, khớp hoàn toàn với nồng độ dòng chảy vào!).
+4. **Kiểm tra trực giác vật lý**: Sau $$t = 50$$ phút, $$A(50) = 50(1 - e^{-1}) \approx \mathbf{31{,}61\text{ kg}}$$; khi $$t \to \infty$$, $$A(t) \to 50\text{ kg}$$ (tương ứng nồng độ $$50/100 = 0{,}5\text{ kg/L}$$, khớp hòan toàn với nồng độ dòng chảy vào!).
 
 ## Khái niệm theo ba cách
 
@@ -149,7 +149,7 @@ $$
 \frac{dS}{dt}=0.4-\frac{S}{50}.
 $$
 
-Giải phương trình tuyến tính cấp một này cho $$ S(t)=20+Ce^{-t/50} $$. Với điều kiện đầu $$ S(0)=20 $$, ta được $$ C=0 $$, tức $$ S(t)\equiv 20 $$. Điều này hoàn toàn hợp lý vì nồng độ ban đầu trong bể ($$ 20/200 = 0.1\text{ kg/lít} $$) đã bằng đúng nồng độ dòng vào.
+Giải phương trình tuyến tính cấp một này cho $$ S(t)=20+Ce^{-t/50} $$. Với điều kiện đầu $$ S(0)=20 $$, ta được $$ C=0 $$, tức $$ S(t)\equiv 20 $$. Điều này hòan toàn hợp lý vì nồng độ ban đầu trong bể ($$ 20/200 = 0.1\text{ kg/lít} $$) đã bằng đúng nồng độ dòng vào.
 
 ### Ví dụ 4: Bể trộn khởi đầu ngoài trạng thái cân bằng
 Giữ nguyên các thông số ở Ví dụ 3 nhưng đổi điều kiện đầu thành $$ S(0)=0 $$. Khi đó
@@ -210,7 +210,7 @@ $$
 \frac{dS}{dt}=q_{\mathrm{in}}c_{\mathrm{in}}-q_{\mathrm{out}}\frac{S}{V}.
 $$
 
-- Giả thiết và giới hạn: Bể được khuấy đều hoàn toàn và thể tích $$ V $$ không đổi; sự phân tầng nồng độ hoặc lắng cặn mạnh sẽ vượt ngoài phạm vi mô hình.
+- Giả thiết và giới hạn: Bể được khuấy đều hòan toàn và thể tích $$ V $$ không đổi; sự phân tầng nồng độ hoặc lắng cặn mạnh sẽ vượt ngoài phạm vi mô hình.
 - Diễn giải: Minh họa trực tiếp nguyên lý cân bằng khối lượng trong kỹ thuật môi trường.
 
 #### Dược động học một ngăn với truyền liên tục

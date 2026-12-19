@@ -3,7 +3,7 @@ layout: post
 title: "Nghiệm d'Alembert"
 chapter: '10'
 order: 2
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -41,7 +41,7 @@ Sinh viên cần nắm phương trình sóng một chiều, kỹ thuật đổi 
 
 Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): một xung ban đầu tách đôi thành sóng phải f(x-ct) và sóng trái f(x+ct).
 
-Nếu phương trình nhiệt mô tả quá trình làm mượt dữ liệu, thì nghiệm d'Alembert thể hiện một cơ chế hoàn toàn khác: dữ liệu ban đầu tách thành hai thành phần và truyền đi theo hai chiều ngược nhau với tốc độ hữu hạn. Nhờ đặc tính này, phương trình sóng là mô hình tự nhiên cho sự truyền tín hiệu, sóng âm và xung cơ học.
+Nếu phương trình nhiệt mô tả quá trình làm mượt dữ liệu, thì nghiệm d'Alembert thể hiện một cơ chế hòan toàn khác: dữ liệu ban đầu tách thành hai thành phần và truyền đi theo hai chiều ngược nhau với tốc độ hữu hạn. Nhờ đặc tính này, phương trình sóng là mô hình tự nhiên cho sự truyền tín hiệu, sóng âm và xung cơ học.
 
 Công thức d'Alembert cho thấy cấu trúc nghiệm một cách trực tiếp mà không cần chuỗi vô hạn hay phân tích phổ: chỉ cần chuyển sang hệ tọa độ đặc trưng thích hợp, bản chất hình học của nghiệm sẽ hiện ra rõ ràng.
 
@@ -53,7 +53,7 @@ Cho dây vô hạn ($$c = 2\text{ m/s}$$) thả nhẹ không vận tốc đầu 
 - **Tại $$t = 1\text{ s}$$** ($$ct = 2\text{ m}$$):
   - Xung phải $$\frac{1}{2}f(x - 2)$$ nằm trên $[1, 3]$, đỉnh tại $$x = +2$$ cao **$$1\text{ cm}$$**.
   - Xung trái $$\frac{1}{2}f(x + 2)$$ nằm trên $[-3, -1]$, đỉnh tại $$x = -2$$ cao **$$1\text{ cm}$$**.
-  - Tại gốc $$x = 0$$: $$u(0, 1) = \frac{1}{2}f(-2) + \frac{1}{2}f(2) = 0 + 0 = \mathbf{0}$$ (dây ở giữa đã phẳng lặng hoàn toàn!).
+  - Tại gốc $$x = 0$$: $$u(0, 1) = \frac{1}{2}f(-2) + \frac{1}{2}f(2) = 0 + 0 = \mathbf{0}$$ (dây ở giữa đã phẳng lặng hòan toàn!).
 - Kiểm tra miền phụ thuộc tại $$(x_0, t_0) = (5, 1)$$: đoạn $[5 - 2, 5 + 2] = [3, 7]$ không giao với $[-1, 1]$ → tại $$x = 5$$ lúc $$t = 1\text{ s}$$, sóng **chưa kịp truyền tới**, chắc chắn $$u(5, 1) = 0$$!
 
 ## Khái niệm theo ba cách
@@ -204,7 +204,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Nghiệm d'Alembert cho thấy dữ liệu ban đầu không bị làm phẳng tức thì mà tách thành các thành phần dịch chuyển sang trái và sang phải với tốc độ hữu hạn, trái ngược hoàn toàn với hiệu ứng làm trơn tức thời của phương trình nhiệt.
+Nghiệm d'Alembert cho thấy dữ liệu ban đầu không bị làm phẳng tức thì mà tách thành các thành phần dịch chuyển sang trái và sang phải với tốc độ hữu hạn, trái ngược hòan toàn với hiệu ứng làm trơn tức thời của phương trình nhiệt.
 
 ### 3. Trực quan hóa bằng Python
 

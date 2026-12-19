@@ -10,12 +10,12 @@ categories:
 lesson_type: required
 ---
 
-Trái tim của bạn đập đều đặn khoảng 70 nhịp/phút; đồng hồ thạch anh dao động với biên độ không đổi; mạch điện tử Van der Pol tự duy trì sóng đều dù ban đầu điện áp nhỏ li ti hay quá lớn. Hệ tuyến tính không thể tạo ra hành vi tự duy trì biên độ đó (dao động tuyến tính phụ thuộc hoàn toàn vào biên độ ban đầu). Chỉ **hệ phi tuyến** mới sinh ra **Chu trình giới hạn (Limit Cycle)**—những quỹ đạo đóng cô lập tự hút hoặc tự đẩy mọi quỹ đạo lân cận!
+Trái tim của bạn đập đều đặn khoảng 70 nhịp/phút; đồng hồ thạch anh dao động với biên độ không đổi; mạch điện tử Van der Pol tự duy trì sóng đều dù ban đầu điện áp nhỏ li ti hay quá lớn. Hệ tuyến tính không thể tạo ra hành vi tự duy trì biên độ đó (dao động tuyến tính phụ thuộc hòan toàn vào biên độ ban đầu). Chỉ **hệ phi tuyến** mới sinh ra **Chu trình giới hạn (Limit Cycle)**—những quỹ đạo đóng cô lập tự hút hoặc tự đẩy mọi quỹ đạo lân cận!
 
 ## Kiến thức cần nhớ: Bốn công cụ phân tích Chu trình Giới hạn
 
 1. **Chu trình giới hạn (Isolated Closed Orbit)**:
-   Quỹ đạo tuần hoàn cô lập (không có quỹ đạo đóng nào khác sát bên nó). Chu trình ổn định hút cả quỹ đạo bên trong (bơm năng lượng) lẫn bên ngoài (tản năng lượng).
+   Quỹ đạo tuần hòan cô lập (không có quỹ đạo đóng nào khác sát bên nó). Chu trình ổn định hút cả quỹ đạo bên trong (bơm năng lượng) lẫn bên ngoài (tản năng lượng).
 2. **Tọa độ cực $$(r, \theta)$$**:
    Chuyển sang $$r\dot{r} = x\dot{x} + y\dot{y}$$ thường tách ngay phương trình bán kính $$\dot{r} = g(r)$$: các nghiệm $$r^* > 0$$ của $$g(r^*) = 0$$ chính là bán kính của các chu trình giới hạn tròn!
 3. **Định lý Poincaré–Bendixson (Chứng minh TỒN TẠI)**:
@@ -29,7 +29,7 @@ Bài học này giúp sinh viên hiểu chu trình giới hạn như một dạn
 
 ## Kiến thức nền
 
-Sinh viên cần nắm vững mặt phẳng pha, điểm cân bằng, tính ổn định và trực giác cơ bản về dao động từ các chương trước. Bài học này đánh dấu bước chuyển từ việc xét điểm cân bằng sang xét quỹ đạo tuần hoàn như đối tượng động lực học chính.
+Sinh viên cần nắm vững mặt phẳng pha, điểm cân bằng, tính ổn định và trực giác cơ bản về dao động từ các chương trước. Bài học này đánh dấu bước chuyển từ việc xét điểm cân bằng sang xét quỹ đạo tuần hòan như đối tượng động lực học chính.
 
 ## Dẫn nhập
 
@@ -71,12 +71,12 @@ Trên mặt phẳng pha, chu trình giới hạn hiện ra như một đường 
 
 ### Cách nhìn hình thức
 
-Một **chu trình giới hạn** (limit cycle) là một quỹ đạo tuần hoàn cô lập của hệ tự trị phẳng. **Định lý Poincaré–Bendixson** phát biểu rằng nếu một quỹ đạo bị chặn trong một miền đóng và tập giới hạn omega của nó không chứa điểm cân bằng nào, thì tập giới hạn ấy phải là một quỹ đạo tuần hoàn. Đây là kết quả nền tảng để chứng minh sự tồn tại của dao động tuần hoàn trong mặt phẳng.
+Một **chu trình giới hạn** (limit cycle) là một quỹ đạo tuần hòan cô lập của hệ tự trị phẳng. **Định lý Poincaré–Bendixson** phát biểu rằng nếu một quỹ đạo bị chặn trong một miền đóng và tập giới hạn omega của nó không chứa điểm cân bằng nào, thì tập giới hạn ấy phải là một quỹ đạo tuần hòan. Đây là kết quả nền tảng để chứng minh sự tồn tại của dao động tuần hòan trong mặt phẳng.
 
 ## Những ngộ nhận thường gặp
 
 - "Mọi quỹ đạo đóng đều là chu trình giới hạn." Sai. Chu trình giới hạn bắt buộc phải cô lập.
-- "Chu trình giới hạn chỉ là dao động tuần hoàn thông thường." Sai. Đây là một cấu trúc phi tuyến bền vững, khác với dao động bảo toàn phụ thuộc điều kiện đầu.
+- "Chu trình giới hạn chỉ là dao động tuần hòan thông thường." Sai. Đây là một cấu trúc phi tuyến bền vững, khác với dao động bảo toàn phụ thuộc điều kiện đầu.
 - "Nếu hệ có dao động thì chắc chắn tồn tại chu trình giới hạn." Không đúng. Hệ có thể chỉ có tâm hoặc dao động tắt dần quá độ.
 - "Định lý Poincaré–Bendixson chứng minh hỗn loạn trong mặt phẳng." Ngược lại, định lý này cho thấy hệ tự trị hai chiều không thể xuất hiện hỗn loạn như hệ từ ba chiều trở lên.
 
@@ -124,7 +124,7 @@ Về mặt năng lượng, khi biên độ nhỏ, hệ được cấp thêm năn
 
 ### Ví dụ 3: Hút vào một quỹ đạo đóng
 
-Nếu mọi quỹ đạo xuất phát bên trong một miền hình vành khăn đóng đều bị giữ lại bên trong và miền đó không chứa điểm cân bằng nào, định lý Poincaré–Bendixson khẳng định tồn tại ít nhất một quỹ đạo tuần hoàn bên trong miền. Đây là khuôn khổ suy luận định tính rất quan trọng.
+Nếu mọi quỹ đạo xuất phát bên trong một miền hình vành khăn đóng đều bị giữ lại bên trong và miền đó không chứa điểm cân bằng nào, định lý Poincaré–Bendixson khẳng định tồn tại ít nhất một quỹ đạo tuần hòan bên trong miền. Đây là khuôn khổ suy luận định tính rất quan trọng.
 
 ### Ví dụ 4: Tính bền vững của chu trình giới hạn
 
@@ -139,8 +139,8 @@ Khác với tâm tuyến tính, chu trình giới hạn hút thường vẫn duy
 ## Bài toán ứng dụng
 
 1. Một mạch dao động điện tử tự kích có biên độ ổn định sau giai đoạn khởi động. Hãy giải thích vì sao chu trình giới hạn là khái niệm phù hợp để mô tả hiện tượng này.
-2. Nhịp tim bình thường có tính tuần hoàn và tự phục hồi sau các nhiễu nhỏ. Hãy diễn giải đặc điểm này bằng trực giác về chu trình giới hạn.
-3. Trong sinh học hoặc hóa học, một số hệ tự dao động mà không cần lực cưỡng bức tuần hoàn từ bên ngoài. Hãy giải thích vì sao đây là hiện tượng đặc trưng của hệ phi tuyến.
+2. Nhịp tim bình thường có tính tuần hòan và tự phục hồi sau các nhiễu nhỏ. Hãy diễn giải đặc điểm này bằng trực giác về chu trình giới hạn.
+3. Trong sinh học hoặc hóa học, một số hệ tự dao động mà không cần lực cưỡng bức tuần hòan từ bên ngoài. Hãy giải thích vì sao đây là hiện tượng đặc trưng của hệ phi tuyến.
 
 ## Chiến lược giảng dạy tương tác
 
@@ -173,17 +173,17 @@ Chu trình giới hạn là một quỹ đạo đóng cô lập và bền vững
 $$ \dot{x}=y,\qquad
 \dot{y}=\mu(1-x^2)y-x. $$
 - Giả thiết và giới hạn: Đây là mô hình rút gọn của cơ chế khuếch đại và bão hòa phi tuyến.
-- Diễn giải: Chu trình giới hạn ổn định giải thích vì sao nhiều điều kiện đầu khác nhau đều hội tụ về cùng một dạng sóng tuần hoàn.
+- Diễn giải: Chu trình giới hạn ổn định giải thích vì sao nhiều điều kiện đầu khác nhau đều hội tụ về cùng một dạng sóng tuần hòan.
 
 #### Nhịp sinh học và tế bào tim
 - Bài toán: Một hệ sinh học cần duy trì nhịp dao động đều đặn bất chấp các nhiễu nhỏ.
 - Mô hình: Hệ phi tuyến hai chiều có quỹ đạo đóng ổn định.
 - Giả thiết và giới hạn: Hệ sinh học thực thường có nhiều biến trạng thái hơn, nhưng cơ chế dao động bền vững được nắm bắt qua chu trình giới hạn.
-- Diễn giải: Chu trình giới hạn phản ánh nhịp sinh học nội tại chứ không chỉ là chuyển động tuần hoàn do bảo toàn năng lượng.
+- Diễn giải: Chu trình giới hạn phản ánh nhịp sinh học nội tại chứ không chỉ là chuyển động tuần hòan do bảo toàn năng lượng.
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Chu trình giới hạn là quỹ đạo tuần hoàn cô lập, khác hoàn toàn với họ quỹ đạo đóng của tâm tuyến tính. Một sai lầm thường gặp là chỉ thấy quỹ đạo khép kín rồi vội kết luận đó là chu trình giới hạn; cần kiểm tra tính cô lập và hành vi ổn định của các quỹ đạo lân cận. Bài học này kết nối khái niệm ổn định cục bộ với động lực học tuần hoàn và mở đường cho phân nhánh Hopf.
+Chu trình giới hạn là quỹ đạo tuần hòan cô lập, khác hòan toàn với họ quỹ đạo đóng của tâm tuyến tính. Một sai lầm thường gặp là chỉ thấy quỹ đạo khép kín rồi vội kết luận đó là chu trình giới hạn; cần kiểm tra tính cô lập và hành vi ổn định của các quỹ đạo lân cận. Bài học này kết nối khái niệm ổn định cục bộ với động lực học tuần hòan và mở đường cho phân nhánh Hopf.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -217,7 +217,7 @@ plt.show()
 
 ### 5. Bài toán mẫu có bối cảnh thực
 
-Với hệ van der Pol khi $$ \mu>0 $$, các quỹ đạo gần gốc bị đẩy ra ngoài, còn các quỹ đạo xa gốc lại bị kéo vào trong do số hạng $$ \mu(1-x^2)y $$. Sự kết hợp giữa đẩy gần và hút xa hình thành một quỹ đạo tuần hoàn ổn định. Vì nghiệm đóng hiếm khi tồn tại, mô phỏng số là công cụ thực hành chủ yếu để khảo sát hình dạng chu trình.
+Với hệ van der Pol khi $$ \mu>0 $$, các quỹ đạo gần gốc bị đẩy ra ngoài, còn các quỹ đạo xa gốc lại bị kéo vào trong do số hạng $$ \mu(1-x^2)y $$. Sự kết hợp giữa đẩy gần và hút xa hình thành một quỹ đạo tuần hòan ổn định. Vì nghiệm đóng hiếm khi tồn tại, mô phỏng số là công cụ thực hành chủ yếu để khảo sát hình dạng chu trình.
 
 ### 6. Phân tầng độ khó
 

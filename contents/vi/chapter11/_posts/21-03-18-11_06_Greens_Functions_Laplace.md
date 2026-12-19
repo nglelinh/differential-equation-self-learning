@@ -3,7 +3,7 @@ layout: post
 title: "Hàm Green Cho Phương Trình Laplace"
 chapter: '11'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -50,7 +50,7 @@ Hàm Green không chỉ là một công thức giải bài toán, mà còn thể
 
 ### Giải thích: Dựng và kiểm chứng bằng tay Hàm Green nửa mặt phẳng trên $$y > 0$$
 
-Đặt một nguồn điểm đơn vị tại $$\mathbf{x}_0 = (0, 1)$$ trong nửa mặt phẳng trên $$\mathbb{R}^2_+ = \{(x, y) : y > 0\}$$. Để triệt tiêu thế dọc trục hoành $$y = 0$$, ta đặt một **nguồn ảnh âm** đối xứng qua trục $$x$$ tại $$\mathbf{x}_0^* = (0, -1)$$:
+Đặt một nguồn điểm đơn vị tại $$\mathbf{x}_0 = (0, 1)$$ trong nửa mặt phẳng trên $$\mathbb{R}^2_+ = \{(x, y) : y > 0\}$$. Để triệt tiêu thế dọc trục hòanh $$y = 0$$, ta đặt một **nguồn ảnh âm** đối xứng qua trục $$x$$ tại $$\mathbf{x}_0^* = (0, -1)$$:
 1. **Viết biểu thức Hàm Green 2D** (dùng $$\Phi(r) = -\frac{1}{2\pi}\ln r$$):
    $$G(x, y; 0, 1) = -\frac{1}{2\pi}\ln\sqrt{x^2 + (y - 1)^2} + \frac{1}{2\pi}\ln\sqrt{x^2 + (y + 1)^2} = \frac{1}{4\pi}\ln\frac{x^2 + (y + 1)^2}{x^2 + (y - 1)^2}.$$
 2. **Kiểm tra điều kiện biên $$y = 0$$**:
@@ -84,7 +84,7 @@ Khi $$ \Delta u=f $$ với dữ liệu biên thích hợp, nghiệm được bi�
 
 - "Hàm Green chỉ là một công thức tính nhanh." Sai; nó là nhân tích phân của toán tử nghịch đảo của toán tử elliptic.
 - "Nguồn điểm quá lý tưởng nên ít có giá trị thực tế." Không đúng; nhờ nguyên lý chồng chất, đáp ứng với nguồn điểm là thành phần cơ sở để xây dựng nghiệm cho nguồn bất kỳ.
-- "Biên chỉ đóng góp vài số hạng hiệu chỉnh nhỏ." Sai; hình học biên có thể làm thay đổi hoàn toàn biểu thức của hàm Green.
+- "Biên chỉ đóng góp vài số hạng hiệu chỉnh nhỏ." Sai; hình học biên có thể làm thay đổi hòan toàn biểu thức của hàm Green.
 - "Phương pháp ảnh chỉ là một mẹo giải toán." Không chỉ vậy; nó còn mang lại trực giác hình học rõ ràng về cách biên tác động lên trường thế.
 
 ## Tiến trình học tập đề xuất

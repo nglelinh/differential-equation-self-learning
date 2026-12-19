@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "09-11 Ứng dụng hiện đại: Bộ giải nơ-ron cho khuếch tán và mô hình score"
+title: "09-12 Ứng dụng hiện đại: Bộ giải nơ-ron cho khuếch tán và mô hình score"
 chapter: '09'
-order: 11
+order: 12
 owner: Course Team
 lang: vi
 categories:

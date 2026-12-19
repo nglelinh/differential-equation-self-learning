@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Laplace: Giới Thiệu"
 chapter: '11'
 order: 1
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -41,7 +41,7 @@ Sinh viên cần nắm đạo hàm riêng, toán tử Laplace, khái niệm bài
 
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng mặt yên ngựa điều hòa căng mịn không có cực trị nội bộ.
 
-Với phương trình nhiệt, ta khảo sát hệ tiến hóa theo thời gian như thế nào. Với phương trình sóng, ta quan tâm nhiễu loạn lan truyền ra sao. Tuy nhiên, trong nhiều bài toán vật lý, hệ đã đạt trạng thái ổn định: không còn biến thiên theo thời gian, không còn quán tính và cũng không còn quá trình khuếch tán tiếp diễn. Khi đó, ta cần tìm một cấu hình cân bằng hoàn toàn do điều kiện biên quyết định — đó là phạm vi của phương trình Laplace.
+Với phương trình nhiệt, ta khảo sát hệ tiến hóa theo thời gian như thế nào. Với phương trình sóng, ta quan tâm nhiễu loạn lan truyền ra sao. Tuy nhiên, trong nhiều bài toán vật lý, hệ đã đạt trạng thái ổn định: không còn biến thiên theo thời gian, không còn quán tính và cũng không còn quá trình khuếch tán tiếp diễn. Khi đó, ta cần tìm một cấu hình cân bằng hòan toàn do điều kiện biên quyết định — đó là phạm vi của phương trình Laplace.
 
 Đáng chú ý là cùng một phương trình $$ \Delta u=0 $$ lại xuất hiện trong nhiều lĩnh vực khác nhau: điện thế trong vùng không có điện tích, nhiệt độ ổn định khi không có nguồn nhiệt và thế vận tốc của dòng chảy không nén được, không xoáy. Bài học này giúp sinh viên nhận thấy sự thống nhất đó ngay từ đầu.
 
@@ -51,7 +51,7 @@ Với phương trình nhiệt, ta khảo sát hệ tiến hóa theo thời gian 
 So sánh hai đa thức bậc hai rất giống nhau trên mặt phẳng $$\mathbb{R}^2$$:
 1. **Hàm thứ nhất $$u(x, y) = x^2 - y^2$$**:
    - $$u_{xx} = 2$$, $$u_{yy} = -2 \implies \Delta u = 2 + (-2) = \mathbf{0}$$.
-   - **Kết luận**: $$u$$ là **hàm điều hòa**! Tại gốc $(0, 0)$, đi dọc trục $$x$$ thì $$u$$ tăng lên (cong lên), đi dọc trục $$y$$ thì $$u$$ giảm xuống (cong xuống)—một mặt yên ngựa hoàn hảo, không có cực đại hay cực tiểu nội tại.
+   - **Kết luận**: $$u$$ là **hàm điều hòa**! Tại gốc $(0, 0)$, đi dọc trục $$x$$ thì $$u$$ tăng lên (cong lên), đi dọc trục $$y$$ thì $$u$$ giảm xuống (cong xuống)—một mặt yên ngựa hòan hảo, không có cực đại hay cực tiểu nội tại.
 2. **Hàm thứ hai $$v(x, y) = x^2 + y^2$$**:
    - $$v_{xx} = 2$$, $$v_{yy} = 2 \implies \Delta v = 2 + 2 = \mathbf{4} \neq 0$$.
    - **Kết luận**: $$v$$ **không** điều hòa! Nó có một cực tiểu chặt $$v(0,0) = 0$$ ngay bên trong miền—điều mà một hàm điều hòa khác hằng không bao giờ có thể có.
@@ -63,7 +63,7 @@ Hãy xét một tấm kim loại đã đạt trạng thái nhiệt ổn định,
 
 ### Cách nhìn hình ảnh
 
-Đồ thị của một hàm điều hòa khác hằng không thể tạo ra đỉnh nhọn hay đáy hõm cục bộ nằm hoàn toàn bên trong miền; thay vào đó, hình dạng của nó bị chi phối bởi giá trị trên biên. Khi vẽ các đường đồng mức của điện thế hay nhiệt độ ổn định, ta thấy chúng được định hình chủ yếu bởi dữ liệu biên chứ không bởi một cơ chế phát sinh nào bên trong miền.
+Đồ thị của một hàm điều hòa khác hằng không thể tạo ra đỉnh nhọn hay đáy hõm cục bộ nằm hòan toàn bên trong miền; thay vào đó, hình dạng của nó bị chi phối bởi giá trị trên biên. Khi vẽ các đường đồng mức của điện thế hay nhiệt độ ổn định, ta thấy chúng được định hình chủ yếu bởi dữ liệu biên chứ không bởi một cơ chế phát sinh nào bên trong miền.
 
 ### Cách nhìn hình thức
 
@@ -108,7 +108,7 @@ Từ trực giác cân bằng, dự đoán nguyên lý cực đại và tính ch
 
 ### Ví dụ 1: Trường hợp một chiều
 
-Trong một chiều, $$ u''=0 $$ nên $$ u(x)=ax+b $$. Nghiệm là một đường thẳng nối hai giá trị ở biên — hình ảnh đơn giản nhất cho việc giá trị bên trong được xác định hoàn toàn bởi biên.
+Trong một chiều, $$ u''=0 $$ nên $$ u(x)=ax+b $$. Nghiệm là một đường thẳng nối hai giá trị ở biên — hình ảnh đơn giản nhất cho việc giá trị bên trong được xác định hòan toàn bởi biên.
 
 ### Ví dụ 2: Truyền nhiệt ổn định
 
@@ -136,7 +136,7 @@ Nếu vận tốc có dạng $$ \mathbf v=\nabla \phi $$ và dòng chảy không
 
 ## Chiến lược giảng dạy tương tác
 
-- Bắt đầu bằng câu hỏi: "Nếu hệ đã đạt trạng thái cân bằng hoàn toàn, yếu tố nào quyết định giá trị bên trong miền?"
+- Bắt đầu bằng câu hỏi: "Nếu hệ đã đạt trạng thái cân bằng hòan toàn, yếu tố nào quyết định giá trị bên trong miền?"
 - Cho sinh viên so sánh ba bối cảnh — nhiệt độ ổn định, điện thế và dòng chảy thế — để rút ra cấu trúc toán học chung.
 - Hỏi cả lớp: "Một hàm điều hòa có thể tự tạo ra đỉnh cực đại bên trong miền không, và vì sao?"
 - Khuyến khích sinh viên diễn đạt ý nghĩa của phương trình Laplace bằng ngôn ngữ vật lý trước khi viết ký hiệu toán học.
