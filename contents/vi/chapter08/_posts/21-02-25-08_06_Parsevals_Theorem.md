@@ -3,7 +3,7 @@ layout: post
 title: "Định Lý Parseval"
 chapter: '08'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08

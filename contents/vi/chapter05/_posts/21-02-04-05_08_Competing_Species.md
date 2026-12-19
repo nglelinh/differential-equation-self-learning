@@ -21,7 +21,7 @@ Khi hai loài sinh vật (hoặc hai doanh nghiệp công nghệ trên cùng m�
 3. **Điều kiện Cùng tồn tại ổn định (Stable Coexistence)**:
    Hai loài cùng sống bền vững khi và chỉ khi **cạnh tranh nội loài mạnh hơn cạnh tranh liên loài** ($$a_{12} < K_1/K_2$$ và $$a_{21} < K_2/K_1$$).
 4. **Lưỡng ổn định (Bistability — Người đến trước thắng)**:
-   Khi cạnh tranh liên loài quá mạnh ($$a_{12} > K_1/K_2$$ và $$a_{21} > K_2/K_1$$), điểm giao $$E^*$$ là **yên ngựa**, đường phân thủy (*separatrix*) chia mặt phẳng thành hai miền: loài nào có lợi thế ban đầu sẽ loại trừ hoàn toàn loài kia!
+   Khi cạnh tranh liên loài quá mạnh ($$a_{12} > K_1/K_2$$ và $$a_{21} > K_2/K_1$$), điểm giao $$E^*$$ là **yên ngựa**, đường phân thủy (*separatrix*) chia mặt phẳng thành hai miền: loài nào có lợi thế ban đầu sẽ loại trừ hòan toàn loài kia!
 
 ## Mục tiêu
 
@@ -136,7 +136,7 @@ Nếu tác động ức chế của mỗi loài lên loài kia mạnh hơn tác 
 
 ### Ví dụ 4: Đọc kết cục sinh học từ hình học
 
-Nếu đường nullcline dương của loài 1 nằm hoàn toàn phía ngoài đường nullcline dương của loài 2 trên cả hai trục, loài 1 có lợi thế cạnh tranh tuyệt đối và sẽ loại trừ loài 2. Đây là minh họa rõ nét cho việc đọc kết luận sinh thái trực tiếp từ hình học mặt phẳng pha.
+Nếu đường nullcline dương của loài 1 nằm hòan toàn phía ngoài đường nullcline dương của loài 2 trên cả hai trục, loài 1 có lợi thế cạnh tranh tuyệt đối và sẽ loại trừ loài 2. Đây là minh họa rõ nét cho việc đọc kết luận sinh thái trực tiếp từ hình học mặt phẳng pha.
 
 ## Câu hỏi khái niệm
 

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "00-13 Modern Applications: Scientific Machine Learning Foundations"
+title: "00-14 Modern Applications: Scientific Machine Learning Foundations"
 chapter: '00'
-order: 13
+order: 14
 owner: Course Team
 lang: en
 categories:

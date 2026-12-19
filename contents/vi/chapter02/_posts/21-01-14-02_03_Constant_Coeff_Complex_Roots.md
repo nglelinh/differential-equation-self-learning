@@ -235,7 +235,7 @@ $$
 
 **Bậc đại học.** Thành thạo việc chuyển từ nghiệm phức sang nghiệm thực và đọc biên độ, tần số từ $$ \alpha,\beta $$.
 
-**Bậc sau đại học.** Sử dụng dạng biên độ - pha $$ Re^{\alpha t}\cos(\beta t-\phi) $$ và liên hệ với giá trị riêng phức của ma trận hệ tuyến tính.
+**Bậc sau đại học.** Sử dụng dạng biên độ - pha $$ Re^{\alpha t}\cos(\beta t-\phi) $$ và liên hệ với trị riêng phức của ma trận hệ tuyến tính.
 
 ## Video tham khảo
 

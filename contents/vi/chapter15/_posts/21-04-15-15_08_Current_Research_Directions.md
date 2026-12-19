@@ -3,7 +3,7 @@ layout: post
 title: "Hướng Nghiên Cứu Hiện Tại"
 chapter: '15'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -21,7 +21,7 @@ Kết thúc một hành trình dài từ phương trình vi phân cấp 1 đến
 2. **Bài toán Ngược Phi tuyến, Chụp ảnh Siêu phân giải & Siêu vật liệu**:
    Tái tạo môi trường bất đẳng hướng, bài toán ngược cho phương trình sóng phi tuyến (tận dụng tương tác sóng tạo ra tần số mới giúp nhìn rõ hơn cả bài toán tuyến tính!) và thiết kế vật liệu tàng hình (cloaking).
 3. **Hỗn loạn Lượng tử (Quantum Chaos) & Định lý Ergodic Lượng tử**:
-   Khi dòng chảy trắc địa cổ điển trên mặt cong là hỗn loạn (như sân billiard Bunimovich), các hàm riêng tần số cao $$\phi_k$$ của $$-\Delta$$ phân bố đều khắp mặt hay tập trung dọc các quỹ đạo tuần hoàn (*quantum scars*)?
+   Khi dòng chảy trắc địa cổ điển trên mặt cong là hỗn loạn (như sân billiard Bunimovich), các hàm riêng tần số cao $$\phi_k$$ của $$-\Delta$$ phân bố đều khắp mặt hay tập trung dọc các quỹ đạo tuần hòan (*quantum scars*)?
 4. **Giao thoa PDE – Học máy Khoa học (SciML & Neural Operators)**:
    Xây dựng nền tảng toán học chặt chẽ cho tốc độ hội tụ, khả năng tổng quát hóa và tính bảo toàn định luật vật lý (symplectic, bảo toàn năng lượng, điều kiện biên) của các bộ giải PDE dựa trên mạng nơ-ron.
 

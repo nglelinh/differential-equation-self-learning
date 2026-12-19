@@ -35,7 +35,7 @@ Sinh viên cần nắm chắc phương trình tách biến, phương trình tuy�
 
 Trong toán học ứng dụng, hình thức ban đầu của một phương trình đôi khi che khuất cấu trúc đơn giản bên trong. Tương tự việc chọn hệ tọa độ thích hợp trong vật lý giúp rút gọn đáng kể phép tính, việc đổi biến trong ODE giúp chuyển một bài toán phi tuyến khó thành một dạng chuẩn đã biết cách giải.
 
-Vì vậy, phương pháp thế rèn luyện tư duy nhận diện cấu trúc: thay vì vội biến đổi rời rạc, ta đặt câu hỏi phương trình đang lặp lại tổ hợp, tỉ số hay lũy thừa nào để chọn phép đổi biến hợp lý.
+Vì vậy, phương pháp thế rèn luyện tư duy nhận diện cấu trúc: thay vì vội biến đổi rời rạc, ta đặt câu hỏi phương trình đang lặp lại tổ hợp, tỷ số hay lũy thừa nào để chọn phép đổi biến hợp lý.
 
 ### Giải thích: Giải phương trình đẳng cấp $$\frac{dy}{dx} = \frac{x + y}{x}$$ ($$x > 0$$) qua phép thế $$v = y/x$$
 
@@ -68,7 +68,7 @@ $$
 \frac{dy}{dt}=F\left(\frac{y}{t}\right),
 $$
 
-hệ số góc tại điểm $$ \left(t,y\right) $$ chỉ phụ thuộc vào tỉ số $$ \frac{y}{t} $$, nghĩa là không đổi dọc theo mỗi tia xuất phát từ gốc tọa độ. Điều này gợi ý trực tiếp phép thế $$ y=vt $$. Trong phương trình Bernoulli, tính phi tuyến chỉ xuất hiện qua lũy thừa $$ y^n $$, nên phép thế lũy thừa sẽ "tuyến tính hóa" phương trình.
+hệ số góc tại điểm $$ \left(t,y\right) $$ chỉ phụ thuộc vào tỷ số $$ \frac{y}{t} $$, nghĩa là không đổi dọc theo mỗi tia xuất phát từ gốc tọa độ. Điều này gợi ý trực tiếp phép thế $$ y=vt $$. Trong phương trình Bernoulli, tính phi tuyến chỉ xuất hiện qua lũy thừa $$ y^n $$, nên phép thế lũy thừa sẽ "tuyến tính hóa" phương trình.
 
 ### Cách nhìn hình thức
 Hai lớp phương trình tiêu biểu dùng phương pháp thế là:
@@ -90,7 +90,7 @@ $$
 Đặt $$ y=vt $$, suy ra $$ \frac{dy}{dt}=v+t\frac{dv}{dt} $$, từ đó phương trình chuyển về dạng tách biến theo $$ v $$ và $$ t $$.
 
 ## Bản chất sư phạm của bài học
-Thay vì ghi nhớ phương pháp thế như một danh sách mẹo rời rạc, cần tập trung vào các dấu hiệu cấu trúc: có tỉ số $$ y/t $$ xuất hiện lặp lại không? Có lũy thừa $$ y^n $$ nào phá vỡ tính tuyến tính không? Có tổ hợp như $$ t+y $$ xuất hiện thành khối không? Khi nhìn ra cấu trúc, phép thế phù hợp sẽ tự nhiên lộ diện.
+Thay vì ghi nhớ phương pháp thế như một danh sách mẹo rời rạc, cần tập trung vào các dấu hiệu cấu trúc: có tỷ số $$ y/t $$ xuất hiện lặp lại không? Có lũy thừa $$ y^n $$ nào phá vỡ tính tuyến tính không? Có tổ hợp như $$ t+y $$ xuất hiện thành khối không? Khi nhìn ra cấu trúc, phép thế phù hợp sẽ tự nhiên lộ diện.
 
 ## Những ngộ nhận thường gặp
 - "Phương pháp thế chỉ là đoán mò." Sai. Các phép thế tiêu chuẩn đều xuất phát từ dấu hiệu cấu trúc rõ ràng của phương trình.
@@ -104,7 +104,7 @@ Thay vì ghi nhớ phương pháp thế như một danh sách mẹo rời rạc,
 Quan sát xem phương trình có dạng thuần nhất, dạng Bernoulli hay chứa một tổ hợp biểu thức lặp lại.
 
 ### Bước 2: Chọn biến phụ có cơ sở
-Xác định biến mới giúp loại bỏ thành phần gây khó (tỉ số, lũy thừa hoặc tổ hợp lồng nhau).
+Xác định biến mới giúp loại bỏ thành phần gây khó (tỷ số, lũy thừa hoặc tổ hợp lồng nhau).
 
 ### Bước 3: Biến đổi đạo hàm cẩn thận
 Áp dụng chính xác quy tắc dây chuyền khi thay $$ \frac{dy}{dt} $$ theo biến mới—đây là bước dễ sai nhất.
@@ -129,7 +129,7 @@ $$
 \frac{dy}{dt}=1+\frac{y}{t},\qquad t\neq 0.
 $$
 
-Vì vế phải chỉ phụ thuộc vào tỉ số $$ \frac{y}{t} $$, đặt $$ y=vt $$, suy ra $$ \frac{dy}{dt}=v+t\frac{dv}{dt} $$. Thay vào phương trình ta được
+Vì vế phải chỉ phụ thuộc vào tỷ số $$ \frac{y}{t} $$, đặt $$ y=vt $$, suy ra $$ \frac{dy}{dt}=v+t\frac{dv}{dt} $$. Thay vào phương trình ta được
 
 $$
 v+t\frac{dv}{dt}=1+v \implies t\frac{dv}{dt}=1 \implies \frac{dv}{dt}=\frac{1}{t}.
@@ -220,11 +220,11 @@ $$
 
 ## Câu hỏi khái niệm
 1. Vì sao phương pháp thế là kỹ thuật nhận diện cấu trúc chứ không phải đoán mò?
-2. Trong phương trình thuần nhất cấp một, vì sao tỉ số $$ \frac{y}{t} $$ là biến phụ tự nhiên?
+2. Trong phương trình thuần nhất cấp một, vì sao tỷ số $$ \frac{y}{t} $$ là biến phụ tự nhiên?
 3. Vì sao một phép đổi biến phù hợp có thể chuyển phương trình phi tuyến thành phương trình tuyến tính hoặc tách biến?
 
 ## Bài toán ứng dụng
-1. Trong cơ học, khi bài toán chỉ phụ thuộc vào góc hoặc tỉ số giữa hai tọa độ, vì sao phép đổi biến tương ứng lại phản ánh đại lượng vật lý tự nhiên hơn biến gốc?
+1. Trong cơ học, khi bài toán chỉ phụ thuộc vào góc hoặc tỷ số giữa hai tọa độ, vì sao phép đổi biến tương ứng lại phản ánh đại lượng vật lý tự nhiên hơn biến gốc?
 2. Trong mô hình tăng trưởng có số hạng bậc hai, phép đổi biến nghịch đảo $$ u=1/P $$ đem lại thuận lợi gì?
 3. Trong mô hình dịch tễ, nếu một tổ hợp đại lượng lặp lại nhiều lần trong phương trình, việc đặt biến phụ cho tổ hợp đó giúp ích gì cho phân tích?
 
@@ -243,7 +243,7 @@ Sử dụng bảng đối chiếu giữa dấu hiệu nhận dạng và phép th
 Tự thiết kế một ODE cấp một phi tuyến mà sau một phép đổi biến cho trước sẽ rút về dạng tách biến hoặc tuyến tính, rồi trình bày rõ cơ chế biến đổi.
 
 ## Tóm tắt dễ nhớ
-Phương pháp thế dựa trên việc chọn lại tọa độ phù hợp với cấu trúc ẩn của phương trình. Trước khi tính toán, hãy kiểm tra ba dấu hiệu quen thuộc: tỉ số $$ y/t $$ (thuần nhất), lũy thừa $$ y^n $$ (Bernoulli) hoặc tổ hợp biểu thức lặp lại.
+Phương pháp thế dựa trên việc chọn lại tọa độ phù hợp với cấu trúc ẩn của phương trình. Trước khi tính toán, hãy kiểm tra ba dấu hiệu quen thuộc: tỷ số $$ y/t $$ (thuần nhất), lũy thừa $$ y^n $$ (Bernoulli) hoặc tổ hợp biểu thức lặp lại.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -260,8 +260,8 @@ $$
 - Giả thiết và giới hạn: Tốc độ sinh trưởng và hệ số tự ức chế được xem là hằng số; mô hình chưa xét môi trường biến thiên hay tương tác nhiều loài.
 - Diễn giải: Phép thế $$ u=1/y $$ bộc lộ cấu trúc tuyến tính ẩn sau số hạng phi tuyến bậc hai.
 
-#### Mô hình phụ thuộc tỉ số trong kinh tế
-- Bài toán: Tốc độ thay đổi sản lượng chỉ phụ thuộc vào tỷ lệ giữa tích lũy và thời gian thay vì từng giá trị riêng lẻ.
+#### Mô hình phụ thuộc tỷ số trong kinh tế
+- Bài toán: Tốc độ thay đổi sản lượng chỉ phụ thuộc vào tỷ lệ giữa tích lũy và thời gian thay vì từng trị riêng lẻ.
 - Mô hình thuần nhất cấp một:
 
 $$
@@ -269,7 +269,7 @@ $$
 $$
 
 - Giả thiết và giới hạn: Giả sử hiện tượng có tính đồng dạng theo thang đo; giả thiết này không còn đúng nếu có các mốc thời gian ngoại sinh cụ thể.
-- Diễn giải: Phép thế $$ y=vt $$ gom tính đồng dạng vào một biến tỉ số duy nhất $$ v $$.
+- Diễn giải: Phép thế $$ y=vt $$ gom tính đồng dạng vào một biến tỷ số duy nhất $$ v $$.
 
 #### Phản ứng hóa học với kết tụ phi tuyến
 - Bài toán: Nồng độ hạt trong buồng lọc biến thiên đồng thời do suy giảm bậc nhất và quá trình va chạm kết tụ bậc hai.
@@ -284,7 +284,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Phương pháp thế cho thấy việc chọn biến mô tả đúng quan trọng không kém kỹ thuật tính toán. Những biến phụ như nghịch đảo nồng độ, tỉ số hay tổ hợp tuyến tính thường mang ý nghĩa hình học hoặc vật lý rõ ràng hơn biến gốc. Tư duy này nối tiếp sang các chương sau: đổi cơ sở để chéo hóa hệ ODE tuyến tính, hay đổi biến để bộc lộ tính đối xứng trong PDE.
+Phương pháp thế cho thấy việc chọn biến mô tả đúng quan trọng không kém kỹ thuật tính toán. Những biến phụ như nghịch đảo nồng độ, tỷ số hay tổ hợp tuyến tính thường mang ý nghĩa hình học hoặc vật lý rõ ràng hơn biến gốc. Tư duy này nối tiếp sang các chương sau: đổi cơ sở để chéo hóa hệ ODE tuyến tính, hay đổi biến để bộc lộ tính đối xứng trong PDE.
 
 ### 3. Trực quan hóa bằng Python
 
@@ -348,7 +348,7 @@ Nghiệm này cho thấy với mật độ ban đầu $$ y(0)=4 $$ nằm dưới
 
 - Xem trước: [The Bernoulli Equation // Substitutions in Differential Equations](https://www.youtube.com/watch?v=iCN8nGXE29o) — Dr. Trefor Bazett, tiếng Anh. Trình bày phép thế Bernoulli đưa phương trình phi tuyến về dạng tuyến tính.
 - [Separation of Variables //  Differential Equations](https://www.youtube.com/watch?v=7Y-frhf-1Zk) — Dr. Trefor Bazett, tiếng Anh. Ôn phương pháp tách biến dùng ngay sau phép thế thuần nhất.
-- [Linear Differential Equations & the Method of Integrating Factors](https://www.youtube.com/watch?v=2H6BZHlD_3g) — Dr. Trefor Bazett, tiếng Anh. Ôn phương pháp nhân tử tích phân để hoàn tất bước giải phương trình Bernoulli.
+- [Linear Differential Equations & the Method of Integrating Factors](https://www.youtube.com/watch?v=2H6BZHlD_3g) — Dr. Trefor Bazett, tiếng Anh. Ôn phương pháp nhân tử tích phân để hòan tất bước giải phương trình Bernoulli.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ các ví dụ Bernoulli và phương trình thuần nhất cơ bản.

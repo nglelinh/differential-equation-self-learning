@@ -29,7 +29,7 @@ Bài học này ôn tập chuỗi lũy thừa theo đúng định hướng của
 
 ## Kiến thức nền
 
-Sinh viên nên nắm vững giới hạn, chuỗi số, đạo hàm, tích phân và khai triển Taylor cơ bản. Nếu chưa thành thạo chuỗi hình học hoặc tiêu chuẩn tỉ số, cần ôn lại trước vì hầu hết phép biến đổi trong chương này đều dựa trên các công cụ đó.
+Sinh viên nên nắm vững giới hạn, chuỗi số, đạo hàm, tích phân và khai triển Taylor cơ bản. Nếu chưa thành thạo chuỗi hình học hoặc tiêu chuẩn tỷ số, cần ôn lại trước vì hầu hết phép biến đổi trong chương này đều dựa trên các công cụ đó.
 
 ## Dẫn nhập
 
@@ -109,7 +109,7 @@ $$
 
 ### Bước 2: Xác định bán kính hội tụ
 
-Thành thạo tiêu chuẩn tỉ số hoặc tiêu chuẩn căn để tìm khoảng hội tụ của chuỗi.
+Thành thạo tiêu chuẩn tỷ số hoặc tiêu chuẩn căn để tìm khoảng hội tụ của chuỗi.
 
 ### Bước 3: Luyện tập thao tác đại số trên chuỗi
 
@@ -122,7 +122,7 @@ Hiểu rằng các hệ số chuỗi không tùy ý mà phản ánh trực tiế
 ### Các điểm kiểm tra
 
 - Sinh viên có viết đúng dạng chuỗi lũy thừa quanh một điểm $$ x_0 $$ bất kỳ (không chỉ $$ x_0=0 $$) hay không.
-- Sinh viên có xác định được bán kính hội tụ bằng tiêu chuẩn tỉ số hay không.
+- Sinh viên có xác định được bán kính hội tụ bằng tiêu chuẩn tỷ số hay không.
 - Sinh viên có đổi chỉ số tổng chính xác khi đạo hàm và đồng nhất bậc lũy thừa hay không.
 - Sinh viên có giải thích được vì sao chuỗi lũy thừa là công cụ tự nhiên để tìm nghiệm ODE hay không.
 
@@ -165,7 +165,7 @@ Xét chuỗi
 
 $$ \sum_{n=0}^{\infty} \frac{n+1}{3^n} x^n. $$
 
-Áp dụng tiêu chuẩn tỉ số:
+Áp dụng tiêu chuẩn tỷ số:
 
 $$
 \lim_{n\to\infty}
@@ -194,7 +194,7 @@ Từ công thức Taylor quanh $$ 0 $$:
 
 $$ e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}. $$
 
-Áp dụng tiêu chuẩn tỉ số:
+Áp dụng tiêu chuẩn tỷ số:
 
 $$
 \lim_{n\to\infty}
@@ -265,7 +265,7 @@ Có thể yêu cầu sinh viên giải thích vì sao hàm
 
 $$ \frac{1}{1+x^2} $$
 
-có chuỗi lũy thừa quanh 0 với bán kính hội tụ $$ R=1 $$ dù hàm hoàn toàn trơn trên toàn trục thực. Điều này dẫn tới vai trò của các điểm kỳ dị phức ($$ x=\pm i $$) trong việc xác định bán kính hội tụ.
+có chuỗi lũy thừa quanh 0 với bán kính hội tụ $$ R=1 $$ dù hàm hòan toàn trơn trên toàn trục thực. Điều này dẫn tới vai trò của các điểm kỳ dị phức ($$ x=\pm i $$) trong việc xác định bán kính hội tụ.
 
 ## Tóm tắt dễ nhớ
 

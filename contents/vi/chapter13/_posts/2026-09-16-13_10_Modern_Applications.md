@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "13-10 Ứng dụng hiện đại: Bộ giải khả vi và neural SDE"
+title: "13-11 Ứng dụng hiện đại: Bộ giải khả vi và neural SDE"
 chapter: '13'
-order: 10
+order: 11
 owner: Course Team
 lang: vi
 categories:
@@ -31,7 +31,7 @@ Bài học tùy chọn này đặt các phương pháp Euler, Runge–Kutta, bà
 
 ## Kiến thức nền
 
-Sinh viên cần nắm phương pháp Euler tiến và Euler lùi, RK4, miền ổn định tuyến tính, điều kiện CFL và lược đồ Euler–Maruyama cho SDE. Bài 13.00 về rời rạc hóa và ổn định là phần chuẩn bị trực tiếp cho nội dung này.
+Sinh viên cần nắm phương pháp Euler tiến và Euler lùi, RK4, miền ổn định tuyến tính, điều kiện CFL và lược đồ Euler–Maruyama cho SDE. Bài 13-00 về rời rạc hóa và ổn định là phần chuẩn bị trực tiếp cho nội dung này.
 
 ## Dẫn nhập
 

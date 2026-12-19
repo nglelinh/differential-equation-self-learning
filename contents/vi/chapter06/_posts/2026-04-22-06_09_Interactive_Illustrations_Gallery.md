@@ -55,7 +55,7 @@ Hãy thử 2 giá trị $$x$$ đối lập nhau khi tăng số hạng $$N = 2, 5
   - $$N = 2$$: $1 + 0{,}5 + 0{,}25 = 1{,}750$ (sai số $0{,}25$).
   - $$N = 5$$: $1{,}96875$ (sai số $0{,}031$).
   - $$N = 10$$: $1{,}99902$ (sai số $< 0{,}001$ → hội tụ cực nhanh!).
-- **Tại $$x = 1{,}2$$ (nằm ngoài $$\vert x \vert > 1$$)**: $$S_2 = 3{,}64$$, $$S_5 = 9{,}93$$, $$S_{10} = 32{,}15 \to +\infty$$ (phân kỳ hoàn toàn dù hàm $$\frac{1}{1-x} = -5$$ vẫn hữu hạn tại $$x = 1{,}2$$!).
+- **Tại $$x = 1{,}2$$ (nằm ngoài $$\vert x \vert > 1$$)**: $$S_2 = 3{,}64$$, $$S_5 = 9{,}93$$, $$S_{10} = 32{,}15 \to +\infty$$ (phân kỳ hòan toàn dù hàm $$\frac{1}{1-x} = -5$$ vẫn hữu hạn tại $$x = 1{,}2$$!).
 
 ## Video tham khảo
 

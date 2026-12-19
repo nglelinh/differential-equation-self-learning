@@ -14,13 +14,13 @@ categories:
 ## Kiến thức cần nhớ: Bốn dấu mốc lịch sử của Lý thuyết Bài toán Biên
 
 1. **Cuộc tranh luận dây rung thế kỷ 18 (d'Alembert, Euler, Daniel Bernoulli)**:
-   Bernoulli đề xuất mọi hình dạng dây rung đều là tổng vô hạn các sóng sin—ý tưởng bị Euler nghi ngờ nhưng sau này Fourier và Sturm–Liouville chứng minh là hoàn toàn chính xác.
+   Bernoulli đề xuất mọi hình dạng dây rung đều là tổng vô hạn các sóng sin—ý tưởng bị Euler nghi ngờ nhưng sau này Fourier và Sturm–Liouville chứng minh là hòan toàn chính xác.
 2. **Sturm & Liouville (1836–1837) — Lý thuyết Phổ cho Toán tử Vi phân**:
    Nhận ra rằng mọi PTVP bậc hai dạng tự liên hợp $$-\frac{d}{dx}[p(x)y'] + q(x)y = \lambda w(x)y$$ đều hoạt động hệt như **ma trận đối xứng thực vô hạn chiều**: mọi trị riêng đều thực, đếm được và hàm riêng trực giao!
 3. **George Green (1828) — Thợ xay bột phát minh ra Hàm Green**:
    Tự học toán trong cối xay gió gia đình ở Nottingham, Green xuất bản bài luận về điện từ học giới thiệu hàm đáp ứng xung $$G(x, \xi)$$—nay là công cụ chính từ kỹ thuật kết cấu đến lý thuyết trường lượng tử!
 4. **David Hilbert & Cơ học Lượng tử (1900–1930)**:
-   Không gian Hilbert $$L^2$$ chuẩn hóa hoàn toàn phép khai triển theo hàm riêng, và Erwin Schrödinger nhận ra phương trình lượng tử chính là một bài toán trị riêng Sturm–Liouville!
+   Không gian Hilbert $$L^2$$ chuẩn hóa hòan toàn phép khai triển theo hàm riêng, và Erwin Schrödinger nhận ra phương trình lượng tử chính là một bài toán trị riêng Sturm–Liouville!
 
 ## Mục tiêu
 Bài học này trình bày lịch sử hình thành của bài toán giá trị biên, lý thuyết trị riêng, hàm Green và phân tích Sturm–Liouville. Qua đó, sinh viên thấy Chương 07 là bước ngoặt nối trực tiếp phương trình vi phân với tư duy phổ.
@@ -29,7 +29,7 @@ Bài học này trình bày lịch sử hình thành của bài toán giá trị
 Sinh viên nên nắm vững các khái niệm và kỹ thuật tính toán của Chương 07. Cách nhìn lịch sử ở đây giúp hiểu vì sao các bài toán dây rung, truyền nhiệt và toán tử tự liên hợp đã dẫn toán học tới lý thuyết trị riêng và tính trực giao.
 
 ## Câu chuyện mở màn
-Tại Paris vào khoảng những năm 1830, Jacques Sturm và Joseph Liouville khảo sát các bài toán truyền nhiệt và dao động mà ràng buộc quyết định không nằm ở thời điểm ban đầu, mà ở hai đầu của miền không gian. Một thanh dẫn nhiệt được giữ cố định nhiệt độ ở hai đầu hay một sợi dây được ghim chặt hai đầu đặt ra một vấn đề hoàn toàn khác với bài toán giá trị đầu: không phải mọi giá trị tham số đều cho nghiệm phù hợp với biên.
+Tại Paris vào khoảng những năm 1830, Jacques Sturm và Joseph Liouville khảo sát các bài toán truyền nhiệt và dao động mà ràng buộc quyết định không nằm ở thời điểm ban đầu, mà ở hai đầu của miền không gian. Một thanh dẫn nhiệt được giữ cố định nhiệt độ ở hai đầu hay một sợi dây được ghim chặt hai đầu đặt ra một vấn đề hòan toàn khác với bài toán giá trị đầu: không phải mọi giá trị tham số đều cho nghiệm phù hợp với biên.
 
 Xét ví dụ $$y'' + \lambda y = 0$$ với điều kiện biên $$y(0)=0$$ và $$y(L)=0$$. Với $$\lambda$$ tùy ý, bài toán thường chỉ có nghiệm tầm thường $$y=0$$. Chỉ khi $$\lambda = \left(\frac{n\pi}{L}\right)^2$$, hệ mới xuất hiện các chế độ riêng không tầm thường $$y_n(x)=\sin\left(\frac{n\pi x}{L}\right)$$. Ví dụ này cho thấy trọng tâm của Chương 07: bài toán biên không chỉ hỏi cách tìm nghiệm, mà còn xác định những hình dạng và tần số nào được phép tồn tại. Từ đó, trị riêng, hàm riêng và tính trực giao trở thành khái niệm trung tâm.
 
@@ -54,7 +54,7 @@ Nhờ vậy, thay vì tìm một công thức nghiệm đơn lẻ cho từng tì
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Bài toán giá trị biên xuất phát từ bài toán dây rung, thanh đàn hồi, truyền nhiệt dừng và nhiều hệ vật lý bị ràng buộc ở biên miền. Khác với bài toán giá trị đầu (IVP), điều kiện phụ không đặt tại một điểm duy nhất mà nằm ở hai đầu miền, tạo nên một nhánh lý thuyết riêng.
 
-**Bài toán cần giải quyết.** Các nhà toán học muốn xác định khi nào một phương trình vi phân chỉ cho phép những chế độ riêng tương thích với điều kiện biên và làm thế nào khai triển dữ liệu bất kỳ theo các chế độ đó. Sturm và Liouville hệ thống hóa câu hỏi này thành một lý thuyết hoàn chỉnh xoay quanh tính tự liên hợp, trị riêng rời rạc, tính trực giao và tính đầy đủ.
+**Bài toán cần giải quyết.** Các nhà toán học muốn xác định khi nào một phương trình vi phân chỉ cho phép những chế độ riêng tương thích với điều kiện biên và làm thế nào khai triển dữ liệu bất kỳ theo các chế độ đó. Sturm và Liouville hệ thống hóa câu hỏi này thành một lý thuyết hòan chỉnh xoay quanh tính tự liên hợp, trị riêng rời rạc, tính trực giao và tính đầy đủ.
 
 **Khó khăn và nút thắt.** Trực giác quen thuộc từ bài toán giá trị đầu không còn áp dụng được: bài toán biên có thể vô nghiệm, có vô số nghiệm hoặc chỉ có nghiệm không tầm thường tại những giá trị tham số đặc biệt. Toán học buộc phải mở rộng khái niệm "giải phương trình" sang việc khảo sát phổ và cấu trúc hình học của toán tử vi phân.
 
@@ -65,7 +65,7 @@ Nhờ vậy, thay vì tìm một công thức nghiệm đơn lẻ cho từng tì
 4. **Khai triển theo hàm riêng.** Thành công của Fourier trong lý thuyết nhiệt gợi ý việc khai triển hàm theo các chế độ tự nhiên, và lý thuyết Sturm–Liouville giải thích cơ sở tổng quát cho phương pháp này.
 5. **Hàm Green.** Chuyên luận năm 1828 của George Green đưa ra quan điểm giải phương trình tuyến tính thông qua đáp ứng với nguồn điểm, về sau trở thành công cụ trung tâm của ODE, PDE và vật lý toán.
 6. **Dây rung.** Bài toán dây rung là nền tảng thực nghiệm quan trọng của tư duy PDE và BVP sơ kỳ, thúc đẩy các thảo luận về lớp hàm chấp nhận được và nguyên lý chồng chất chế độ.
-7. **Truyền nhiệt.** Lý thuyết Fourier kết hợp điều kiện biên, phép tách biến và khai triển theo hàm riêng thành một chương trình phân tích hoàn chỉnh.
+7. **Truyền nhiệt.** Lý thuyết Fourier kết hợp điều kiện biên, phép tách biến và khai triển theo hàm riêng thành một chương trình phân tích hòan chỉnh.
 
 ## Những cảnh đáng nhớ
 Lịch sử bài toán biên khởi nguồn từ các tranh luận vật lý thế kỷ XVIII về dây rung, làm rõ rằng không phải mọi hình dạng đều hợp lệ mà chính điều kiện ở hai đầu dây quyết định các nghiệm tồn tại. Chuyên luận năm 1828 của George Green giới thiệu tư tưởng hàm Green — giải bài toán tuyến tính dựa trên đáp ứng đối với nguồn điểm. Tiếp đó, công trình năm 1836 của Sturm và Liouville thiết lập lý thuyết phổ chính của chương, gắn kết trị riêng, tính trực giao và thứ tự chế độ trong cùng một hệ thống.

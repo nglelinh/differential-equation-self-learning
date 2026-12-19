@@ -19,10 +19,10 @@ Với phương trình vô hướng $$x' = ax$$, nghiệm đẹp nhất đời l�
    $$e^{At} = \sum_{k=0}^\infty \frac{t^k}{k!}A^k$$ hội tụ trên toàn $$\mathbb{R}$$ với mọi ma trận vuông $$A$$, thỏa $$\frac{d}{dt}e^{At} = A e^{At}$$ và $$e^{A\cdot 0} = I$$—là ma trận cơ bản chuẩn hóa tại $$t = 0$$.
 2. **Bốn phương pháp tính $$e^{At}$$ thực chiến**:
    - **Chéo hóa** ($$A = PDP^{-1}$$): $$e^{At} = P e^{Dt} P^{-1}$$ với $$e^{Dt} = \operatorname{diag}(e^{\lambda_1 t}, \dots, e^{\lambda_n t})$$.
-   - **Tách $$A = \lambda I + N$$** (khi $$N$$ lũy linh $$N^k = 0$$): vì $$\lambda I$$ và $$N$$ giao hoán, $$e^{At} = e^{\lambda t}\left(I + tN + \frac{t^2}{2!}N^2 + \dots\right)$$ (chuỗi dừng hữu hạn!).
+   - **Tách $$A = \lambda I + N$$** (khi $$N$$ lũy linh $$N^k = 0$$): vì $$\lambda I$$ và $$N$$ giao hóan, $$e^{At} = e^{\lambda t}\left(I + tN + \frac{t^2}{2!}N^2 + \dots\right)$$ (chuỗi dừng hữu hạn!).
    - **Biến đổi Laplace**: $$e^{At} = \mathcal{L}^{-1}\big\{(sI - A)^{-1}\big\}$$.
    - **Từ ma trận cơ bản bất kỳ $$\Phi(t)$$**: $$e^{At} = \Phi(t)\Phi(0)^{-1}$$.
-3. **Tính chất nhóm một tham số & Điều kiện giao hoán**:
+3. **Tính chất nhóm một tham số & Điều kiện giao hóan**:
    $$e^{A(t+s)} = e^{At}e^{As}$$ và $$(e^{At})^{-1} = e^{-At}$$ luôn đúng (nên $$e^{At}$$ luôn khả nghịch!); nhưng $$e^{A+B} = e^A e^B$$ đòi hỏi $$AB = BA$$.
 4. **Chuyển tới Hệ không thuần nhất (Công thức Duhamel)**:
    Nhờ $$e^{At}$$, nghiệm hệ $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$ gói gọn trong một dòng: $$\mathbf{x}(t) = e^{At}\mathbf{x}_0 + \int_0^t e^{A(t-s)}\mathbf{g}(s)\,ds$$.
@@ -51,9 +51,9 @@ Giá trị lớn nhất của ma trận mũ là tính thống nhất: trị riê
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa toán tử tiến hóa e^(At) làm biến dạng trượt ngang miền trạng thái.
 
-**Cách 1 — Tách giao hoán $$A = 2I + N$$** với $$N = \begin{pmatrix} 0 & 3 \\ 0 & 0 \end{pmatrix}$$:
+**Cách 1 — Tách giao hóan $$A = 2I + N$$** với $$N = \begin{pmatrix} 0 & 3 \\ 0 & 0 \end{pmatrix}$$:
 - Kiểm tra tính lũy linh: $$N^2 = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = 0$$, nên mọi $$N^k = 0$$ ($$k \ge 2$$)!
-- Do $$2I$$ giao hoán với $$N$$:
+- Do $$2I$$ giao hóan với $$N$$:
   $$e^{At} = e^{2It} e^{Nt} = e^{2t}(I + tN) = e^{2t}\begin{pmatrix} 1 & 3t \\ 0 & 1 \end{pmatrix} = \mathbf{\begin{pmatrix} e^{2t} & 3t e^{2t} \\ 0 & e^{2t} \end{pmatrix}}.$$
 
 **Cách 2 — Biến đổi Laplace ngược $$\mathcal{L}^{-1}\{(sI - A)^{-1}\}$$**:
@@ -169,7 +169,7 @@ N=
 \end{pmatrix},
 \qquad N^2=0.
 $$
-Vì $$ \lambda I $$ và $$ N $$ giao hoán với nhau, ta có
+Vì $$ \lambda I $$ và $$ N $$ giao hóan với nhau, ta có
 $$
 e^{At}=e^{\lambda t}e^{Nt}
 =e^{\lambda t}\left(I+tN\right)

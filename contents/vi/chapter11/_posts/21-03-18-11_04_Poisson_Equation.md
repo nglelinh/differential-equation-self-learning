@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Poisson"
 chapter: '11'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -23,7 +23,7 @@ Nếu phương trình Laplace $$\Delta u = 0$$ mô tả một căn phòng cân b
 3. **Nghiệm cơ bản và Tích phân Thế Newton**:
    Trên toàn không gian $$\mathbb{R}^n$$, nghiệm được viết qua tích chập với nghiệm cơ bản $$\Phi$$: ở 2D là $$-\frac{1}{2\pi}\ln|x - y|$$, ở 3D là $$\frac{1}{4\pi|x - y|}$$.
 4. **Điều kiện Tương thích cho Biên Neumann**:
-   Theo định lý Divergence, $$\int_\Omega (-\Delta u)\,dx = -\oint_{\partial\Omega} \frac{\partial u}{\partial n}\,ds$$, nên bài toán Poisson với biên Neumann $$\partial_n u = h$$ chỉ có nghiệm khi tổng nguồn sinh ra bên trong cân bằng chính xác với tổng thông lượng thoát ra qua biên: $$\int_\Omega f\,dx + \oint_{\partial\Omega} h\,ds = 0$$.
+   Theo định lý Divergence, $$\int_\Omega (-\Delta u)\,dx = -\oint_{\partial\Omega} \frac{\partial u}{\partial n}\,ds$$, nên bài toán Poisson với biên Neumann $$\partial_n u = h$$ chỉ có nghiệm khi tổng nguồn sinh ra bên trong cân bằng chính xác với tổng thông lượng thóat ra qua biên: $$\int_\Omega f\,dx + \oint_{\partial\Omega} h\,ds = 0$$.
 
 ## Mục tiêu
 

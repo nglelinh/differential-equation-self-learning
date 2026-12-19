@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "01-11 Modern Applications: Neural ODEs and Continuous-Depth Networks"
+title: "01-12 Modern Applications: Neural ODEs and Continuous-Depth Networks"
 chapter: '01'
-order: 11
+order: 12
 owner: Course Team
 lang: en
 categories:

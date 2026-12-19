@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "06-10 Ứng dụng hiện đại: Cơ sở phổ và học toán tử"
+title: "06-11 Ứng dụng hiện đại: Cơ sở phổ và học toán tử"
 chapter: '06'
-order: 10
+order: 11
 owner: Course Team
 lang: vi
 categories:

@@ -85,7 +85,7 @@ Nắm rõ $$ \det(A - \lambda I) = 0 $$ là phương trình đại số bậc $$
 Với mỗi trị riêng $$ \lambda $$, giải hệ thuần nhất $$ \left(A - \lambda I\right)v = 0 $$ để tìm không gian riêng $$ E_\lambda $$, nhận biết đây là một không gian vector con có số chiều ít nhất bằng 1.
 
 ### Bước 3: Giải hệ $$ x' = Ax $$
-Dùng công thức nghiệm theo trị riêng và vector riêng để phân tích hành vi hệ: mọi trị riêng có phần thực âm $$ \Rightarrow $$ ổn định tiệm cận; tồn tại trị riêng có phần thực dương $$ \Rightarrow $$ không ổn định; các trị riêng thuần ảo (không bội) $$ \Rightarrow $$ dao động tuần hoàn (ổn định trung tính).
+Dùng công thức nghiệm theo trị riêng và vector riêng để phân tích hành vi hệ: mọi trị riêng có phần thực âm $$ \Rightarrow $$ ổn định tiệm cận; tồn tại trị riêng có phần thực dương $$ \Rightarrow $$ không ổn định; các trị riêng thuần ảo (không bội) $$ \Rightarrow $$ dao động tuần hòan (ổn định trung tính).
 
 ### Các checkpoint
 - Bạn có tính được trị riêng và vector riêng của một ma trận $$ 2\times 2 $$ không?

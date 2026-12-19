@@ -3,7 +3,7 @@ layout: post
 title: "Bất Đẳng Thức Minkowski"
 chapter: '12'
 order: 9
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter12
@@ -31,7 +31,7 @@ Bài học tùy chọn này trình bày riêng bất đẳng thức Minkowski nh
 
 ## Kiến thức nền
 
-Sinh viên cần nắm định nghĩa chuẩn $$ L^p $$, bất đẳng thức Hölder, chuẩn vector trong $$ \mathbb{R}^n $$ và tích phân của các hàm không âm. Bài 12.01 về không gian $$ L^p $$ là nền tảng trực tiếp vì bài học này chứng minh công thức $$ \lVert \cdot\rVert_{L^p} $$ thực sự thỏa mãn tiên đề của một chuẩn.
+Sinh viên cần nắm định nghĩa chuẩn $$ L^p $$, bất đẳng thức Hölder, chuẩn vector trong $$ \mathbb{R}^n $$ và tích phân của các hàm không âm. Bài 12-01 về không gian $$ L^p $$ là nền tảng trực tiếp vì bài học này chứng minh công thức $$ \lVert \cdot\rVert_{L^p} $$ thực sự thỏa mãn tiên đề của một chuẩn.
 
 ## Dẫn nhập
 
@@ -39,7 +39,7 @@ Sinh viên cần nắm định nghĩa chuẩn $$ L^p $$, bất đẳng thức H�
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1209-minkowski-holder.mp4"></video>
 
-Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): bất đẳng thức tam giác bảo đảm &#124;&#124;·&#124;&#124;_p là chuẩn mê-tric hoàn chỉnh.
+Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): bất đẳng thức tam giác bảo đảm &#124;&#124;·&#124;&#124;_p là chuẩn mê-tric hòan chỉnh.
 
 Với vector hữu hạn chiều, bất đẳng thức tam giác
 $$

@@ -32,7 +32,7 @@ Bài bổ sung này tập hợp toàn bộ các minh họa tương tác (JavaScr
 
 - Trọng số tích phân của biến đổi Laplace và tính tuyến tính
 - Các mẫu biến đổi cơ bản và sự dịch chuyển cực
-- Biến đổi Laplace ngược và phân tích phân thức hữu tỉ
+- Biến đổi Laplace ngược và phân tích phân thức hữu tỷ
 - Bài toán giá trị đầu, hàm bước đơn vị, hàm xung, tích chập và hàm truyền
 
 {% include interactive-frame.html

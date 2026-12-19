@@ -67,7 +67,7 @@ Trên mặt phẳng pha, quanh một điểm cân bằng ổn định tiệm c�
 
 ### Cách nhìn hình thức
 
-Một điểm cân bằng là **ổn định theo Lyapunov** nếu mọi quỹ đạo xuất phát đủ gần điểm cân bằng đều luôn ở gần điểm đó theo thời gian. Điểm cân bằng là **ổn định tiệm cận** nếu ngoài tính ổn định Lyapunov, các quỹ đạo đủ gần còn hội tụ về điểm cân bằng khi $$ t\to\infty $$. Nó là **không ổn định** nếu tồn tại các nhiễu tùy ý nhỏ khiến quỹ đạo thoát ra khỏi lân cận đã chọn.
+Một điểm cân bằng là **ổn định theo Lyapunov** nếu mọi quỹ đạo xuất phát đủ gần điểm cân bằng đều luôn ở gần điểm đó theo thời gian. Điểm cân bằng là **ổn định tiệm cận** nếu ngoài tính ổn định Lyapunov, các quỹ đạo đủ gần còn hội tụ về điểm cân bằng khi $$ t\to\infty $$. Nó là **không ổn định** nếu tồn tại các nhiễu tùy ý nhỏ khiến quỹ đạo thóat ra khỏi lân cận đã chọn.
 
 Với ma trận Jacobian $$ J $$ của hệ hai chiều, đặt
 $$ \tau=\operatorname{tr}(J),\qquad \Delta=\det(J). $$

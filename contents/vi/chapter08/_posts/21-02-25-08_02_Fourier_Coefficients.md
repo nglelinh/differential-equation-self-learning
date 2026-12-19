@@ -3,7 +3,7 @@ layout: post
 title: "Các Hệ Số Fourier"
 chapter: '08'
 order: 2
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -67,7 +67,7 @@ Khi quan sát đồ thị tổng riêng Fourier, việc thay đổi một hệ s
 
 ### Cách nhìn hình thức
 
-Với hàm tuần hoàn chu kỳ $$ 2\pi $$, ta viết
+Với hàm tuần hòan chu kỳ $$ 2\pi $$, ta viết
 
 $$
 f(x)\sim \frac{a_0}{2}+\sum_{n=1}^{\infty}\bigl(a_n\cos(nx)+b_n\sin(nx)\bigr).
@@ -234,11 +234,11 @@ $$
 a_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(nx)\,dx,\qquad
 b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\,dx.
 $$
-- Giả thiết và giới hạn: Dữ liệu được xem là một chu kỳ điển hình hoặc được mở rộng tuần hoàn.
+- Giả thiết và giới hạn: Dữ liệu được xem là một chu kỳ điển hình hoặc được mở rộng tuần hòan.
 - Diễn giải: Các hệ số Fourier đo mức độ tương quan giữa tín hiệu và từng mode chuẩn.
 
 #### Dao động cưỡng bức có nhiều họa âm
-- Bài toán: Phân tách một lực cưỡng bức tuần hoàn có dạng phức tạp thành các thành phần sin và cos.
+- Bài toán: Phân tách một lực cưỡng bức tuần hòan có dạng phức tạp thành các thành phần sin và cos.
 - Mô hình: Sử dụng các hệ số Fourier để biểu diễn lực cưỡng bức dưới dạng tổng các mode.
 - Giả thiết và giới hạn: Mô hình mang tính lý tưởng hóa; tín hiệu thực tế thường cần cắt cụt chuỗi hoặc lọc nhiễu.
 - Diễn giải: Mode nào có hệ số lớn hơn thì tần số tương ứng đóng góp mạnh hơn vào kích thích.

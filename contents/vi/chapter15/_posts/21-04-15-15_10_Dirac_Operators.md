@@ -3,7 +3,7 @@ layout: post
 title: "Toán Tử Dirac: Xuất Phát, Tính Chất, và Các Định Lý Chính"
 chapter: '15'
 order: 10
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -11,12 +11,12 @@ categories:
 
 ![Toan tu Dirac va cac cau noi giua vat ly, hinh hoc, va topology]({{ site.imgurl }}/chapter_img/chapter15/10_dirac_operators.svg)
 
-Năm 1928, Paul Dirac đứng trước một bài toán tưởng chừng bất khả thi: tìm một phương trình lượng tử **bậc nhất theo cả thời gian lẫn không gian** sao cho bình phương của nó khớp chính xác với phương trình sóng tương đối tính Klein–Gordon $$(\partial_t^2 - \Delta + m^2)\psi = 0$$. Không một số thực hay số phức nào thỏa mãn $$(a\partial_x + b\partial_y)^2 = \partial_x^2 + \partial_y^2$$—nhưng nếu $$a, b$$ là các **ma trận phản giao hoán** ($$ab + ba = 0$$) thì điều kỳ diệu xảy ra! Phát minh ấy không chỉ tiên đoán ra **phản vật chất (positron)** và **spin electron**, mà còn trở thành toán tử elliptic trung tâm của hình học vi phân hiện đại!
+Năm 1928, Paul Dirac đứng trước một bài toán tưởng chừng bất khả thi: tìm một phương trình lượng tử **bậc nhất theo cả thời gian lẫn không gian** sao cho bình phương của nó khớp chính xác với phương trình sóng tương đối tính Klein–Gordon $$(\partial_t^2 - \Delta + m^2)\psi = 0$$. Không một số thực hay số phức nào thỏa mãn $$(a\partial_x + b\partial_y)^2 = \partial_x^2 + \partial_y^2$$—nhưng nếu $$a, b$$ là các **ma trận phản giao hóan** ($$ab + ba = 0$$) thì điều kỳ diệu xảy ra! Phát minh ấy không chỉ tiên đoán ra **phản vật chất (positron)** và **spin electron**, mà còn trở thành toán tử elliptic trung tâm của hình học vi phân hiện đại!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Toán tử Dirac
 
 1. **Ý tưởng "Lấy căn bậc hai" của Toán tử Laplace bằng Đại số Clifford**:
-   Tìm các ma trận $$\gamma_1, \dots, \gamma_n$$ thỏa mãn quan hệ phản giao hoán $$\gamma_j \gamma_k + \gamma_k \gamma_j = 2\delta_{jk} I$$ (Đại số Clifford). Khi đó toán tử vi phân hệ bậc nhất $$D = -i\sum_{j=1}^n \gamma_j \partial_{x_j}$$ thỏa mãn đúng đẳng thức vàng $$D^2 = -\Delta\, I$$!
+   Tìm các ma trận $$\gamma_1, \dots, \gamma_n$$ thỏa mãn quan hệ phản giao hóan $$\gamma_j \gamma_k + \gamma_k \gamma_j = 2\delta_{jk} I$$ (Đại số Clifford). Khi đó toán tử vi phân hệ bậc nhất $$D = -i\sum_{j=1}^n \gamma_j \partial_{x_j}$$ thỏa mãn đúng đẳng thức vàng $$D^2 = -\Delta\, I$$!
 2. **Tính Elliptic và Tự liên hợp của Hệ Toán tử Dirac**:
    Ký hiệu chính là ma trận $$\sigma_1(D)(\xi) = \sum_{j=1}^n \gamma_j \xi_j$$, thỏa mãn $$(\sigma_1(D)(\xi))^2 = |\xi|^2 I$$—khả nghịch với mọi $$\xi \neq 0$$! Do đó $$D$$ là toán tử elliptic bậc $1$ tự liên hợp, có phổ trải rộng về **cả hai phía $$\pm\infty$$** (nhánh năng lượng âm dẫn Dirac tới dự đoán phản hạt!).
 3. **Ứng dụng Hiện đại: Graphene (Electron Dirac 2D) & Vật liệu Tôpô**:
@@ -54,7 +54,7 @@ $$
 \left(\partial_t^2-\Delta_x+m^2\right)\psi=0
 $$
 
-là phương trình bậc hai. Dirac tìm kiếm một phương trình bậc nhất theo cả không gian và thời gian để mô tả động học electron một cách nhất quán và tự nhiên bao hàm spin. Ý chính là phân tích nhân tử toán tử bậc hai bằng các ma trận thỏa mãn quan hệ phản giao hoán — bước đi mở trực tiếp sang đại số Clifford.
+là phương trình bậc hai. Dirac tìm kiếm một phương trình bậc nhất theo cả không gian và thời gian để mô tả động học electron một cách nhất quán và tự nhiên bao hàm spin. Ý chính là phân tích nhân tử toán tử bậc hai bằng các ma trận thỏa mãn quan hệ phản giao hóan — bước đi mở trực tiếp sang đại số Clifford.
 
 Thứ hai là từ hình học vi phân. Trên các dạng vi phân, toán tử
 
@@ -81,7 +81,7 @@ Xét hai ma trận Pauli $$\sigma_1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatri
    - $$\sigma_1 \sigma_2 = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}$$, $$\quad \sigma_2 \sigma_1 = \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} \implies \mathbf{\sigma_1\sigma_2 + \sigma_2\sigma_1 = 0}$$!
 2. **Bình phương toán tử $$D$$**:
    $$D^2 = (-i)^2\big(\sigma_1^2\partial_x^2 + \sigma_2^2\partial_y^2 + (\sigma_1\sigma_2 + \sigma_2\sigma_1)\partial_x\partial_y\big) = -\big(I\,\partial_x^2 + I\,\partial_y^2 + 0\big) = \mathbf{(-\Delta)\,I}!$$
-   Số hạng đạo hàm chéo $$\partial_x\partial_y$$ tự triệt tiêu tuyệt đối nhờ tính phản giao hoán—và ta thu được đúng "căn bậc hai bậc nhất" của $$-\Delta$$!
+   Số hạng đạo hàm chéo $$\partial_x\partial_y$$ tự triệt tiêu tuyệt đối nhờ tính phản giao hóan—và ta thu được đúng "căn bậc hai bậc nhất" của $$-\Delta$$!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -210,7 +210,7 @@ Khi $$\xi\neq 0$$ thì $$|\xi|^2\neq 0$$, nên $$c(\xi)$$ khả nghịch với n
 $$
 c(\xi)^{-1}=-\frac{c(\xi)}{|\xi|^2}.
 $$
-Ký hiệu chính $$\sigma_D(x,\xi)=i\,c(\xi)$$ do đó cũng khả nghịch với nghịch đảo $$i\,c(\xi)/|\xi|^2$$ (kiểm tra: $$(i\,c(\xi))\cdot (i\,c(\xi)/|\xi|^2) = -c(\xi)^2/|\xi|^2 = \operatorname{Id}$$). Việc ký hiệu chính khả nghịch ngoài lát cắt không đúng là định nghĩa tính elliptic bậc $$1$$. Suy ra toán tử Dirac có parametrix thuộc $$\Psi^{-1}$$, và theo tính chính quy elliptic (Bài 15.09), nếu $$Du$$ trơn thì $$u$$ trơn.
+Ký hiệu chính $$\sigma_D(x,\xi)=i\,c(\xi)$$ do đó cũng khả nghịch với nghịch đảo $$i\,c(\xi)/|\xi|^2$$ (kiểm tra: $$(i\,c(\xi))\cdot (i\,c(\xi)/|\xi|^2) = -c(\xi)^2/|\xi|^2 = \operatorname{Id}$$). Việc ký hiệu chính khả nghịch ngoài lát cắt không đúng là định nghĩa tính elliptic bậc $$1$$. Suy ra toán tử Dirac có parametrix thuộc $$\Psi^{-1}$$, và theo tính chính quy elliptic (Bài 15-09), nếu $$Du$$ trơn thì $$u$$ trơn.
 
 Công thức Lichnerowicz $$D^2=\nabla^*\nabla+\operatorname{Scal}/4$$ là một đồng nhất thức của liên thông tương thích trên bó spinor (không phải chứng minh của định lý chỉ số), thu được bằng cách khai triển $$D^2$$ thành toán tử Laplace thô cộng các số hạng độ cong Riemann rồi dùng đồng nhất thức Bianchi để rút gọn thành $$\operatorname{Scal}/4$$. Định lý Atiyah–Singer vượt ngoài phạm vi chứng minh của bài học này.
 
@@ -254,7 +254,7 @@ D^2=\sum_{j=1}^n c(e_j)^2\partial_{x_j}^2
 =-\Delta \operatorname{Id}.
 $$
 
-Phép tính cơ bản này cho thấy chính quan hệ phản giao hoán giúp bình phương của toán tử bậc nhất quy về toán tử vô hướng bậc hai.
+Phép tính cơ bản này cho thấy chính quan hệ phản giao hóan giúp bình phương của toán tử bậc nhất quy về toán tử vô hướng bậc hai.
 
 ### Ví dụ 3: Hệ quả của độ cong vô hướng dương
 
@@ -318,7 +318,7 @@ Vì các trị riêng của ma trận $$c(k)$$ có môđun bằng $$\vert k\vert
 
 ## Ghi nhớ nhanh
 
-Toán tử Dirac là toán tử elliptic bậc nhất được xây dựng từ phép nhân Clifford và liên thông tương thích, xuất phát từ cả vật lý tương đối tính lẫn hình học dạng vi phân và spinor. Tính elliptic đến từ quan hệ phản giao hoán, bình phương của nó cho toán tử kiểu Laplace cộng số hạng độ cong, còn chỉ số giải tích của nó kết nối trực tiếp PDE với tôpô toàn cục.
+Toán tử Dirac là toán tử elliptic bậc nhất được xây dựng từ phép nhân Clifford và liên thông tương thích, xuất phát từ cả vật lý tương đối tính lẫn hình học dạng vi phân và spinor. Tính elliptic đến từ quan hệ phản giao hóan, bình phương của nó cho toán tử kiểu Laplace cộng số hạng độ cong, còn chỉ số giải tích của nó kết nối trực tiếp PDE với tôpô toàn cục.
 
 ---
 
@@ -388,7 +388,7 @@ Tìm kiếm: `Dirac operator intuition`, `Lichnerowicz formula visualization`, `
 ## Bài tập
 
 1. Từ $$c(\xi)^2=-\vert \xi\vert ^2\operatorname{Id}$$, viết nghịch đảo tường minh của $$c(\xi)$$ khi $$\xi\neq 0$$, rồi suy ra nghịch đảo của $$\sigma_D(x,\xi)=i\,c(\xi)$$ và kết luận tính elliptic bậc $$1$$.
-2. Trên $$\mathbb{R}^n$$ với các ma trận Clifford hằng, khai triển $$D=\sum_j c(e_j)\partial_{x_j}$$ và kiểm chứng $$D^2=-\Delta\operatorname{Id}$$ nhờ quan hệ phản giao hoán.
+2. Trên $$\mathbb{R}^n$$ với các ma trận Clifford hằng, khai triển $$D=\sum_j c(e_j)\partial_{x_j}$$ và kiểm chứng $$D^2=-\Delta\operatorname{Id}$$ nhờ quan hệ phản giao hóan.
 3. Từ công thức Lichnerowicz, nếu $$M$$ là đa tạp spin đóng có $$\operatorname{Scal}>0$$ và $$D\psi=0$$, hãy chứng minh $$\psi=0$$ bằng cách lấy tích vô hướng $$L^2$$ (lưu ý đây là đồng nhất thức của liên thông, không phải định lý chỉ số).
 4. Với toán tử Hodge–Dirac $$D_{\mathrm{dR}}=d+d^*$$: kiểm chứng $$D_{\mathrm{dR}}^2=\Delta_H$$ và giải thích tính elliptic từ ký hiệu chính của $$d+d^*$$.
 5. Giải thích vì sao $$\sigma_D$$ thuần nhất bậc $$1$$, so sánh bậc của $$D^2$$ với toán tử Laplace, và nêu hệ quả định luật Weyl: $$N(\Lambda)\sim C\Lambda^{n}$$ cho $$\vert D\vert $$ (bậc $$1$$) thay vì $$\Lambda^{n/2}$$.

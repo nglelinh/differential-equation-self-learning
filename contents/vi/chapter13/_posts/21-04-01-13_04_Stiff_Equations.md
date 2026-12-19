@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Cứng"
 chapter: '13'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13
@@ -17,7 +17,7 @@ Hãy hình dung một phản ứng hóa học có hai quá trình xảy ra đồ
 ## Kiến thức cần nhớ: Bốn phần chính để nhận diện và thuần hóa Phương trình Cứng
 
 1. **Dấu hiệu nhận diện: Tỷ số Độ cứng (Stiffness Ratio) lớn**:
-   Một hệ $$y' = f(t, y)$$ có tính cứng khi ma trận Jacobian $$J = \partial f/\partial y$$ có các giá trị riêng với phần thực âm chênh lệch nhau nhiều bậc độ lớn ($$\max |\operatorname{Re}\lambda_i| \gg \min |\operatorname{Re}\lambda_i|$$)—xuất hiện dày đặc trong động học hóa học, mạch điện và PDE khuếch tán sau bán rời rạc hóa!
+   Một hệ $$y' = f(t, y)$$ có tính cứng khi ma trận Jacobian $$J = \partial f/\partial y$$ có các trị riêng với phần thực âm chênh lệch nhau nhiều bậc độ lớn ($$\max |\operatorname{Re}\lambda_i| \gg \min |\operatorname{Re}\lambda_i|$$)—xuất hiện dày đặc trong động học hóa học, mạch điện và PDE khuếch tán sau bán rời rạc hóa!
 2. **Nghịch lý của Phương pháp Hiện**:
    Dù thành phần nhanh $$e^{-1000t}$$ đã tắt hẳn về $0$, mọi phương pháp hiện (Euler hiện, RK4) đều có miền ổn định **hữu hạn**, buộc $$h \lesssim 1/|\lambda_{\max}|$$ trong suốt toàn bộ quá trình mô phỏng!
 3. **Tính Ổn định A (A-stability) và Ổn định L (L-stability)**:
@@ -49,10 +49,10 @@ Bài toán cứng thường xuất hiện ở các hệ có nhiều thang thời
 
 ### Giải thích: Đối đầu trực diện Euler Hiện vs. Euler Ẩn trên phương trình cứng $$y' = -1000y$$
 
-Xét bài toán cứng $$y' = -1000y$$, $$y(0) = 1$$ (nghiệm đúng tại $$t = 0{,}01$$ là $$e^{-10} \approx 4{,}5 \times 10^{-5}$$). Ta chọn bước thời gian hoàn toàn vừa phải $$h = 0{,}01$$:
+Xét bài toán cứng $$y' = -1000y$$, $$y(0) = 1$$ (nghiệm đúng tại $$t = 0{,}01$$ là $$e^{-10} \approx 4{,}5 \times 10^{-5}$$). Ta chọn bước thời gian hòan toàn vừa phải $$h = 0{,}01$$:
 1. **Euler Hiện** ($$y_{n+1} = (1 - 1000h) y_n = -9 y_n$$):
    $$y_1 = \mathbf{-9}, \qquad y_2 = \mathbf{+81}, \qquad y_3 = \mathbf{-729}, \qquad y_{10} \approx \mathbf{+3{,}49 \times 10^9}!$$
-   Nổ tung hoàn toàn vì $$h = 0{,}01 > 2/1000 = 0{,}002$$!
+   Nổ tung hòan toàn vì $$h = 0{,}01 > 2/1000 = 0{,}002$$!
 2. **Euler Ẩn** ($$y_{n+1} = y_n - 1000h y_{n+1} \implies y_{n+1} = \frac{y_n}{1 + 1000h} = \frac{y_n}{11}$$):
    $$y_1 = \frac{1}{11} \approx \mathbf{0{,}0909}, \qquad y_2 = \frac{1}{121} \approx \mathbf{0{,}00826}, \qquad y_3 \approx \mathbf{0{,}00075} \to 0!$$
    Ổn định tuyệt đối và tắt êm ái về $0$ với mọi $$h > 0$$—minh chứng sống động cho sức mạnh của tính L-ổn định!
@@ -160,7 +160,7 @@ Trong các hệ phản ứng hóa học, một số phản ứng đạt cân b�
 ### Câu hỏi nên hỏi trên lớp
 
 - Một phương trình có nghiệm suy giảm nhanh về 0 có luôn dễ giải bằng máy tính không?
-- Khi mô hình liên tục hoàn toàn ổn định nhưng nghiệm số lại bùng nổ, nguyên nhân nằm ở đâu?
+- Khi mô hình liên tục hòan toàn ổn định nhưng nghiệm số lại bùng nổ, nguyên nhân nằm ở đâu?
 - Vì sao một mode tắt gần như tức thời vẫn khống chế bước thời gian của sơ đồ tường minh?
 
 ### Hoạt động gợi ý

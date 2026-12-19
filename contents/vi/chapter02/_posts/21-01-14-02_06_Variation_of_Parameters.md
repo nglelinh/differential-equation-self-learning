@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Điều gì xảy ra nếu ngoại lực tác động lên lò xo là $$\sec(t)$$, $$\ln(t)$$, hay $$e^t / t$$—những hàm mà đạo hàm của chúng sinh ra vô hạn dạng mới khiến phương pháp hệ số bất định hoàn toàn bó tay? Năm 1774, Lagrange đã tạo ra chiếc chìa khóa vạn năng **Biến thiên hằng số (Variation of Parameters)**: chỉ cần biết hai nghiệm thuần nhất $$y_1, y_2$$, ta có thể giải **mọi** phương trình tuyến tính không thuần nhất, kể cả khi hệ số biến thiên!
+Điều gì xảy ra nếu ngoại lực tác động lên lò xo là $$\sec(t)$$, $$\ln(t)$$, hay $$e^t / t$$—những hàm mà đạo hàm của chúng sinh ra vô hạn dạng mới khiến phương pháp hệ số bất định hòan toàn bó tay? Năm 1774, Lagrange đã tạo ra chiếc chìa khóa vạn năng **Biến thiên hằng số (Variation of Parameters)**: chỉ cần biết hai nghiệm thuần nhất $$y_1, y_2$$, ta có thể giải **mọi** phương trình tuyến tính không thuần nhất, kể cả khi hệ số biến thiên!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Biến thiên Hằng số
 
@@ -52,7 +52,7 @@ Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
    - $$u_2'(t) = \frac{\cos t \cdot \sec t}{1} = 1 \implies u_2(t) = \int 1\,dt = \mathbf{t}$$.
 3. **Ghép nghiệm riêng $$y_p = u_1 y_1 + u_2 y_2$$**:
    $$y_p(t) = \cos t \ln(\cos t) + t\sin t.$$
-4. **Nghiệm tổng quát**: $$y(t) = \mathbf{c_1\cos t + c_2\sin t + \cos t\ln(\cos t) + t\sin t}$$ (lưu ý phương pháp hệ số bất định hoàn toàn bất lực trước $$\sec t$$!).
+4. **Nghiệm tổng quát**: $$y(t) = \mathbf{c_1\cos t + c_2\sin t + \cos t\ln(\cos t) + t\sin t}$$ (lưu ý phương pháp hệ số bất định hòan toàn bất lực trước $$\sec t$$!).
 
 ## Khái niệm theo ba cách
 ### Cách nhìn trực quan
@@ -75,7 +75,7 @@ Giải hệ này theo $$ u_1',u_2' $$ sẽ dẫn trực tiếp tới công thứ
 - "Biến thiên hằng số chỉ là phiên bản phức tạp hơn của hệ số bất định." Sai: đây là phương pháp tổng quát hơn nhiều, dùng được cho cả phương trình hệ số biến thiên và nhiều dạng vế phải tổng quát.
 - "Hai hàm $$ u_1,u_2 $$ có thể chọn tùy ý." Sai: chúng bị ràng buộc bởi hệ phương trình thu được khi thay vào ODE.
 - "Điều kiện phụ $$ u_1'y_1+u_2'y_2=0 $$ là lựa chọn tùy tiện." Sai: nó được chọn để khử đạo hàm bậc hai của $$ u_1,u_2 $$ và đưa về hệ bậc nhất dễ giải.
-- "Nếu tích phân không tính được bằng hàm sơ cấp thì phương pháp sai." Không đúng: phương pháp vẫn hoàn toàn chính xác về mặt lý thuyết dù tích phân có thể phải tính bằng phương pháp số.
+- "Nếu tích phân không tính được bằng hàm sơ cấp thì phương pháp sai." Không đúng: phương pháp vẫn hòan toàn chính xác về mặt lý thuyết dù tích phân có thể phải tính bằng phương pháp số.
 
 ## Tiến trình học tập đề xuất
 ### Bước 1: Giải phương trình thuần nhất
@@ -174,7 +174,7 @@ $$ y_p=u_1(t)y_1(t)+u_2(t)y_2(t). $$
 - Diễn giải: Các hằng số trong nghiệm thuần nhất trở thành các trọng số phụ thuộc thời gian.
 
 #### Truyền nhiệt hoặc dao động với nguồn phức tạp
-- Bài toán: Hệ chịu tác động của nguồn không tuần hoàn đơn giản và không tra được trong bảng hệ số bất định.
+- Bài toán: Hệ chịu tác động của nguồn không tuần hòan đơn giản và không tra được trong bảng hệ số bất định.
 - Mô hình: ODE tuyến tính cấp hai không thuần nhất.
 - Giả thiết và giới hạn: Đòi hỏi tính tích phân, đôi khi phải dùng tích phân số.
 - Diễn giải: Minh họa rõ việc tính tổng quát thường đi kèm chi phí tính toán cao hơn.

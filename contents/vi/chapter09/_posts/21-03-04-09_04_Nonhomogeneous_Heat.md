@@ -3,7 +3,7 @@ layout: post
 title: "Bài Toán Nhiệt Non-Thuần Nhất"
 chapter: '09'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -195,7 +195,7 @@ Nếu không có nguồn nhiệt phụ thuộc thời gian và điều kiện bi
 ## Bài toán ứng dụng
 
 1. Một thanh có hai đầu giữ ở hai mức nhiệt độ cố định khác nhau. Vì sao về lâu dài phân bố nhiệt độ tiến về dạng tuyến tính?
-2. Nếu một nguồn nhiệt biến thiên tuần hoàn theo thời gian tác động lên thanh, các mode sẽ phản ứng như thế nào?
+2. Nếu một nguồn nhiệt biến thiên tuần hòan theo thời gian tác động lên thanh, các mode sẽ phản ứng như thế nào?
 3. Trong kỹ thuật nhiệt, việc tách phần dừng và phần quá độ giúp phân tích hành vi dài hạn của hệ thuận lợi hơn ra sao?
 
 ## Chiến lược giảng dạy tương tác
@@ -250,7 +250,7 @@ $$ u_t=\alpha^2 u_{xx}+f(x,t). $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Bài toán không thuần nhất thường không đòi hỏi một phương pháp hoàn toàn mới; điểm chính là tách đúng phần xử lý biên hoặc nguồn. Một lỗi phổ biến là áp dụng trực tiếp cơ sở sin chuẩn cho bài toán biên không thuần nhất mà quên bước đổi biến trước.
+Bài toán không thuần nhất thường không đòi hỏi một phương pháp hòan toàn mới; điểm chính là tách đúng phần xử lý biên hoặc nguồn. Một lỗi phổ biến là áp dụng trực tiếp cơ sở sin chuẩn cho bài toán biên không thuần nhất mà quên bước đổi biến trước.
 
 ### 3. Trực quan hóa bằng Python
 

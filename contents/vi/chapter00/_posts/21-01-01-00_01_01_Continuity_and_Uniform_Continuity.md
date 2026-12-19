@@ -11,7 +11,7 @@ lesson_type: required
 ---
 
 
-Cùng là hai hàm liên tục hoàn hảo trên $(0, 1)$, tại sao hàm $$f(x) = x^2$$ lại "ngoan ngoãn" để xấp xỉ số, còn $$g(x) = 1/x$$ lại khiến mọi lưới chia đều bước $$h$$ đều thất bại thảm hại khi tiến gần $0$? Ranh giới mỏng manh nhưng quyết định đó chính là **tính liên tục đều (uniform continuity)** và phiên bản mạnh hơn nữa của nó trong phương trình vi phân: **điều kiện Lipschitz**.
+Cùng là hai hàm liên tục hòan hảo trên $(0, 1)$, tại sao hàm $$f(x) = x^2$$ lại "ngoan ngoãn" để xấp xỉ số, còn $$g(x) = 1/x$$ lại khiến mọi lưới chia đều bước $$h$$ đều thất bại thảm hại khi tiến gần $0$? Ranh giới mỏng manh nhưng quyết định đó chính là **tính liên tục đều (uniform continuity)** và phiên bản mạnh hơn nữa của nó trong phương trình vi phân: **điều kiện Lipschitz**.
 
 ## Kiến thức cần nhớ: Bốn cấp độ "độ mượt" của hàm số
 

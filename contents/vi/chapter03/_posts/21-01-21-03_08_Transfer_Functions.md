@@ -15,7 +15,7 @@ Kỹ sư hàng không hay kỹ sư âm thanh thiết kế một bộ lọc phứ
 ## Kiến thức cần nhớ: Bốn phần chính của Hàm Truyền & Phân tích Hệ thống
 
 1. **Định nghĩa Hàm truyền $$H(s) = \frac{Y(s)}{U(s)}$$ (với điều kiện đầu bằng $0$)**:
-   $$H(s)$$ là biến đổi Laplace của đáp ứng xung $$h(t)$$, chỉ phụ thuộc vào cấu tạo bên trong của hệ ($$m, c, k$$ hay $$R, L, C$$), hoàn toàn độc lập với tín hiệu đầu vào $$u(t)$$.
+   $$H(s)$$ là biến đổi Laplace của đáp ứng xung $$h(t)$$, chỉ phụ thuộc vào cấu tạo bên trong của hệ ($$m, c, k$$ hay $$R, L, C$$), hòan toàn độc lập với tín hiệu đầu vào $$u(t)$$.
 2. **Ổn định BIBO (Bounded-Input Bounded-Output) & Vị trí các Cực**:
    Một hệ hữu tỷ hợp lệ ổn định BIBO (đầu vào bị chặn luôn cho đầu ra bị chặn) khi và chỉ khi **mọi cực của $$H(s)$$ đều có phần thực âm ngặt** ($$\operatorname{Re}(p_k) < 0$$).
 3. **Đáp ứng tần số $$H(i\omega)$$ & Biểu đồ Bode**:
@@ -34,7 +34,7 @@ Sinh viên cần nắm giải IVP bằng Laplace, hàm bước Heaviside, hàm d
 
 Khi một hệ vật lý phải chịu nhiều tín hiệu đầu vào khác nhau, việc giải lại phương trình vi phân từ đầu cho từng đầu vào là không hiệu quả. Ta cần một biểu diễn tóm gọn bản chất nội tại của hệ, tách rời khỏi từng đầu vào cụ thể — đó chính là hàm truyền.
 
-Với điều kiện đầu bằng 0, một hệ LTI được mô tả hoàn toàn bởi tỉ số giữa ảnh Laplace của đầu ra và đầu vào. Từ biểu thức duy nhất này, ta có thể khảo sát tính ổn định, đáp ứng xung, đặc tính lọc tần số và hành vi dài hạn của hệ.
+Với điều kiện đầu bằng 0, một hệ LTI được mô tả hòan toàn bởi tỷ số giữa ảnh Laplace của đầu ra và đầu vào. Từ biểu thức duy nhất này, ta có thể khảo sát tính ổn định, đáp ứng xung, đặc tính lọc tần số và hành vi dài hạn của hệ.
 
 ### Giải thích: Dùng bộ điều khiển phản hồi tỷ lệ $$K$$ để "cứu" một hệ bất ổn $$H(s) = \frac{1}{s - 2}$$ thành hệ ổn định!
 
@@ -85,8 +85,8 @@ Xác định rõ tín hiệu đầu vào $$ x(t) $$ và tín hiệu đầu ra $$
 ### Bước 2: Lấy biến đổi Laplace với điều kiện đầu bằng 0
 Tách đặc tính nội tại của hệ khỏi trạng thái ban đầu.
 
-### Bước 3: Lập tỉ số $$ H(s)=Y(s)/X(s) $$
-Thu được hàm truyền dạng phân thức hữu tỉ.
+### Bước 3: Lập tỷ số $$ H(s)=Y(s)/X(s) $$
+Thu được hàm truyền dạng phân thức hữu tỷ.
 
 ### Bước 4: Đọc đáp ứng xung và vị trí cực
 Liên hệ mẫu số hàm truyền với hành vi thời gian và tính ổn định.
@@ -135,7 +135,7 @@ Với $$ H(s)=\frac{1}{(s+1)(s+3)} $$, hai cực tại $$ s=-1 $$ và $$ s=-3 $$
 
 ## Phân hóa học tập
 ### Hỗ trợ sinh viên còn gặp khó khăn
-Giữ quy trình ba bước ngắn gọn: viết ODE đầu vào – đầu ra, lấy Laplace với điều kiện đầu bằng 0 và rút tỉ số $$ Y(s)/X(s) $$.
+Giữ quy trình ba bước ngắn gọn: viết ODE đầu vào – đầu ra, lấy Laplace với điều kiện đầu bằng 0 và rút tỷ số $$ Y(s)/X(s) $$.
 
 ### Thử thách cho sinh viên khá giỏi
 Yêu cầu sinh viên liên hệ hàm truyền với đáp ứng tần số $$ H(i\omega) $$, hoặc suy ra hàm truyền của mạch RLC rồi phân tích quỹ đạo các cực khi thay đổi điện trở $$ R $$.

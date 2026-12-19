@@ -3,7 +3,7 @@ layout: post
 title: "Ứng Dụng: Tĩnh Điện Học"
 chapter: '11'
 order: 7
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![21 03 18 11 07 Applications Electrostatics]({{ site.imgurl }}/chapter_img/chapter11/07_applications_electrostatics.svg)
 
-Mỗi chiếc tụ điện trên bo mạch chủ, lồng Faraday chống sét cho máy bay hay ống cáp đồng trục dẫn tín hiệu Internet đều được thiết kế bằng chính những công cụ bạn vừa học trong Chương 11. Khi điện tích đứng yên, trường tĩnh điện $$\mathbf{E}$$ hoàn toàn không xoáy ($$\nabla \times \mathbf{E} = \mathbf{0}$$), nên mọi thông tin của trường vector 3 chiều thu gọn vào một hàm thế vô hướng duy nhất $$\varphi$$ thỏa mãn phương trình Poisson $$-\Delta \varphi = \rho / \varepsilon_0$$!
+Mỗi chiếc tụ điện trên bo mạch chủ, lồng Faraday chống sét cho máy bay hay ống cáp đồng trục dẫn tín hiệu Internet đều được thiết kế bằng chính những công cụ bạn vừa học trong Chương 11. Khi điện tích đứng yên, trường tĩnh điện $$\mathbf{E}$$ hòan toàn không xoáy ($$\nabla \times \mathbf{E} = \mathbf{0}$$), nên mọi thông tin của trường vector 3 chiều thu gọn vào một hàm thế vô hướng duy nhất $$\varphi$$ thỏa mãn phương trình Poisson $$-\Delta \varphi = \rho / \varepsilon_0$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính kết nối PDE Elliptic với Tĩnh điện học
 
@@ -21,7 +21,7 @@ Mỗi chiếc tụ điện trên bo mạch chủ, lồng Faraday chống sét ch
 2. **Vật dẫn ở Cân bằng = Điều kiện biên Dirichlet hằng số**:
    Trên bề mặt kim loại dẫn điện, điện thế $$\varphi = V_0$$ là hằng số (mặt đẳng thế), điện trường luôn vuông góc với bề mặt và mật độ điện tích cảm ứng tỷ lệ với đạo hàm pháp tuyến $$\sigma = -\varepsilon_0 \frac{\partial \varphi}{\partial n}$$.
 3. **Nguyên lý Cực đại & Hiện tượng Che chắn Lồng Faraday**:
-   Bên trong một khoang rỗng hoàn toàn bao bọc bởi vật dẫn ở thế $$V_0$$ không chứa điện tích, $$\Delta \varphi = 0$$ và $$\varphi|_{\partial\Omega} = V_0 \implies \varphi \equiv V_0$$ mọi nơi bên trong, suy ra $$\mathbf{E} = -\nabla \varphi = \mathbf{0}$$—bất kể ngoài lồng có điện trường mạnh cỡ nào!
+   Bên trong một khoang rỗng hòan toàn bao bọc bởi vật dẫn ở thế $$V_0$$ không chứa điện tích, $$\Delta \varphi = 0$$ và $$\varphi|_{\partial\Omega} = V_0 \implies \varphi \equiv V_0$$ mọi nơi bên trong, suy ra $$\mathbf{E} = -\nabla \varphi = \mathbf{0}$$—bất kể ngoài lồng có điện trường mạnh cỡ nào!
 4. **Năng lượng Tĩnh điện và Nguyên lý Dirichlet**:
    Năng lượng trường điện $$W = \frac{\varepsilon_0}{2}\int_\Omega |\nabla \varphi|^2\,dx$$ đạt giá trị **nhỏ nhất có thể** tại đúng nghiệm của phương trình Laplace—tự nhiên luôn chọn cấu hình thế tiết kiệm năng lượng nhất.
 
@@ -103,7 +103,7 @@ Nhận diện cách bề mặt vật dẫn áp đặt điều kiện biên vật
 
 ### Bước 4: Liên hệ với năng lượng điện trường và hàm Green
 
-Hoàn thiện bức tranh liên kết giữa vật lý và công cụ giải tích.
+Hòan thiện bức tranh liên kết giữa vật lý và công cụ giải tích.
 
 ### Các checkpoint
 
@@ -123,7 +123,7 @@ $$ V(x)=\frac{q}{4\pi\varepsilon_0\lvert x\rvert}. $$
 
 ### Ví dụ 2: Vùng không có điện tích
 
-Khi $$ \rho=0 $$ trong một miền, ta có $$ \Delta V=0 $$, nên điện thế bên trong miền hoàn toàn bị chi phối bởi giá trị trên biên. Ví dụ này nhấn mạnh vai trò của hàm điều hòa trong tĩnh điện học.
+Khi $$ \rho=0 $$ trong một miền, ta có $$ \Delta V=0 $$, nên điện thế bên trong miền hòan toàn bị chi phối bởi giá trị trên biên. Ví dụ này nhấn mạnh vai trò của hàm điều hòa trong tĩnh điện học.
 
 ### Ví dụ 3: Hai bản cực song song
 

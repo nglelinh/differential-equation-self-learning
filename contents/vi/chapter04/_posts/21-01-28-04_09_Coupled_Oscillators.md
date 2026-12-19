@@ -46,7 +46,7 @@ Trong ứng dụng này, mọi khái niệm đại số tuyến tính đều man
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0409-coupled-oscillators.mp4"></video>
 
-Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai vật nối lò xo trao đổi năng lượng tuần hoàn tạo nên sóng phách.
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai vật nối lò xo trao đổi năng lượng tuần hòan tạo nên sóng phách.
 
 Cân bằng lực Hooke cho hai độ lệch $$x_1, x_2$$:
 - $$x_1'' = -x_1 + (x_2 - x_1) = -2x_1 + x_2$$
@@ -82,7 +82,7 @@ Mỗi giá trị $$ \omega^2 $$ cho một tần số góc riêng, và mỗi vect
 - "Dao động liên kết chỉ là hai dao động độc lập đặt cạnh nhau." Sai: lò xo liên kết tạo ra các chế độ chuẩn thuộc về toàn bộ hệ ghép.
 - "Tần số riêng thuộc về từng vật riêng lẻ." Sai: tần số riêng là đặc trưng của toàn bộ hệ liên kết.
 - "Hai vật giống hệt nhau thì luôn dao động cùng một kiểu." Sai: sự ghép nối tạo ra chế độ cùng pha và ngược pha có tần số khác nhau.
-- "Phách do một ngoại lực tuần hoàn gây ra." Sai: phách là kết quả chồng chất của hai chế độ tự do có tần số gần nhau.
+- "Phách do một ngoại lực tuần hòan gây ra." Sai: phách là kết quả chồng chất của hai chế độ tự do có tần số gần nhau.
 
 ## Tiến trình học tập đề xuất
 
@@ -201,7 +201,7 @@ Trong hệ dao động liên kết $$ M\mathbf{x}''+K\mathbf{x}=0 $$, bài toán
 - Diễn giải: Trị riêng cho bình phương tần số riêng, còn vector riêng cho hình dạng rung của kết cấu.
 
 #### Hiện tượng phách trong cơ học và âm học
-- Bài toán: Khi hai chế độ có tần số gần nhau cùng được kích thích, biên độ dao động của mỗi vật tăng giảm tuần hoàn chậm.
+- Bài toán: Khi hai chế độ có tần số gần nhau cùng được kích thích, biên độ dao động của mỗi vật tăng giảm tuần hòan chậm.
 - Mô hình: Tổ hợp tuyến tính của hai chế độ chuẩn có $$ \omega_1 \approx \omega_2 $$.
 - Giả thiết và giới hạn: Không cản hoặc lực cản rất nhỏ.
 - Diễn giải: Phách thể hiện sự truyền năng lượng qua lại giữa các vật liên kết.

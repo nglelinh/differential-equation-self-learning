@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 00"
 chapter: '00'
 order: 12
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter00

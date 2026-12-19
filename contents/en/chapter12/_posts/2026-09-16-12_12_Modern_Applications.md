@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "12-12 Modern Applications: Operator Learning in Sobolev Spaces"
+title: "12-13 Modern Applications: Operator Learning in Sobolev Spaces"
 chapter: '12'
-order: 12
+order: 13
 owner: Course Team
 lang: en
 categories:

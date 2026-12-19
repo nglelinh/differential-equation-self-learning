@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "13-10 Modern Applications: Differentiable Solvers and Neural SDEs"
+title: "13-11 Modern Applications: Differentiable Solvers and Neural SDEs"
 chapter: '13'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

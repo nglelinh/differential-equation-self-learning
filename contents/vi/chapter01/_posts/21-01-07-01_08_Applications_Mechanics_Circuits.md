@@ -43,7 +43,7 @@ Khi thả một vật rơi trong không khí, vận tốc không tăng mãi mà 
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0108-terminal-velocity-rc.mp4"></video>
 
-Video dài khoảng 14 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi vận tốc v(t) tăng tiệm cận về vận tốc giới hạn mg/k, tương đồng hoàn toàn với mạch RC.
+Video dài khoảng 14 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi vận tốc v(t) tăng tiệm cận về vận tốc giới hạn mg/k, tương đồng hòan toàn với mạch RC.
 
 Xét vật khối lượng $$m = 10\text{ kg}$$ thả rơi tự do từ nghỉ ($$v(0) = 0$$) với $$g = 9{,}8\text{ m/s}^2$$ và hệ số cản $$k = 2\text{ kg/s}$$:
 1. **Phương trình Newton**:

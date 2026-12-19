@@ -124,7 +124,7 @@ Kết luận nghiệm tổng quát $$ F(t,y)=C $$ và áp dụng điều kiện 
 ### Các checkpoint
 - Bạn có giải thích được vì sao "hằng số tích phân" theo $$ t $$ lại có thể là một hàm theo $$ y $$ không?
 - Bạn có phân biệt được "dạng vi phân" với "tính toàn phần" không?
-- Bạn có nhận thức đúng rằng nghiệm ẩn $$ F(t,y)=C $$ là lời giải hoàn chỉnh của bài toán không?
+- Bạn có nhận thức đúng rằng nghiệm ẩn $$ F(t,y)=C $$ là lời giải hòan chỉnh của bài toán không?
 
 ## Ví dụ được giải chi tiết
 

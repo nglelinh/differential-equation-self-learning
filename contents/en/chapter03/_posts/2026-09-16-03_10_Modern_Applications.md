@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "03-10 Modern Applications: Laplace Neural Operators and Learned Transfer Functions"
+title: "03-11 Modern Applications: Laplace Neural Operators and Learned Transfer Functions"
 chapter: '03'
-order: 10
+order: 11
 owner: Course Team
 lang: en
 categories:

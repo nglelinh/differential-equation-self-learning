@@ -10,12 +10,12 @@ categories:
 lesson_type: required
 ---
 
-Trước khi chinh phục điểm kỳ dị tổng quát bằng phương pháp Frobenius, ta có một "phòng tập" hoàn hảo giải được bằng công thức đóng: **Phương trình Cauchy–Euler** $$x^2 y'' + \alpha x y' + \beta y = 0$$. Điểm kỳ dị tại $$x = 0$$ trông có vẻ đáng sợ, nhưng chỉ cần đặt nghiệm thử $$y = x^r$$ (hoặc đổi biến $$x = e^t$$), phương trình rút gọn thẳng về một phương trình đặc trưng bậc hai quen thuộc!
+Trước khi chinh phục điểm kỳ dị tổng quát bằng phương pháp Frobenius, ta có một "phòng tập" hòan hảo giải được bằng công thức đóng: **Phương trình Cauchy–Euler** $$x^2 y'' + \alpha x y' + \beta y = 0$$. Điểm kỳ dị tại $$x = 0$$ trông có vẻ đáng sợ, nhưng chỉ cần đặt nghiệm thử $$y = x^r$$ (hoặc đổi biến $$x = e^t$$), phương trình rút gọn thẳng về một phương trình đặc trưng bậc hai quen thuộc!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương trình Cauchy–Euler
 
 1. **Đối xứng co giãn (Scale Invariance)**:
-   Thay $$x \to kx$$ giữ nguyên hoàn toàn cấu trúc phương trình—đó là lý do sâu xa giải thích vì sao nghiệm tự nhiên có dạng lũy thừa $$y = x^r$$.
+   Thay $$x \to kx$$ giữ nguyên hòan toàn cấu trúc phương trình—đó là lý do sâu xa giải thích vì sao nghiệm tự nhiên có dạng lũy thừa $$y = x^r$$.
 2. **Phương trình chỉ số (Indicial Equation)**:
    Thế $$y = x^r$$ cho $$r(r - 1) + \alpha r + \beta = 0 \iff r^2 + (\alpha - 1)r + \beta = 0$$.
 3. **Ba dạng nghiệm theo biệt thức ($$\Delta$$)**:
@@ -186,7 +186,7 @@ Suy ra $$ r=\pm 2i $$. Viết dưới dạng nghiệm thực:
 
 $$ y=c_1\cos(2\ln x)+c_2\sin(2\ln x). $$
 
-Nghiệm này cho thấy dao động diễn ra tuần hoàn theo $$ \ln x $$ chứ không theo $$ x $$.
+Nghiệm này cho thấy dao động diễn ra tuần hòan theo $$ \ln x $$ chứ không theo $$ x $$.
 
 ### Ví dụ 5: Phép đổi biến đưa về hệ số hằng
 
@@ -257,7 +257,7 @@ $$ t^2 K''+\alpha t K'+\beta K=0. $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Điểm đặc biệt của phương trình Euler là thay vì nghiệm $$ e^{\lambda x} $$ như ở hệ số hằng, ta thu được nghiệm $$ x^r $$ nhờ tính bất biến co giãn. Phép đổi biến $$ x=e^t $$ cho thấy phương trình Euler–Cauchy tương đương hoàn toàn với một ODE hệ số hằng. Lỗi thường gặp là quên nhân tử $$ \ln x $$ trong trường hợp nghiệm kép hoặc quên dao động theo $$ \ln x $$ khi nghiệm chỉ số là số phức.
+Điểm đặc biệt của phương trình Euler là thay vì nghiệm $$ e^{\lambda x} $$ như ở hệ số hằng, ta thu được nghiệm $$ x^r $$ nhờ tính bất biến co giãn. Phép đổi biến $$ x=e^t $$ cho thấy phương trình Euler–Cauchy tương đương hòan toàn với một ODE hệ số hằng. Lỗi thường gặp là quên nhân tử $$ \ln x $$ trong trường hợp nghiệm kép hoặc quên dao động theo $$ \ln x $$ khi nghiệm chỉ số là số phức.
 
 ### 3. Trực quan hóa bằng Python
 

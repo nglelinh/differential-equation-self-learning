@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Khác với dây đàn rung giữ nguyên năng lượng và dao động mãi mãi, nhiệt năng trong một thanh kim loại luôn tự san phẳng mọi chênh lệch cho đến khi đạt trạng thái cân bằng. Dùng đúng một bộ hàm riêng Sturm–Liouville như bài dây rung, nhưng đạo hàm bậc nhất theo thời gian $$u_t = \alpha u_{xx}$$ thay đổi hoàn toàn định mệnh của nghiệm: mọi dao động biến thành **suy giảm hàm mũ cực nhanh**!
+Khác với dây đàn rung giữ nguyên năng lượng và dao động mãi mãi, nhiệt năng trong một thanh kim loại luôn tự san phẳng mọi chênh lệch cho đến khi đạt trạng thái cân bằng. Dùng đúng một bộ hàm riêng Sturm–Liouville như bài dây rung, nhưng đạo hàm bậc nhất theo thời gian $$u_t = \alpha u_{xx}$$ thay đổi hòan toàn định mệnh của nghiệm: mọi dao động biến thành **suy giảm hàm mũ cực nhanh**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Bài toán Dẫn nhiệt 1D
 
@@ -19,7 +19,7 @@ Khác với dây đàn rung giữ nguyên năng lượng và dao động mãi m�
 2. **Hiệu ứng làm trơn tức thì (Smoothing Effect)**:
    Mỗi mode bậc $$n$$ suy giảm theo hệ số $$e^{-\alpha (n\pi/L)^2 t}$$. Do có **$$n^2$$ trên số mũ**, mode $$n = 10$$ tắt nhanh gấp **$$100\times$$** mode cơ bản $$n = 1$$!
 3. **Biên Dirichlet vs. Biên Neumann (Cách nhiệt)**:
-   - Biên giữ $$0^\circ\text{C}$$ ($$u(0,t)=u(L,t)=0$$): toàn bộ nhiệt thoát ra ngoài, $$u(x,t) \to 0$$.
+   - Biên giữ $$0^\circ\text{C}$$ ($$u(0,t)=u(L,t)=0$$): toàn bộ nhiệt thóat ra ngoài, $$u(x,t) \to 0$$.
    - Biên cách nhiệt ($$u_x(0,t)=u_x(L,t)=0$$): tổng nhiệt năng bảo toàn, thanh tiến dần về **nhiệt độ trung bình ban đầu** $$a_0 = \frac{1}{L}\int_0^L f(x)\,dx$$!
 4. **Thời gian đặc trưng khuếch tán ($$\tau \sim L^2 / \alpha$$)**:
    Tăng gấp đôi chiều dài thanh làm thời gian truyền nhiệt tăng gấp **4 lần**!
@@ -64,7 +64,7 @@ Biên dạng nhiệt độ trạng thái dừng là phân bố nhiệt ổn đ�
 
 ### Cách nhìn hình ảnh
 
-Khi hai đầu thanh được giữ ở nhiệt độ cố định, đồ thị nhiệt độ bị ghim chặt ở hai đầu mút (Dirichlet). Nếu một đầu được cách nhiệt hoàn toàn, tiếp tuyến của đồ thị tại đầu đó nằm ngang vì độ dốc bằng 0 (Neumann). Nếu đầu thanh trao đổi nhiệt đối lưu với môi trường, điều kiện Robin liên hệ trực tiếp cả giá trị lẫn độ dốc tại biên.
+Khi hai đầu thanh được giữ ở nhiệt độ cố định, đồ thị nhiệt độ bị ghim chặt ở hai đầu mút (Dirichlet). Nếu một đầu được cách nhiệt hòan toàn, tiếp tuyến của đồ thị tại đầu đó nằm ngang vì độ dốc bằng 0 (Neumann). Nếu đầu thanh trao đổi nhiệt đối lưu với môi trường, điều kiện Robin liên hệ trực tiếp cả giá trị lẫn độ dốc tại biên.
 
 ### Cách nhìn hình thức
 
@@ -121,11 +121,11 @@ $$ T=-\frac{x^2}{2}+C_1x+C_2. $$
 $$ C_2=0,\qquad C_1=\frac{1}{2}, $$
 suy ra
 $$ T(x)=\frac{x(1-x)}{2}. $$
-Phân bố nhiệt độ có dạng parabol đạt cực đại tại chính giữa thanh, phản ánh nhiệt lượng sinh ra đều bên trong thanh và thoát ra ở cả hai đầu.
+Phân bố nhiệt độ có dạng parabol đạt cực đại tại chính giữa thanh, phản ánh nhiệt lượng sinh ra đều bên trong thanh và thóat ra ở cả hai đầu.
 
 ### Ví dụ 2: Đầu thanh cách nhiệt
 
-Khi một đầu thanh được cách nhiệt hoàn toàn, dòng nhiệt đi qua biên triệt tiêu, tương ứng với điều kiện Neumann:
+Khi một đầu thanh được cách nhiệt hòan toàn, dòng nhiệt đi qua biên triệt tiêu, tương ứng với điều kiện Neumann:
 $$ T'(0)=0. $$
 Điều kiện này không ấn định trực tiếp giá trị nhiệt độ tại biên mà ấn định độ dốc của biên dạng nhiệt độ bằng 0.
 
@@ -178,7 +178,7 @@ Dẫn nhiệt trạng thái dừng là ứng dụng trực quan và thiết th�
 
 ### 1. Ứng dụng thực tế
 
-#### Phân bố nhiệt độ dừng trong thanh không đồng nhất
+#### Phân bố nhiệt độ dừng trong thanh không thuần nhất
 - Bài toán: Tìm biên dạng nhiệt độ cân bằng khi có nguồn nhiệt bên trong và hai đầu chịu ràng buộc nhiệt độ hoặc cách nhiệt.
 - Mô hình:
 $$ -(k(x)T')'=f(x), $$

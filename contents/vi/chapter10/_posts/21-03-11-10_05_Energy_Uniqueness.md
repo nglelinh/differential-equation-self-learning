@@ -3,7 +3,7 @@ layout: post
 title: "Năng Lượng và Tính Duy Nhất"
 chapter: '10'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -26,7 +26,7 @@ Với phương trình nhiệt (Chương 9), ta chứng minh tính duy nhất ngh
 3. **Chứng minh Tính Duy nhất Nghiệm trong 4 dòng**:
    Xét hiệu hai nghiệm $$w = u_1 - u_2$$: $$w(x, 0) = 0,\; w_t(x, 0) = 0 \implies E_w(0) = 0 \implies E_w(t) = 0 \implies w_t \equiv 0, w_x \equiv 0 \implies w \equiv 0$$!
 4. **Sóng có ma sát ($$u_{tt} + \gamma u_t = c^2 u_{xx}$$, $$\gamma > 0$$)**:
-   Khi có lực cản, $$E'(t) = -\gamma \int_0^L u_t^2\,dx \le 0$$ — năng lượng giảm dần (tiêu tán), tính duy nhất vẫn giữ nguyên hoàn toàn!
+   Khi có lực cản, $$E'(t) = -\gamma \int_0^L u_t^2\,dx \le 0$$ — năng lượng giảm dần (tiêu tán), tính duy nhất vẫn giữ nguyên hòan toàn!
 
 ## Mục tiêu
 
@@ -46,7 +46,7 @@ Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Ở các bài trước, ta đã khảo sát cách sóng truyền đi và dao động. Tuy nhiên, làm thế nào để chắc chắn rằng nghiệm không tăng vọt bất thường, không mất ổn định và ứng với cùng một bộ dữ liệu ban đầu chỉ tồn tại duy nhất một nghiệm? Câu trả lời nằm ở phương pháp năng lượng.
 
-Khác với phương trình nhiệt vốn làm tiêu tán năng lượng theo thời gian, phương trình sóng thuần nhất chuyển hóa qua lại giữa động năng và thế năng đàn hồi mà không làm thất thoát tổng năng lượng. Chính định luật bảo toàn này mang lại phép chứng minh tính duy nhất ngắn gọn và chặt chẽ.
+Khác với phương trình nhiệt vốn làm tiêu tán năng lượng theo thời gian, phương trình sóng thuần nhất chuyển hóa qua lại giữa động năng và thế năng đàn hồi mà không làm thất thóat tổng năng lượng. Chính định luật bảo toàn này mang lại phép chứng minh tính duy nhất ngắn gọn và chặt chẽ.
 
 ### Giải thích: Kiểm chứng trực tiếp bảo toàn năng lượng $$E(t) = \text{hằng số}$$ trên 1 sóng đứng $$u(x, t) = A\cos(\omega t)\sin(kx)$$
 
@@ -134,7 +134,7 @@ Giả sử $$ u_1,\ u_2 $$ là hai nghiệm của cùng một bài toán phươn
 
 ### Ví dụ 3: So sánh với phương trình nhiệt
 
-Trong phương trình nhiệt thuần nhất, đại lượng kiểu năng lượng $$ \int u^2\,dx $$ thường giảm dần theo thời gian. Ngược lại, trong phương trình sóng thuần nhất, năng lượng cơ học $$ E(t) $$ được bảo toàn hoàn toàn. Phép so sánh này làm nổi bật sự khác biệt căn bản giữa hai lớp PDE.
+Trong phương trình nhiệt thuần nhất, đại lượng kiểu năng lượng $$ \int u^2\,dx $$ thường giảm dần theo thời gian. Ngược lại, trong phương trình sóng thuần nhất, năng lượng cơ học $$ E(t) $$ được bảo toàn hòan toàn. Phép so sánh này làm nổi bật sự khác biệt căn bản giữa hai lớp PDE.
 
 ### Ví dụ 4: Bảo toàn năng lượng với biên tự do
 
@@ -157,7 +157,7 @@ Với điều kiện biên Neumann $$ u_x(0,t)=u_x(L,t)=0 $$, số hạng biên 
 - Khởi đầu bằng câu hỏi: "Khi một sợi dây đang rung, năng lượng của nó tồn tại dưới những dạng nào?"
 - Hướng dẫn sinh viên nhân phương trình sóng với $$ u_t $$ và tự suy ra biểu thức năng lượng.
 - Đặt câu hỏi: "Những điều kiện biên nào bảo đảm biên không truyền thêm hay rút bớt năng lượng khỏi hệ?"
-- Tổ chức hoạt động nhóm để sinh viên tự hoàn thiện phép chứng minh tính duy nhất từ đẳng thức năng lượng.
+- Tổ chức hoạt động nhóm để sinh viên tự hòan thiện phép chứng minh tính duy nhất từ đẳng thức năng lượng.
 
 ## Phân hóa học tập
 

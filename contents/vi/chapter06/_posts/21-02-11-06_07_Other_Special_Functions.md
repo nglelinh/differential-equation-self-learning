@@ -52,7 +52,7 @@ Các đa thức Hermite, Laguerre và Chebyshev là ba đại diện tiêu biể
 2. **Kiểm chứng đa thức Hermite $$H_0(x) = 1,\; H_1(x) = 2x,\; H_2(x) = 4x^2 - 2$$ trực giao theo trọng số $$e^{-x^2}$$**:
    Biết $$\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$$ và $$\int_{-\infty}^\infty x^2 e^{-x^2}\,dx = \frac{\sqrt{\pi}}{2}$$:
    $$\int_{-\infty}^{\infty} H_0(x) H_2(x) e^{-x^2}\,dx = \int_{-\infty}^{\infty} (4x^2 - 2) e^{-x^2}\,dx = 4\cdot\frac{\sqrt{\pi}}{2} - 2\sqrt{\pi} = 2\sqrt{\pi} - 2\sqrt{\pi} = \mathbf{0}!$$
-   Hàm sóng lượng tử bậc $$n$$ chính là $$\psi_n(x) \propto H_n(x) e^{-x^2/2}$$ nên các trạng thái năng lượng khác nhau tự động trực giao hoàn hảo!
+   Hàm sóng lượng tử bậc $$n$$ chính là $$\psi_n(x) \propto H_n(x) e^{-x^2/2}$$ nên các trạng thái năng lượng khác nhau tự động trực giao hòan hảo!
 
 ## Khái niệm theo ba cách
 
@@ -154,7 +154,7 @@ Công thức lượng giác này kết nối trực tiếp đa thức Chebyshev 
 ## Chiến lược giảng dạy tương tác
 
 - Trình bày bài học dưới dạng một bảng hệ thống hóa các họ hàm đặc biệt thay vì danh sách công thức rời rạc.
-- Cho sinh viên tự hoàn thiện bảng so sánh gồm bốn cột: phương trình, miền xác định, trọng số trực giao và ứng dụng chính.
+- Cho sinh viên tự hòan thiện bảng so sánh gồm bốn cột: phương trình, miền xác định, trọng số trực giao và ứng dụng chính.
 - Đặt câu hỏi cho lớp: khi thay đổi miền xác định hoặc điều kiện biên, họ hàm tương ứng thay đổi ra sao?
 - Chia nhóm để mỗi nhóm trình bày ngắn về một họ (Hermite, Laguerre, Chebyshev) rồi đối chiếu chung cả lớp.
 

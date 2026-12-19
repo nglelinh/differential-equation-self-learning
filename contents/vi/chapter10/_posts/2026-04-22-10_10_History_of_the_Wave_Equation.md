@@ -16,7 +16,7 @@ Nếu Chương 9 thuộc về lửa và sự tiêu tán, thì Chương 10 thuộ
 1. **d'Alembert (1747) — Nghiệm sóng chạy $$F(x - ct) + G(x + ct)$$**:
    Chứng minh mọi sóng 1D đơn giản là chồng chất của một sóng chạy sang phải và một sóng chạy sang trái với cùng vận tốc hữu hạn $$c$$.
 2. **Euler (1748) & Bernoulli (1753) — Hai cách nhìn Sóng chạy vs. Sóng đứng**:
-   Euler mở rộng nghiệm d'Alembert cho cả hình dạng dây có góc gãy (nghiệm yếu!), còn Bernoulli biểu diễn bằng chuỗi vô hạn sóng đứng sin—hai bức tranh tưởng đối lập nhưng thực chất tương đương hoàn toàn nhờ công thức lượng giác!
+   Euler mở rộng nghiệm d'Alembert cho cả hình dạng dây có góc gãy (nghiệm yếu!), còn Bernoulli biểu diễn bằng chuỗi vô hạn sóng đứng sin—hai bức tranh tưởng đối lập nhưng thực chất tương đương hòan toàn nhờ công thức lượng giác!
 3. **James Clerk Maxwell (1865) — Thống nhất Ánh sáng và Điện từ**:
    Từ 4 phương trình điện từ, Maxwell rút ra phương trình sóng 3D cho điện trường $$\mathbf{E}$$ và từ trường $$\mathbf{B}$$ với vận tốc $$c = 1/\sqrt{\mu_0 \varepsilon_0} \approx 3 \times 10^8\text{ m/s}$$—khám phá ra ánh sáng chính là sóng điện từ!
 4. **Einstein (1916) & LIGO (2015) — Sóng hấp dẫn**:
@@ -52,7 +52,7 @@ Lịch sử phương trình sóng khởi nguồn từ cuộc tranh luận thế 
 
 Từ nền tảng đó, lý thuyết mở rộng sang nhiều nhánh: phương trình sóng trở thành mô hình của âm học và cơ học đàn hồi, rồi sau công trình của Maxwell, khái niệm lan truyền sóng và lý thuyết trường càng mở rộng mạnh mẽ hơn. Vì vậy, Chương 10 nằm đúng giao điểm giữa PDE, phân tích phổ, vật lý và khái niệm truyền tín hiệu với tốc độ hữu hạn.
 
-Đặt cạnh phương trình nhiệt, sự tương phản hiện lên rất rõ. Phương trình nhiệt cổ điển làm trơn mọi góc gãy ngay lập tức và có tốc độ lan truyền vô hạn: một nguồn nhiệt cục bộ ngay lập tức tạo ảnh hưởng (dù rất nhỏ) tới mọi điểm trong miền. Ngược lại, phương trình sóng bảo lưu hình dạng xung ban đầu tốt hơn và chỉ truyền tác động tới một điểm sau khoảng thời gian tương ứng với tốc độ hữu hạn $$c$$. Chính sự đối lập giữa làm mượt tức thời và lan truyền có tốc độ hữu hạn khiến phương trình sóng đại diện cho một lớp PDE hoàn toàn riêng biệt.
+Đặt cạnh phương trình nhiệt, sự tương phản hiện lên rất rõ. Phương trình nhiệt cổ điển làm trơn mọi góc gãy ngay lập tức và có tốc độ lan truyền vô hạn: một nguồn nhiệt cục bộ ngay lập tức tạo ảnh hưởng (dù rất nhỏ) tới mọi điểm trong miền. Ngược lại, phương trình sóng bảo lưu hình dạng xung ban đầu tốt hơn và chỉ truyền tác động tới một điểm sau khoảng thời gian tương ứng với tốc độ hữu hạn $$c$$. Chính sự đối lập giữa làm mượt tức thời và lan truyền có tốc độ hữu hạn khiến phương trình sóng đại diện cho một lớp PDE hòan toàn riêng biệt.
 
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Phương trình sóng xuất phát từ nghiên cứu dây đàn rung, âm học, cơ học đàn hồi và sau này là điện từ học. Khi một sợi dây bị gảy hay một xung truyền qua môi trường, câu hỏi trọng tâm không phải "nó tắt dần ra sao" mà là "nó di chuyển với vận tốc nào và biến đổi hình dạng như thế nào".

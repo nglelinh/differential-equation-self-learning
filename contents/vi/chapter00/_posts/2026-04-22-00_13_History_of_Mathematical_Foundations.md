@@ -17,7 +17,7 @@ Suốt gần hai thế kỷ kể từ Newton và Leibniz, các nhà toán học 
 1. **Giải tích hình học & Vô cùng bé (Thế kỷ XVII–XVIII)**:
    Newton, Leibniz và Euler coi đạo hàm là tỷ số các đại lượng vô cùng bé, mở đường cho cơ học cổ điển nhưng dễ vấp nghịch lý khi gặp hàm không trơn hoặc chuỗi phân kỳ.
 2. **Số học hóa Giải tích (Cauchy & Weierstrass, Thế kỷ XIX)**:
-   Ngôn ngữ $$\varepsilon\text{--}\delta$$, dãy Cauchy và tính liên tục đều thay thế hoàn toàn trực giác mơ hồ, giúp chứng minh chặt chẽ định lý tồn tại–duy nhất nghiệm Picard–Lindelöf.
+   Ngôn ngữ $$\varepsilon\text{--}\delta$$, dãy Cauchy và tính liên tục đều thay thế hòan toàn trực giác mơ hồ, giúp chứng minh chặt chẽ định lý tồn tại–duy nhất nghiệm Picard–Lindelöf.
 3. **Không gian hàm & Giải tích Hàm (Hilbert, Banach, Fréchet)**:
    Coi mỗi hàm số $$y(t)$$ như một *điểm* trong không gian vô hạn chiều giúp biến phương trình vi phân thành phương trình điểm bất động $$T(y) = y$$ hoặc phương trình toán tử tuyến tính $$Ly = f$$.
 4. **Lý thuyết Độ đo & Tích phân Lebesgue (Thế kỷ XX)**:
@@ -67,15 +67,15 @@ Chặng thứ ba là cuộc tái thiết nền tảng trong thế kỷ XIX và X
 5. **Không gian metric.** Luận án năm 1906 của Maurice Fréchet trừu tượng hóa khái niệm khoảng cách, cho phép xét sự hội tụ mà không phụ thuộc vào hệ tọa độ—bước chuẩn bị thiết yếu cho không gian hàm và PDE.
 6. **Không gian định chuẩn.** Hình học số của Minkowski và chuyên khảo *Theory of Linear Operations* (1932) của Banach cung cấp ngôn ngữ về chuẩn, tính đầy đủ và toán tử tuyến tính, làm nền cho giải tích hàm và PDE hiện đại.
 7. **Không gian tích vô hướng.** Công trình của Hilbert về phương trình tích phân, cùng đóng góp của Riesz và Schmidt, đưa tính trực giao thành nguyên lý tổng quát vượt ra ngoài hình học Euclid, tạo nền cho khai triển Fourier và lý thuyết phổ.
-8. **Lý thuyết tích phân.** Tích phân Riemann gặp giới hạn khi xử lý các phép lấy giới hạn và các hàm gián đoạn nhiều điểm. Các công trình năm 1901–1902 của Lebesgue xây dựng lại tích phân dựa trên lý thuyết độ đo, còn định lý Fubini hoàn thiện cơ sở cho tích phân bội.
-9. **Giải tích vector.** Chuyên luận năm 1828 của Green, định lý thông lượng của Gauss, định lý tuần hoàn của Stokes và hệ phương trình điện từ của Maxwell đã biến gradient, divergence và curl thành ngôn ngữ chuẩn của lý thuyết trường và các định luật bảo toàn.
+8. **Lý thuyết tích phân.** Tích phân Riemann gặp giới hạn khi xử lý các phép lấy giới hạn và các hàm gián đoạn nhiều điểm. Các công trình năm 1901–1902 của Lebesgue xây dựng lại tích phân dựa trên lý thuyết độ đo, còn định lý Fubini hòan thiện cơ sở cho tích phân bội.
+9. **Giải tích vector.** Chuyên luận năm 1828 của Green, định lý thông lượng của Gauss, định lý tuần hòan của Stokes và hệ phương trình điện từ của Maxwell đã biến gradient, divergence và curl thành ngôn ngữ chuẩn của lý thuyết trường và các định luật bảo toàn.
 10. **Hàm đặc biệt.** Hàm Gamma của Euler, đa thức Legendre, hàm Bessel, đa thức Hermite và Laguerre nảy sinh trực tiếp từ cơ học thiên thể, lý thuyết thế, quang học và truyền sóng, trở thành họ nghiệm chuẩn sau khi tách biến trong nhiều PDE.
 11. **Văn hóa chứng minh.** Ngay cả thói quen phát biểu giả thiết chặt chẽ, phân biệt tính chất cục bộ với toàn cục hay kiểm tra tính đầy đủ cũng là kết quả tích lũy dần qua lịch sử giải tích chứ không tự nhiên có sẵn.
 
 ## Những cảnh đáng nhớ
 Tiến trình nền tảng bắt đầu từ thời cổ đại: *Elements* của Euclid và phương pháp vét cạn của Archimedes thiết lập chuẩn mực chứng minh, phép xấp xỉ và kiểm soát sai số. Năm 1637, *La Géométrie* của Descartes liên kết đại số với đường cong, cho phép biểu diễn đối tượng hình học bằng phương trình. Nửa thế kỷ sau, *Principia* (1687) của Newton cùng bài báo về vi phân (1684) của Leibniz khai sinh phép tính vi tích phân, đưa tốc độ, quỹ đạo và diện tích về chung một hệ công cụ.
 
-Thế kỷ XIX và XX hoàn thiện cuộc chuyển đổi đó. *Cours d'Analyse* (1821) của Cauchy đặt tính chặt chẽ vào trung tâm, đòi hỏi giới hạn và tính liên tục phải được định nghĩa tường minh. Sau đó, tích phân Lebesgue và chuyên khảo năm 1932 của Banach đẩy giải tích lên một cấp độ mới: từ kỹ thuật tính toán sang lý thuyết về không gian hàm và toán tử.
+Thế kỷ XIX và XX hòan thiện cuộc chuyển đổi đó. *Cours d'Analyse* (1821) của Cauchy đặt tính chặt chẽ vào trung tâm, đòi hỏi giới hạn và tính liên tục phải được định nghĩa tường minh. Sau đó, tích phân Lebesgue và chuyên khảo năm 1932 của Banach đẩy giải tích lên một cấp độ mới: từ kỹ thuật tính toán sang lý thuyết về không gian hàm và toán tử.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Sinh viên thường xem chương nền tảng như phần ôn tập kéo dài trước khi vào nội dung chính. Bối cảnh lịch sử cho thấy điều ngược lại: mỗi khái niệm về giới hạn, ma trận, chuẩn hay điều kiện chặt chẽ đều xuất hiện vì các công cụ trước đó chưa đủ để xử lý bài toán mới.

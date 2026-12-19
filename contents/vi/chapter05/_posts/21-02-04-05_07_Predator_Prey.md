@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Trong Thế chiến thứ nhất, sản lượng cá mập ở biển Adriatic bất ngờ tăng vọt trong khi tàu đánh cá phải ngừng ra khơi. Nhà toán học Vito Volterra (và độc lập với ông là Alfred Lotka) đã lập ra một hệ hai phương trình phi tuyến đơn giản nhưng vang danh suốt một thế kỷ—**Mô hình Săn mồi – Con mồi (Lotka–Volterra)**—để giải thích vì sao quần thể thỏ và cáo tự dao động tuần hoàn mãi mãi mà không cần tác động bên ngoài.
+Trong Thế chiến thứ nhất, sản lượng cá mập ở biển Adriatic bất ngờ tăng vọt trong khi tàu đánh cá phải ngừng ra khơi. Nhà toán học Vito Volterra (và độc lập với ông là Alfred Lotka) đã lập ra một hệ hai phương trình phi tuyến đơn giản nhưng vang danh suốt một thế kỷ—**Mô hình Săn mồi – Con mồi (Lotka–Volterra)**—để giải thích vì sao quần thể thỏ và cáo tự dao động tuần hòan mãi mãi mà không cần tác động bên ngoài.
 
 ## Kiến thức cần nhớ: Bốn trục phân tích Mô hình Lotka–Volterra
 
@@ -19,13 +19,13 @@ Trong Thế chiến thứ nhất, sản lượng cá mập ở biển Adriatic b
 2. **Hai điểm cân bằng**:
    Gốc $(0, 0)$ (tuyệt chủng — điểm yên ngựa) và điểm cùng tồn tại $$E^* = (\gamma/\delta,\; \alpha/\beta)$$ (tâm trung tính!).
 3. **Bất biến bảo toàn (Hàm hằng dọc quỹ đạo)**:
-   Khử $$dt$$ và tách biến cho ra đại lượng bảo toàn $$H(x, y) = \delta x - \gamma \ln x + \beta y - \alpha \ln y = \text{hằng số}$$, chứng minh mọi quỹ đạo quanh $$E^*$$ đều là các đường cong đóng tuần hoàn!
+   Khử $$dt$$ và tách biến cho ra đại lượng bảo toàn $$H(x, y) = \delta x - \gamma \ln x + \beta y - \alpha \ln y = \text{hằng số}$$, chứng minh mọi quỹ đạo quanh $$E^*$$ đều là các đường cong đóng tuần hòan!
 4. **Nguyên lý Volterra (Đánh bắt đều cả hai loài)**:
    Đánh bắt làm giảm $$\alpha \to \alpha - \epsilon$$ và tăng $$\gamma \to \gamma + \epsilon$$, khiến mật độ trung bình con mồi $$x^* = (\gamma+\epsilon)/\delta$$ **tăng** còn thú săn mồi $$y^* = (\alpha-\epsilon)/\beta$$ **giảm**—giải thích trọn vẹn bí ẩn cá mập ở biển Adriatic!
 
 ## Mục tiêu
 
-Bài học này giúp sinh viên phân tích mô hình Lotka–Volterra săn mồi – con mồi, đọc các đường nullcline, điểm cân bằng và quỹ đạo trên mặt phẳng pha, đồng thời hiểu vì sao phản hồi chéo giữa hai quần thể có thể tạo ra dao động tự nhiên mà không cần lực cưỡng bức tuần hoàn từ bên ngoài.
+Bài học này giúp sinh viên phân tích mô hình Lotka–Volterra săn mồi – con mồi, đọc các đường nullcline, điểm cân bằng và quỹ đạo trên mặt phẳng pha, đồng thời hiểu vì sao phản hồi chéo giữa hai quần thể có thể tạo ra dao động tự nhiên mà không cần lực cưỡng bức tuần hòan từ bên ngoài.
 
 ## Kiến thức nền
 
@@ -41,9 +41,9 @@ Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Mô hình săn mồi con mồi Lotka-Volterra]({{ site.imgurl }}/chapter_img/chapter05/07_predator_prey.svg)
 
-Nếu xét riêng quần thể con mồi, số lượng của chúng có xu hướng tăng trưởng; nếu xét riêng quần thể săn mồi, số lượng của chúng sẽ suy giảm khi thiếu nguồn thức ăn. Khi hai quần thể tương tác, một vòng phản hồi hình thành: nhiều con mồi giúp loài săn mồi tăng lên, loài săn mồi tăng lại làm con mồi suy giảm, con mồi giảm khiến loài săn mồi thiếu thức ăn và giảm theo, nhờ đó con mồi lại phục hồi. Quá trình này tạo nên một hệ động lực học hoàn chỉnh.
+Nếu xét riêng quần thể con mồi, số lượng của chúng có xu hướng tăng trưởng; nếu xét riêng quần thể săn mồi, số lượng của chúng sẽ suy giảm khi thiếu nguồn thức ăn. Khi hai quần thể tương tác, một vòng phản hồi hình thành: nhiều con mồi giúp loài săn mồi tăng lên, loài săn mồi tăng lại làm con mồi suy giảm, con mồi giảm khiến loài săn mồi thiếu thức ăn và giảm theo, nhờ đó con mồi lại phục hồi. Quá trình này tạo nên một hệ động lực học hòan chỉnh.
 
-Mô hình Lotka–Volterra có ý nghĩa quan trọng vì cho thấy dao động không nhất thiết xuất phát từ lực cưỡng bức tuần hoàn bên ngoài, mà có thể nảy sinh thuần túy từ cơ chế phản hồi nội tại giữa các biến trạng thái.
+Mô hình Lotka–Volterra có ý nghĩa quan trọng vì cho thấy dao động không nhất thiết xuất phát từ lực cưỡng bức tuần hòan bên ngoài, mà có thể nảy sinh thuần túy từ cơ chế phản hồi nội tại giữa các biến trạng thái.
 
 ### Giải thích: Tính tay điểm cân bằng và chu kỳ dao động nhỏ của hệ Lotka–Volterra cụ thể
 
@@ -110,7 +110,7 @@ Chuyển kết quả hình học thành diễn biến thực tế của hai qu�
 
 - Sinh viên có giải thích được ý nghĩa sinh học của từng số hạng trong mô hình hay không.
 - Sinh viên có tìm đúng điểm cân bằng nội hay không.
-- Sinh viên có giải thích được vì sao hệ dao động mà không cần tác động tuần hoàn từ bên ngoài hay không.
+- Sinh viên có giải thích được vì sao hệ dao động mà không cần tác động tuần hòan từ bên ngoài hay không.
 
 ## Ví dụ được giải chi tiết
 
@@ -134,7 +134,7 @@ Tại trạng thái này, số lượng con mồi và loài săn mồi đều gi
 
 ### Ví dụ 3: Ý nghĩa của quỹ đạo kín
 
-Các quỹ đạo khép kín quanh điểm cân bằng nội cho thấy nếu hệ xuất phát tại một trạng thái dương bất kỳ (khác điểm cân bằng), hai quần thể sẽ dao động tuần hoàn lệch pha nhau. Chu kỳ dao động xuất phát từ tương tác nội tại giữa hai loài chứ không phải từ biến động mùa vụ bên ngoài.
+Các quỹ đạo khép kín quanh điểm cân bằng nội cho thấy nếu hệ xuất phát tại một trạng thái dương bất kỳ (khác điểm cân bằng), hai quần thể sẽ dao động tuần hòan lệch pha nhau. Chu kỳ dao động xuất phát từ tương tác nội tại giữa hai loài chứ không phải từ biến động mùa vụ bên ngoài.
 
 ### Ví dụ 4: Đại lượng bảo toàn
 
@@ -190,7 +190,7 @@ $$ \dot{x}=ax-bxy,\qquad
 #### Kiểm soát dịch hại bằng biện pháp sinh học
 - Bài toán: Đưa thiên địch vào đồng ruộng nhằm kìm hãm quần thể sâu hại.
 - Mô hình: Giữ cấu trúc săn mồi – con mồi với các tham số biểu diễn tốc độ săn bắt và hiệu suất chuyển hóa sinh khối.
-- Giả thiết và giới hạn: Thực tế còn chịu ảnh hưởng của môi trường không đồng nhất và các tác động canh tác.
+- Giả thiết và giới hạn: Thực tế còn chịu ảnh hưởng của môi trường không thuần nhất và các tác động canh tác.
 - Diễn giải: Mô hình giúp dự đoán khi nào biện pháp sinh học dẫn đến dao động biên độ lớn thay vì ổn định quần thể.
 
 ### 2. Trực giác bổ sung và các kết nối
@@ -239,7 +239,7 @@ plt.show()
 
 Trong hệ Lotka–Volterra, điểm cân bằng dương là
 $$ \left(\frac{c}{d},\frac{a}{b}\right). $$
-Tại điểm này, tốc độ sinh trưởng tự nhiên của con mồi cân bằng với mức tiêu thụ của loài săn mồi, còn tỷ lệ tử vong tự nhiên của loài săn mồi được bù đắp bởi nguồn thức ăn. Tuyến tính hóa quanh điểm cân bằng này cho thấy động học cục bộ dạng dao động tuần hoàn.
+Tại điểm này, tốc độ sinh trưởng tự nhiên của con mồi cân bằng với mức tiêu thụ của loài săn mồi, còn tỷ lệ tử vong tự nhiên của loài săn mồi được bù đắp bởi nguồn thức ăn. Tuyến tính hóa quanh điểm cân bằng này cho thấy động học cục bộ dạng dao động tuần hòan.
 
 ### 6. Phân tầng độ khó
 
@@ -251,7 +251,7 @@ Tại điểm này, tốc độ sinh trưởng tự nhiên của con mồi cân 
 
 - Xem trước: [Predator-Prey Population Models &#124;&#124; Lotka-Volterra Equations](https://www.youtube.com/watch?v=DDEvlLa9z_U) — Exploring Maths, tiếng Anh. Giới thiệu phương trình Lotka–Volterra và quỹ đạo đóng của hệ săn mồi – con mồi.
 - [Predator-Prey Model (Lotka-Volterra)](https://www.youtube.com/watch?v=Tc05IbqTsFM) — Mike Saint-Antoine, tiếng Anh. Trình bày chi tiết mô hình cùng phân tích mặt phẳng pha.
-- [Lotka-Volterra Equation and Their Periodic Solutions](https://www.youtube.com/watch?v=WPck8AhuOsc) — Mike, the Mathematician, tiếng Anh. Giải thích vì sao các nghiệm tuần hoàn của Lotka–Volterra không bền vững về mặt cấu trúc.
+- [Lotka-Volterra Equation and Their Periodic Solutions](https://www.youtube.com/watch?v=WPck8AhuOsc) — Mike, the Mathematician, tiếng Anh. Giải thích vì sao các nghiệm tuần hòan của Lotka–Volterra không bền vững về mặt cấu trúc.
 
 ## Tài liệu tham khảo
 

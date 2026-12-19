@@ -11,17 +11,17 @@ lesson_type: optional
 ---
 
 
-Khi bạn uống một viên thuốc, hoạt chất đi từ dạ dày vào máu, phân tán sang các mô rồi mới được gan thận thải trừ; tương tự, ô nhiễm hóa học luân chuyển giữa chuỗi hồ thông nhau hay carbon tuần hoàn giữa khí quyển và đại dương. Tất cả đều được mô tả bởi **Mô hình Ngăn (Compartment Models)**—một lớp hệ tuyến tính $$\mathbf{x}' = A\mathbf{x} + \mathbf{b}$$ có cấu trúc ma trận cực kỳ đẹp đảm bảo nồng độ không bao giờ âm và hệ luôn hội tụ về cân bằng bền vững!
+Khi bạn uống một viên thuốc, hoạt chất đi từ dạ dày vào máu, phân tán sang các mô rồi mới được gan thận thải trừ; tương tự, ô nhiễm hóa học luân chuyển giữa chuỗi hồ thông nhau hay carbon tuần hòan giữa khí quyển và đại dương. Tất cả đều được mô tả bởi **Mô hình Ngăn (Compartment Models)**—một lớp hệ tuyến tính $$\mathbf{x}' = A\mathbf{x} + \mathbf{b}$$ có cấu trúc ma trận cực kỳ đẹp đảm bảo nồng độ không bao giờ âm và hệ luôn hội tụ về cân bằng bền vững!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Mô hình Ngăn
 
 1. **Nguyên lý cân bằng dòng chảy cho từng ngăn**:
    $$x_i'(t) = \sum_{j \ne i} k_{ij} x_j - \left(\sum_{j \ne i} k_{ji} + k_{0i}\right)x_i + b_i(t)$$: phần tử ngoài đường chéo $$a_{ij} \ge 0$$ (dòng chảy vào từ ngăn $$j$$), phần tử đường chéo $$a_{ii} \le 0$$ (tổng dòng chảy ra khỏi ngăn $$i$$).
 2. **Hệ kín (Closed System) vs. Hệ mở (Open System)**:
-   - **Hệ kín** (không thoát ra môi trường, tổng mỗi cột của $$A$$ bằng $0$): tổng lượng chất $$\sum x_i(t) = \text{const}$$ được bảo toàn tuyệt đối, nên $$A$$ luôn có **một trị riêng $$\lambda = 0$$** tương ứng với trạng thái phân bố cân bằng!
+   - **Hệ kín** (không thóat ra môi trường, tổng mỗi cột của $$A$$ bằng $0$): tổng lượng chất $$\sum x_i(t) = \text{const}$$ được bảo toàn tuyệt đối, nên $$A$$ luôn có **một trị riêng $$\lambda = 0$$** tương ứng với trạng thái phân bố cân bằng!
    - **Hệ mở** (có cửa thải ra ngoài): tổng cột $$\le 0$$ và có ít nhất một cột $< 0$; mọi trị riêng có $$\operatorname{Re}(\lambda) < 0$$, chất tan dần về $0$ nếu ngừng bơm.
 3. **Tính bất biến dương (Positivity)**:
-   Nhờ $$a_{ij} \ge 0$$ ($$i \ne j$$), nếu xuất phát từ $$\mathbf{x}(0) \ge \mathbf{0}$$ thì $$\mathbf{x}(t) \ge \mathbf{0}$$ ở mọi thời điểm—mô hình hoàn toàn tôn trọng thực tế vật lý!
+   Nhờ $$a_{ij} \ge 0$$ ($$i \ne j$$), nếu xuất phát từ $$\mathbf{x}(0) \ge \mathbf{0}$$ thì $$\mathbf{x}(t) \ge \mathbf{0}$$ ở mọi thời điểm—mô hình hòan toàn tôn trọng thực tế vật lý!
 4. **Dược động học (Pharmacokinetics) & Thời gian đạt đỉnh $$t_{\max}$$**:
    Mô hình hai ngăn (dạ dày $$\to$$ máu $$\to$$ thải trừ) cho phép tính chính xác thời điểm nồng độ thuốc trong máu đạt đỉnh để thiết kế liều dùng an toàn.
 
@@ -39,7 +39,7 @@ Sinh viên cần nắm hệ tuyến tính, khái niệm nguồn ngoài và nguy�
 
 Bên cạnh dao động và cơ học, một lớp ứng dụng rộng lớn khác của hệ ODE là mô hình ngăn (compartment model). Trong đó, mỗi biến trạng thái đo lượng vật chất, dân số, thuốc hoặc chất ô nhiễm trong một khoang, còn các hệ số biểu diễn tốc độ chuyển dịch giữa các khoang.
 
-Mô hình ngăn không chỉ theo dõi "mỗi khoang chứa bao nhiêu" mà còn thể hiện "vật chất đi từ đâu sang đâu", giúp trả lời ngay các câu hỏi về bảo toàn khối lượng, thất thoát ra môi trường và trạng thái cân bằng dài hạn.
+Mô hình ngăn không chỉ theo dõi "mỗi khoang chứa bao nhiêu" mà còn thể hiện "vật chất đi từ đâu sang đâu", giúp trả lời ngay các câu hỏi về bảo toàn khối lượng, thất thóat ra môi trường và trạng thái cân bằng dài hạn.
 
 ### Giải thích: Giải mô hình dược động học 2 ngăn (Dạ dày $$x_1$$ $$\xrightarrow{k_1 = 2}$$ Máu $$x_2$$ $$\xrightarrow{k_2 = 1}$$ Thải trừ) với liều uống $$x_1(0) = 100\text{ mg},\; x_2(0) = 0$$
 

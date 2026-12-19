@@ -15,7 +15,7 @@ Bước từ phương trình cấp một sang **phương trình tuyến tính c�
 ## Kiến thức cần nhớ: Bốn phần chính Tổng quan PTVP Tuyến tính Cấp Hai
 
 1. **Nguyên lý Chồng chất (Superposition Principle)**:
-   Nếu $$y_1, y_2$$ là nghiệm của phương trình thuần nhất $$L[y] = 0$$, thì mọi tổ hợp tuyến tính $$c_1 y_1 + c_2 y_2$$ cũng là nghiệm—điều hoàn toàn **sai** với phương trình phi tuyến!
+   Nếu $$y_1, y_2$$ là nghiệm của phương trình thuần nhất $$L[y] = 0$$, thì mọi tổ hợp tuyến tính $$c_1 y_1 + c_2 y_2$$ cũng là nghiệm—điều hòan toàn **sai** với phương trình phi tuyến!
 2. **Tồn tại & Duy nhất cho IVP cấp hai**:
    Nếu $$p(t), q(t), g(t)$$ liên tục trên khoảng mở $$I \ni t_0$$, thì với mọi cặp điều kiện đầu $$(y(t_0), y'(t_0))$$, tồn tại **duy nhất** một nghiệm trên toàn bộ khoảng $$I$$.
 3. **Hệ nghiệm cơ bản (Fundamental Set) & Wronskian**:
@@ -105,7 +105,7 @@ Xét phương trình
 $$ y''+4y=0. $$
 Đây là phương trình tuyến tính cấp hai thuần nhất có hệ số hằng. Nghiệm tổng quát có dạng
 $$ y(t)=c_1\cos 2t+c_2\sin 2t. $$
-Đây là mô hình dao động không tắt dần: mọi nghiệm đều bị chặn và tuần hoàn. Trọng tâm của ví dụ không phải kỹ thuật giải chi tiết, mà là nhận ra hình thái nghiệm gắn liền với dao động.
+Đây là mô hình dao động không tắt dần: mọi nghiệm đều bị chặn và tuần hòan. Trọng tâm của ví dụ không phải kỹ thuật giải chi tiết, mà là nhận ra hình thái nghiệm gắn liền với dao động.
 
 ### Ví dụ 2: Hai điều kiện đầu xác định duy nhất một nghiệm
 Với cùng phương trình $$ y''+4y=0 $$, giả sử $$ y(0)=3 $$ và $$ y'(0)=-2 $$. Từ $$ y(0)=c_1=3 $$ và đạo hàm

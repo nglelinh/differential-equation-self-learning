@@ -3,7 +3,7 @@ layout: post
 title: "Phản Xạ và Truyền Qua"
 chapter: '10'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -94,7 +94,7 @@ $$ T=\frac{2Z_2}{Z_1+Z_2}. $$
 
 ## Những ngộ nhận thường gặp
 
-- "Khi gặp ranh giới, sóng chỉ phản xạ hoàn toàn hoặc truyền qua hoàn toàn." Sai; nói chung sóng vừa phản xạ vừa truyền qua.
+- "Khi gặp ranh giới, sóng chỉ phản xạ hòan toàn hoặc truyền qua hòan toàn." Sai; nói chung sóng vừa phản xạ vừa truyền qua.
 - "Sóng phản xạ lúc nào cũng bị đổi dấu (đảo pha)." Không đúng; dấu của sóng phản xạ phụ thuộc vào loại biên hoặc tương quan trở kháng hai môi trường.
 - "Hai môi trường khác nhau rất ít vẫn gây phản xạ mạnh." Không chính xác; cường độ phản xạ phụ thuộc vào mức chênh lệch trở kháng.
 - "Các công thức $$ R,\ T $$ chỉ là biến đổi đại số." Sai; chúng phản ánh trực tiếp cách năng lượng sóng phân bổ giữa hai phía mặt phân cách.
@@ -139,7 +139,7 @@ Khi $$ Z_1=Z_2 $$, ta có $$ R=0 $$, tức không xảy ra phản xạ và toàn
 
 ### Ví dụ 4: Chênh lệch trở kháng rất lớn
 
-Khi $$ Z_2\gg Z_1 $$, ta có $$ R\approx 1 $$ (hoặc $$ R\approx -1 $$ theo quy ước chuyển vị), tức gần như toàn bộ năng lượng bị phản xạ. Mặt phân cách với môi trường quá cứng hoạt động gần tương đương một biên phản xạ hoàn toàn.
+Khi $$ Z_2\gg Z_1 $$, ta có $$ R\approx 1 $$ (hoặc $$ R\approx -1 $$ theo quy ước chuyển vị), tức gần như toàn bộ năng lượng bị phản xạ. Mặt phân cách với môi trường quá cứng hoạt động gần tương đương một biên phản xạ hòan toàn.
 
 ## Câu hỏi khái niệm
 

@@ -24,21 +24,21 @@ Giải phương trình đại số trong miền Laplace thường chỉ mất ba
    Mỗi lũy thừa $$\frac{1}{(s - r)^k}$$ trả về $$\frac{t^{k-1}}{(k-1)!}e^{rt}$$—tương ứng chính xác với các số hạng nghiệm bội ta từng gặp ở Chương 02.
 
 ## Mục tiêu
-Bài học này giúp sinh viên hiểu vai trò của biến đổi Laplace ngược như bước quay về miền thời gian, biết áp dụng phân tích phân thức hữu tỉ thành phân thức đơn và luyện kỹ năng nhận diện mẫu từ bảng biến đổi ngược một cách có hệ thống.
+Bài học này giúp sinh viên hiểu vai trò của biến đổi Laplace ngược như bước quay về miền thời gian, biết áp dụng phân tích phân thức hữu tỷ thành phân thức đơn và luyện kỹ năng nhận diện mẫu từ bảng biến đổi ngược một cách có hệ thống.
 
 ## Kiến thức nền
 Sinh viên cần nắm bảng Laplace cơ bản, kỹ thuật phân tích phân thức đơn và các dạng chuẩn
 $$
 \frac{1}{s-a},\qquad \frac{s}{s^2+b^2},\qquad \frac{b}{s^2+b^2}.
 $$
-Bài học kết hợp chặt chẽ giữa đại số phân thức hữu tỉ và ý nghĩa động học trong miền thời gian.
+Bài học kết hợp chặt chẽ giữa đại số phân thức hữu tỷ và ý nghĩa động học trong miền thời gian.
 
 ## Dẫn nhập
 ![Sơ đồ minh họa cho bài 03-03 Biến đổi Laplace Ngược]({{ site.imgurl }}/chapter_img/chapter03/03_03_inverse_laplace.svg)
 
 Miền Laplace thuận lợi cho việc biến đổi đại số, nhưng các đại lượng vật lý được quan sát trong miền thời gian. Vì vậy, sau khi tìm được nghiệm trong miền $$ s $$, ta cần chuyển ngược về miền $$ t $$ để đọc hành vi thực của hệ. Biến đổi Laplace ngược thực hiện bước chuyển này.
 
-Thay vì dùng trực tiếp công thức tích phân phức Bromwich, khóa học sử dụng phương pháp thực dụng cho các bài toán phổ biến: phân tích phân thức hữu tỉ thành tổng các phân thức đơn rồi tra ngược theo bảng biến đổi cơ bản.
+Thay vì dùng trực tiếp công thức tích phân phức Bromwich, khóa học sử dụng phương pháp thực dụng cho các bài toán phổ biến: phân tích phân thức hữu tỷ thành tổng các phân thức đơn rồi tra ngược theo bảng biến đổi cơ bản.
 
 ### Giải thích: Tìm $$\mathcal{L}^{-1}\!\left\{\frac{3s + 5}{(s - 1)(s^2 + 2s + 5)}\right\}$$ từng bước rõ ràng
 
@@ -46,7 +46,7 @@ Thay vì dùng trực tiếp công thức tích phân phức Bromwich, khóa h�
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0303-inverse-laplace-poles.mp4"></video>
 
-Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách cực thực eᵗ và hoàn thành bình phương (s+1)² + 4 cho dao động tắt dần e⁻ᵗ(cos 2t, sin 2t).
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách cực thực eᵗ và hòan thành bình phương (s+1)² + 4 cho dao động tắt dần e⁻ᵗ(cos 2t, sin 2t).
 
 1. **Phân tích mẫu và tách phân thức**:
    Lưu ý $$s^2 + 2s + 5 = (s + 1)^2 + 2^2$$ (vô nghiệm thực). Đặt:
@@ -68,14 +68,14 @@ Nếu biến đổi Laplace nén thông tin tín hiệu thời gian thành một
 Một phân thức như $$ \frac{1}{s-2} $$ ứng với thành phần hàm mũ $$ e^{2t} $$, còn $$ \frac{s}{s^2+9} $$ ứng với dao động $$ \cos 3t $$. Lấy biến đổi Laplace ngược tương đương với việc đọc ra cấu trúc thời gian ẩn trong dạng phân thức.
 
 ### Cách nhìn hình thức
-Nếu $$ F(s)=\mathcal{L}\{f(t)\} $$, thì $$ f(t)=\mathcal{L}^{-1}\{F(s)\} $$. Khi $$ F(s) $$ là hàm hữu tỉ thực sự, quy trình chuẩn gồm:
+Nếu $$ F(s)=\mathcal{L}\{f(t)\} $$, thì $$ f(t)=\mathcal{L}^{-1}\{F(s)\} $$. Khi $$ F(s) $$ là hàm hữu tỷ thực sự, quy trình chuẩn gồm:
 
 1. Phân tích $$ F(s) $$ thành tổng các phân thức đơn.
 2. Đối chiếu từng phân thức với bảng biến đổi ngược.
 3. Cộng các thành phần thu được để tạo hàm theo thời gian $$ f(t) $$.
 
 ## Những ngộ nhận thường gặp
-- "Biến đổi ngược chỉ là tra bảng." Chưa đủ: phần lớn bài toán cần phân tích phân thức đơn hoặc hoàn thành bình phương trước khi tra bảng.
+- "Biến đổi ngược chỉ là tra bảng." Chưa đủ: phần lớn bài toán cần phân tích phân thức đơn hoặc hòan thành bình phương trước khi tra bảng.
 - "Một biểu thức theo $$ s $$ chỉ có một cách tách." Sai: có thể biến đổi theo nhiều cách, miễn là đưa về đúng các dạng chuẩn trong bảng.
 - "Mẫu số bậc hai luôn cho hàm sin." Sai: tử số quyết định kết quả là sin, cos hay tổ hợp tuyến tính của cả hai.
 - "Tìm được $$ F(s) $$ là đã giải xong bài toán." Sai: ý nghĩa vật lý chỉ đầy đủ sau khi chuyển ngược về miền thời gian.
@@ -170,7 +170,7 @@ Biến đổi Laplace ngược khôi phục hàm thời gian từ biểu thức 
 #### Khôi phục đáp ứng thời gian từ miền $$ s $$
 - Bài toán: Sau khi giải ODE trong miền Laplace, cần chuyển ngược về hàm thời gian để diễn giải vật lý.
 - Mô hình: $$ F(s)\mapsto f(t)=\mathcal{L}^{-1}\{F(s)\} $$.
-- Giả thiết và giới hạn: Chủ yếu áp dụng cho các phân thức hữu tỉ ở mức cơ bản.
+- Giả thiết và giới hạn: Chủ yếu áp dụng cho các phân thức hữu tỷ ở mức cơ bản.
 - Diễn giải: Cực đơn tạo thành phần hàm mũ, mẫu bậc hai tạo sin-cos, cực bội tạo đa thức nhân hàm mũ.
 
 #### Phân tích thành phần nghiệm trong cơ học
@@ -219,7 +219,7 @@ plt.show()
 
 ### 5. Bài toán mẫu có bối cảnh thực
 
-Tính $$ \mathcal{L}^{-1}\left\{\frac{2s+5}{s^2+4s+13}\right\} $$. Hoàn thành bình phương ở mẫu: $$ s^2+4s+13=(s+2)^2+9 $$. Viết lại tử số theo $$ (s+2) $$: $$ 2s+5=2(s+2)+1 $$. Do đó
+Tính $$ \mathcal{L}^{-1}\left\{\frac{2s+5}{s^2+4s+13}\right\} $$. Hòan thành bình phương ở mẫu: $$ s^2+4s+13=(s+2)^2+9 $$. Viết lại tử số theo $$ (s+2) $$: $$ 2s+5=2(s+2)+1 $$. Do đó
 $$
 \frac{2s+5}{(s+2)^2+9}
 =2\frac{s+2}{(s+2)^2+9}+\frac{1}{(s+2)^2+9}.
@@ -230,7 +230,7 @@ Kết quả là một dao động tắt dần điển hình, minh họa rõ mố
 
 ### 6. Phân tầng độ khó
 
-**Bậc đại học.** Thành thạo phân tích phân thức đơn, hoàn thành bình phương và tra bảng biến đổi ngược.
+**Bậc đại học.** Thành thạo phân tích phân thức đơn, hòan thành bình phương và tra bảng biến đổi ngược.
 
 **Bậc sau đại học.** Mở rộng sang cực bội, cực phức và phân tích tính ổn định từ vị trí cực trên mặt phẳng phức.
 

@@ -49,9 +49,9 @@ Thử tính tay tại điểm giữa $$x = \pi/2$$ (nơi $$f(\pi/2) = 1$$):
 - $$S_5(\pi/2) = \frac{4}{\pi}\left(1 - \frac{1}{3} + \frac{1}{5}\right) = \frac{52}{15\pi} \approx \mathbf{1{,}103} \to 1$$ (đồng thời rút ra ngay công thức Leibniz kinh điển $$\frac{\pi}{4} = 1 - \frac{1}{3} + \frac{1}{5} - \dots$$!).
 
 ## Mạch truyện lớn
-Lịch sử chuỗi Fourier thường mở đầu bằng cuộc tranh luận về dây rung, trong đó Daniel Bernoulli ủng hộ mô tả theo các mode điều hòa, còn d'Alembert và Euler hoài nghi tính tổng quát của khẳng định đó. Về sau, Fourier đẩy ý tưởng này đi xa hơn khi tuyên bố rằng một lớp hàm rất rộng có thể khai triển thành chuỗi lượng giác để giải bài toán truyền nhiệt. Từ một trực giác vật lý táo bạo, chuỗi Fourier trở thành bài toán nền tảng đặt ra thách thức lớn cho toàn bộ ngành giải tích.
+Lịch sử chuỗi Fourier thường mở đầu bằng cuộc tranh luận về dây rung, trong đó Daniel Bernoulli ủng hộ mô tả theo các mode điều hòa, còn d'Alembert và Euler hòai nghi tính tổng quát của khẳng định đó. Về sau, Fourier đẩy ý tưởng này đi xa hơn khi tuyên bố rằng một lớp hàm rất rộng có thể khai triển thành chuỗi lượng giác để giải bài toán truyền nhiệt. Từ một trực giác vật lý táo bạo, chuỗi Fourier trở thành bài toán nền tảng đặt ra thách thức lớn cho toàn bộ ngành giải tích.
 
-Thế kỷ XIX và đầu thế kỷ XX là giai đoạn hoàn thiện lý thuyết: Dirichlet, Riemann, Jordan, Fejer, Parseval, Plancherel và sau đó là lý thuyết không gian Hilbert đã dần biến tính trực giao lượng giác thành một bộ phận của ngôn ngữ phổ hiện đại. Do đó, Chương 08 vừa gắn với lịch sử nghiên cứu dao động và truyền nhiệt, vừa gắn với một bước ngoặt sâu rộng trong cơ sở giải tích.
+Thế kỷ XIX và đầu thế kỷ XX là giai đoạn hòan thiện lý thuyết: Dirichlet, Riemann, Jordan, Fejer, Parseval, Plancherel và sau đó là lý thuyết không gian Hilbert đã dần biến tính trực giao lượng giác thành một bộ phận của ngôn ngữ phổ hiện đại. Do đó, Chương 08 vừa gắn với lịch sử nghiên cứu dao động và truyền nhiệt, vừa gắn với một bước ngoặt sâu rộng trong cơ sở giải tích.
 
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Chuỗi Fourier xuất phát từ hai bài toán vật lý lớn là dây rung và truyền nhiệt. Daniel Bernoulli nhận ra vai trò của các mode điều hòa trong dao động, còn Fourier khai thác chúng để giải bài toán dẫn nhiệt. Cả hai hướng tiếp cận đều dẫn tới một nhận định quan trọng: nhiều hàm số tổng quát có thể được phân tách thành các sóng điều hòa cơ bản.
@@ -61,7 +61,7 @@ Thế kỷ XIX và đầu thế kỷ XX là giai đoạn hoàn thiện lý thuy�
 **Khó khăn và nút thắt.** Trở ngại lớn nằm ở nền tảng của giải tích thời bấy giờ. d'Alembert và Euler nghi ngờ khả năng biểu diễn mọi hình dạng dây bằng tổng các mode điều hòa. Khẳng định của Fourier đi trước cơ sở lý thuyết cùng thời, khiến Dirichlet, Riemann, Jordan, Fejer và nhiều nhà toán học sau đó phải mất nhiều thập kỷ để làm rõ các vấn đề về sự hội tụ, điểm gián đoạn và chính định nghĩa của khái niệm "hàm số".
 
 ## Những bước ngoặt của câu chuyện
-1. **Hàm tuần hoàn và chuỗi Fourier.** Bức tranh mode của Bernoulli cùng phân tích truyền nhiệt của Fourier khiến việc phân rã hàm tuần hoàn trở thành yêu cầu cấp thiết về mặt toán học, biến chuỗi lượng giác thành ngôn ngữ mới cho dao động.
+1. **Hàm tuần hòan và chuỗi Fourier.** Bức tranh mode của Bernoulli cùng phân tích truyền nhiệt của Fourier khiến việc phân rã hàm tuần hòan trở thành yêu cầu cấp thiết về mặt toán học, biến chuỗi lượng giác thành ngôn ngữ mới cho dao động.
 2. **Hệ số Fourier.** Các công thức dựa trên tính trực giao cho phép trích xuất từng hệ số một cách có hệ thống, chuyển một đề xuất mang tính ý tưởng thành phương pháp tính toán cụ thể.
 3. **Hội tụ của chuỗi Fourier.** Định lý Dirichlet năm 1829 tạo ra bước ngoặt lớn khi lần đầu thiết lập các điều kiện đủ rõ ràng cho sự hội tụ từng điểm. Về sau, Jordan, Fejer, Riemann và Lebesgue tiếp tục mở rộng và làm sắc nét bức tranh lý thuyết.
 4. **Hàm chẵn và hàm lẻ.** Các lập luận đối xứng biến chuỗi cos và chuỗi sin thành công cụ tự nhiên thay vì kỹ thuật rời rạc. Giới kỹ thuật và vật lý nhanh chóng ứng dụng chúng vì điều kiện biên thường gắn liền với tính đối xứng.
@@ -76,7 +76,7 @@ Câu chuyện khởi đầu từ các tranh luận về dây rung, khi toán h�
 Tuy nhiên, một tuyên bố rộng như vậy đòi hỏi cơ sở chặt chẽ. Định lý Dirichlet đã đưa tính chặt chẽ vào bài toán hội tụ, chỉ ra điều kiện để chuỗi thực sự khôi phục hàm gốc. Parseval và sau này Plancherel gắn các hệ số khai triển với chuẩn năng lượng, biến chuỗi Fourier từ công thức tính toán thành một đồng nhất thức hình học. Bước sang thế kỷ XX, giải tích điều hòa mở rộng chủ đề này sang lý thuyết biến đổi và không gian Hilbert, đưa chuỗi Fourier vào khuôn khổ ngôn ngữ phổ hiện đại.
 
 ## Vì sao biết lịch sử này giúp việc học dễ tiếp cận hơn
-Chương 08 là ví dụ rõ nét về cách toán học tiếp nhận một ý tưởng vật lý táo bạo rồi dành cả một thế kỷ để hoàn thiện cơ sở chặt chẽ cho nó. Theo dõi lịch sử này giúp người học thấy rõ mối tương tác giữa trực giác, tính toán và sự chặt chẽ toán học.
+Chương 08 là ví dụ rõ nét về cách toán học tiếp nhận một ý tưởng vật lý táo bạo rồi dành cả một thế kỷ để hòan thiện cơ sở chặt chẽ cho nó. Theo dõi lịch sử này giúp người học thấy rõ mối tương tác giữa trực giác, tính toán và sự chặt chẽ toán học.
 
 Lịch sử cũng giải thích vì sao phương pháp Fourier giữ vai trò chủ đạo trong nhiều chương tiếp theo: một khi hàm số được nhìn nhận như sự chồng chất của các mode, các bài toán truyền nhiệt, truyền sóng, xử lý tín hiệu, xử lý ảnh và cơ học lượng tử đều trở nên thống nhất và dễ phân tích hơn.
 

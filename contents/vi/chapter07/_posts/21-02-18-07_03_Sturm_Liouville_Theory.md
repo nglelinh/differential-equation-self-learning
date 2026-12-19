@@ -65,7 +65,7 @@ Trong đại số tuyến tính, ma trận đối xứng thực có cấu trúc 
 
 ### Cách nhìn hình ảnh
 
-Khi vẽ các hàm riêng đầu tiên của một bài toán Sturm–Liouville, số không điểm (nút) bên trong miền tăng dần theo bậc trị riêng và các chế độ này không giao thoa lẫn nhau theo nghĩa tích phân có trọng số. Tích phân có trọng số của hai chế độ khác nhau triệt tiêu hoàn toàn, thể hiện tính độc lập hình học giữa các chế độ.
+Khi vẽ các hàm riêng đầu tiên của một bài toán Sturm–Liouville, số không điểm (nút) bên trong miền tăng dần theo bậc trị riêng và các chế độ này không giao thoa lẫn nhau theo nghĩa tích phân có trọng số. Tích phân có trọng số của hai chế độ khác nhau triệt tiêu hòan toàn, thể hiện tính độc lập hình học giữa các chế độ.
 
 ### Cách nhìn hình thức
 
@@ -204,14 +204,14 @@ Lý thuyết Sturm–Liouville là phiên bản vô hạn chiều của lý thuy
 
 ### 1. Ứng dụng thực tế
 
-#### Dao động dây không đồng nhất
+#### Dao động dây không thuần nhất
 - Bài toán: Dây có mật độ khối lượng thay đổi theo vị trí dẫn đến bài toán chế độ riêng có hàm trọng số.
 - Mô hình:
 $$ -(p(x)y')'+q(x)y=\lambda w(x)y. $$
 - Giả thiết và giới hạn: Hệ tuyến tính, điều kiện biên chính quy, $$ p(x)>0 $$ và $$ w(x)>0 $$.
 - Diễn giải: Lý thuyết Sturm–Liouville bảo đảm trị riêng thực và các chế độ dao động trực giao theo trọng số mật độ.
 
-#### Truyền nhiệt hoặc khuếch tán trong môi trường không đồng nhất
+#### Truyền nhiệt hoặc khuếch tán trong môi trường không thuần nhất
 - Bài toán: Tách biến phương trình nhiệt với hệ số dẫn nhiệt phụ thuộc vị trí dẫn tới toán tử tự liên hợp.
 - Mô hình:
 $$

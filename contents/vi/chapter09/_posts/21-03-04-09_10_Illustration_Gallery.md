@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 09"
 chapter: '09'
 order: 10
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09

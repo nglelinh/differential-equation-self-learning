@@ -45,10 +45,10 @@ Một giọt mực nhỏ thả vào nước yên tĩnh có hệ số khuếch t�
 - Để mực tự khuếch tán qua khoảng cách $$1\text{ mm} = 10^{-3}\text{ m}$$: $$t_1 = \frac{x^2}{2\alpha} = \frac{10^{-6}}{2 \cdot 10^{-9}} = \mathbf{500\text{ giây}}$$ ($$\approx 8{,}3\text{ phút}$$).
 - Để mực tự khuếch tán qua khoảng cách gấp $$10\times$$ ($$1\text{ cm} = 10^{-2}\text{ m}$$): $$t_2 = \frac{10^{-4}}{2 \cdot 10^{-9}} = \mathbf{50.000\text{ giây}}$$ ($$\approx \mathbf{13{,}9\text{ giờ}}$$ — lâu gấp **$$100\times$$**!).
 
-Quy luật bình phương khoảng cách $$t \propto L^2$$ này giải thích vì sao tế bào sống chỉ có kích thước vài micromet (nơi khuếch tán diễn ra trong mili-giây), còn cơ thể người buộc phải tiến hóa hệ tuần hoàn bơm máu!
+Quy luật bình phương khoảng cách $$t \propto L^2$$ này giải thích vì sao tế bào sống chỉ có kích thước vài micromet (nơi khuếch tán diễn ra trong mili-giây), còn cơ thể người buộc phải tiến hóa hệ tuần hòan bơm máu!
 
 ## Mạch truyện lớn
-Lịch sử phương trình nhiệt khởi đầu từ nghiên cứu của Fourier vào đầu thế kỷ XIX. Xuất phát từ bài toán dẫn nhiệt trong vật rắn, ông phát triển chuỗi Fourier, phương pháp tách biến và một cách tiếp cận mới để giải PDE. Sự hoài nghi ban đầu của Biot, Laplace và Poisson có cơ sở rõ ràng: phương pháp của Fourier cho kết quả hiệu quả nhưng khi đó vẫn thiếu nền tảng hội tụ chặt chẽ.
+Lịch sử phương trình nhiệt khởi đầu từ nghiên cứu của Fourier vào đầu thế kỷ XIX. Xuất phát từ bài toán dẫn nhiệt trong vật rắn, ông phát triển chuỗi Fourier, phương pháp tách biến và một cách tiếp cận mới để giải PDE. Sự hòai nghi ban đầu của Biot, Laplace và Poisson có cơ sở rõ ràng: phương pháp của Fourier cho kết quả hiệu quả nhưng khi đó vẫn thiếu nền tảng hội tụ chặt chẽ.
 
 Chính vì hiệu quả rộng lớn đó, câu chuyện không dừng lại ở tranh luận. Fick áp dụng cùng cấu trúc phương trình cho khuếch tán vật chất, Einstein gắn nó với chuyển động Brown, còn thế kỷ XX biến phương trình nhiệt thành liên kết giữa PDE, lý thuyết xác suất, nhân tích phân tường minh và tính toán số. Vì thế, nội dung Chương 09 vừa mang tính cổ điển vừa gắn chặt với nhiều hướng nghiên cứu hiện đại.
 
@@ -81,12 +81,12 @@ Chương 09 mang ý nghĩa vượt xa một phương trình đạo hàm riêng �
 Lịch sử cũng cho thấy sức sống liên ngành của mô hình: cùng một phương trình mô tả thanh kim loại, khuếch tán hóa học, giới hạn của chuyển động ngẫu nhiên và một phần lý thuyết tài chính định lượng. Tính phổ quát này giải thích vì sao phương trình nhiệt luôn giữ vị trí trung tâm trong học phần PDE.
 
 ## Câu hỏi thảo luận
-1. Vì sao lý thuyết truyền nhiệt của Fourier ban đầu gặp nhiều sự hoài nghi từ các nhà toán học đương thời?
+1. Vì sao lý thuyết truyền nhiệt của Fourier ban đầu gặp nhiều sự hòai nghi từ các nhà toán học đương thời?
 2. Vì sao nhân nhiệt (heat kernel) được xem là một trong những hàm tường minh quan trọng nhất của giải tích?
 3. Lịch sử phương trình nhiệt cho thấy điều gì về mối quan hệ giữa trực giác vật lý và tính chặt chẽ toán học?
 
 ## Gợi ý trả lời câu hỏi thảo luận
-1. Lý thuyết của Fourier gặp nhiều hoài nghi vì ông đi từ trực giác vật lý đến những khẳng định rất rộng về khả năng khai triển hàm thành chuỗi lượng giác, trong khi các khái niệm về hàm số và tiêu chuẩn hội tụ thời bấy giờ chưa đủ chặt chẽ để chứng minh đầy đủ.
+1. Lý thuyết của Fourier gặp nhiều hòai nghi vì ông đi từ trực giác vật lý đến những khẳng định rất rộng về khả năng khai triển hàm thành chuỗi lượng giác, trong khi các khái niệm về hàm số và tiêu chuẩn hội tụ thời bấy giờ chưa đủ chặt chẽ để chứng minh đầy đủ.
 2. Nhân nhiệt giữ vai trò trọng yếu vì nó vừa là nghiệm cơ bản tường minh, vừa thể hiện trực tiếp tính làm trơn tức thời, sự lan truyền khuếch tán và tính chất nửa nhóm của phương trình nhiệt, đồng thời làm khuôn mẫu cho nhiều kết quả trong giải tích, xác suất và hình học.
 3. Lịch sử phương trình nhiệt cho thấy trực giác vật lý thường đi trước sự chặt chẽ toán học chứ không mâu thuẫn với nó: một mô hình phản ánh đúng bản chất hiện tượng có thể thúc đẩy toán học xây dựng thêm ngôn ngữ và định lý mới để lý giải đầy đủ.
 

@@ -3,7 +3,7 @@ layout: post
 title: "Giới Thiệu Biến Đổi Fourier"
 chapter: '08'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -12,7 +12,7 @@ lesson_type: optional
 
 ![21 02 25 08 08 Fourier Transform Introduction]({{ site.imgurl }}/chapter_img/chapter08/08_fourier_transform_introduction.svg)
 
-Chuỗi Fourier chỉ xử lý được các hàm **tuần hoàn** trên đoạn hữu hạn $$[-L, L]$$, nơi phổ tần số rời rạc thành từng vạch $$\omega_n = n\pi/L$$. Nhưng thế giới thực đầy rẫy những tín hiệu **không tuần hoàn**—một tiếng vỗ tay, một xung ánh sáng laser, hay nhiệt độ trên một thanh dài vô hạn $$(-\infty, +\infty)$$. Khi cho chu kỳ $$L \to \infty$$, khoảng cách giữa các vạch phổ $$\Delta\omega = \pi/L \to 0$$, tổng rời rạc biến thành tích phân liên tục—và **Biến đổi Fourier (Fourier Transform)** ra đời!
+Chuỗi Fourier chỉ xử lý được các hàm **tuần hòan** trên đoạn hữu hạn $$[-L, L]$$, nơi phổ tần số rời rạc thành từng vạch $$\omega_n = n\pi/L$$. Nhưng thế giới thực đầy rẫy những tín hiệu **không tuần hòan**—một tiếng vỗ tay, một xung ánh sáng laser, hay nhiệt độ trên một thanh dài vô hạn $$(-\infty, +\infty)$$. Khi cho chu kỳ $$L \to \infty$$, khoảng cách giữa các vạch phổ $$\Delta\omega = \pi/L \to 0$$, tổng rời rạc biến thành tích phân liên tục—và **Biến đổi Fourier (Fourier Transform)** ra đời!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Biến đổi Fourier
 
@@ -41,7 +41,7 @@ Sinh viên cần nắm chuỗi Fourier phức, trực giác về phổ tần s�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khi chu kỳ L → ∞, phổ rời rạc chuyển thành phổ liên tục sinc(ω).
 
-Chuỗi Fourier phù hợp với các tín hiệu tuần hoàn, khi tập hợp tần số tạo thành một dãy rời rạc. Tuy nhiên, nhiều hiện tượng vật lý và kỹ thuật không tuần hoàn trên một chu kỳ cố định. Khi miền xét mở rộng ra toàn trục thực, phổ tần số không còn rời rạc nữa mà trở thành liên tục. Biến đổi Fourier là công cụ tự nhiên cho tình huống này.
+Chuỗi Fourier phù hợp với các tín hiệu tuần hòan, khi tập hợp tần số tạo thành một dãy rời rạc. Tuy nhiên, nhiều hiện tượng vật lý và kỹ thuật không tuần hòan trên một chu kỳ cố định. Khi miền xét mở rộng ra toàn trục thực, phổ tần số không còn rời rạc nữa mà trở thành liên tục. Biến đổi Fourier là công cụ tự nhiên cho tình huống này.
 
 Bài học này đóng vai trò chuẩn bị quan trọng cho các chương PDE tiếp theo. Trên miền vô hạn, thay vì phân rã nghiệm theo tập mode đếm được như ở chuỗi Fourier, ta phân rã theo một dải tần số liên tục và xử lý riêng từng tần số.
 
@@ -81,7 +81,7 @@ Ta có thể hiểu $$ \hat f(\omega) $$ là mật độ đóng góp của tần
 
 ## Những ngộ nhận thường gặp
 
-- "Biến đổi Fourier là công cụ hoàn toàn tách biệt với chuỗi Fourier." Sai; đây là giới hạn liên tục của cùng một ý tưởng phân rã theo tần số.
+- "Biến đổi Fourier là công cụ hòan toàn tách biệt với chuỗi Fourier." Sai; đây là giới hạn liên tục của cùng một ý tưởng phân rã theo tần số.
 - "Phổ liên tục nghĩa là không còn khái niệm mode." Không đúng; các mode vẫn có dạng $$ e^{i\omega x} $$, chỉ khác là tần số $$ \omega $$ biến thiên liên tục.
 - "Biến đổi Fourier chỉ dành cho kỹ thuật tín hiệu." Sai; công cụ này giữ vai trò trung tâm trong PDE, lý thuyết xác suất, quang học, cơ học lượng tử và nhiều ngành khoa học khác.
 - "Hàm càng tập trung trong không gian thì càng tập trung trong miền tần số." Thực tế thường ngược lại.
@@ -185,7 +185,7 @@ Biến đổi Fourier là phiên bản phổ liên tục của chuỗi Fourier. 
 ### 1. Ứng dụng thực tế
 
 #### Nhiễu xạ và xử lý ảnh
-- Bài toán: Các tín hiệu không tuần hoàn hoặc xác định trên miền vô hạn đòi hỏi biểu diễn phổ liên tục thay vì phổ rời rạc.
+- Bài toán: Các tín hiệu không tuần hòan hoặc xác định trên miền vô hạn đòi hỏi biểu diễn phổ liên tục thay vì phổ rời rạc.
 - Mô hình:
 $$
 \hat{f}(\xi)=\int_{-\infty}^{\infty}f(x)e^{-i\xi x}\,dx.
@@ -201,7 +201,7 @@ $$
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Biến đổi Fourier xuất hiện tự nhiên khi chu kỳ tiến ra vô hạn và phổ rời rạc trở nên liên tục. Thay vì coi đây là một công thức hoàn toàn mới, nên hiểu nó như giới hạn trực tiếp của chuỗi Fourier phức.
+Biến đổi Fourier xuất hiện tự nhiên khi chu kỳ tiến ra vô hạn và phổ rời rạc trở nên liên tục. Thay vì coi đây là một công thức hòan toàn mới, nên hiểu nó như giới hạn trực tiếp của chuỗi Fourier phức.
 
 ### 3. Trực quan hóa bằng Python
 

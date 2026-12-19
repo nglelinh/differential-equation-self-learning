@@ -3,7 +3,7 @@ layout: post
 title: "Giới Thiệu Phần Tử Hữu Hạn"
 chapter: '13'
 order: 7
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter13
@@ -197,7 +197,7 @@ Do đó phần lớn các phần tử của ma trận $$ K $$ bằng 0, giúp l�
 
 ### Hỗ trợ sinh viên gặp khó khăn
 
-- Tập trung hoàn toàn vào FEM một chiều trước khi sang hai chiều.
+- Tập trung hòan toàn vào FEM một chiều trước khi sang hai chiều.
 - Chọn lưới ít nút (ví dụ 3 nút trong) để tính trực tiếp được cả ma trận $$ K $$.
 - Nhấn mạnh quy trình bốn bước: dạng yếu $$ \to $$ không gian con $$ V_h $$ $$ \to $$ hàm cơ sở $$ \to $$ hệ tuyến tính $$ KU=F $$.
 

@@ -3,7 +3,7 @@ layout: post
 title: "Composition và Adjoint"
 chapter: '14'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter14
@@ -20,18 +20,18 @@ Sức mạnh thực sự của Toán tử Giả vi phân không nằm ở từng
    $$\sigma(P \circ Q)(x, \xi) \sim \sum_{\alpha} \frac{(-i)^{|\alpha|}}{\alpha!} \big(\partial_\xi^\alpha p(x, \xi)\big)\big(\partial_x^\alpha q(x, \xi)\big).$$
    - Số hạng đầu ($$\vert \alpha\vert  = 0$$): tích đại số $$p(x, \xi) q(x, \xi) \in S^{m_1 + m_2}$$!
    - Mỗi số hạng tiếp theo giảm bậc đi đúng $1$ ($$\in S^{m_1 + m_2 - \vert \alpha\vert }$$).
-2. **Giao hoán tử $$[P, Q]$$ và Ngoặc Poisson $$\{p, q\}$$**:
-   Phần bậc cao nhất $$p q - q p$$ tự triệt tiêu hoàn toàn! Do đó $$[P, Q] = PQ - QP \in \Psi^{m_1 + m_2 - 1}$$ (giảm $1$ bậc!), với ký hiệu chính là:
+2. **Giao hóan tử $$[P, Q]$$ và Ngoặc Poisson $$\{p, q\}$$**:
+   Phần bậc cao nhất $$p q - q p$$ tự triệt tiêu hòan toàn! Do đó $$[P, Q] = PQ - QP \in \Psi^{m_1 + m_2 - 1}$$ (giảm $1$ bậc!), với ký hiệu chính là:
    $$\sigma_{m_1 + m_2 - 1}([P, Q]) = \frac{1}{i}\{p, q\} = \frac{1}{i}\sum_{j=1}^n \left(\frac{\partial p}{\partial \xi_j}\frac{\partial q}{\partial x_j} - \frac{\partial p}{\partial x_j}\frac{\partial q}{\partial \xi_j}\right)!$$
 3. **Công thức Toán tử Liên hợp Hình thức $$P^*$$**:
    $$\sigma(P^*)(x, \xi) \sim \sum_{\alpha} \frac{(-i)^{|\alpha|}}{\alpha!} \partial_\xi^\alpha \partial_x^\alpha \overline{p(x, \xi)}.$$
    Ký hiệu chính của $$P^*$$ chỉ đơn giản là liên hợp phức $$\overline{p_m(x, \xi)}$$!
 4. **Hàm ý trực tiếp cho Cơ học Lượng tử & PDE**:
-   Khi hai toán tử có ký hiệu thực đối xứng, giao hoán tử lượng tử $$\frac{i}{\hbar}[P, Q]$$ hội tụ về đúng ngoặc Poisson cổ điển $$\{p, q\}$$—liên kết toán học chuẩn xác cho Nguyên lý Tương ứng của Bohr và Giải tích Bán cổ điển ở Chương 15!
+   Khi hai toán tử có ký hiệu thực đối xứng, giao hóan tử lượng tử $$\frac{i}{\hbar}[P, Q]$$ hội tụ về đúng ngoặc Poisson cổ điển $$\{p, q\}$$—liên kết toán học chuẩn xác cho Nguyên lý Tương ứng của Bohr và Giải tích Bán cổ điển ở Chương 15!
 
 ## Mục tiêu
 
-Bài học này giải thích vì sao các toán tử giả vi phân tạo thành một phép tính hoàn chỉnh chứ không chỉ là tập hợp các định nghĩa rời rạc. Sau bài học, sinh viên cần nắm trực giác của phép hợp thành $$ AB $$, ý nghĩa của ký hiệu hợp thành $$ a\# b $$, lý do toán tử liên hợp (adjoint) của một ΨDO vẫn là một ΨDO, và cách các khai triển tiệm cận cho phép thực hiện các phép toán đại số trực tiếp ở mức ký hiệu.
+Bài học này giải thích vì sao các toán tử giả vi phân tạo thành một phép tính hòan chỉnh chứ không chỉ là tập hợp các định nghĩa rời rạc. Sau bài học, sinh viên cần nắm trực giác của phép hợp thành $$ AB $$, ý nghĩa của ký hiệu hợp thành $$ a\# b $$, lý do toán tử liên hợp (adjoint) của một ΨDO vẫn là một ΨDO, và cách các khai triển tiệm cận cho phép thực hiện các phép toán đại số trực tiếp ở mức ký hiệu.
 
 ## Kiến thức nền
 
@@ -58,7 +58,7 @@ Xét hai toán tử cơ bản $$P = x$$ (bậc $0$, $$p(x, \xi) = x$$) và $$Q =
    Ta có $$\partial_\xi q = 1$$ và $$\partial_x p = 1$$ (các đạo hàm bậc $$\ge 2$$ bằng $0$), nên chuỗi gồm đúng 2 số hạng ($$\alpha = 0$$ và $$\alpha = 1$$):
    $$\sigma(Q \circ P) = \xi \cdot x + (-i)\cdot (1)(1) = \mathbf{x\xi - i}.$$
    Kiểm tra bằng quy tắc tích cổ điển: $$D_x(x u) = -i(u + x u') = x D_x u - i u$$—khớp từng dấu trừ!
-3. **Suy ra giao hoán tử $$[Q, P]$$**:
+3. **Suy ra giao hóan tử $$[Q, P]$$**:
    $$\sigma([Q, P]) = (x\xi - i) - x\xi = \mathbf{-i} = \frac{1}{i}\big((\partial_\xi \xi)(\partial_x x) - (\partial_x \xi)(\partial_\xi x)\big) = \frac{1}{i}\{q, p\}!$$
 ## Khái niệm theo ba cách
 
@@ -194,7 +194,7 @@ Khi đó $$ a(\xi)b(\xi)=1 $$. Trong trường hợp tổng quát có phụ thu�
 
 ### Cách tăng mức độ tham gia
 
-- Mở đầu bằng quy tắc đạo hàm của tích để minh họa tính không giao hoán.
+- Mở đầu bằng quy tắc đạo hàm của tích để minh họa tính không giao hóan.
 - Đề nghị sinh viên dự đoán số hạng phụ thêm trước khi viết công thức khai triển.
 - Yêu cầu sinh viên diễn đạt ý nghĩa toán tử liên hợp bằng lời mà không dùng ký hiệu.
 
@@ -222,7 +222,7 @@ Các toán tử giả vi phân tạo thành một phép tính đóng dưới ph�
 
 ### 1. Chuỗi bộ lọc trong xử lý tín hiệu
 
-Trong xử lý tín hiệu và ảnh, người ta thường thực hiện làm trơn trước rồi lấy đạo hàm, hoặc ngược lại. Hai thao tác này nói chung không giao hoán khi bộ lọc thay đổi theo vị trí. Đó là hình ảnh trực quan của phép hợp thành $$ AB $$ và giải thích vì sao ký hiệu hợp thành không chỉ là tích đơn giản; phép tính ΨDO giúp dự đoán tác động tổng hợp của cả chuỗi lọc tuyến tính từ mức ký hiệu.
+Trong xử lý tín hiệu và ảnh, người ta thường thực hiện làm trơn trước rồi lấy đạo hàm, hoặc ngược lại. Hai thao tác này nói chung không giao hóan khi bộ lọc thay đổi theo vị trí. Đó là hình ảnh trực quan của phép hợp thành $$ AB $$ và giải thích vì sao ký hiệu hợp thành không chỉ là tích đơn giản; phép tính ΨDO giúp dự đoán tác động tổng hợp của cả chuỗi lọc tuyến tính từ mức ký hiệu.
 
 ### 2. Tính tự liên hợp trong cơ học lượng tử
 
@@ -267,7 +267,7 @@ plt.show()
 
 ## Trực quan hóa bằng JavaScript
 
-Có thể dùng `Plotly.js` để cho sinh viên hoán đổi thứ tự hai phép biến đổi làm trơn và lấy đạo hàm, rồi quan sát khi nào hai kết quả gần nhau và khi nào sai khác rõ rệt.
+Có thể dùng `Plotly.js` để cho sinh viên hóan đổi thứ tự hai phép biến đổi làm trơn và lấy đạo hàm, rồi quan sát khi nào hai kết quả gần nhau và khi nào sai khác rõ rệt.
 
 ## Gợi ý tài nguyên ngoài
 
@@ -281,7 +281,7 @@ Tập trung vào trực giác: hợp thành hai bộ lọc cho một bộ lọc 
 
 ### Mức sau đại học (Graduate)
 
-Đi sâu vào các số hạng đầu của $$ a\# b $$, ký hiệu của toán tử liên hợp, giao hoán tử (commutator), và mối liên hệ với lượng tử hóa Weyl cũng như các đại lượng quan sát lượng tử.
+Đi sâu vào các số hạng đầu của $$ a\# b $$, ký hiệu của toán tử liên hợp, giao hóan tử (commutator), và mối liên hệ với lượng tử hóa Weyl cũng như các đại lượng quan sát lượng tử.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
@@ -303,7 +303,7 @@ với ký hiệu mới được cho bởi khai triển tiệm cận của $$ a $
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Phép hợp thành cho phép thực hiện các thao tác đại số giữa các ký hiệu, nhưng khác với phép nhân thông thường do tính không giao hoán giữa biến vị trí $$ x $$ và biến tần số $$ \xi $$. Trong khi đó, toán tử liên hợp cho biết toán tử tác động ra sao khi nhìn từ phía tích vô hướng hay năng lượng. Cần tránh thay $$ a\# b $$ bằng tích thường $$ ab $$ mà bỏ quên các số hạng hiệu chỉnh bậc thấp.
+Phép hợp thành cho phép thực hiện các thao tác đại số giữa các ký hiệu, nhưng khác với phép nhân thông thường do tính không giao hóan giữa biến vị trí $$ x $$ và biến tần số $$ \xi $$. Trong khi đó, toán tử liên hợp cho biết toán tử tác động ra sao khi nhìn từ phía tích vô hướng hay năng lượng. Cần tránh thay $$ a\# b $$ bằng tích thường $$ ab $$ mà bỏ quên các số hạng hiệu chỉnh bậc thấp.
 
 ### 3. Trực quan hóa bằng Python
 

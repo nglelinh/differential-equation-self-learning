@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Tách Biến Cho Sóng"
 chapter: '10'
 order: 3
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -21,7 +21,7 @@ Khi sợi dây có chiều dài hữu hạn $$[0, L]$$ bị kẹp chặt hai đ�
 2. **Hai công thức hệ số Fourier**:
    $$A_n = \frac{2}{L}\int_0^L f(x)\sin\!\left(\frac{n\pi x}{L}\right)dx, \qquad B_n = \frac{2}{n\pi c}\int_0^L g(x)\sin\!\left(\frac{n\pi x}{L}\right)dx.$$
    *(Đừng bao giờ quên hệ số chia $$n\pi c$$ khi tính $$B_n$$ do lấy đạo hàm $$\frac{d}{dt}\sin(\frac{n\pi c t}{L})$$!)*
-3. **Tính tuần hoàn hoàn hảo với chu kỳ $$T = \frac{2L}{c}$$**:
+3. **Tính tuần hòan hòan hảo với chu kỳ $$T = \frac{2L}{c}$$**:
    Mọi mode $$\cos(n\pi c t/L)$$ và $$\sin(n\pi c t/L)$$ đều lặp lại sau đúng $$T = 2L/c$$ (thời gian sóng đi hết chiều dài $$L$$ rồi phản xạ quay về!).
 4. **Dây có hai đầu tự do (Neumann $$u_x(0,t)=u_x(L,t)=0$$)**:
    Chuyển sang cơ sở $$\cos(n\pi x/L)$$ và nhớ thêm mode $$\lambda_0 = 0$$: $$T_0(t) = A_0 + B_0 t$$ (dịch chuyển tịnh tiến tự do của cả sợi dây!).
@@ -204,7 +204,7 @@ Nên lấy bài toán dây cố định hai đầu làm khuôn mẫu chuẩn. Kh
 
 ### Thử thách cho sinh viên khá giỏi
 
-Có thể yêu cầu sinh viên đối chiếu nghiệm d'Alembert (với mở rộng tuần hoàn lẻ) với khai triển sóng dừng trên đoạn hữu hạn, hoặc so sánh phổ mode của dây có biên Dirichlet và dây có biên Neumann.
+Có thể yêu cầu sinh viên đối chiếu nghiệm d'Alembert (với mở rộng tuần hòan lẻ) với khai triển sóng dừng trên đoạn hữu hạn, hoặc so sánh phổ mode của dây có biên Dirichlet và dây có biên Neumann.
 
 ## Tóm tắt dễ nhớ
 
@@ -229,7 +229,7 @@ Phương pháp tách biến cho phương trình sóng trên đoạn hữu hạn 
 - Bài toán: Xác định các mode dao động của dây đàn violin hoặc mô hình một chiều của dây cáp cầu treo.
 - Mô hình:
 $$ u_{tt}=c^2u_{xx}, \qquad u(0,t)=u(L,t)=0. $$
-- Giả thiết và giới hạn: Hai đầu cố định hoàn toàn, dây lý tưởng, biên độ dao động nhỏ.
+- Giả thiết và giới hạn: Hai đầu cố định hòan toàn, dây lý tưởng, biên độ dao động nhỏ.
 - Diễn giải: Tách biến cho ra tập rời rạc các mode sóng dừng.
 
 #### Cộng hưởng trong kết cấu

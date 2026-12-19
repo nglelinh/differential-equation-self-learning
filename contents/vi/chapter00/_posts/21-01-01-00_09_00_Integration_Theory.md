@@ -22,7 +22,7 @@ Mỗi phương trình vi phân $$y' = f(t, y)$$ thực chất là một phương
 2. **Tích phân suy rộng ($$\int_0^\infty f(t)\,dt$$) & Tiêu chuẩn so sánh**:
    Quyết định miền hội tụ của biến đổi Laplace $$\mathcal{L}\{f\}(s) = \int_0^\infty e^{-st}f(t)\,dt$$ và hàm Gamma $$\Gamma(z)$$.
 3. **Tích phân Riemann vs. Tích phân Lebesgue**:
-   Riemann cắt trục hoành thành các dải dọc; Lebesgue cắt trục tung theo tập giá trị—nhờ đó xử lý gọn các hàm gián đoạn phức tạp và làm cho không gian $$L^2$$ trở nên đầy đủ.
+   Riemann cắt trục hòanh thành các dải dọc; Lebesgue cắt trục tung theo tập giá trị—nhờ đó xử lý gọn các hàm gián đoạn phức tạp và làm cho không gian $$L^2$$ trở nên đầy đủ.
 4. **Các định lý chuyển giới hạn dưới dấu tích phân (MCT, DCT) & Fubini**:
    Định lý Hội tụ bị trội (Dominated Convergence Theorem) cho phép lấy đạo hàm dưới dấu tích phân suy rộng, còn định lý Fubini cho phép đổi thứ tự tích phân bội khi chứng minh định lý tích chập.
 
@@ -53,7 +53,7 @@ Nhớ quy tắc Leibniz: $$\frac{d}{dt}\int_0^t K(t, s)\,ds = K(t, t) + \int_0^t
 ## Khái niệm theo ba cách
 
 ### Cách nhìn trực quan
-Tích phân xác định $$ \int_a^b f(x)\,dx $$ biểu diễn diện tích đại số giới hạn bởi đồ thị hàm $$ f(x) $$, trục hoành và hai đường thẳng $$ x = a $$, $$ x = b $$: phần nằm phía trên trục hoành mang dấu dương, phần nằm phía dưới mang dấu âm. Tích phân suy rộng mở rộng khái niệm này cho trường hợp cận lấy tích phân tiến ra $$ \pm\infty $$ hoặc hàm $$ f $$ không bị chặn tại một điểm kỳ dị trong miền tích phân.
+Tích phân xác định $$ \int_a^b f(x)\,dx $$ biểu diễn diện tích đại số giới hạn bởi đồ thị hàm $$ f(x) $$, trục hòanh và hai đường thẳng $$ x = a $$, $$ x = b $$: phần nằm phía trên trục hòanh mang dấu dương, phần nằm phía dưới mang dấu âm. Tích phân suy rộng mở rộng khái niệm này cho trường hợp cận lấy tích phân tiến ra $$ \pm\infty $$ hoặc hàm $$ f $$ không bị chặn tại một điểm kỳ dị trong miền tích phân.
 
 ### Cách nhìn hình ảnh
 Xét đồ thị hàm $$ f(x) = 1/\sqrt{x} $$ trên $$ \left(0,1\right] $$: khi $$ x \to 0^+ $$, đồ thị tiến thẳng lên vô cực, nhưng diện tích phần dưới đường cong vẫn hữu hạn và bằng $$ 2 $$. Ngược lại, với $$ f(x) = 1/x $$ trên $$ \left(0,1\right] $$, hình dạng đồ thị khá giống nhau nhưng diện tích lại vô hạn vì $$ \int_0^1 \frac{1}{x}\,dx = +\infty $$. Điều này cho thấy tốc độ tiến ra vô cực gần điểm kỳ dị quyết định tính hội tụ của tích phân.
@@ -153,7 +153,7 @@ Tổng quát cho tham số phức, $$ \mathcal{L}\{1\} = 1/s $$ khi $$ \operator
 3. Định lý Fubini đòi hỏi điều kiện gì để được phép đổi thứ tự tích phân, và điều gì có thể xảy ra nếu điều kiện đó không thỏa mãn?
 
 ## Bài toán ứng dụng
-1. **Vật lý**: Tính công cần thiết để đưa một vật có khối lượng $$ m $$ thoát khỏi trường hấp dẫn của Trái Đất từ khoảng cách $$ R $$ ra vô cực: $$A = \int_R^\infty \frac{GMm}{r^2}\,dr = \frac{GMm}{R}$$.
+1. **Vật lý**: Tính công cần thiết để đưa một vật có khối lượng $$ m $$ thóat khỏi trường hấp dẫn của Trái Đất từ khoảng cách $$ R $$ ra vô cực: $$A = \int_R^\infty \frac{GMm}{r^2}\,dr = \frac{GMm}{R}$$.
 2. **Xác suất**: Một hàm mật độ xác suất $$ f(x) $$ trên $$ [0,\infty) $$ cần không âm và thỏa mãn $$ \int_0^\infty f(x)\,dx = 1 $$. Hãy kiểm tra xem $$ f(x) = e^{-x} $$ có phải là hàm mật độ hợp lệ hay không.
 3. **Kỹ thuật**: Xét tín hiệu $$ x(t) = e^{-\alpha t}\sin(\omega t) $$ trên $$ [0,\infty) $$ với $$ \alpha > 0 $$. Hãy thiết lập và tính năng lượng tín hiệu $$ E = \int_0^\infty x^2(t)\,dt $$.
 

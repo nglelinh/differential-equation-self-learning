@@ -3,7 +3,7 @@ layout: post
 title: "Phân Phối"
 chapter: '12'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter12
@@ -52,7 +52,7 @@ Xét hàm bước nhảy $$H(x) = 0$$ khi $$x < 0$$ và $$H(x) = 1$$ khi $$x \ge
    Vậy theo nghĩa phân phối, $$H' = \mathbf{\delta_0}$$!
 2. **Đạo hàm bậc hai $$H'' = \delta_0'$$**:
    $$\langle \delta_0', \varphi \rangle = -\langle \delta_0, \varphi' \rangle = \mathbf{-\varphi'(0)}.$$
-   Kiểm tra với $$\varphi(x) = e^{-x^2}\sin(3x)$$ (nếu cắt cụt ở xa): tại $$x = 0$$, $$\varphi'(0) = 3$$, nên $$\langle \delta_0', \varphi \rangle = -3$$—một con số hoàn toàn cụ thể dù $$\delta_0'$$ không có đồ thị thông thường!
+   Kiểm tra với $$\varphi(x) = e^{-x^2}\sin(3x)$$ (nếu cắt cụt ở xa): tại $$x = 0$$, $$\varphi'(0) = 3$$, nên $$\langle \delta_0', \varphi \rangle = -3$$—một con số hòan toàn cụ thể dù $$\delta_0'$$ không có đồ thị thông thường!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -97,7 +97,7 @@ Sai. Đây là đối tượng toán học được định nghĩa chặt chẽ 
 
 Không chính xác về mặt giải tích. Trong lý thuyết này, delta Dirac không phải là hàm theo nghĩa thông thường mà là một phân phối.
 
-### “Đạo hàm phân phối hoàn toàn tách biệt với đạo hàm yếu”
+### “Đạo hàm phân phối hòan toàn tách biệt với đạo hàm yếu”
 
 Không đúng. Đạo hàm yếu chính là trường hợp riêng của đạo hàm phân phối khi kết quả thu được có thể biểu diễn bởi một hàm khả tích địa phương.
 

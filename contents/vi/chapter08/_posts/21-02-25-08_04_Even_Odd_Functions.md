@@ -3,7 +3,7 @@ layout: post
 title: "Hàm Chẵn và Hàm Lẻ"
 chapter: '08'
 order: 4
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![21 02 25 08 04 Even Odd Functions]({{ site.imgurl }}/chapter_img/chapter08/04_even_odd_functions.svg)
 
-Trước khi cắm đầu tính ba tích phân dài lê thê cho $$a_0, a_n, b_n$$, một người làm toán kinh nghiệm luôn dừng lại 2 giây để nhìn **tính đối xứng** của hàm $$f(x)$$ trên đoạn $$[-L, L]$$. Chỉ một phép kiểm tra $$f(-x)$$ so với $$f(x)$$ có thể cắt bỏ ngay lập tức **một nửa số tích phân** và tránh hoàn toàn sai sót tính toán!
+Trước khi cắm đầu tính ba tích phân dài lê thê cho $$a_0, a_n, b_n$$, một người làm toán kinh nghiệm luôn dừng lại 2 giây để nhìn **tính đối xứng** của hàm $$f(x)$$ trên đoạn $$[-L, L]$$. Chỉ một phép kiểm tra $$f(-x)$$ so với $$f(x)$$ có thể cắt bỏ ngay lập tức **một nửa số tích phân** và tránh hòan toàn sai sót tính toán!
 
 ## Kiến thức cần nhớ: Bốn quy tắc đối xứng Chẵn – Lẻ trong Chuỗi Fourier
 
@@ -85,7 +85,7 @@ Vì $$ \cos(nx) $$ là hàm chẵn còn $$ \sin(nx) $$ là hàm lẻ, nên:
 ## Những ngộ nhận thường gặp
 
 - "Tính chẵn lẻ chỉ giúp rút gọn phép tính chứ không có ý nghĩa sâu hơn." Sai; nó xác định rõ lớp mode nào được phép xuất hiện trong khai triển.
-- "Nếu đồ thị trông gần đối xứng thì có thể xem là chẵn hoặc lẻ." Cần thận trọng; chỉ tính đối xứng chính xác mới làm các hệ số triệt tiêu hoàn toàn.
+- "Nếu đồ thị trông gần đối xứng thì có thể xem là chẵn hoặc lẻ." Cần thận trọng; chỉ tính đối xứng chính xác mới làm các hệ số triệt tiêu hòan toàn.
 - "Hàm chẵn chỉ chứa cos vì hàm cos đơn giản hơn." Sai; nguyên nhân nằm ở quy tắc tích phân của hàm lẻ trên miền đối xứng.
 - "Tính chẵn lẻ chỉ là kiến thức đại số cơ bản, không liên quan đến PDE." Không đúng; nó gắn trực tiếp với cách mở rộng dữ liệu và điều kiện biên.
 
@@ -129,7 +129,7 @@ Nếu $$ f $$ là hàm chẵn, thì tích $$ f(x)\sin(nx) $$ là hàm lẻ, do �
 
 $$ \int_{-\pi}^{\pi}f(x)\sin(nx)\,dx=0. $$
 
-Đây là cơ chế trực tiếp giải thích vì sao một họ hệ số biến mất hoàn toàn.
+Đây là cơ chế trực tiếp giải thích vì sao một họ hệ số biến mất hòan toàn.
 
 ## Câu hỏi khái niệm
 

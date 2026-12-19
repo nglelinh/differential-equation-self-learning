@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "09-11 Modern Applications: Neural Solvers for Diffusion and Score-Based Models"
+title: "09-12 Modern Applications: Neural Solvers for Diffusion and Score-Based Models"
 chapter: '09'
-order: 11
+order: 12
 owner: Course Team
 lang: en
 categories:

@@ -3,7 +3,7 @@ layout: post
 title: "Nguyên Lý Cực Đại"
 chapter: '09'
 order: 7
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -150,7 +150,7 @@ Nếu tại thời điểm ban đầu và dọc theo hai biên, nhiệt độ lu
 ## Chiến lược giảng dạy tương tác
 
 - Khởi đầu bằng câu hỏi: "Một đỉnh nhiệt bên trong miền có thể tự tăng cao hơn nữa khi không có nguồn nhiệt hay không?"
-- Dùng lập luận kiểm tra dấu đạo hàm tại điểm cực trị làm hoạt động để sinh viên tự hoàn thiện.
+- Dùng lập luận kiểm tra dấu đạo hàm tại điểm cực trị làm hoạt động để sinh viên tự hòan thiện.
 - Đặt câu hỏi: "Phần biên nào của miền không gian–thời gian thực sự kiểm soát nghiệm của phương trình nhiệt?"
 - Cho sinh viên thảo luận theo cặp để tự chứng minh tính duy nhất của nghiệm từ nguyên lý cực đại.
 
@@ -166,7 +166,7 @@ Có thể yêu cầu sinh viên tìm hiểu nguyên lý cực đại mạnh, ho�
 
 ## Tóm tắt dễ nhớ
 
-Nguyên lý cực đại khẳng định nghiệm của phương trình nhiệt thuần nhất bị kiểm soát hoàn toàn bởi dữ liệu ban đầu và biên không gian (biên parabolic). Không thể có cực đại hay cực tiểu mới tự sinh ra bên trong miền, từ đó suy ra ngay tính duy nhất và tính ổn định của nghiệm.
+Nguyên lý cực đại khẳng định nghiệm của phương trình nhiệt thuần nhất bị kiểm soát hòan toàn bởi dữ liệu ban đầu và biên không gian (biên parabolic). Không thể có cực đại hay cực tiểu mới tự sinh ra bên trong miền, từ đó suy ra ngay tính duy nhất và tính ổn định của nghiệm.
 
 ## Video tham khảo
 

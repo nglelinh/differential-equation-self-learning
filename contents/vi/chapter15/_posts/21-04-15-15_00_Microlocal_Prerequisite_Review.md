@@ -3,7 +3,7 @@ layout: post
 title: "Ôn Tập Nền Tảng: Phân Phối, Fourier Cục Bộ, và Singular Support"
 chapter: '15'
 order: 0
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -59,7 +59,7 @@ Lý thuyết phân phối khắc phục điều này bằng cách chuyển từ 
 
 $$ \langle u,\varphi\rangle. $$
 
-Cách tiếp cận này ban đầu có vẻ trừu tượng, nhưng lại rất hiệu quả về mặt toán học: nhiều đối tượng không xác định được theo nghĩa từng điểm trở nên hoàn toàn rõ ràng khi biểu diễn như phiếm hàm tuyến tính.
+Cách tiếp cận này ban đầu có vẻ trừu tượng, nhưng lại rất hiệu quả về mặt toán học: nhiều đối tượng không xác định được theo nghĩa từng điểm trở nên hòan toàn rõ ràng khi biểu diễn như phiếm hàm tuyến tính.
 
 ### Các ví dụ cơ bản
 
@@ -112,7 +112,7 @@ Biến đổi Fourier được mở rộng sang lớp phân phối ôn hòa (tem
 
 $$ \widehat{\delta_0}(\xi)=1. $$
 
-Biểu thức này không suy giảm theo bất kỳ hướng nào, hoàn toàn phù hợp với trực giác rằng nguồn điểm có kỳ dị theo mọi hướng tần số khác không.
+Biểu thức này không suy giảm theo bất kỳ hướng nào, hòan toàn phù hợp với trực giác rằng nguồn điểm có kỳ dị theo mọi hướng tần số khác không.
 
 ## 3. Hàm Cắt Trơn và Cơ Chế Cục Bộ Hóa
 
@@ -176,7 +176,7 @@ Chẳng hạn, hàm hằng $$ 1 $$ có giá là toàn bộ $$ \mathbb{R}^n $$ nh
 
 Giá kỳ dị tuy hữu ích nhưng vẫn chưa đủ cho PDE hiện đại, vì hai phân phối có cùng giá kỳ dị vẫn có thể hành xử rất khác nhau dưới quá trình lan truyền, phản xạ hay tái tạo ảnh.
 
-Ví dụ tiêu biểu là $$ u(x_1,x_2)=H(x_1) $$. Giá kỳ dị của nó là đường thẳng đứng $$ x_1=0 $$, nhưng sự không trơn không giống nhau theo mọi hướng: dọc theo hướng tiếp tuyến với đường thẳng này, hàm hoàn toàn không đổi; bước nhảy chỉ xuất hiện khi đi cắt qua theo hướng pháp tuyến. Trong ngôn ngữ không gian pha, kỳ dị gắn với các đồng vector (covector) pháp tuyến với mặt phân cách.
+Ví dụ tiêu biểu là $$ u(x_1,x_2)=H(x_1) $$. Giá kỳ dị của nó là đường thẳng đứng $$ x_1=0 $$, nhưng sự không trơn không giống nhau theo mọi hướng: dọc theo hướng tiếp tuyến với đường thẳng này, hàm hòan toàn không đổi; bước nhảy chỉ xuất hiện khi đi cắt qua theo hướng pháp tuyến. Trong ngôn ngữ không gian pha, kỳ dị gắn với các đồng vector (covector) pháp tuyến với mặt phân cách.
 
 Trực giác hình học chính của chương có thể tóm gọn như sau:
 
@@ -186,7 +186,7 @@ Nhận xét này mở trực tiếp sang khái niệm tập mặt sóng.
 
 ### Một ví dụ bổ sung
 
-Xét $$ u(x_1,x_2)=H(x_1)H(x_2) $$. Ngoài hai trục tọa độ, hàm là trơn. Trên trục $$ x_1=0 $$ với $$ x_2\neq 0 $$, kỳ dị hướng theo pháp tuyến của trục tung; trên trục $$ x_2=0 $$ với $$ x_1\neq 0 $$, kỳ dị hướng theo pháp tuyến của trục hoành. Tại góc $$ \left(0,0\right) $$, nhiều hướng kỳ dị cùng hiện diện. Như vậy, ngay tại một điểm duy nhất, cấu trúc theo hướng cũng phong phú hơn nhiều so với những gì giá kỳ dị thể hiện.
+Xét $$ u(x_1,x_2)=H(x_1)H(x_2) $$. Ngoài hai trục tọa độ, hàm là trơn. Trên trục $$ x_1=0 $$ với $$ x_2\neq 0 $$, kỳ dị hướng theo pháp tuyến của trục tung; trên trục $$ x_2=0 $$ với $$ x_1\neq 0 $$, kỳ dị hướng theo pháp tuyến của trục hòanh. Tại góc $$ \left(0,0\right) $$, nhiều hướng kỳ dị cùng hiện diện. Như vậy, ngay tại một điểm duy nhất, cấu trúc theo hướng cũng phong phú hơn nhiều so với những gì giá kỳ dị thể hiện.
 
 ### Ý nghĩa đối với PDE
 

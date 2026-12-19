@@ -73,7 +73,7 @@ $$
 Với các cặp nghiệm phức liên hợp, ta chuyển về dạng sin và cos tương tự như ở cấp hai.
 
 ## Những ngộ nhận thường gặp
-- "Bậc cao đòi hỏi một phương pháp giải hoàn toàn khác." Sai: phương trình đặc trưng vẫn là công cụ trung tâm đối với hệ số hằng.
+- "Bậc cao đòi hỏi một phương pháp giải hòan toàn khác." Sai: phương trình đặc trưng vẫn là công cụ trung tâm đối với hệ số hằng.
 - "Số điều kiện đầu luôn là hai." Sai: phương trình bậc $$ n $$ thường cần $$ n $$ điều kiện đầu.
 - "Bội nghiệm chỉ là chi tiết phụ." Sai: bội của nghiệm đặc trưng quyết định số nghiệm độc lập tuyến tính cần xây dựng từ nghiệm đó.
 - "Thành phần chi phối dài hạn là thành phần có hệ số đứng trước lớn nhất." Sai: thành phần chi phối khi $$ t $$ lớn phụ thuộc vào phần thực của số mũ chứ không phải hằng số đầu.

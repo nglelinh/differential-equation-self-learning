@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 10"
 chapter: '10'
 order: 9
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter10
@@ -17,7 +17,7 @@ Khác với phương trình nhiệt nơi mọi hình dạng ban đầu đều ta
 1. **Tách xung d'Alembert và Nón đặc trưng**:
    Một nhiễu động cục bộ ban đầu không lan tức thì toàn không gian mà tách thành hai nửa chạy theo đúng hai tia $$x \pm ct = \text{const}$$, tạo thành nón ảnh hưởng có biên sắc nét.
 2. **Chồng chất Sóng đứng và Phổ Điều hòa**:
-   Trên dây hữu hạn $$[0, L]$$, tổng các mode $$\sin(n\pi x/L)\cos(n\pi ct/L)$$ tái tạo chuyển động sóng chạy tuần hoàn mà không hề hao hụt năng lượng toàn phần $$E(t)$$.
+   Trên dây hữu hạn $$[0, L]$$, tổng các mode $$\sin(n\pi x/L)\cos(n\pi ct/L)$$ tái tạo chuyển động sóng chạy tuần hòan mà không hề hao hụt năng lượng toàn phần $$E(t)$$.
 3. **Phản xạ, Khúc xạ và Đổi dấu Pha tại Biên**:
    Quan sát trực quan sự khác biệt giữa biên cố định Dirichlet (sóng phản xạ đảo dấu) và biên tự do Neumann (sóng phản xạ giữ nguyên dấu), cùng hệ số truyền qua khi hai đoạn dây có mật độ khác nhau.
 4. **Tán sắc ($$v_p \neq v_g$$) và Tiêu tán**:
@@ -46,7 +46,7 @@ Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Xét sợi dây $$x \ge 0$$ cố định tại $$x = 0$$ ($$u(0, t) = 0$$) với tốc độ sóng $$c = 2\text{ m/s}$$. Tại $$t = 0$$, ta thả từ trạng thái nghỉ ($$u_t = 0$$) một xung tam giác hẹp cao $$h = 1$$ có đỉnh tại $$x_0 = 3\text{ m}$$:
 1. **Tại $$t = 1\text{ s}$$**: Xung tách đôi thành hai xung cao $$\mathbf{0{,}5}$$, một đỉnh dịch sang phải tới $$x = 3 + 2(1) = \mathbf{5\text{ m}}$$, một đỉnh dịch sang trái tới $$x = 3 - 2(1) = \mathbf{1\text{ m}}$$.
-2. **Tại $$t = 1{,}5\text{ s}$$**: Đỉnh chạy sang trái chạm đúng tường $$x = 0$$; tại khoảnh khắc này xung thật và "xung ảnh âm" triệt tiêu nhau hoàn toàn tại $$x = 0$$.
+2. **Tại $$t = 1{,}5\text{ s}$$**: Đỉnh chạy sang trái chạm đúng tường $$x = 0$$; tại khoảnh khắc này xung thật và "xung ảnh âm" triệt tiêu nhau hòan toàn tại $$x = 0$$.
 3. **Tại $$t = 2\text{ s}$$**: Xung phản xạ đã lật ngược xuống biên độ $$\mathbf{-0{,}5}$$ và chạy ngược sang phải tới vị trí $$x = 2(2 - 1{,}5) = \mathbf{1\text{ m}}$$, còn xung ban đầu sang phải đã tới $$x = 3 + 4 = \mathbf{7\text{ m}}$$!
 ## Gallery Nhúng Trực Tiếp
 

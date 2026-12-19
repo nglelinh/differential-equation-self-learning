@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Tách Biến Cho Phương Trình Nhiệt"
 chapter: '09'
 order: 2
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter09
@@ -93,7 +93,7 @@ $$ T'+\alpha^2\lambda T=0. $$
 - "Phương pháp tách biến áp dụng được cho mọi bài toán PDE." Không đúng; phương pháp này đòi hỏi tính tuyến tính, hình học miền và điều kiện biên tương thích.
 - "Một nghiệm dạng tích đơn lẻ đã là nghiệm tổng quát." Sai; dạng tích chỉ cho từng mode riêng, và ta cần chồng chất chúng thành chuỗi để thỏa mãn điều kiện đầu.
 - "Tách biến chỉ là một mẹo đại số." Không đúng; nó bộc lộ trực tiếp cấu trúc phổ của toán tử vi phân theo không gian.
-- "Phần thời gian và phần không gian hoàn toàn độc lập." Không chính xác; hai phần liên kết chặt chẽ với nhau thông qua cùng một trị riêng $$ \lambda $$.
+- "Phần thời gian và phần không gian hòan toàn độc lập." Không chính xác; hai phần liên kết chặt chẽ với nhau thông qua cùng một trị riêng $$ \lambda $$.
 
 ## Tiến trình học tập đề xuất
 
@@ -217,7 +217,7 @@ Mode $$ n=1 $$ suy giảm theo thừa số $$ e^{-\alpha^2(\pi/L)^2 t} $$, trong
 ## Chiến lược giảng dạy tương tác
 
 - Mở đầu bằng câu hỏi: "Nếu phân tích dữ liệu ban đầu thành các gợn sóng khác nhau, gợn nào sẽ tồn tại lâu hơn?"
-- Cung cấp khung lời giải tách biến còn khuyết một số bước để sinh viên tự hoàn thiện.
+- Cung cấp khung lời giải tách biến còn khuyết một số bước để sinh viên tự hòan thiện.
 - Vẽ vài mode đầu tiên và yêu cầu cả lớp dự đoán mode nào suy giảm nhanh nhất.
 - Thảo luận ngắn: tách biến là một kỹ thuật đại số đơn thuần hay là một phương pháp phân tích phổ?
 

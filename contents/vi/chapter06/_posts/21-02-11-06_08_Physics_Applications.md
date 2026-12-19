@@ -21,7 +21,7 @@ Mọi hàm đặc biệt ở Chương 6 không phải do các nhà toán học "
 3. **Dao động tử điều hòa lượng tử (Schrödinger 1D → Hermite)**:
    Điều kiện hàm sóng $$\psi(x) \to 0$$ khi $$\vert x \vert \to \infty$$ lượng tử hóa năng lượng thành các bậc cách đều $$E_n = \hbar\omega\left(n + \frac{1}{2}\right)$$.
 4. **Nguyên tử Hydro (Schrödinger 3D cầu → Laguerre + Cầu điều hòa)**:
-   Kết hợp phần bán kính (Laguerre) và phần góc (Legendre liên kết) sinh ra đúng bảng tuần hoàn hóa học với các số lượng tử $$(n, \ell, m)$$!
+   Kết hợp phần bán kính (Laguerre) và phần góc (Legendre liên kết) sinh ra đúng bảng tuần hòan hóa học với các số lượng tử $$(n, \ell, m)$$!
 
 ## Mục tiêu
 
@@ -47,7 +47,7 @@ Nói cách khác, khi hình học của bài toán vật lý thay đổi, họ h
 
 ### Giải thích: Tính tỷ số hòa âm của màng trống tròn (Bessel) so với dây đàn guitar
 
-Một dây đàn guitar có các tần số riêng tỷ lệ nguyên hoàn hảo $1 : 2 : 3 : 4$. Với màng trống tròn bán kính $$R$$, các tần số riêng tỷ lệ với các nghiệm không $$j_{m, n}$$ của $$J_m$$:
+Một dây đàn guitar có các tần số riêng tỷ lệ nguyên hòan hảo $1 : 2 : 3 : 4$. Với màng trống tròn bán kính $$R$$, các tần số riêng tỷ lệ với các nghiệm không $$j_{m, n}$$ của $$J_m$$:
 - Mode cơ bản $$(m=0, n=1)$$: $$j_{0,1} \approx 2{,}405 \implies$$ tỷ số $$= \mathbf{1{,}00}$$.
 - Mode kế tiếp $$(m=1, n=1)$$: $$j_{1,1} \approx 3{,}832 \implies \frac{3{,}832}{2{,}405} \approx \mathbf{1{,}59}$$ (không phải $2{,}00$!).
 - Mode $$(m=2, n=1)$$: $$j_{2,1} \approx 5{,}136 \implies \frac{5{,}136}{2{,}405} \approx \mathbf{2{,}14}$$.
@@ -82,7 +82,7 @@ Quy trình này là liên kết trực tiếp giữa PDE, ODE, hàm đặc biệ
 - "Hàm đặc biệt chỉ là bước kỹ thuật phụ sau khi tách biến." Sai. Chúng biểu diễn trực tiếp hình dạng vật lý của các chế độ dao động hay phân bố trường.
 - "Điều kiện biên chỉ dùng để tìm hằng số tích phân." Không đúng. Trong nhiều bài toán, điều kiện biên còn quyết định cả tập trị riêng cho phép.
 - "Chỉ cần nhớ công thức nghiệm cuối cùng." Chưa đủ; điều chính là hiểu đường đi từ đối xứng hình học đến họ hàm đặc biệt.
-- "Bessel và Legendre là hai chủ đề hoàn toàn tách biệt." Sai. Cả hai đều là biểu hiện của cùng một nguyên lý phổ trên hai hình học khác nhau.
+- "Bessel và Legendre là hai chủ đề hòan toàn tách biệt." Sai. Cả hai đều là biểu hiện của cùng một nguyên lý phổ trên hai hình học khác nhau.
 
 ## Tiến trình học tập đề xuất
 
@@ -116,7 +116,7 @@ Gắn kết công thức nghiệm với hình dạng dao động, phân bố nhi
 
 ### Ví dụ 1: Dao động của màng trống tròn
 
-Giải phương trình sóng trên đĩa tròn trong tọa độ cực với dạng tách biến $$ u(r,\theta,t)=R(r)\Theta(\theta)T(t) $$. Phần phụ thuộc góc cho các hàm sin–cos tuần hoàn, còn phần hướng kính thỏa phương trình Bessel:
+Giải phương trình sóng trên đĩa tròn trong tọa độ cực với dạng tách biến $$ u(r,\theta,t)=R(r)\Theta(\theta)T(t) $$. Phần phụ thuộc góc cho các hàm sin–cos tuần hòan, còn phần hướng kính thỏa phương trình Bessel:
 
 $$ r^2R''+rR'+(\lambda^2r^2-m^2)R=0. $$
 

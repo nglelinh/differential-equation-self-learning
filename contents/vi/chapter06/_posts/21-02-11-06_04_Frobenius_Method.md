@@ -41,7 +41,7 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ![Phương pháp Frobenius gần điểm kỳ dị chính quy]({{ site.imgurl }}/chapter_img/chapter06/04_frobenius_method.svg)
 
-Khi các hệ số của phương trình vi phân không giải tích tại điểm xét, liệu phương pháp chuỗi có hoàn toàn bất lực? Câu trả lời là không. Trong nhiều trường hợp quan trọng, nghiệm vẫn giữ được cấu trúc chuỗi có quy luật, chỉ khác là nó không còn khởi đầu bằng một chuỗi lũy thừa nguyên thông thường.
+Khi các hệ số của phương trình vi phân không giải tích tại điểm xét, liệu phương pháp chuỗi có hòan toàn bất lực? Câu trả lời là không. Trong nhiều trường hợp quan trọng, nghiệm vẫn giữ được cấu trúc chuỗi có quy luật, chỉ khác là nó không còn khởi đầu bằng một chuỗi lũy thừa nguyên thông thường.
 
 Phương pháp Frobenius giải quyết tình huống này bằng cách nhân thêm một lũy thừa $$ x^r $$ (với số mũ $$ r $$ chưa biết) vào trước chuỗi lũy thừa thông thường. Chính phương trình vi phân sẽ xác định giá trị $$ r $$ thông qua phương trình chỉ số. Phần lớn các họ hàm đặc biệt cổ điển trong vật lý toán đều xuất phát từ khuôn khổ này.
 
@@ -78,7 +78,7 @@ Thay vào phương trình và cho hệ số của lũy thừa thấp nhất bằ
 
 ## Những ngộ nhận thường gặp
 
-- "Gặp điểm kỳ dị nghĩa là phương pháp chuỗi hoàn toàn thất bại." Sai. Tại điểm kỳ dị chính quy, phương pháp Frobenius vẫn xây dựng được nghiệm có hệ thống.
+- "Gặp điểm kỳ dị nghĩa là phương pháp chuỗi hòan toàn thất bại." Sai. Tại điểm kỳ dị chính quy, phương pháp Frobenius vẫn xây dựng được nghiệm có hệ thống.
 - "Chỉ cần nhân thêm $$ x^r $$ rồi tính như cũ là xong." Chưa đủ; cần tìm đúng nghiệm của phương trình chỉ số và xét mối quan hệ giữa hai nghiệm đó.
 - "Phương trình luôn có hai nghiệm dạng Frobenius thuần túy." Sai. Khi hai nghiệm chỉ số trùng nhau hoặc chênh nhau một số nguyên, nghiệm độc lập thứ hai có thể chứa số hạng logarit.
 - "Nếu $$ r $$ không phải số nguyên thì nghiệm không có giá trị sử dụng." Sai. Nghiệm với số mũ không nguyên xuất hiện thường xuyên trong các bài toán vật lý và hình học.

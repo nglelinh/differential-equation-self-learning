@@ -3,7 +3,7 @@ layout: post
 title: "Chuỗi Fourier Phức"
 chapter: '08'
 order: 7
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![21 02 25 08 07 Complex Fourier Series]({{ site.imgurl }}/chapter_img/chapter08/07_complex_fourier_series.svg)
 
-Ghi nhớ cùng lúc ba công thức tách rời cho $$a_0, a_n, b_n$$ cùng các công thức tích lượng giác rườm rà sẽ trở nên hoàn toàn thừa thãi ngay khi bạn dùng **Công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$. **Chuỗi Fourier Phức** hợp nhất toàn bộ $$a_0, a_n, b_n$$ vào **một công thức duy nhất siêu gọn**—và là cây cầu trực tiếp dẫn sang Biến đổi Fourier và FFT!
+Ghi nhớ cùng lúc ba công thức tách rời cho $$a_0, a_n, b_n$$ cùng các công thức tích lượng giác rườm rà sẽ trở nên hòan toàn thừa thãi ngay khi bạn dùng **Công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$. **Chuỗi Fourier Phức** hợp nhất toàn bộ $$a_0, a_n, b_n$$ vào **một công thức duy nhất siêu gọn**—và là cây cầu trực tiếp dẫn sang Biến đổi Fourier và FFT!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Chuỗi Fourier Phức
 
@@ -63,7 +63,7 @@ Hàm $$ e^{inx} $$ có thể được hình dung như một vector quay đều t
 
 ### Cách nhìn hình thức
 
-Chuỗi Fourier phức của một hàm tuần hoàn chu kỳ $$ 2\pi $$ có dạng
+Chuỗi Fourier phức của một hàm tuần hòan chu kỳ $$ 2\pi $$ có dạng
 
 $$ f(x)\sim \sum_{n=-\infty}^{\infty}c_n e^{inx}, $$
 
@@ -90,7 +90,7 @@ $$ c_{-n}=\overline{c_n}. $$
 
 ## Những ngộ nhận thường gặp
 
-- "Dạng phức là một lý thuyết khác với dạng thực." Sai; hai dạng hoàn toàn tương đương về nội dung toán học.
+- "Dạng phức là một lý thuyết khác với dạng thực." Sai; hai dạng hòan toàn tương đương về nội dung toán học.
 - "Dùng số phức sẽ làm mất ý nghĩa hình học." Không đúng; thực tế dạng phức thể hiện biên độ và pha rõ ràng hơn.
 - "Nếu hàm là hàm thực thì mọi hệ số phức đều phải là số thực." Sai; điều kiện đúng là chúng đối xứng liên hợp ($$ c_{-n}=\overline{c_n} $$).
 - "Dạng phức chỉ có tác dụng viết ngắn gọn hơn." Không chỉ vậy; dạng phức giúp các phép toán như đạo hàm, dịch pha và tích chập trở nên đơn giản hơn nhiều.
@@ -196,25 +196,25 @@ Nên luôn đặt mỗi công thức phức bên cạnh công thức thực tư�
 
 ### Thử thách cho sinh viên khá giỏi
 
-Có thể gợi ý sinh viên phân tích phép dịch pha, phép tích chập hoặc vai trò của chuỗi Fourier phức trong cấu trúc nhóm tuần hoàn và giải tích điều hòa.
+Có thể gợi ý sinh viên phân tích phép dịch pha, phép tích chập hoặc vai trò của chuỗi Fourier phức trong cấu trúc nhóm tuần hòan và giải tích điều hòa.
 
 ## Tóm tắt dễ nhớ
 
-Chuỗi Fourier phức biểu diễn tín hiệu dưới dạng tổng các mode $$ e^{inx} $$. Cách viết này hoàn toàn tương đương với dạng thực nhưng gọn gàng, linh hoạt hơn và thể hiện trực tiếp biên độ, pha cũng như cấu trúc phổ của bài toán.
+Chuỗi Fourier phức biểu diễn tín hiệu dưới dạng tổng các mode $$ e^{inx} $$. Cách viết này hòan toàn tương đương với dạng thực nhưng gọn gàng, linh hoạt hơn và thể hiện trực tiếp biên độ, pha cũng như cấu trúc phổ của bài toán.
 
 ## Mở rộng: Ứng dụng, Trực giác và Trực quan hóa
 
 ### 1. Ứng dụng thực tế
 
 #### Điều chế và xử lý tín hiệu
-- Bài toán: Biểu diễn tín hiệu tuần hoàn bằng một tổng hàm mũ phức giúp phép dịch pha và lấy đạo hàm trở nên thuận tiện hơn.
+- Bài toán: Biểu diễn tín hiệu tuần hòan bằng một tổng hàm mũ phức giúp phép dịch pha và lấy đạo hàm trở nên thuận tiện hơn.
 - Mô hình:
 $$
 f(x)\sim \sum_{n=-\infty}^{\infty}c_n e^{inx},
 \qquad
 c_n=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x)e^{-inx}\,dx.
 $$
-- Giả thiết và giới hạn: Hàm tuần hoàn và khả tích theo nghĩa thích hợp.
+- Giả thiết và giới hạn: Hàm tuần hòan và khả tích theo nghĩa thích hợp.
 - Diễn giải: Dạng phức gộp sin và cos vào một biểu thức có cấu trúc đối xứng hơn.
 
 #### PDE tuyến tính với mode quay

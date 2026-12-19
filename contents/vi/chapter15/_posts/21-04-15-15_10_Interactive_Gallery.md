@@ -2,8 +2,8 @@
 layout: post
 title: "Bộ Minh Họa Tương Tác Chương 15"
 chapter: '15'
-order: 10
-owner: Lê Minh Hoàng
+order: 13
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -19,7 +19,7 @@ Khép lại cả bộ giáo trình 15 chương, Gallery tương tác của Chư�
 2. **Dòng chảy Hamilton & Lan truyền Kỳ dị của Sóng**:
    Thả một gói sóng trong môi trường có vận tốc $$c(x)$$ biến thiên và quan sát đồng thời chuyển động của sóng thật cùng quỹ đạo tia lưỡng đặc trưng $$(x(t), \xi(t))$$.
 3. **Bậc thang Phổ $$N(\lambda)$$ đối chiếu Đường tiệm cận Weyl**:
-   Tăng ngưỡng năng lượng $$\lambda$$ để thấy số giá trị riêng nhảy bậc nhưng luôn ôm chặt đường thẳng Weyl $$\frac{\operatorname{Area}}{4\pi}\lambda - \frac{\operatorname{Perimeter}}{4\pi}\sqrt{\lambda}$$.
+   Tăng ngưỡng năng lượng $$\lambda$$ để thấy số trị riêng nhảy bậc nhưng luôn ôm chặt đường thẳng Weyl $$\frac{\operatorname{Area}}{4\pi}\lambda - \frac{\operatorname{Perimeter}}{4\pi}\sqrt{\lambda}$$.
 4. **Thí nghiệm CT Góc hạn chế & Hiệu ứng Mù Vi cục bộ**:
    Thu hẹp góc quay đầu chụp tia X và quan sát lập tức các bờ cạnh nằm ngoài nón nhìn thấy nhòe mờ ra sao.
 

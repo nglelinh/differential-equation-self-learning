@@ -3,7 +3,7 @@ layout: post
 title: "Tính Chất Trung Bình và Cực Đại"
 chapter: '11'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -68,7 +68,7 @@ Khi phân bố nhiệt độ đã đạt trạng thái ổn định không ngu�
 
 ### Cách nhìn hình ảnh
 
-Hãy xét một màng đàn hồi mỏng được căng giữ theo đường biên. Nếu bề mặt có tính điều hòa, nó không thể tạo ra một đỉnh nhọn nằm hoàn toàn bên trong mà không có lực nâng từ phía dưới. Nếu tồn tại cực đại chặt bên trong miền, giá trị trung bình xung quanh điểm đó sẽ nhỏ hơn giá trị tại chính điểm đó, mâu thuẫn với tính chất giá trị trung bình. Lập luận này dẫn thẳng tới nguyên lý cực đại.
+Hãy xét một màng đàn hồi mỏng được căng giữ theo đường biên. Nếu bề mặt có tính điều hòa, nó không thể tạo ra một đỉnh nhọn nằm hòan toàn bên trong mà không có lực nâng từ phía dưới. Nếu tồn tại cực đại chặt bên trong miền, giá trị trung bình xung quanh điểm đó sẽ nhỏ hơn giá trị tại chính điểm đó, mâu thuẫn với tính chất giá trị trung bình. Lập luận này dẫn thẳng tới nguyên lý cực đại.
 
 ### Cách nhìn hình thức
 
@@ -225,7 +225,7 @@ Kỹ thuật cộng thêm $$\varepsilon\ln\lvert x - p\rvert$$ trong lập luậ
 
 ## Nguyên lý phản xạ Schwarz cho hàm điều hòa
 
-Ở Chương 10 ta đã dùng phản xạ chẵn/lẻ để giải phương trình sóng trên nửa đường thẳng. Với hàm điều hòa, ý tưởng hoàn toàn tương tự: một điều kiện biên thuần nhất trên một **đoạn thẳng** cho phép "soi gương" nghiệm sang phía bên kia mà vẫn giữ tính điều hòa. Ký hiệu $$\Omega^+$$ là một miền nằm trong nửa mặt phẳng $$y > 0$$, có biên chứa đoạn mở $$L$$ trên trục $$y = 0$$; $$\Omega^- = \{(x,-y) : (x,y)\in\Omega^+\}$$ là ảnh gương, và giả sử $$\Omega = \Omega^+\cup L\cup\Omega^-$$ là một miền.
+Ở Chương 10 ta đã dùng phản xạ chẵn/lẻ để giải phương trình sóng trên nửa đường thẳng. Với hàm điều hòa, ý tưởng hòan toàn tương tự: một điều kiện biên thuần nhất trên một **đoạn thẳng** cho phép "soi gương" nghiệm sang phía bên kia mà vẫn giữ tính điều hòa. Ký hiệu $$\Omega^+$$ là một miền nằm trong nửa mặt phẳng $$y > 0$$, có biên chứa đoạn mở $$L$$ trên trục $$y = 0$$; $$\Omega^- = \{(x,-y) : (x,y)\in\Omega^+\}$$ là ảnh gương, và giả sử $$\Omega = \Omega^+\cup L\cup\Omega^-$$ là một miền.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Phản xạ Schwarz — điều kiện Dirichlet thuần nhất, phản xạ lẻ).** Nếu $$u \in C^2(\Omega^+)\cap C(\Omega^+\cup L)$$ điều hòa trong $$\Omega^+$$ và $$u = 0$$ trên $$L$$, thì
@@ -360,7 +360,7 @@ Có thể gợi ý sinh viên khá giỏi tìm hiểu nguyên lý cực đại m
 
 ## Tóm tắt dễ nhớ
 
-Hàm điều hòa có giá trị tại mỗi điểm bằng trung bình các giá trị xung quanh nó. Do đó, hàm điều hòa khác hằng không thể đạt cực trị chặt bên trong miền. Hệ quả trực tiếp là nghiệm bài toán Dirichlet cho phương trình Laplace có tính duy nhất và hoàn toàn bị chặn bởi dữ liệu biên.
+Hàm điều hòa có giá trị tại mỗi điểm bằng trung bình các giá trị xung quanh nó. Do đó, hàm điều hòa khác hằng không thể đạt cực trị chặt bên trong miền. Hệ quả trực tiếp là nghiệm bài toán Dirichlet cho phương trình Laplace có tính duy nhất và hòan toàn bị chặn bởi dữ liệu biên.
 
 ## Video tham khảo
 

@@ -21,7 +21,7 @@ Năm 1889, nhân dịp sinh nhật lần thứ 60 của Vua Oscar II nước Th�
 3. **Lotka, Volterra, Van der Pol & Andronov (1920s–1930s)**:
    Đưa động lực học phi tuyến vào sinh thái học (mô hình thú săn mồi–con mồi), kỹ thuật vô tuyến (dao động tự kích Van der Pol) và lý thuyết rẽ nhánh cấu trúc.
 4. **Edward Lorenz (1963) — Khám phá Hỗn loạn Tất định**:
-   Khi làm tròn một con số đầu vào từ `0.506127` thành `0.506` trong mô hình khí quyển 3 phương trình đơn giản, Lorenz chứng kiến hai dự báo thời tiết hoàn toàn khác nhau—khai sinh biểu tượng "hiệu ứng cánh bướm"!
+   Khi làm tròn một con số đầu vào từ `0.506127` thành `0.506` trong mô hình khí quyển 3 phương trình đơn giản, Lorenz chứng kiến hai dự báo thời tiết hòan toàn khác nhau—khai sinh biểu tượng "hiệu ứng cánh bướm"!
 
 ## Mục tiêu
 Bài học này lần theo lịch sử hình thành của động lực học phi tuyến, từ cơ học thiên thể đến lý thuyết hỗn loạn, sinh học và dịch tễ học. Qua đó, sinh viên thấy rằng Chương 05 đánh dấu bước chuyển của phương trình vi phân: không còn tìm công thức nghiệm đóng cho mọi bài toán, mà tập trung phân tích cấu trúc hình học và hành vi dài hạn của hệ.
@@ -30,7 +30,7 @@ Bài học này lần theo lịch sử hình thành của động lực học ph
 Sinh viên nên nắm vững các khái niệm chính của Chương 05: mặt phẳng pha, điểm cân bằng, ổn định Lyapunov, chu trình giới hạn, phân nhánh, mô hình vật ăn thịt – con mồi, hỗn loạn và mô hình SIR.
 
 ## Câu chuyện mở màn
-Tại Paris vào cuối những năm 1880, Henri Poincaré nghiên cứu bài toán ba vật thể — một bài toán thiên văn từng được cho là chỉ cần mở rộng kỹ thuật tính toán để giải quyết. Tuy nhiên, càng đi sâu, ông càng nhận ra bản chất khác biệt của vấn đề: dù hệ hoàn toàn xác định, nó vẫn không có công thức nghiệm đóng đơn giản. Các quỹ đạo có thể đan xen rất phức tạp, và một sai khác rất nhỏ ở điều kiện đầu có thể dẫn đến hành vi dài hạn hoàn toàn khác.
+Tại Paris vào cuối những năm 1880, Henri Poincaré nghiên cứu bài toán ba vật thể — một bài toán thiên văn từng được cho là chỉ cần mở rộng kỹ thuật tính toán để giải quyết. Tuy nhiên, càng đi sâu, ông càng nhận ra bản chất khác biệt của vấn đề: dù hệ hòan toàn xác định, nó vẫn không có công thức nghiệm đóng đơn giản. Các quỹ đạo có thể đan xen rất phức tạp, và một sai khác rất nhỏ ở điều kiện đầu có thể dẫn đến hành vi dài hạn hòan toàn khác.
 
 Từ phát hiện này, toán học hình thành một hướng tiếp cận mới: thay vì chỉ tìm nghiệm tường minh, ta phân tích cấu trúc hình học của hệ. Với một hệ như $$x' = x(1-x) - ay$$, $$y' = by - xy$$, dù không có công thức nghiệm đóng đơn giản, các điểm cân bằng, đường nullcline và quỹ đạo lân cận vẫn cho thấy rõ hệ sẽ ổn định hay dao động. Về sau, Lyapunov hệ thống hóa trực giác này thành lý thuyết ổn định chặt chẽ, còn Lorenz phát triển xa hơn khi chỉ ra rằng hai quỹ đạo xuất phát rất gần nhau vẫn có thể tách xa nhanh chóng. Tính phi tuyến vì vậy không còn được xem là một trở ngại đại số, mà trở thành đối tượng nghiên cứu trọng tâm về hành vi dài hạn.
 
@@ -51,14 +51,14 @@ Xét con lắc phi tuyến góc lớn có ma sát $$\dot{x} = y,\; \dot{y} = -\s
 3. **Kết luận chuẩn Lyapunov–LaSalle**: Cơ năng luôn giảm chừng nào con lắc còn chuyển động ($$y \ne 0$$), và chỉ có thể dừng lại hẳn tại trạng thái cân bằng $(0, 0)$. Không cần giải nổi một dòng công thức nghiệm, ta vẫn chứng minh được tuyệt đối tính ổn định tiệm cận!
 
 ## Mạch truyện lớn
-Lịch sử của chương thường bắt đầu từ Poincaré và bài toán ba vật thể. Ông chỉ ra một thực tế mang tính nền tảng: tồn tại những hệ hoàn toàn xác định nhưng không thể mô tả trọn vẹn bằng công thức nghiệm đóng. Từ đó, hình học định tính, mặt phẳng pha và quỹ đạo trở thành công cụ nghiên cứu trung tâm.
+Lịch sử của chương thường bắt đầu từ Poincaré và bài toán ba vật thể. Ông chỉ ra một thực tế mang tính nền tảng: tồn tại những hệ hòan toàn xác định nhưng không thể mô tả trọn vẹn bằng công thức nghiệm đóng. Từ đó, hình học định tính, mặt phẳng pha và quỹ đạo trở thành công cụ nghiên cứu trung tâm.
 
 Tiếp nối hướng đi đó, Lyapunov xây dựng ngôn ngữ toán học cho khái niệm ổn định; Andronov và Hopf cho thấy sự thay đổi tham số có thể làm thay đổi toàn bộ cấu trúc động lực của hệ; còn Lorenz và Smale đưa lý thuyết hỗn loạn vào trọng tâm nghiên cứu của thế kỷ XX. Theo cách nhìn này, Chương 05 không đơn thuần là phần khó vì thiếu công thức nghiệm, mà là nơi phương trình vi phân phản ánh sát hơn nhiều hiện tượng thực tế so với lớp hệ tuyến tính.
 
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Động lực học phi tuyến phát sinh từ những bài toán mà mô hình tuyến tính không thể mô tả thỏa đáng: bài toán ba vật thể trong thiên văn học, dao động tự duy trì trong mạch điện và cơ học, cạnh tranh sinh học, sự lây lan dịch bệnh và đối lưu khí quyển. Poincaré, Lyapunov, van der Pol, Lotka, Volterra, Lorenz cùng nhiều nhà nghiên cứu khác tiếp cận tính phi tuyến vì chính các hiện tượng tự nhiên có bản chất như vậy.
 
-**Bài toán cần giải quyết.** Các nhà khoa học cần biết hành vi dài hạn của hệ ngay cả khi không viết được nghiệm đóng: hệ có ổn định không, có tồn tại dao động tuần hoàn không, cấu trúc nghiệm có thay đổi khi tham số biến thiên không, và hệ có nhạy cảm với điều kiện đầu đến mức khó dự báo dài hạn hay không. Những câu hỏi đó dẫn đến sự ra đời của mặt phẳng pha, hàm Lyapunov, lý thuyết phân nhánh (bifurcation), chu trình giới hạn (limit cycle) và hỗn loạn (chaos).
+**Bài toán cần giải quyết.** Các nhà khoa học cần biết hành vi dài hạn của hệ ngay cả khi không viết được nghiệm đóng: hệ có ổn định không, có tồn tại dao động tuần hòan không, cấu trúc nghiệm có thay đổi khi tham số biến thiên không, và hệ có nhạy cảm với điều kiện đầu đến mức khó dự báo dài hạn hay không. Những câu hỏi đó dẫn đến sự ra đời của mặt phẳng pha, hàm Lyapunov, lý thuyết phân nhánh (bifurcation), chu trình giới hạn (limit cycle) và hỗn loạn (chaos).
 
 **Khó khăn và nút thắt.** Trở ngại lớn nhất là tính phi tuyến phá vỡ kỳ vọng quen thuộc của giải tích cổ điển về các công thức nghiệm đóng. Poincaré phải chấp nhận rằng mô tả hình học định tính có thể mang lại nhiều thông tin hơn việc tìm nghiệm tường minh. Lyapunov cần xây dựng phương pháp chứng minh tính ổn định mà không phải giải trực tiếp hệ phương trình. Sau đó, Lorenz và Smale buộc cộng đồng khoa học phải xem xét lại mối quan hệ giữa tính xác định và khả năng dự báo dài hạn.
 
@@ -75,7 +75,7 @@ Tiếp nối hướng đi đó, Lyapunov xây dựng ngôn ngữ toán học cho
 10. **Mô hình dịch tễ SIR.** Mô hình năm 1927 của Kermack và McKendrick cho thấy một hệ phi tuyến số chiều thấp vẫn có thể mô tả ngưỡng bùng phát, quá trình lan truyền dịch bệnh và tác động của các biện pháp y tế công cộng.
 
 ## Những cảnh đáng nhớ
-Lịch sử động lực học phi tuyến khởi đầu từ cơ học thiên thể. Các nghiên cứu của Poincaré mở ra động lực học định tính: một hệ hoàn toàn xác định vẫn có thể không có công thức nghiệm đóng, và hình học quỹ đạo là công cụ giúp đọc hiểu bản chất của hệ. Công trình năm 1892 của Lyapunov mang lại lý thuyết tổng quát và chặt chẽ về tính ổn định, cho phép kết luận trạng thái cân bằng có bền vững hay không mà không cần giải tường minh. Tiếp đó, bộ dao động van der Pol gắn kết lý thuyết phi tuyến với thực nghiệm và kỹ thuật, biến chu trình giới hạn thành hiện tượng có thể quan sát, đo đạc và thiết kế.
+Lịch sử động lực học phi tuyến khởi đầu từ cơ học thiên thể. Các nghiên cứu của Poincaré mở ra động lực học định tính: một hệ hòan toàn xác định vẫn có thể không có công thức nghiệm đóng, và hình học quỹ đạo là công cụ giúp đọc hiểu bản chất của hệ. Công trình năm 1892 của Lyapunov mang lại lý thuyết tổng quát và chặt chẽ về tính ổn định, cho phép kết luận trạng thái cân bằng có bền vững hay không mà không cần giải tường minh. Tiếp đó, bộ dao động van der Pol gắn kết lý thuyết phi tuyến với thực nghiệm và kỹ thuật, biến chu trình giới hạn thành hiện tượng có thể quan sát, đo đạc và thiết kế.
 
 Sang thế kỷ XX, sinh học và khoa học khí quyển tiếp tục mở rộng phạm vi của lĩnh vực này. Lotka, Volterra và Kermack–McKendrick đưa các tương tác sinh học vào dòng chính của mô hình phương trình vi phân thường, còn Lorenz cùng lý thuyết hỗn loạn làm thay đổi cách hiểu về tính xác định: biết chính xác phương trình vận động không đồng nghĩa với việc dự báo chính xác được tương lai xa.
 
@@ -87,12 +87,12 @@ Chương 05 đánh dấu bước chuyển quan trọng trong tư duy toán học
 ## Câu hỏi thảo luận
 1. Vì sao cách tiếp cận định tính của Poincaré lại quan trọng đến vậy?
 2. Vì sao phương pháp Lyapunov có giá trị lịch sử rộng lớn hơn việc giải chính xác một phương trình cụ thể?
-3. Vì sao hiện tượng hỗn loạn lại gây bất ngờ về mặt nhận thức dù các phương trình vẫn hoàn toàn xác định?
+3. Vì sao hiện tượng hỗn loạn lại gây bất ngờ về mặt nhận thức dù các phương trình vẫn hòan toàn xác định?
 
 ## Gợi ý trả lời câu hỏi thảo luận
 1. Cách tiếp cận định tính của Poincaré quan trọng vì với hệ phi tuyến, công thức nghiệm tường minh thường không tồn tại. Ông cho thấy ta vẫn có thể hiểu rõ hành vi của hệ thông qua hình dạng quỹ đạo, cấu trúc điểm cân bằng, chu trình giới hạn và cách các quỹ đạo liên kết với nhau.
 2. Phương pháp Lyapunov có sức ảnh hưởng lớn vì cho phép chứng minh tính ổn định mà không cần tìm nghiệm tường minh. Điều này chuyển bài toán ổn định từ chỗ phụ thuộc vào khả năng giải đại số sang một lý thuyết tổng quát, áp dụng được cho cơ học, điều khiển và nhiều hệ phức tạp khác.
-3. Hỗn loạn gây bất ngờ vì nó tách biệt hai khái niệm vốn thường bị đồng nhất: tính xác định và khả năng dự báo. Một hệ có thể tuân theo phương trình hoàn toàn xác định, nhưng sai số rất nhỏ trong điều kiện đầu vẫn đủ khiến dự báo dài hạn mất độ chính xác thực tiễn.
+3. Hỗn loạn gây bất ngờ vì nó tách biệt hai khái niệm vốn thường bị đồng nhất: tính xác định và khả năng dự báo. Một hệ có thể tuân theo phương trình hòan toàn xác định, nhưng sai số rất nhỏ trong điều kiện đầu vẫn đủ khiến dự báo dài hạn mất độ chính xác thực tiễn.
 
 ## Tóm tắt kiến thức toán học
 - Động lực học phi tuyến ra đời khi nhiều hệ quan trọng trong thực tế không còn có công thức nghiệm đơn giản.

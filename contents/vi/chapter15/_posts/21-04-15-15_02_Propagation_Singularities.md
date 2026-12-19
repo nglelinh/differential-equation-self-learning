@@ -3,7 +3,7 @@ layout: post
 title: "Lan Truyền Kỳ Dị"
 chapter: '15'
 order: 2
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -138,7 +138,7 @@ Xét $$ u_t+cu_x=0 $$ với nghiệm $$ u(x,t)=u_0(x-ct) $$. Nếu dữ liệu b
 
 ### Ví dụ 2: Phương trình sóng một chiều
 
-Với phương trình sóng, một kỳ dị ở dữ liệu ban đầu tách thành hai nhánh chạy sang trái và sang phải. Kết quả này khớp hoàn toàn với công thức d'Alembert và là minh họa cơ bản cho sự lan truyền kỳ dị.
+Với phương trình sóng, một kỳ dị ở dữ liệu ban đầu tách thành hai nhánh chạy sang trái và sang phải. Kết quả này khớp hòan toàn với công thức d'Alembert và là minh họa cơ bản cho sự lan truyền kỳ dị.
 
 ### Ví dụ 3: Đối chiếu với toán tử elliptic
 
@@ -238,7 +238,7 @@ Trong cơ học lượng tử, hàm sóng $$ \psi $$ thỏa phương trình Schr
 $$
 i\hbar \psi_t = -\frac{\hbar^2}{2m}\Delta \psi + V(x)\psi.
 $$
-Khi $$ \hbar \to 0 $$, kỳ dị và các gói sóng tập trung lan truyền dọc theo quỹ đạo cổ điển của hạt trong thế năng $$ V(x) $$ — chính là các đường song đặc trưng của ký hiệu chính. Đây là nền tảng trực tiếp của giải tích bán cổ điển ở Bài 15.04.
+Khi $$ \hbar \to 0 $$, kỳ dị và các gói sóng tập trung lan truyền dọc theo quỹ đạo cổ điển của hạt trong thế năng $$ V(x) $$ — chính là các đường song đặc trưng của ký hiệu chính. Đây là nền tảng trực tiếp của giải tích bán cổ điển ở Bài 15-04.
 
 ---
 
@@ -451,10 +451,10 @@ chính là hệ phương trình chính tắc Hamilton của hạt cổ điển v
 | Khái niệm đã học | Kết nối |
 |---|---|
 | Đường đặc trưng (Ch. 9, 10) | Đường song đặc trưng là bước nâng đường đặc trưng lên không gian pha |
-| Tập mặt sóng (Bài 15.01) | Tập mặt sóng là đối tượng lan truyền dọc theo đường song đặc trưng |
+| Tập mặt sóng (Bài 15-01) | Tập mặt sóng là đối tượng lan truyền dọc theo đường song đặc trưng |
 | Phương trình sóng (Ch. 10) | Ví dụ tiêu biểu nhất của sự lan truyền kỳ dị |
 | Phương trình nhiệt (Ch. 9) | Phản ví dụ: làm trơn thay vì lan truyền |
-| Bài toán ngược (Bài 15.06) | Từ tập mặt sóng dữ liệu đo suy ngược tập mặt sóng của cấu trúc cần tìm |
+| Bài toán ngược (Bài 15-06) | Từ tập mặt sóng dữ liệu đo suy ngược tập mặt sóng của cấu trúc cần tìm |
 
 > Xem toàn bộ minh họa tương tác của chương tại: [Bộ Minh họa tương tác Chương 15]({{ site.baseurl }}/contents/vi/chapter15/15_10_Interactive_Gallery/)
 

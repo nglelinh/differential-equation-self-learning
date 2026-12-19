@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "04-12 Modern Applications: Latent ODEs and Learned Linear Systems"
+title: "04-13 Modern Applications: Latent ODEs and Learned Linear Systems"
 chapter: '04'
-order: 12
+order: 13
 owner: Course Team
 lang: en
 categories:

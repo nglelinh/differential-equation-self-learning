@@ -86,7 +86,7 @@ Phương trình $$ \frac{dy}{dt}+p(t)y=q(t) $$ là phương trình tuyến tính
 ## Những ngộ nhận thường gặp
 - "Mọi phương trình vi phân đều giải ra được công thức tường minh." Sai. Rất nhiều ODE quan trọng không có nghiệm sơ cấp dạng đóng mà phải phân tích định tính hoặc giải gần đúng bằng phương pháp số.
 - "Đạo hàm trong ODE chỉ là ký hiệu hình thức." Sai. Trong mô hình hóa, đạo hàm biểu diễn tốc độ biến thiên tức thời và thường mang ý nghĩa vật lý trực tiếp.
-- "Chỉ cần tìm được một công thức thỏa mãn phương trình là hoàn tất." Chưa đủ. Ta cần xem xét miền xác định, điều kiện đầu và tính hợp lý của nghiệm trong bối cảnh bài toán.
+- "Chỉ cần tìm được một công thức thỏa mãn phương trình là hòan tất." Chưa đủ. Ta cần xem xét miền xác định, điều kiện đầu và tính hợp lý của nghiệm trong bối cảnh bài toán.
 - "Hai đường cong nghiệm khác nhau có thể cắt nhau tại một điểm bất kỳ." Sai trong các bài toán giá trị đầu thỏa mãn điều kiện duy nhất nghiệm: khi đó qua mỗi điểm chỉ có đúng một đường cong nghiệm đi qua.
 
 ## Tiến trình học tập đề xuất
@@ -114,7 +114,7 @@ Từ họ nghiệm tổng quát, sử dụng dữ kiện ban đầu để xác �
 Xét phương trình $$ \frac{dy}{dt}=2t $$ và hàm thử $$ y=t^2+3 $$. Lấy đạo hàm ta được $$ \frac{dy}{dt}=2t $$, nên hàm này là một nghiệm của phương trình. Nếu đi kèm điều kiện đầu $$ y(0)=3 $$ thì nghiệm thỏa mãn; nhưng nếu điều kiện đầu là $$ y(0)=1 $$ thì không thỏa mãn, dù vẫn là nghiệm của ODE. Ví dụ này nhấn mạnh sự khác biệt giữa phương trình vi phân và bài toán giá trị đầu.
 
 ### Ví dụ 2: Từ quy luật tăng trưởng đến họ nghiệm
-Xét phương trình $$ \frac{dy}{dt}=ky $$. Vì hàm mũ có đạo hàm tỷ lệ với chính nó, ta thử dạng $$ y=Ce^{kt} $$. Lấy đạo hàm ta thu được $$ \frac{dy}{dt}=kCe^{kt}=ky $$, nên họ nghiệm tổng quát là $$ y(t)=Ce^{kt} $$. Nếu $$ k>0 $$, nghiệm tăng theo hàm mũ; nếu $$ k<0 $$, nghiệm suy giảm dần về $$ 0 $$. Cùng một cấu trúc công thức nhưng dấu của tham số quyết định hành vi định tính hoàn toàn khác nhau.
+Xét phương trình $$ \frac{dy}{dt}=ky $$. Vì hàm mũ có đạo hàm tỷ lệ với chính nó, ta thử dạng $$ y=Ce^{kt} $$. Lấy đạo hàm ta thu được $$ \frac{dy}{dt}=kCe^{kt}=ky $$, nên họ nghiệm tổng quát là $$ y(t)=Ce^{kt} $$. Nếu $$ k>0 $$, nghiệm tăng theo hàm mũ; nếu $$ k<0 $$, nghiệm suy giảm dần về $$ 0 $$. Cùng một cấu trúc công thức nhưng dấu của tham số quyết định hành vi định tính hòan toàn khác nhau.
 
 ### Ví dụ 3: Phân loại phương trình
 Xét ba phương trình:
@@ -130,7 +130,7 @@ Với phương trình $$ \frac{dy}{dt}=t-y $$, hệ số góc tại $$ \left(0,0
 
 ## Câu hỏi khái niệm
 1. Vì sao nên đọc một phương trình vi phân như một quy luật biến thiên thay vì một phương trình đại số thông thường?
-2. Vì sao hai phương trình có hình thức gần giống nhau vẫn có thể đòi hỏi những phương pháp giải hoàn toàn khác nhau?
+2. Vì sao hai phương trình có hình thức gần giống nhau vẫn có thể đòi hỏi những phương pháp giải hòan toàn khác nhau?
 3. Điều kiện đầu ảnh hưởng như thế nào đến ý nghĩa thực tế của cùng một phương trình vi phân?
 
 ## Bài toán ứng dụng
@@ -191,7 +191,7 @@ $$
 $$
 
 trong đó $$ A(t) $$ là số dư, $$ r $$ là lãi suất liên tục và $$ s $$ là tốc độ nạp tiền.
-- Giả thiết và giới hạn: Giả sử lãi suất không đổi, không tính thuế hay phí giao dịch và dòng tiền nạp hoàn toàn đều; thị trường thực tế có biến động lãi suất và yếu tố ngẫu nhiên.
+- Giả thiết và giới hạn: Giả sử lãi suất không đổi, không tính thuế hay phí giao dịch và dòng tiền nạp hòan toàn đều; thị trường thực tế có biến động lãi suất và yếu tố ngẫu nhiên.
 - Diễn giải: Nghiệm tách bạch rõ phần đóng góp từ vốn tích lũy sẵn và phần đóng góp từ dòng tiền nạp đều.
 
 #### Mạch RC như một bộ lọc thông thấp

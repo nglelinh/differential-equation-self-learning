@@ -53,7 +53,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 ### Mặt phẳng pha là gì?
 
 **Mặt phẳng pha** (phase plane) là không gian hai chiều mà mỗi điểm biểu diễn **trạng thái đầy đủ** của hệ tại một thời điểm. Với hệ hai biến $$x$$ và $$y$$, mặt phẳng pha gồm:
-- Trục hoành $$x$$: biến trạng thái thứ nhất (ví dụ: vị trí, nồng độ, dân số).
+- Trục hòanh $$x$$: biến trạng thái thứ nhất (ví dụ: vị trí, nồng độ, dân số).
 - Trục tung $$y$$: biến trạng thái thứ hai (ví dụ: vận tốc, tốc độ phản ứng, tốc độ tăng trưởng).
 
 Mỗi điểm $$(x, y)$$ trên mặt phẳng xác định đồng thời cả hai thành phần trạng thái của hệ tại thời điểm đang xét.
@@ -83,7 +83,7 @@ Hãy hình dung việc quan sát một con cá voi bơi trong đại dương. N�
 ### Giải thích: Vẽ bằng tay Nullclines và xác định hướng quỹ đạo cho hệ con lắc tuyến tính $$\dot{x} = y,\; \dot{y} = -x$$
 
 1. **Tìm Nullclines**:
-   - $$x$$-nullcline: $$\dot{x} = y = 0$$ (trục hoành $$Ox$$). Tại $$x > 0, y = 0$$ ta có $$\dot{y} = -x < 0$$ (mũi tên đi thẳng **xuống**); tại $$x < 0, y = 0$$ ta có $$\dot{y} > 0$$ (đi **lên**).
+   - $$x$$-nullcline: $$\dot{x} = y = 0$$ (trục hòanh $$Ox$$). Tại $$x > 0, y = 0$$ ta có $$\dot{y} = -x < 0$$ (mũi tên đi thẳng **xuống**); tại $$x < 0, y = 0$$ ta có $$\dot{y} > 0$$ (đi **lên**).
    - $$y$$-nullcline: $$\dot{y} = -x = 0$$ (trục tung $$Oy$$). Tại $$y > 0, x = 0$$ ta có $$\dot{x} = y > 0$$ (đi sang **phải**); tại $$y < 0, x = 0$$ ta có $$\dot{x} < 0$$ (đi sang **trái**).
 2. **Tìm điểm cân bằng**: Giao của $$y = 0$$ và $$x = 0$$ là gốc $(0, 0)$.
 3. **Tìm phương trình quỹ đạo bằng cách khử $$dt$$**:

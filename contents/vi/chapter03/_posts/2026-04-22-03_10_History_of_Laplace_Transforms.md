@@ -19,9 +19,9 @@ categories:
 2. **Oliver Heaviside (1880s–1890s) — Phép tính Toán tử (Operational Calculus)**:
    Để phân tích cáp điện báo xuyên Đại Tây Dương với tín hiệu bật/tắt đột ngột, Heaviside thay thẳng đạo hàm $$\frac{d}{dt}$$ bằng ký hiệu đại số $$p$$ và đưa ra hàm bậc thang $$H(t)$$—bị các nhà toán học thuần túy chê "thiếu chặt chẽ" nhưng lại ra đáp số chính xác đến kinh ngạc!
 3. **Bromwich (1916) & Carson (1920s) — Hợp thức hóa bằng Biến đổi Laplace**:
-   Chứng minh rằng phép tính toán tử của Heaviside hoàn toàn khớp với biến đổi Laplace và xây dựng công thức tích phân ngược trên mặt phẳng phức (tích phân Bromwich).
+   Chứng minh rằng phép tính toán tử của Heaviside hòan toàn khớp với biến đổi Laplace và xây dựng công thức tích phân ngược trên mặt phẳng phức (tích phân Bromwich).
 4. **Paul Dirac (1930) & Laurent Schwartz (1945) — Lý thuyết Phân bố**:
-   Đặt hàm xung Dirac $$\delta(t)$$ lên nền tảng toán học chặt chẽ thông qua không gian các phân bố (distributions), hoàn thiện bộ công cụ cho điều khiển học và xử lý tín hiệu hiện đại.
+   Đặt hàm xung Dirac $$\delta(t)$$ lên nền tảng toán học chặt chẽ thông qua không gian các phân bố (distributions), hòan thiện bộ công cụ cho điều khiển học và xử lý tín hiệu hiện đại.
 
 ## Mục tiêu
 Bài học này trình bày quá trình phát triển của biến đổi Laplace từ giải tích tích phân thế kỷ XVIII đến một công cụ nền tảng của phương trình vi phân, lý thuyết tín hiệu và kỹ thuật. Sinh viên sẽ thấy Chương 03 là điểm giao thoa lịch sử giữa giải tích, đại số và ứng dụng kỹ thuật.
@@ -59,7 +59,7 @@ Lịch sử của chương là cuộc gặp gỡ giữa hai truyền thống v�
 ## Chủ đề này phát sinh từ đâu, giải quyết vấn đề gì, và ai đã vướng ở đâu?
 **Nguồn gốc.** Biến đổi Laplace hình thành tại giao điểm giữa giải tích, xác suất, thiên văn học và sau này là kỹ thuật điện. Laplace nghiên cứu các tích phân có trọng số hàm mũ trong nhiều bài toán giải tích; đến cuối thế kỷ XIX và đầu thế kỷ XX, Heaviside cùng giới kỹ sư điện đưa tư duy tương ứng vào phân tích mạch điện và tín hiệu.
 
-**Bài toán cần giải quyết.** Mục tiêu là chuyển phép vi phân theo thời gian — vốn gắn với điều kiện đầu và khó xử lý khi có gián đoạn — thành bài toán đại số đơn giản hơn. Đặc biệt khi xuất hiện lực cưỡng bức gián đoạn hoặc xung, biến đổi Laplace cho phép gom cả phương trình lẫn điều kiện đầu vào một biểu thức hữu tỉ duy nhất.
+**Bài toán cần giải quyết.** Mục tiêu là chuyển phép vi phân theo thời gian — vốn gắn với điều kiện đầu và khó xử lý khi có gián đoạn — thành bài toán đại số đơn giản hơn. Đặc biệt khi xuất hiện lực cưỡng bức gián đoạn hoặc xung, biến đổi Laplace cho phép gom cả phương trình lẫn điều kiện đầu vào một biểu thức hữu tỷ duy nhất.
 
 **Khó khăn và nút thắt.** Nhiều thao tác ban đầu của Heaviside cho kết quả chính xác nhưng thiếu cơ sở chứng minh chặt chẽ. Các câu hỏi về ý nghĩa toán học của toán tử, miền hội tụ, công thức nghịch đảo và tính hợp lệ của tích chập đã thúc đẩy quá trình chuẩn hóa, biến phương pháp này thành một phần chính thức của giải tích và lý thuyết ODE.
 
@@ -74,9 +74,9 @@ Lịch sử của chương là cuộc gặp gỡ giữa hai truyền thống v�
 8. **Hàm truyền và hệ thống.** Từ Maxwell và Heaviside đến Nyquist và Bode, biến đổi tích phân đã đưa phương trình vi phân thành công cụ thiết kế hệ thống trong miền tần số — một minh họa rõ nét cho việc giải tích định hình công nghệ.
 
 ## Những cảnh đáng nhớ
-Lịch sử biến đổi tích phân khởi nguồn từ cuối thế kỷ XVIII, khi các công trình của Laplace trong xác suất và cơ học mở đường cho việc mã hóa một hàm theo thời gian bằng tích phân có trọng số mũ. Trong thập niên 1880–1890, phép tính toán tử của Heaviside đưa tư duy này vào kỹ thuật điện để xử lý các mạch đóng-ngắt và đường dây truyền tải. Đến đầu thế kỷ XX, Bromwich thiết lập công thức nghịch đảo chặt chẽ, hoàn thiện liên kết giữa trực giác kỹ thuật và chứng minh giải tích.
+Lịch sử biến đổi tích phân khởi nguồn từ cuối thế kỷ XVIII, khi các công trình của Laplace trong xác suất và cơ học mở đường cho việc mã hóa một hàm theo thời gian bằng tích phân có trọng số mũ. Trong thập niên 1880–1890, phép tính toán tử của Heaviside đưa tư duy này vào kỹ thuật điện để xử lý các mạch đóng-ngắt và đường dây truyền tải. Đến đầu thế kỷ XX, Bromwich thiết lập công thức nghịch đảo chặt chẽ, hòan thiện liên kết giữa trực giác kỹ thuật và chứng minh giải tích.
 
-Hai dấu mốc tiếp theo hoàn chỉnh bức tranh: ký hiệu delta của Dirac giúp biểu diễn gọn tác động xung, còn lý thuyết điều khiển thế kỷ XX đưa hàm truyền thành ngôn ngữ thiết kế chuẩn. Từ biến đổi Laplace đến hàm truyền, hệ tuyến tính không chỉ được giải từng bài toán riêng lẻ mà còn được phân tích như một bộ biến đổi tín hiệu.
+Hai dấu mốc tiếp theo hòan chỉnh bức tranh: ký hiệu delta của Dirac giúp biểu diễn gọn tác động xung, còn lý thuyết điều khiển thế kỷ XX đưa hàm truyền thành ngôn ngữ thiết kế chuẩn. Từ biến đổi Laplace đến hàm truyền, hệ tuyến tính không chỉ được giải từng bài toán riêng lẻ mà còn được phân tích như một bộ biến đổi tín hiệu.
 
 ## Vì sao biết lịch sử này làm toán bớt khô
 Chương 03 minh họa một quy luật quen thuộc trong lịch sử toán ứng dụng: công cụ thường được phát triển qua nhiều giai đoạn. Các kỹ sư có thể ứng dụng sớm khi thấy hiệu quả thực nghiệm, nhà toán học xây dựng nền tảng chặt chẽ ở bước sau, và cuối cùng công cụ trở thành chuẩn mực chung của cả hai lĩnh vực.
@@ -84,12 +84,12 @@ Chương 03 minh họa một quy luật quen thuộc trong lịch sử toán ứ
 Quá trình đó cũng cho thấy giá trị của phép biến đổi không chỉ nằm ở tốc độ tính toán, mà ở việc thay đổi cách nhìn để làm lộ rõ cấu trúc ẩn của các hệ tuyến tính.
 
 ## Câu hỏi thảo luận
-1. Vì sao các kỹ sư sẵn sàng sử dụng phép tính toán tử trước khi có chứng minh hoàn toàn chặt chẽ?
+1. Vì sao các kỹ sư sẵn sàng sử dụng phép tính toán tử trước khi có chứng minh hòan toàn chặt chẽ?
 2. Vì sao định lý tích chập có tầm quan trọng lịch sử ngang với chính định nghĩa biến đổi Laplace?
 3. Sự ra đời của hàm delta Dirac cho thấy điều gì về sự phát triển của khái niệm "đối tượng toán học hợp lệ"?
 
 ## Gợi ý trả lời câu hỏi thảo luận
-1. Các kỹ sư cần lời giải cho mạch điện, điều khiển và truyền tín hiệu trước khi nền tảng giải tích kịp hoàn thiện. Khi một công cụ liên tục cho dự đoán phù hợp với thực nghiệm, nó thường được ứng dụng trước rồi mới được chuẩn hóa về mặt lý thuyết sau.
+1. Các kỹ sư cần lời giải cho mạch điện, điều khiển và truyền tín hiệu trước khi nền tảng giải tích kịp hòan thiện. Khi một công cụ liên tục cho dự đoán phù hợp với thực nghiệm, nó thường được ứng dụng trước rồi mới được chuẩn hóa về mặt lý thuyết sau.
 2. Định lý tích chập làm rõ bản chất của hệ tuyến tính bất biến theo thời gian: đáp ứng của hệ trước một đầu vào bất kỳ là phép tích chập giữa đầu vào đó và đáp ứng xung. Trong miền Laplace, phép tích chập phức tạp rút gọn thành phép nhân đại số đơn giản.
 3. Hàm delta Dirac cho thấy khái niệm đối tượng toán học có thể mở rộng một cách có kiểm soát: một mô hình lý tưởng hóa hữu ích về mặt trực giác và vật lý được chấp nhận trước, sau đó được hình thức hóa chặt chẽ thông qua lý thuyết phân bố.
 

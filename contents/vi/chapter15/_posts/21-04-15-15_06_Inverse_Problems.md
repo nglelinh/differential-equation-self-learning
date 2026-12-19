@@ -3,7 +3,7 @@ layout: post
 title: "Ứng Dụng: Bài Toán Ngược"
 chapter: '15'
 order: 6
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -169,7 +169,7 @@ Nếu thiết bị chỉ thu thập dữ liệu trên một dải góc chiếu h
 
 ### Câu hỏi nên đặt trên lớp
 
-- Khi dữ liệu đo có nhiễu, ta có thể tin hoàn toàn vào nghiệm nghịch đảo trực tiếp không?
+- Khi dữ liệu đo có nhiễu, ta có thể tin hòan toàn vào nghiệm nghịch đảo trực tiếp không?
 - Trong ảnh y khoa, mục tiêu quan trọng hơn là tái tạo chính xác mọi giá trị nền hay định vị đúng các đường biên?
 - Vì sao bài toán ngược luôn gắn liền với câu hỏi “hình học đo như thế nào là đủ”?
 

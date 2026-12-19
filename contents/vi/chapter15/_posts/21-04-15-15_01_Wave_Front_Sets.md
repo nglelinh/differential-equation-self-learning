@@ -3,7 +3,7 @@ layout: post
 title: "Tập Hợp Mặt Sóng (Wave Front Set)"
 chapter: '15'
 order: 1
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter15
@@ -23,7 +23,7 @@ Hãy tưởng tượng bạn đứng trên một cánh đồng phẳng có một
 3. **Tính Vi-địa phương (Microlocality) của $$\Psi$$DO**:
    Mạnh hơn cả tính giả-địa phương ở Chương 14: $$\operatorname{WF}(Pu) \subset \operatorname{WF}(u)$$ với mọi $$P \in \Psi^m$$—một toán tử giả vi phân không những không tạo điểm kỳ dị mới, mà còn **không bao giờ xoay chuyển hướng tần số kỳ dị**!
 4. **Phép nhân hai Phân phối nhờ Điều kiện Hörmander**:
-   Bình thường ta không thể nhân hai phân phối (như $$\delta_0^2$$ vô nghĩa!). Nhưng định lý Hörmander khẳng định: tích $$u \cdot v$$ **hoàn toàn định nghĩa được** miễn là tổng hai hướng mặt sóng không bao giờ triệt tiêu nhau: $$(x, 0) \notin \operatorname{WF}(u) + \operatorname{WF}(v)$$!
+   Bình thường ta không thể nhân hai phân phối (như $$\delta_0^2$$ vô nghĩa!). Nhưng định lý Hörmander khẳng định: tích $$u \cdot v$$ **hòan toàn định nghĩa được** miễn là tổng hai hướng mặt sóng không bao giờ triệt tiêu nhau: $$(x, 0) \notin \operatorname{WF}(u) + \operatorname{WF}(v)$$!
 
 ## Mục tiêu
 
@@ -31,7 +31,7 @@ Bài học này mở đầu chương giải tích vi địa phương bằng khá
 
 ## Kiến thức nền
 
-Sinh viên nên nắm vững phân phối, biến đổi Fourier, hàm cắt trơn, giá kỳ dị và trực giác rằng một hàm có thể trơn theo một số hướng nhưng không trơn theo các hướng khác (đã ôn tập ở Bài 15.00). Nếu các chương trước chủ yếu xét tính chính quy theo vị trí, thì ở đây ta xét tinh hơn: đồng thời theo vị trí và theo hướng trong không gian đối ngẫu.
+Sinh viên nên nắm vững phân phối, biến đổi Fourier, hàm cắt trơn, giá kỳ dị và trực giác rằng một hàm có thể trơn theo một số hướng nhưng không trơn theo các hướng khác (đã ôn tập ở Bài 15-00). Nếu các chương trước chủ yếu xét tính chính quy theo vị trí, thì ở đây ta xét tinh hơn: đồng thời theo vị trí và theo hướng trong không gian đối ngẫu.
 
 ### Video ngắn: Tập Mặt Sóng WF(u) Trong Không Gian Pha
 
@@ -260,7 +260,7 @@ Một hiểu nhầm phổ biến là chỉ cần biết vị trí không trơn l
 - $$ u_1(x_1, x_2) = H(x_1) $$ (hàm bước theo $$ x_1 $$)
 - $$ u_2(x_1, x_2) = H(x_2) $$ (hàm bước theo $$ x_2 $$)
 
-Cả hai đều có giá kỳ dị là một đường thẳng đi qua gốc tọa độ, nhưng tập mặt sóng của chúng hoàn toàn khác nhau:
+Cả hai đều có giá kỳ dị là một đường thẳng đi qua gốc tọa độ, nhưng tập mặt sóng của chúng hòan toàn khác nhau:
 $$
 WF(u_1) \subset \{x_1 = 0\} \times \{(\xi_1, 0) : \xi_1 \neq 0\},
 \quad
@@ -462,7 +462,7 @@ plt.show()
 | Biến đổi Fourier (Ch. 8, 14) | Định nghĩa tập mặt sóng dựa trên tốc độ suy giảm Fourier cục bộ |
 | Phương trình elliptic (Ch. 11, 14) | Tính chính quy elliptic: toán tử elliptic không tạo thêm kỳ dị trong tập mặt sóng |
 | Phương trình sóng (Ch. 10) | Tập mặt sóng lan truyền dọc theo các đường song đặc trưng (bài tiếp theo) |
-| Bài toán ngược (Bài 15.06) | Tập mặt sóng xác định phần thông tin nào có thể tái tạo được |
+| Bài toán ngược (Bài 15-06) | Tập mặt sóng xác định phần thông tin nào có thể tái tạo được |
 
 > Xem toàn bộ minh họa tương tác của chương tại: [Bộ Minh họa tương tác Chương 15]({{ site.baseurl }}/contents/vi/chapter15/15_10_Interactive_Gallery/)
 

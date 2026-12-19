@@ -24,7 +24,7 @@ Trong không gian một chiều, đạo hàm chỉ là độ dốc của một �
 3. **Ma trận Jacobi ($$J_{\mathbf{F}}$$) & Quy tắc dây chuyền đa biến**:
    Với ánh xạ vector $$\mathbf{F}: \mathbb{R}^n \to \mathbb{R}^m$$, ma trận Jacobi gom toàn bộ đạo hàm riêng cấp một và quyết định tính ổn định cục bộ của hệ phi tuyến ở Chương 05.
 4. **Định lý Clairaut–Schwarz ($$f_{xy} = f_{yx}$$)**:
-   Khi đạo hàm riêng cấp hai liên tục, thứ tự lấy đạo hàm giao hoán—đây chính là tiêu chuẩn kiểm tra $$M_y = N_x$$ cho phương trình vi phân toàn phần và điều kiện trường bảo toàn.
+   Khi đạo hàm riêng cấp hai liên tục, thứ tự lấy đạo hàm giao hóan—đây chính là tiêu chuẩn kiểm tra $$M_y = N_x$$ cho phương trình vi phân toàn phần và điều kiện trường bảo toàn.
 
 ## Mục tiêu
 Bài học này giúp sinh viên hiểu đạo hàm theo nghĩa phép tuyến tính hóa cục bộ, nắm vững các công cụ của giải tích đa biến (gradient, ma trận Jacobi, ma trận Hessian), đồng thời vận dụng quy tắc dây chuyền và định lý hàm ẩn khi biến đổi hoặc giải phương trình vi phân. Đây là bước chuyển từ giải tích một biến sang không gian nhiều chiều của hệ ODE.
@@ -53,7 +53,7 @@ Hãy hình dung bạn đang đứng trên một sườn núi mô tả bởi mặ
 3. **Kiểm tra đối xứng đạo hàm hỗn hợp ($$f_{xy} = f_{yx}$$)**:
    - $$f_{xy} = \frac{\partial}{\partial y}(2xy + y\cos(xy)) = 2x + \cos(xy) - xy\sin(xy)$$.
    - $$f_{yx} = \frac{\partial}{\partial x}(x^2 + x\cos(xy)) = 2x + \cos(xy) - xy\sin(xy)$$.
-   Hai biểu thức khớp hoàn toàn từng số hạng—đúng như định lý Clairaut–Schwarz khẳng định.
+   Hai biểu thức khớp hòan toàn từng số hạng—đúng như định lý Clairaut–Schwarz khẳng định.
 
 ## Khái niệm theo ba cách
 

@@ -3,7 +3,7 @@ layout: post
 title: "Sự Hội Tụ của Chuỗi Fourier"
 chapter: '08'
 order: 3
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -22,8 +22,8 @@ Tính xong công thức chuỗi Fourier mới là bước một; câu hỏi quy�
    (Tại điểm liên tục thì $$S(x) = f(x)$$; tại điểm nhảy thì $$S(x)$$ rơi đúng vào **trung điểm** của bước nhảy!).
 2. **Độ trơn của $$f$$ quyết định tốc độ suy giảm của hệ số $$a_n, b_n$$**:
    - $$f$$ có bước nhảy gián đoạn → hệ số giảm chậm $$O(1/n)$$ (hội tụ không đều).
-   - $$f$$ liên tục tuần hoàn nhưng có góc gãy ($$f'$$ gián đoạn, như sóng tam giác) → hệ số giảm nhanh $$O(1/n^2)$$ (hội tụ đều tuyệt đối!).
-   - $$f \in C^k$$ tuần hoàn → hệ số giảm $$O(1/n^{k+1})$$.
+   - $$f$$ liên tục tuần hòan nhưng có góc gãy ($$f'$$ gián đoạn, như sóng tam giác) → hệ số giảm nhanh $$O(1/n^2)$$ (hội tụ đều tuyệt đối!).
+   - $$f \in C^k$$ tuần hòan → hệ số giảm $$O(1/n^{k+1})$$.
 3. **Hiện tượng Gibbs (Vọt lố $$\approx 8{,}95\%$$ tại bước nhảy)**:
    Gần điểm gián đoạn, tổng riêng $$S_N(x)$$ luôn có một đỉnh nhọn vượt quá chiều cao bước nhảy một lượng tiến về $$\frac{1}{\pi}\int_0^\pi \frac{\sin t}{t}\,dt - \frac{1}{2} \approx \mathbf{8{,}95\%}$$ của độ cao bước nhảy—không bao giờ biến mất dù $$N \to \infty$$ (chỉ co hẹp bề ngang về 0)!
 4. **Hội tụ trong $$L^2$$ (Bình phương trung bình)**:
@@ -57,11 +57,11 @@ Bài học này giúp sinh viên hình thành tư duy chặt chẽ hơn về bi�
 
 ### Giải thích: Áp dụng Định lý Dirichlet tại 3 điểm đặc biệt của hàm bậc thang
 
-Xét hàm tuần hoàn chu kỳ $$2\pi$$ xác định trên $$(-\pi, \pi]$$ bởi $$f(x) = \begin{cases} 0, & -\pi < x < 0, \\ 4, & 0 \le x \le \pi. \end{cases}$$
+Xét hàm tuần hòan chu kỳ $$2\pi$$ xác định trên $$(-\pi, \pi]$$ bởi $$f(x) = \begin{cases} 0, & -\pi < x < 0, \\ 4, & 0 \le x \le \pi. \end{cases}$$
 Hãy dùng Định lý Dirichlet dự đoán **chính xác** giá trị hội tụ $$S(x)$$ mà không cần tính một tích phân nào:
 - **Tại $$x = \pi/2$$** (điểm liên tục): $$S(\pi/2) = f(\pi/2) = \mathbf{4}$$.
 - **Tại $$x = 0$$** (điểm nhảy nội): $$f(0^-) = 0$$, $$f(0^+) = 4 \implies S(0) = \frac{0 + 4}{2} = \mathbf{2}$$ (dù đề định nghĩa $$f(0) = 4$$!).
-- **Tại $$x = \pi$$** (điểm biên tuần hoàn!): Bên trái $$f(\pi^-) = 4$$; bên phải nhờ tính tuần hoàn $$f(\pi^+) = f(-\pi^+) = 0 \implies S(\pi) = \frac{4 + 0}{2} = \mathbf{2}$$!
+- **Tại $$x = \pi$$** (điểm biên tuần hòan!): Bên trái $$f(\pi^-) = 4$$; bên phải nhờ tính tuần hòan $$f(\pi^+) = f(-\pi^+) = 0 \implies S(\pi) = \frac{4 + 0}{2} = \mathbf{2}$$!
 - **Đỉnh Gibbs dự kiến** sát $$x = 0^+$$: độ cao bước nhảy là $4 - 0 = 4$, nên đỉnh vọt lố sẽ đạt khoảng $$4 + 0{,}0895 \times 4 \approx \mathbf{4{,}36}$$!
 
 ## Khái niệm theo ba cách
@@ -119,7 +119,7 @@ Bước này giúp sinh viên hiểu vì sao chuỗi Fourier vẫn hữu ích tr
 
 ### Ví dụ 1: Định lý Dirichlet cho hàm bước
 
-Xét hàm tuần hoàn xác định trên $$ (-\pi,\pi) $$ bởi
+Xét hàm tuần hòan xác định trên $$ (-\pi,\pi) $$ bởi
 
 $$
 f(x)=
@@ -195,7 +195,7 @@ Chuỗi Fourier có nhiều kiểu hội tụ khác nhau. Tại điểm liên t�
 ### 1. Ứng dụng thực tế
 
 #### Tái tạo tín hiệu không trơn
-- Bài toán: Xấp xỉ một tín hiệu tuần hoàn có góc nhọn hoặc điểm gián đoạn bằng tổng hữu hạn các mode.
+- Bài toán: Xấp xỉ một tín hiệu tuần hòan có góc nhọn hoặc điểm gián đoạn bằng tổng hữu hạn các mode.
 - Mô hình:
 $$
 S_N(x)=\frac{a_0}{2}+\sum_{n=1}^{N}\left(a_n\cos(nx)+b_n\sin(nx)\right).

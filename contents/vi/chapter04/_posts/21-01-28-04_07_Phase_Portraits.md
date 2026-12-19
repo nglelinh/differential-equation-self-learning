@@ -84,7 +84,7 @@ $$
 - "Muốn vẽ chân dung pha phải giải nghiệm tường minh trước." Sai: phần lớn thông tin hình học rút ra trực tiếp từ trị riêng, vector riêng và cặp $$ (\tau,\Delta) $$.
 - "Quỹ đạo cong đồng nghĩa với hệ phi tuyến." Sai: hệ tuyến tính vẫn tạo ra quỹ đạo cong dạng hyperbol, parabol hoặc xoắn ốc.
 - "Tâm và tiêu điểm đều quay quanh gốc nên giống nhau." Sai: quanh tâm các quỹ đạo khép kín với biên độ không đổi, còn quanh tiêu điểm quỹ đạo xoắn vào hoặc xoắn ra.
-- "Chỉ cần biết dấu của định thức là phân loại được hoàn toàn." Không đủ: khi $$ \Delta>0 $$, cần xét thêm dấu của $$ \tau $$ và $$ \tau^2-4\Delta $$.
+- "Chỉ cần biết dấu của định thức là phân loại được hòan toàn." Không đủ: khi $$ \Delta>0 $$, cần xét thêm dấu của $$ \tau $$ và $$ \tau^2-4\Delta $$.
 
 ## Tiến trình học tập đề xuất
 

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "07-09 Modern Applications: PINNs for Boundary Value Problems"
+title: "07-10 Modern Applications: PINNs for Boundary Value Problems"
 chapter: '07'
-order: 9
+order: 10
 owner: Course Team
 lang: en
 categories:

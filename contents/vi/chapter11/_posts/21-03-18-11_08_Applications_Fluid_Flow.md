@@ -3,7 +3,7 @@ layout: post
 title: "Ứng Dụng: Dòng Chảy Chất Lỏng"
 chapter: '11'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter11
@@ -22,8 +22,8 @@ Làm thế nào các kỹ sư khí động học thời kỳ đầu có thể ph
    Trong dòng chảy 2D, ta có thêm hàm dòng $$\psi$$ sao cho $$u = \phi_x = \psi_y$$ và $$v = \phi_y = -\psi_x$$. Các đường đẳng thế ($$\phi = \text{const}$$) và các đường dòng ($$\psi = \text{const}$$) luôn **cắt nhau vuông góc**, và thế phức $$W(z) = \phi + i\psi$$ là một hàm giải tích!
 3. **Điều kiện biên Không xuyên thấu (Biên Neumann)**:
    Chất lỏng không thể chảy xuyên qua thành rắn của vật cản, tức thành phần vận tốc pháp tuyến phải triệt tiêu: $$\frac{\partial \phi}{\partial n} = \mathbf{v} \cdot \mathbf{n} = 0$$ trên bề mặt vật cản.
-4. **Định luật Bernoulli, Nghịch lý d'Alembert và Vai trò của Tuần hoàn $$\Gamma$$**:
-   Từ vận tốc $$\mathbf{v}$$, định luật Bernoulli $$p + \frac{1}{2}\rho |\mathbf{v}|^2 = \text{const}$$ suy ra ngay phân bố áp suất: chỗ nào chảy nhanh thì áp suất thấp. Nghịch lý d'Alembert cho thấy dòng thế thuần túy quanh trụ tròn không tạo lực cản hay lực nâng—chỉ khi thêm **xoáy tuần hoàn $$\Gamma$$** (định lý Kutta–Joukowski $$L = \rho U \Gamma$$) máy bay mới cất cánh được!
+4. **Định luật Bernoulli, Nghịch lý d'Alembert và Vai trò của Tuần hòan $$\Gamma$$**:
+   Từ vận tốc $$\mathbf{v}$$, định luật Bernoulli $$p + \frac{1}{2}\rho |\mathbf{v}|^2 = \text{const}$$ suy ra ngay phân bố áp suất: chỗ nào chảy nhanh thì áp suất thấp. Nghịch lý d'Alembert cho thấy dòng thế thuần túy quanh trụ tròn không tạo lực cản hay lực nâng—chỉ khi thêm **xoáy tuần hòan $$\Gamma$$** (định lý Kutta–Joukowski $$L = \rho U \Gamma$$) máy bay mới cất cánh được!
 
 ## Mục tiêu
 
@@ -53,7 +53,7 @@ $$\phi(r, \theta) = U\left(r + \frac{R^2}{r}\right)\cos\theta = 2\left(r + \frac
 Tính các thành phần vận tốc ngay trên mặt trụ $$r = 1$$:
 1. **Vận tốc hướng kính $$v_r = \frac{\partial \phi}{\partial r}$$**:
    $$v_r(1, \theta) = 2\left(1 - \frac{1}{1^2}\right)\cos\theta = \mathbf{0}$$
-   (thỏa mãn hoàn hảo điều kiện biên Neumann không xuyên qua thành trụ!).
+   (thỏa mãn hòan hảo điều kiện biên Neumann không xuyên qua thành trụ!).
 2. **Vận tốc tiếp tuyến $$v_\theta = \frac{1}{r}\frac{\partial \phi}{\partial \theta}$$**:
    $$v_\theta(1, \theta) = \frac{1}{1} \cdot 2(1 + 1)(-\sin\theta) = \mathbf{-4\sin\theta\text{ m/s}}.$$
 3. **Đọc kết quả vật lý**:
@@ -161,7 +161,7 @@ Có thể gợi ý sinh viên khá giỏi liên hệ dòng chảy thế hai chi�
 
 ## Tóm tắt dễ nhớ
 
-Dòng chảy thế của chất lỏng không nén được và không xoáy dẫn đến thế vận tốc điều hòa. Như vậy, phương trình Laplace không chỉ mô tả điện thế mà còn là ngôn ngữ hình học của dòng chảy lý tưởng. Dù hữu ích để phân tích cấu trúc trường, mô hình này không thay thế hoàn toàn các mô hình chất lỏng thực có độ nhớt.
+Dòng chảy thế của chất lỏng không nén được và không xoáy dẫn đến thế vận tốc điều hòa. Như vậy, phương trình Laplace không chỉ mô tả điện thế mà còn là ngôn ngữ hình học của dòng chảy lý tưởng. Dù hữu ích để phân tích cấu trúc trường, mô hình này không thay thế hòan toàn các mô hình chất lỏng thực có độ nhớt.
 
 ## Video tham khảo
 

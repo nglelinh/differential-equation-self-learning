@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 12"
 chapter: '12'
 order: 11
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter12
@@ -64,7 +64,7 @@ Trên đoạn $[-1, 1]$ với $$\varepsilon = 0{,}01$$:
 
 1. Hình minh họa nào tập trung vào cách đo hàm, và hình nào tập trung vào phương pháp giải PDE?
 2. Ở giai đoạn nào chương chuyển từ phần định nghĩa không gian sang các định lý tồn tại và tính chính quy?
-3. Các bài tùy chọn đã bổ sung và hoàn thiện bức tranh giải tích hàm tổng thể như thế nào?
+3. Các bài tùy chọn đã bổ sung và hòan thiện bức tranh giải tích hàm tổng thể như thế nào?
 
 ## Liên Kết Tới Các Bài Học Chính
 

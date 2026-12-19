@@ -63,7 +63,7 @@ Tương tự như một âm thanh phức tạp được phân tích thành các 
 
 ### Cách nhìn hình ảnh
 
-Khi xấp xỉ một hàm trên đoạn bằng tổng hữu hạn các hàm riêng đầu tiên, đường cong tổng riêng ban đầu chỉ phản ánh dáng điệu tổng quát, rồi bám ngày càng sát hàm gốc khi bổ sung thêm các chế độ bậc cao — hoàn toàn tương tự chuỗi Fourier nhưng với họ hàm cơ sở tổng quát hơn.
+Khi xấp xỉ một hàm trên đoạn bằng tổng hữu hạn các hàm riêng đầu tiên, đường cong tổng riêng ban đầu chỉ phản ánh dáng điệu tổng quát, rồi bám ngày càng sát hàm gốc khi bổ sung thêm các chế độ bậc cao — hòan toàn tương tự chuỗi Fourier nhưng với họ hàm cơ sở tổng quát hơn.
 
 ### Cách nhìn hình thức
 
@@ -79,7 +79,7 @@ c_n=
 {\int_a^b \phi_n^2(x)w(x)\,dx}.
 $$
 
-Công thức này hoàn toàn tương tự phép chiếu một vector lên cơ sở trực giao trong đại số tuyến tính.
+Công thức này hòan toàn tương tự phép chiếu một vector lên cơ sở trực giao trong đại số tuyến tính.
 
 ## Những ngộ nhận thường gặp
 

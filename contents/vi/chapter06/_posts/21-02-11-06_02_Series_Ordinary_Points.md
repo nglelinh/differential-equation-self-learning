@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Xét phương trình Airy $$y'' - xy = 0$$ (mô tả cầu vồng quang học và hạt lượng tử trong trường lực đều): nhìn tưởng cực kỳ đơn giản nhưng nó **không có nghiệm sơ cấp**! May mắn thay, tại $$x_0 = 0$$ các hệ số đều giải tích (trơn mượt hoàn hảo), nên $$x_0 = 0$$ là một **điểm thường (ordinary point)**—và Định lý Fuchs đảm bảo ta luôn tìm được hai nghiệm chuỗi lũy thừa độc lập tuyến tính hội tụ ít nhất tới điểm kỳ dị gần nhất trên mặt phẳng phức!
+Xét phương trình Airy $$y'' - xy = 0$$ (mô tả cầu vồng quang học và hạt lượng tử trong trường lực đều): nhìn tưởng cực kỳ đơn giản nhưng nó **không có nghiệm sơ cấp**! May mắn thay, tại $$x_0 = 0$$ các hệ số đều giải tích (trơn mượt hòan hảo), nên $$x_0 = 0$$ là một **điểm thường (ordinary point)**—và Định lý Fuchs đảm bảo ta luôn tìm được hai nghiệm chuỗi lũy thừa độc lập tuyến tính hội tụ ít nhất tới điểm kỳ dị gần nhất trên mặt phẳng phức!
 
 ## Kiến thức cần nhớ: Bốn bước chuẩn mực giải PTVP gần Điểm Thường
 
@@ -93,7 +93,7 @@ Thay vào phương trình và đổi chỉ số tổng để mọi tổng đều
 
 ## Những ngộ nhận thường gặp
 
-- "Điểm thường có nghĩa là phương trình có hệ số hằng." Sai. Hệ số hoàn toàn có thể biến thiên, miễn là giải tích quanh điểm đang xét.
+- "Điểm thường có nghĩa là phương trình có hệ số hằng." Sai. Hệ số hòan toàn có thể biến thiên, miễn là giải tích quanh điểm đang xét.
 - "Nghiệm chuỗi chỉ là nghiệm gần đúng." Không đúng. Trong miền hội tụ, chuỗi biểu diễn chính xác nghiệm của phương trình.
 - "Chỉ cần thay chuỗi vào phương trình là xong." Chưa đủ; bước quyết định nằm ở việc đổi chỉ số tổng chính xác để đồng nhất hệ số từng bậc.
 - "Mọi phương trình đều giải được bằng chuỗi lũy thừa thông thường." Sai. Tại điểm kỳ dị, ta thường phải chuyển sang phương pháp Frobenius.
@@ -180,7 +180,7 @@ y=\sum_{n=0}^{\infty}a_n t^n. $$
 
 Phương trình trở thành $$ y''+t y=0 $$, có quy trình giải giống hệt Ví dụ 2. Ví dụ này nhắc sinh viên rằng tâm khai triển có thể dịch chuyển sang bất kỳ điểm thường nào, không bị giới hạn ở $$ x_0=0 $$.
 
-### Ví dụ 4: Hệ số hữu tỉ giải tích và bán kính hội tụ
+### Ví dụ 4: Hệ số hữu tỷ giải tích và bán kính hội tụ
 
 Xét $$ (1+x)y''+y=0 $$ quanh $$ x=0 $$. Chia hai vế cho $$ 1+x $$:
 
@@ -237,7 +237,7 @@ Quanh một điểm thường, nghiệm của phương trình vi phân tuyến t
 - Mô hình mẫu:
 $$ y''+x y=0. $$
 - Giả thiết và giới hạn: Hệ số phải giải tích gần điểm xét; mô hình phản ánh hành vi cục bộ quanh một điểm thường.
-- Diễn giải: Vì $$ x=0 $$ là điểm thường, nghiệm có thể được xây dựng hoàn chỉnh bằng chuỗi lũy thừa.
+- Diễn giải: Vì $$ x=0 $$ là điểm thường, nghiệm có thể được xây dựng hòan chỉnh bằng chuỗi lũy thừa.
 
 #### Dầm đàn hồi có độ cứng biến thiên nhẹ
 - Bài toán: Khảo sát hệ đàn hồi hoặc mạch điện có thông số biến thiên trơn theo không gian hoặc thời gian.

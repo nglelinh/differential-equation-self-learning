@@ -3,7 +3,7 @@ layout: post
 title: "Khai Triển Nửa Khoảng"
 chapter: '08'
 order: 5
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter08
@@ -12,7 +12,7 @@ lesson_type: required
 
 ![21 02 25 08 05 Half Range Expansions]({{ site.imgurl }}/chapter_img/chapter08/05_half_range_expansions.svg)
 
-Trong các bài toán thực tế như thanh dẫn nhiệt hay dây đàn dài $$L$$, hàm nhiệt độ ban đầu $$f(x)$$ chỉ được cho trên **nửa khoảng $$[0, L]$$** chứ không hề định nghĩa ở $$x < 0$$! Vậy ta phải chọn chuỗi nào? Câu trả lời hoàn toàn do **điều kiện biên** quyết định: mở rộng lẻ sang $$[-L, 0)$$ tạo ra **Chuỗi Sin nửa khoảng** (khớp biên Dirichlet $$u(0)=u(L)=0$$), còn mở rộng chẵn tạo ra **Chuỗi Cosin nửa khoảng** (khớp biên Neumann $$u_x(0)=u_x(L)=0$$)!
+Trong các bài toán thực tế như thanh dẫn nhiệt hay dây đàn dài $$L$$, hàm nhiệt độ ban đầu $$f(x)$$ chỉ được cho trên **nửa khoảng $$[0, L]$$** chứ không hề định nghĩa ở $$x < 0$$! Vậy ta phải chọn chuỗi nào? Câu trả lời hòan toàn do **điều kiện biên** quyết định: mở rộng lẻ sang $$[-L, 0)$$ tạo ra **Chuỗi Sin nửa khoảng** (khớp biên Dirichlet $$u(0)=u(L)=0$$), còn mở rộng chẵn tạo ra **Chuỗi Cosin nửa khoảng** (khớp biên Neumann $$u_x(0)=u_x(L)=0$$)!
 
 ## Kiến thức cần nhớ: Bốn nguyên tắc của Khai triển Nửa Khoảng trên $$[0, L]$$
 
@@ -64,7 +64,7 @@ Giả sử ta chỉ biết hình dạng của một sợi dây trên nửa đo�
 
 ### Cách nhìn hình ảnh
 
-Mở rộng chẵn tạo ra đồ thị đối xứng qua trục tung, phù hợp tự nhiên với các mode cos. Mở rộng lẻ tạo ra đồ thị đối xứng qua gốc tọa độ, phù hợp với các mode sin. Khi đặt hai đồ thị cạnh nhau, ta thấy rõ cùng một hàm gốc trên $$ [0,L] $$ có thể sinh ra hai hàm tuần hoàn rất khác nhau sau khi mở rộng.
+Mở rộng chẵn tạo ra đồ thị đối xứng qua trục tung, phù hợp tự nhiên với các mode cos. Mở rộng lẻ tạo ra đồ thị đối xứng qua gốc tọa độ, phù hợp với các mode sin. Khi đặt hai đồ thị cạnh nhau, ta thấy rõ cùng một hàm gốc trên $$ [0,L] $$ có thể sinh ra hai hàm tuần hòan rất khác nhau sau khi mở rộng.
 
 ### Cách nhìn hình thức
 
@@ -224,7 +224,7 @@ Khai triển nửa khoảng đưa dữ liệu trên $$ [0,L] $$ về bài toán 
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Khai triển nửa khoảng cho thấy phương pháp Fourier không chỉ áp dụng cho các hàm vốn đã tuần hoàn, mà ta có thể chủ động tạo tính tuần hoàn bằng cách mở rộng hàm. Một sai sót thường gặp là chọn sai kiểu mở rộng, dẫn đến cơ sở không thỏa mãn điều kiện biên vật lý.
+Khai triển nửa khoảng cho thấy phương pháp Fourier không chỉ áp dụng cho các hàm vốn đã tuần hòan, mà ta có thể chủ động tạo tính tuần hòan bằng cách mở rộng hàm. Một sai sót thường gặp là chọn sai kiểu mở rộng, dẫn đến cơ sở không thỏa mãn điều kiện biên vật lý.
 
 ### 3. Trực quan hóa bằng Python
 

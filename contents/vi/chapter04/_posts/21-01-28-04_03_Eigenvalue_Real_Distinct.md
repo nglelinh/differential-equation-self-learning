@@ -178,7 +178,7 @@ cho hai trị riêng $$ \lambda_1=5 $$ và $$ \lambda_2=2 $$. Vì cả hai trị
 
 ### Ví dụ 3: Xác định thành phần chi phối dài hạn
 
-Với nghiệm $$ \mathbf{x}(t)=c_1\mathbf{v}_1e^{2t}+c_2\mathbf{v}_2e^{-t} $$, khi $$ t\to\infty $$, thành phần $$ e^{2t} $$ chi phối hoàn toàn nếu $$ c_1\neq 0 $$. Điều này cho thấy các thành phần nghiệm không đóng góp ngang nhau trong hành vi dài hạn.
+Với nghiệm $$ \mathbf{x}(t)=c_1\mathbf{v}_1e^{2t}+c_2\mathbf{v}_2e^{-t} $$, khi $$ t\to\infty $$, thành phần $$ e^{2t} $$ chi phối hòan toàn nếu $$ c_1\neq 0 $$. Điều này cho thấy các thành phần nghiệm không đóng góp ngang nhau trong hành vi dài hạn.
 
 ### Ví dụ 4: Điều kiện đầu chọn tổ hợp các thành phần riêng
 
@@ -192,14 +192,14 @@ Khi cho điều kiện đầu $$ \mathbf{x}(0)=\mathbf{x}_0 $$, ta giải hệ t
 
 ## Bài toán ứng dụng
 
-1. Một mô hình kinh tế có một hướng tăng trưởng và một hướng suy thoái. Hãy diễn giải hiện tượng đó bằng cặp trị riêng trái dấu.
+1. Một mô hình kinh tế có một hướng tăng trưởng và một hướng suy thóai. Hãy diễn giải hiện tượng đó bằng cặp trị riêng trái dấu.
 2. Một hệ sinh học có hai quá trình thư giãn với tốc độ khác nhau. Vì sao thành phần suy giảm chậm hơn thường quan sát được lâu hơn?
 3. Một hệ cơ học tuyến tính hóa quanh điểm cân bằng có hai trị riêng dương. Kết quả này nói lên điều gì về tính ổn định của cân bằng đó?
 
 ## Chiến lược giảng dạy tương tác
 
 - Cho sinh viên dự đoán hình thái quỹ đạo chỉ từ dấu của hai trị riêng trước khi giải chi tiết.
-- Xét một ma trận chéo trước rồi chuyển sang ma trận không chéo để thấy cách đọc động học từ trị riêng hoàn toàn thống nhất.
+- Xét một ma trận chéo trước rồi chuyển sang ma trận không chéo để thấy cách đọc động học từ trị riêng hòan toàn thống nhất.
 - Hỏi lớp: "Nếu xuất phát đúng trên một vector riêng, quỹ đạo sẽ di chuyển ra sao?"
 - Yêu cầu sinh viên vẽ hai đường thẳng bất biến trước khi viết công thức nghiệm tổng quát.
 
@@ -321,7 +321,7 @@ Trục $$ x_1 $$ là phương đẩy ra xa gốc, còn trục $$ x_2 $$ là phư
 
 ## Video tham khảo
 
-- Xem trước: [Phương trình vi phân - Phương pháp giá trị riêng giải hệ phương trình vi phân tuyến thuần nhất](https://www.youtube.com/watch?v=LVbsb6mAFZ4) — MATH KEY, tiếng Việt. Hướng dẫn phương pháp trị riêng cho hệ tuyến tính thuần nhất.
+- Xem trước: [Phương trình vi phân - Phương pháp trị riêng giải hệ phương trình vi phân tuyến thuần nhất](https://www.youtube.com/watch?v=LVbsb6mAFZ4) — MATH KEY, tiếng Việt. Hướng dẫn phương pháp trị riêng cho hệ tuyến tính thuần nhất.
 - [Solving Systems of Differential Equations with Eigenvalues and Eigenvectors](https://www.youtube.com/watch?v=Zwb5eiYcL8w) — Steve Brunton, tiếng Anh. Xây dựng nghiệm tổng quát từ các cặp trị riêng và vector riêng thực phân biệt.
 - [2x2 Systems of ODEs: Sources and Sinks](https://www.youtube.com/watch?v=NaNdkCPLftc) — Steve Brunton, tiếng Anh. Phân tích điểm nguồn và điểm hút dựa trên dấu của hai trị riêng thực.
 

@@ -3,7 +3,7 @@ layout: post
 title: "00-08 Không Gian Tích Vô Hướng"
 chapter: '00'
 order: 8
-owner: Lê Minh Hoàng
+owner: Lê Minh Hòang
 lang: vi
 categories:
 - chapter00
@@ -65,7 +65,7 @@ Với tích vô hướng $$\langle f, g\rangle = \int_{-1}^1 f(x)g(x)\,dx$$:
 
 ### Cách nhìn trực quan
 
-Có thể xem tích vô hướng như thước đo mức độ cùng phương giữa hai vector: tích vô hướng dương và lớn khi hai vector cùng hướng, bằng $$ 0 $$ khi vuông góc và âm khi ngược hướng. Khi mở rộng sang không gian hàm, trực giác này vẫn giữ nguyên: hai hàm được xem là trực giao nếu tích của chúng có phần dương và phần âm triệt tiêu nhau hoàn toàn khi lấy tích phân trên miền xét.
+Có thể xem tích vô hướng như thước đo mức độ cùng phương giữa hai vector: tích vô hướng dương và lớn khi hai vector cùng hướng, bằng $$ 0 $$ khi vuông góc và âm khi ngược hướng. Khi mở rộng sang không gian hàm, trực giác này vẫn giữ nguyên: hai hàm được xem là trực giao nếu tích của chúng có phần dương và phần âm triệt tiêu nhau hòan toàn khi lấy tích phân trên miền xét.
 
 ### Cách nhìn hình ảnh
 
@@ -92,7 +92,7 @@ Từ tích vô hướng, ta luôn cảm sinh được một chuẩn: $$ \lVert x
 ## Những ngộ nhận thường gặp
 
 - "Mọi chuẩn đều sinh ra từ một tích vô hướng." Sai. Nhiều chuẩn (như $$ \lVert \cdot\rVert_1 $$ hay $$ \lVert \cdot\rVert_\infty $$ trên $$ \mathbb{R}^2 $$) không thể cảm sinh từ bất kỳ tích vô hướng nào.
-- "Trực giao chỉ có nghĩa trong hình học hai chiều hoặc ba chiều." Sai. Trực giao định nghĩa hoàn toàn tự nhiên trong không gian hàm thông qua tích phân.
+- "Trực giao chỉ có nghĩa trong hình học hai chiều hoặc ba chiều." Sai. Trực giao định nghĩa hòan toàn tự nhiên trong không gian hàm thông qua tích phân.
 - "Hai hàm khác hẳn nhau thì không thể trực giao." Sai. $$ \sin x $$ và $$ \cos x $$ trên $$ [0,2\pi] $$ là ví dụ kinh điển của hai hàm khác nhau nhưng trực giao.
 - "Bất đẳng thức Cauchy–Schwarz chỉ là một ước lượng kỹ thuật phụ." Sai. Đây là bất đẳng thức chính bảo đảm định nghĩa góc hợp lệ, đồng thời là nền tảng cho phép chiếu và các ước lượng năng lượng.
 
@@ -177,7 +177,7 @@ Phép chiếu này cho xấp xỉ tốt nhất của $$ u $$ theo phương $$ v 
 ## Câu hỏi khái niệm
 
 1. Vì sao cấu trúc tích vô hướng cung cấp nhiều thông tin hình học hơn so với cấu trúc chuẩn?
-2. Vì sao khái niệm trực giao của hai hàm số vẫn hoàn toàn tự nhiên dù ta không thể vẽ trực tiếp góc giữa chúng như trong mặt phẳng?
+2. Vì sao khái niệm trực giao của hai hàm số vẫn hòan toàn tự nhiên dù ta không thể vẽ trực tiếp góc giữa chúng như trong mặt phẳng?
 3. Bất đẳng thức Cauchy–Schwarz đóng vai trò gì trong việc xây dựng hình học của không gian tích vô hướng?
 
 ## Bài toán ứng dụng
@@ -204,7 +204,7 @@ Phép chiếu này cho xấp xỉ tốt nhất của $$ u $$ theo phương $$ v 
 
 ### Hỗ trợ sinh viên gặp khó khăn
 
-- Bắt đầu hoàn toàn từ tích vô hướng Euclid (dot product) trong $$ \mathbb{R}^2 $$.
+- Bắt đầu hòan toàn từ tích vô hướng Euclid (dot product) trong $$ \mathbb{R}^2 $$.
 - Minh họa kỹ góc và phép chiếu trên hình vẽ trước khi chuyển sang không gian hàm.
 - Luyện tập trên các cặp hàm sin–cos đơn giản trên những khoảng quen thuộc.
 

@@ -43,7 +43,7 @@ Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Trong một BVP thông thường, phương trình và điều kiện biên được cho trước để tìm nghiệm. Khi phương trình thuần nhất chứa một tham số chưa biết $$ \lambda $$, bài toán chuyển thành câu hỏi mới: với những giá trị nào của $$ \lambda $$ thì bài toán tồn tại nghiệm không tầm thường thỏa mãn điều kiện biên? Đó là **bài toán trị riêng**.
 
-Cấu trúc này hoàn toàn song song với đại số tuyến tính: thay vì tìm $$ \lambda $$ để phương trình ma trận $$ A\mathbf{v}=\lambda \mathbf{v} $$ có vector riêng khác 0, ở đây ta tìm các giá trị $$ \lambda $$ để toán tử vi phân có nghiệm khác không thỏa điều kiện biên. Các nghiệm đó là **hàm riêng**, và trong vật lý chúng tương ứng với các chế độ dao động tự nhiên hoặc trạng thái dừng.
+Cấu trúc này hòan toàn song song với đại số tuyến tính: thay vì tìm $$ \lambda $$ để phương trình ma trận $$ A\mathbf{v}=\lambda \mathbf{v} $$ có vector riêng khác 0, ở đây ta tìm các giá trị $$ \lambda $$ để toán tử vi phân có nghiệm khác không thỏa điều kiện biên. Các nghiệm đó là **hàm riêng**, và trong vật lý chúng tương ứng với các chế độ dao động tự nhiên hoặc trạng thái dừng.
 
 ### Giải thích: Giải đầy đủ 3 trường hợp dấu của $$\lambda$$ cho $$y'' + \lambda y = 0,\; y(0) = 0,\; y'(L) = 0$$ (biên hỗn hợp Dirichlet–Neumann)
 
@@ -170,7 +170,7 @@ Trong mô hình dây đàn, tần số dao động theo thời gian tỷ lệ th
 ## Bài toán ứng dụng
 
 1. Với một dây đàn chiều dài $$ L $$ cố định hai đầu, hãy giải thích vì sao dây chỉ dao động tự nhiên ở một dãy tần số rời rạc.
-2. Với một thanh cách nhiệt hoàn toàn ở hai đầu, hãy giải thích ý nghĩa vật lý của chế độ nhiệt hằng tương ứng với trị riêng $$ \lambda_0=0 $$.
+2. Với một thanh cách nhiệt hòan toàn ở hai đầu, hãy giải thích ý nghĩa vật lý của chế độ nhiệt hằng tương ứng với trị riêng $$ \lambda_0=0 $$.
 3. Trong cơ học lượng tử, vì sao ràng buộc biên trên miền hữu hạn thường dẫn đến phổ năng lượng rời rạc thay vì liên tục?
 
 ## Chiến lược giảng dạy tương tác
