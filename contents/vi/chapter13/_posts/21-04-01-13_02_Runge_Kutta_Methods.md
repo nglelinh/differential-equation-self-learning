@@ -241,7 +241,7 @@ Trên khoảng thời gian ngắn đến trung hạn, RK4 cho quỹ đạo chín
 
 ### 2. Động học dịch bệnh và sinh học quần thể
 
-Các mô hình như SIR hay logistic mở rộng thường cần chạy nhanh nhiều kịch bản tham số. Khi mỗi lần đánh giá $$ f $$ không quá tốn kém, RK4 giảm mạnh sai số với bước thời gian vừa phải; giới hạn chỉ xuất hiện khi hệ có tính cứng hoặc nhiều thang thời gian chênh lệch lớn.
+Các mô hình như SIR hay logistic mở rộng thường cần chạy nhanh nhiều trường hợp tham số. Khi mỗi lần đánh giá $$ f $$ không quá tốn kém, RK4 giảm mạnh sai số với bước thời gian vừa phải; giới hạn chỉ xuất hiện khi hệ có tính cứng hoặc nhiều thang thời gian chênh lệch lớn.
 
 ### 3. Điều khiển robot và mô phỏng thời gian thực
 

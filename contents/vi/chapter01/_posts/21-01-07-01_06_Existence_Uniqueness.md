@@ -213,7 +213,7 @@ $$
 - Diễn giải: Không có tính duy nhất, mô hình mất khả năng dự báo xác định.
 
 #### Động học hóa học khi khởi động phản ứng
-- Bài toán: Xác định xem từ nồng độ ban đầu cho trước, phản ứng có diễn biến theo một kịch bản duy nhất hay không.
+- Bài toán: Xác định xem từ nồng độ ban đầu cho trước, phản ứng có diễn biến theo một trường hợp duy nhất hay không.
 - Mô hình:
 
 $$

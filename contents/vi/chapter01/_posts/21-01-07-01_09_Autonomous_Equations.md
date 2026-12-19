@@ -48,7 +48,7 @@ Phương trình tự trị là điểm khởi đầu lý tưởng cho tư duy n�
 
 Video dài khoảng 18 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần mức đánh bắt h để thấy hai điểm cân bằng tiến lại gần, chạm nhau tại h = 4 và biến mất.
 
-Xét hai kịch bản khai thác $$h = 3$$ và $$h = 4$$:
+Xét hai trường hợp khai thác $$h = 3$$ và $$h = 4$$:
 1. **Khi $$h = 3$$**: $$f(y) = -y^2 + 4y - 3 = -(y - 1)(y - 3) = 0$$ có 2 điểm cân bằng $$y_1 = 1$$ và $$y_2 = 3$$.
    - Tính $$f'(y) = -2y + 4$$:
      - Tại $$y_1 = 1$$: $$f'(1) = +2 > 0 \implies$$ **không ổn định (điểm đẩy / ngưỡng quan trọng)**.

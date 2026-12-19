@@ -12,7 +12,7 @@ lesson_type: required
 
 Khi hai loài sinh vật (hoặc hai doanh nghiệp công nghệ trên cùng một thị trường) cùng tranh giành một nguồn tài nguyên hữu hạn, liệu chúng có thể **cùng tồn tại hòa bình** hay một loài sẽ **đẩy loài kia đến tuyệt chủng**? Hệ phương trình cạnh tranh Lotka–Volterra trả lời câu hỏi này bằng một bất đẳng thức cực kỳ rõ nét: **Nguyên lý Loại trừ Cạnh tranh (Gause's Principle)**.
 
-## Kiến thức cần nhớ: Bốn kịch bản của Hệ Cạnh tranh Hai Loài
+## Kiến thức cần nhớ: Bốn trường hợp của Hệ Cạnh tranh Hai Loài
 
 1. **Cạnh tranh nội loài vs. Cạnh tranh liên loài**:
    Trong $$\dot{x} = r_1 x\left(1 - \frac{x + a_{12} y}{K_1}\right)$$ và $$\dot{y} = r_2 y\left(1 - \frac{y + a_{21} x}{K_2}\right)$$, $$K_1, K_2$$ là sức chứa môi trường còn $$a_{12}, a_{21}$$ đo cường độ loài này kìm hãm loài kia.
@@ -43,7 +43,7 @@ Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 Không phải mọi tương tác sinh thái đều thuộc dạng săn mồi – con mồi. Trong nhiều trường hợp, hai loài không tiêu thụ nhau nhưng cùng khai thác một nguồn tài nguyên hữu hạn. Khi đó, tốc độ tăng trưởng của mỗi loài vừa bị giới hạn bởi mật độ của chính nó, vừa bị kìm hãm bởi sự hiện diện của loài kia. Câu hỏi động lực học đặt ra là: hai loài có thể cùng tồn tại lâu dài hay một loài sẽ chiếm ưu thế và đẩy loài còn lại đến tuyệt chủng?
 
-Mô hình cạnh tranh hai loài cho thấy chỉ với một số ít tham số định lượng, hệ đã có thể dẫn đến nhiều kịch bản sinh thái khác nhau. Qua đó, sinh viên thấy rằng "ổn định sinh thái" không phải khái niệm cảm tính mà là hệ quả trực tiếp của cấu trúc các hệ số tương tác.
+Mô hình cạnh tranh hai loài cho thấy chỉ với một số ít tham số định lượng, hệ đã có thể dẫn đến nhiều trường hợp sinh thái khác nhau. Qua đó, sinh viên thấy rằng "ổn định sinh thái" không phải khái niệm cảm tính mà là hệ quả trực tiếp của cấu trúc các hệ số tương tác.
 
 ### Giải thích: Xác định số phận hai loài bằng tay qua giao điểm Nullclines
 
@@ -86,7 +86,7 @@ Trong đó $$ K_1,K_2 $$ là sức chứa môi trường riêng của từng lo�
 - "Cạnh tranh luôn dẫn đến việc một loài tuyệt chủng." Không đúng. Hai loài vẫn có thể cùng tồn tại ổn định nếu cạnh tranh chéo đủ yếu.
 - "Chỉ cần so sánh tốc độ tăng trưởng nội tại $$ r_1,r_2 $$ là biết loài nào thắng." Sai. Sức chứa môi trường và các hệ số cạnh tranh chéo mới là yếu tố quyết định kết cục dài hạn.
 - "Hễ có điểm cân bằng nội thì hệ chắc chắn hội tụ về đó." Không đúng; cần kiểm tra tính ổn định của điểm cân bằng đó.
-- "Mô hình cạnh tranh chỉ là phương trình logistic viết dài hơn." Sai. Chính các số hạng tương tác chéo tạo ra những kịch bản động lực học mới.
+- "Mô hình cạnh tranh chỉ là phương trình logistic viết dài hơn." Sai. Chính các số hạng tương tác chéo tạo ra những trường hợp động lực học mới.
 
 ## Tiến trình học tập đề xuất
 
@@ -104,7 +104,7 @@ Phân loại các cấu hình cắt nhau hoặc không cắt nhau để đọc k
 
 ### Bước 4: Diễn giải ý nghĩa sinh học
 
-Chuyển kết quả từ hình học mặt phẳng pha sang kịch bản cùng tồn tại hoặc loại trừ cạnh tranh.
+Chuyển kết quả từ hình học mặt phẳng pha sang trường hợp cùng tồn tại hoặc loại trừ cạnh tranh.
 
 ### Các điểm kiểm tra
 
@@ -128,7 +128,7 @@ $$ x+\alpha_{12}y=K_1. $$
 
 ### Ví dụ 2: Cạnh tranh yếu và cùng tồn tại ổn định
 
-Khi hai đường nullcline cắt nhau trong góc phần tư thứ nhất sao cho mọi quỹ đạo lân cận đều hướng về giao điểm đó, hệ đạt trạng thái cùng tồn tại ổn định. Đây là kịch bản cả hai loài cùng duy trì mật độ dương lâu dài.
+Khi hai đường nullcline cắt nhau trong góc phần tư thứ nhất sao cho mọi quỹ đạo lân cận đều hướng về giao điểm đó, hệ đạt trạng thái cùng tồn tại ổn định. Đây là trường hợp cả hai loài cùng duy trì mật độ dương lâu dài.
 
 ### Ví dụ 3: Cạnh tranh mạnh và loại trừ cạnh tranh
 
@@ -165,7 +165,7 @@ Nên lập bảng hai cột phân tách rõ phần "tự hạn chế" và phần
 
 ### Thử thách cho sinh viên khá giỏi
 
-Có thể yêu cầu sinh viên xét tính ổn định của điểm cân bằng nội bằng ma trận Jacobian, hoặc khảo sát sự chuyển đổi kịch bản khi tham số cạnh tranh vượt qua ngưỡng tới hạn.
+Có thể yêu cầu sinh viên xét tính ổn định của điểm cân bằng nội bằng ma trận Jacobian, hoặc khảo sát sự chuyển đổi trường hợp khi tham số cạnh tranh vượt qua ngưỡng tới hạn.
 
 ## Tóm tắt dễ nhớ
 

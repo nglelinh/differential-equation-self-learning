@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Hàm số nào có đạo hàm tỷ lệ với chính nó? Chỉ có hàm mũ $$e^{rt}$$! Chính phép thử giản dị ấy của Euler đã biến phương trình vi phân cấp hai hệ số hằng $$ay'' + by' + cy = 0$$ thành một phương trình bậc hai quen thuộc từ trung học $$ar^2 + br + c = 0$$. Khi biệt thức $$\Delta \ge 0$$, bài học này giải mã trọn vẹn hai kịch bản nghiệm thực phân biệt và nghiệm thực kép—từ mạch tiêu tán năng lượng đến bộ giảm xóc tắt dần tới hạn.
+Hàm số nào có đạo hàm tỷ lệ với chính nó? Chỉ có hàm mũ $$e^{rt}$$! Chính phép thử giản dị ấy của Euler đã biến phương trình vi phân cấp hai hệ số hằng $$ay'' + by' + cy = 0$$ thành một phương trình bậc hai quen thuộc từ trung học $$ar^2 + br + c = 0$$. Khi biệt thức $$\Delta \ge 0$$, bài học này giải mã trọn vẹn hai trường hợp nghiệm thực phân biệt và nghiệm thực kép—từ mạch tiêu tán năng lượng đến bộ giảm xóc tắt dần tới hạn.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Hệ số Hằng Nghiệm Thực
 
