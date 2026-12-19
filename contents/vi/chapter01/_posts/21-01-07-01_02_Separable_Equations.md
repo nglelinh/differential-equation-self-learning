@@ -43,7 +43,7 @@ Nhiều mô hình cơ bản trong khoa học có tốc độ biến thiên bằn
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0102-separable-blowup.mp4"></video>
 
-Video dài khoảng 21 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu nghiệm mượt trên ℝ ($y(0)=1/2$), nghiệm bùng nổ tại $x = \pm 1$ ($y(0)=-1$, tức $y=1/(x^2-1)$) và nghiệm cân bằng $y \equiv 0$. Lời giải bên dưới xét thêm trường hợp $y(0) = -1/2$ để minh họa hiện tượng bùng nổ tương tự tại $x = \pm\sqrt{2}$.
+Video dài khoảng 21 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu nghiệm mượt trên ℝ ($$y(0)=1/2$$), nghiệm bùng nổ tại $$x = \pm 1$$ ($$y(0)=-1$$, tức $$y=1/(x^2-1)$$) và nghiệm cân bằng $$y \equiv 0$$. Lời giải bên dưới xét thêm trường hợp $$y(0) = -1/2$$ để minh họa hiện tượng bùng nổ tương tự tại $$x = \pm\sqrt{2}$$.
 
 1. **Kiểm tra nghiệm cân bằng**: $$h(y) = y^2 = 0 \implies y \equiv 0$$ là nghiệm hằng (nhưng không thỏa $$y(0) = 1/2$$).
 2. **Tách biến và tích phân** (với $$y \ne 0$$):
