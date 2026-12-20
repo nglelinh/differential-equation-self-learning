@@ -69,6 +69,3 @@ $$ e^{At} = \sum_{k=0}^{\infty} \frac{(At)^k}{k!} $$
 - Boyce & DiPrima, Chapter 7 (Appendix)
 - Arnold, Chapters 1-2
 
----
-
-*This is a placeholder lesson. Full content to be developed.*

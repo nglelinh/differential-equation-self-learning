@@ -82,6 +82,8 @@ exclude:
   - CONTRIBUTING.md
   - DEPLOYMENT.md
   - CODEBASE_ANALYSIS_2026.md
+  - LESSON_REVIEW.md
+  - COURSE_STRUCTURE.md
 
 include:
   - _routes.json

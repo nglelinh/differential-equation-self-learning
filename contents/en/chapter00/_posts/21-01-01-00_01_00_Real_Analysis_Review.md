@@ -64,6 +64,3 @@ This lesson reviews essential concepts from real analysis that form the foundati
 - Boyce & DiPrima, Appendix A
 - Brezis, Chapter 1
 
----
-
-*This is a placeholder lesson. Full content to be developed.*
