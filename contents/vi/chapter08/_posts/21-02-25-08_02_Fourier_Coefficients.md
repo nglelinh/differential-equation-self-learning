@@ -41,6 +41,12 @@ Sinh viên cần nắm vững khái niệm chuỗi Fourier cơ bản, tích phâ
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): nhân sin(mx)·sin(nx) rồi tích phân để lọc đúng tần số n.
 
+### Video giải thích có thuyết minh tiếng Việt: Chiếu Hàm Lên Từng Tần Số Để Tìm $$a_k, b_k, a_0$$
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0802-fourier-projection-vi.mp4"></video>
+
+Video dài khoảng 59 giây (lồng tiếng Việt bằng VieNeu-TTS, phỏng theo bài giảng 8.1 của GS Gilbert Strang): quét sóng dò $$\cos(kx)$$ để lọc từng tần số tìm $$a_k, b_k$$, ý nghĩa trung bình của $$a_0$$ và dạng phức $$c_k$$.
+
 Việc viết chuỗi Fourier sẽ không mang lại nhiều giá trị thực hành nếu ta không có cách xác định các hệ số. Điểm thuận lợi là ta không cần phải đoán: tương tự như trong đại số tuyến tính, khi có một cơ sở trực giao, các tọa độ của một vector được tách ra gọn gàng nhờ tích vô hướng. Các hệ số Fourier xuất hiện theo đúng nguyên lý đó.
 
 Khi nắm chắc cơ chế này, sinh viên sẽ không phải học thuộc lòng các công thức tích phân một cách máy móc, mà hiểu chúng là hệ quả trực tiếp của tính trực giao. Nhờ vậy, các bài toán Fourier tiếp theo sẽ trở nên dễ tiếp cận hơn nhiều.

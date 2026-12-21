@@ -42,6 +42,12 @@ Sinh viên cần nắm vững tích phân xác định, các tính chất cơ b�
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp các sóng sin cơ bản dựng nên sóng răng cưa tuần hòan.
 
+### Video giải thích có thuyết minh tiếng Việt: Trực Giao Của Sin & Cos Qua Tích Vô Hướng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0801-fourier-orthogonality-vi.mp4"></video>
+
+Video dài khoảng 67 giây (lồng tiếng Việt bằng VieNeu-TTS, phỏng theo bài giảng 8.1 của GS Gilbert Strang): trực quan hóa tích vô hướng hàm số, quét tích phân $$\cos(7x)\cos(12x)$$ triệt tiêu về $$0$$ và đối chiếu với $$\cos^2(7x)$$ cộng dồn lên $$\pi$$.
+
 Một tín hiệu âm thanh, một dao động cơ học hay một nhiệt độ biên biến thiên tuần hòan theo thời gian thường có dạng phức tạp nếu chỉ quan sát trực tiếp trong miền không gian hoặc thời gian. Tuy nhiên, nhiều tín hiệu như vậy có thể được phân tách thành tổng của những dao động điều hòa đơn giản hơn. Chuỗi Fourier là công cụ giúp thực hiện phép phân tách này một cách có hệ thống.
 
 Đây là một trong những ý tưởng trọng tâm của toàn bộ học phần. Chuỗi Fourier không chỉ giải thích cách phân tích tín hiệu theo tần số mà còn chuẩn bị trực tiếp cho phương pháp tách biến khi giải phương trình đạo hàm riêng (PDE). Nói ngắn gọn, khai triển Fourier chuyển một hàm có hình dạng phức tạp thành tổ hợp của các mode cơ bản dễ phân tích hơn.

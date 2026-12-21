@@ -37,6 +37,12 @@ That single audacious idea revolutionized mathematics, forced nineteenth-century
    $$ \int_{-\pi}^{\pi} \sin^2(3x)\,dx = \frac{1}{2}\int_{-\pi}^{\pi} \bigl[1 - \cos(6x)\bigr]\,dx = \frac{1}{2}\left[x - \frac{\sin(6x)}{6}\right]_{-\pi}^{\pi} = \frac{1}{2}(2\pi) = \pi. $$
    Notice this equals $$ L = \pi $$, independent of the harmonic index $$ n = 3 $$—that uniform normalization is what makes the Euler–Fourier formulas so clean!
 
+### Narrated Explainer Reel (Vietnamese): Orthogonality of Sine & Cosine via Inner Product
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0801-fourier-orthogonality-vi.mp4"></video>
+
+67-second narrated reel (Vietnamese audio, adapted from Prof. Gilbert Strang's Lecture 8.1): from perpendicular vectors to the function inner product, sweeping $$\cos(7x)\cos(12x)$$ to $$0$$ versus $$\cos^2(7x)$$ accumulating to $$\pi$$.
+
 ## Learning Objectives
 
 This lesson introduces Fourier series as the central method for representing periodic functions by trigonometric modes. Students should understand why periodic structure naturally leads to sine and cosine bases, how orthogonality makes the expansion possible, and why Fourier series become one of the main analytic tools for PDEs.

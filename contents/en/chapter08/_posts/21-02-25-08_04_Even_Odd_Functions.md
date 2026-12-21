@@ -35,6 +35,12 @@ Before you ever touch integration by parts on a Fourier coefficient, pause and l
    Because $$ |x| $$ is continuous everywhere (including $$ f(-\pi) = f(\pi) = \pi $$), convergence is uniform! Plugging in $$ x = 0 $$ gives:
    $$ 0 = \frac{\pi}{2} - \frac{4}{\pi}\sum_{k=0}^{\infty} \frac{1}{(2k+1)^2} \implies \sum_{k=0}^{\infty} \frac{1}{(2k+1)^2} = \frac{\pi^2}{8}. $$
 
+### Narrated Explainer Reel (Vietnamese): Dirac Delta $$\delta(x)$$ Contains All Frequencies Equally
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0803-fourier-dirac-delta-vi.mp4"></video>
+
+67-second narrated reel (Vietnamese audio, adapted from Prof. Gilbert Strang's Lecture 8.1): even symmetry kills every $$b_n$$, every cosine coefficient equals $$1/\pi$$, and the partial sums $$S_N(x)$$ interfere constructively at $$x = 0$$ into a towering spike.
+
 ## Learning Objectives
 
 This lesson shows how symmetry simplifies Fourier computation. Students should recognize even and odd functions, know why cosine series correspond to even symmetry and sine series to odd symmetry, and use symmetry to reduce coefficient calculations.

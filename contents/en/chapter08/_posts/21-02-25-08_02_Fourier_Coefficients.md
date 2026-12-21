@@ -41,6 +41,12 @@ Beyond mere formulas, the rate at which those coefficients $$ a_n, b_n $$ shrink
    $$ S_5\!\left(\frac{\pi}{2}\right) = 2\left(1 - \frac{1}{3} + \frac{1}{5}\right) = 2\left(\frac{13}{15}\right) = 1.7333 \quad \text{vs. exact } \frac{\pi}{2} \approx 1.5708. $$
    (And in the limit, $$ 2(1 - \frac{1}{3} + \frac{1}{5} - \cdots) = 2 \cdot \frac{\pi}{4} = \frac{\pi}{2} $$—recovering the famous Leibniz formula for $$ \pi $$!)
 
+### Narrated Explainer Reel (Vietnamese): Projecting onto Each Frequency for $$a_k, b_k, a_0$$
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0802-fourier-projection-vi.mp4"></video>
+
+59-second narrated reel (Vietnamese audio, adapted from Prof. Gilbert Strang's Lecture 8.1): sweeping a test probe $$\cos(kx)$$ to isolate $$a_k$$ and $$b_k$$, visualizing $$a_0$$ as the balance mean line, and unifying both in the complex form $$c_k$$.
+
 ## Learning Objectives
 
 This lesson explains how Fourier coefficients are computed and why orthogonality isolates each harmonic mode. Students should be able to derive coefficient formulas, interpret the coefficients as mode weights, and compute them for standard examples.

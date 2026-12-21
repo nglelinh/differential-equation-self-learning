@@ -44,6 +44,12 @@ Sinh viên cần nắm định nghĩa chuỗi Fourier và công thức tính h�
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hàm chẵn chỉ giữ cos(nx), hàm lẻ chỉ giữ sin(nx), giảm nửa phép tính.
 
+### Video giải thích có thuyết minh tiếng Việt: Hàm Xung Dirac $$\delta(x)$$ Chứa Mọi Tần Số Ngang Nhau
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0803-fourier-dirac-delta-vi.mp4"></video>
+
+Video dài khoảng 67 giây (lồng tiếng Việt bằng VieNeu-TTS, phỏng theo bài giảng 8.1 của GS Gilbert Strang): nhờ tính chẵn $$\delta(-x) = \delta(x)$$ nên mọi $$b_n = 0$$, mọi hệ số $$a_k = 1/\pi$$ bằng nhau, và tổng riêng $$S_N(x)$$ cộng hưởng dựng đứng thành mũi xung tại $$x = 0$$.
+
 Trong toán học và vật lý, tính đối xứng không chỉ mang ý nghĩa hình học mà còn giúp đơn giản hóa bài toán một cách đáng kể. Trong khai triển Fourier, tính chẵn lẻ có thể làm một nửa số hệ số bằng 0 ngay từ đầu. Điều này vừa tiết kiệm công sức tính tích phân vừa cho biết dữ liệu ban đầu tương thích với lớp mode nào.
 
 Trước khi tính bất kỳ tích phân hệ số nào, câu hỏi đầu tiên nên đặt ra là: hàm số đang xét là chẵn hay lẻ? Chỉ riêng nhận xét này thường đã giải quyết được một nửa khối lượng công việc.
