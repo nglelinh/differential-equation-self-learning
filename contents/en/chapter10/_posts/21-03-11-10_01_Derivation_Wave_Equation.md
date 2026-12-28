@@ -191,9 +191,9 @@ $$ u_{tt}=c^2u_{xx}, \qquad c=\sqrt{\frac{T}{\rho}}. $$
 
 ### Short video: Cauchy's Elasticity Equation — Bend It, and It Pulls Itself Back
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/cauchy-elasticity.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/cauchy-elasticity.mp4"></video>
 
-Simulation of about 3 seconds: a cantilever beam is bent, then oscillates and returns toward equilibrium, governed by the elasticity equation $$\rho \partial_t^2 \mathbf{u} = \nabla\cdot\boldsymbol{\sigma}$$, where $$\boldsymbol{\sigma}$$ is the stress tensor.
+Simulation of about 7 seconds: a cantilever beam is bent, then oscillates and returns toward equilibrium, governed by the elasticity equation $$\rho \partial_t^2 \mathbf{u} = \nabla\cdot\boldsymbol{\sigma}$$, where $$\boldsymbol{\sigma}$$ is the stress tensor.
 
 ### 2. Additional Intuition and Connections
 

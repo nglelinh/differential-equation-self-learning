@@ -43,9 +43,9 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ### Video ngắn: Phương Trình Phản Ứng–Khuếch Tán Fisher — Một Quần Thể Lan Rộng
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/fisher-reaction-diffusion.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/fisher-reaction-diffusion.mp4"></video>
 
-Mô phỏng khoảng 2 giây: các cụm quần thể vừa sinh trưởng theo số hạng logistic $$r u(1-u)$$ vừa khuếch tán, tạo thành mặt sóng lan truyền của phương trình Fisher–KPP $$u_t = D\nabla^2 u + r u(1-u)$$.
+Mô phỏng khoảng 7 giây: các cụm quần thể vừa sinh trưởng theo số hạng logistic $$r u(1-u)$$ vừa khuếch tán, tạo thành mặt sóng lan truyền của phương trình Fisher–KPP $$u_t = D\nabla^2 u + r u(1-u)$$.
 
 Tên gọi "phương trình nhiệt" dễ tạo cảm giác rằng mô hình này chỉ gắn với nhiệt độ. Trên thực tế, yếu tố chính nằm ở cơ chế toán học chung: một đại lượng được bảo toàn cục bộ và dịch chuyển từ nơi có mật độ cao sang nơi có mật độ thấp. Bất cứ khi nào cơ chế này xuất hiện, một phương trình dạng phương trình nhiệt thường hình thành.
 

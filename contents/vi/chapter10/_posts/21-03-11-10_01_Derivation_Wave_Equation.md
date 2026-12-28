@@ -196,9 +196,9 @@ $$ u_{tt}=c^2u_{xx}, \qquad c=\sqrt{\frac{T}{\rho}}. $$
 
 ### Video ngắn: Phương Trình Đàn Hồi Cauchy — Uốn Cong Rồi Tự Hồi Phục
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/cauchy-elasticity.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/cauchy-elasticity.mp4"></video>
 
-Mô phỏng khoảng 3 giây: một dầm công xôn bị uốn rồi dao động và hồi phục về vị trí cân bằng, theo phương trình đàn hồi $$\rho \partial_t^2 \mathbf{u} = \nabla\cdot\boldsymbol{\sigma}$$, trong đó $$\boldsymbol{\sigma}$$ là tenxơ ứng suất.
+Mô phỏng khoảng 7 giây: một dầm công xôn bị uốn rồi dao động và hồi phục về vị trí cân bằng, theo phương trình đàn hồi $$\rho \partial_t^2 \mathbf{u} = \nabla\cdot\boldsymbol{\sigma}$$, trong đó $$\boldsymbol{\sigma}$$ là tenxơ ứng suất.
 
 ### 2. Trực giác bổ sung và các kết nối
 

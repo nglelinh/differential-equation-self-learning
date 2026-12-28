@@ -39,9 +39,9 @@ Sinh viên nên nắm không gian Hilbert, bài toán trị riêng, toán tử t
 
 ### Video ngắn: Phương Trình Schrödinger — Hạt Là Sóng Và Lan Rộng
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-equation.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-equation.mp4"></video>
 
-Mô phỏng khoảng 3 giây: một gói sóng tự do tiến hóa theo $$i\hbar \partial_t \psi = -\tfrac{\hbar^2}{2m}\nabla^2 \psi$$; mật độ xác suất $$\vert\psi\vert^2$$ lan rộng dần theo thời gian.
+Mô phỏng khoảng 7 giây: một gói sóng tự do tiến hóa theo $$i\hbar \partial_t \psi = -\tfrac{\hbar^2}{2m}\nabla^2 \psi$$; mật độ xác suất $$\vert\psi\vert^2$$ lan rộng dần theo thời gian.
 
 
 ## Dẫn nhập

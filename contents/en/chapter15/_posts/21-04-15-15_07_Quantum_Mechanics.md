@@ -39,9 +39,9 @@ This lesson is not meant to teach the full physics course. Its purpose is to sho
 
 ### Short video: Schrödinger's Equation — A Particle Is a Wave, and It Spreads
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-equation.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-equation.mp4"></video>
 
-Simulation of about 3 seconds: a free wave packet evolves according to $$i\hbar \partial_t \psi = -\tfrac{\hbar^2}{2m}\nabla^2 \psi$$, and the probability density $$\vert\psi\vert^2$$ spreads over time.
+Simulation of about 7 seconds: a free wave packet evolves according to $$i\hbar \partial_t \psi = -\tfrac{\hbar^2}{2m}\nabla^2 \psi$$, and the probability density $$\vert\psi\vert^2$$ spreads over time.
 
 ## The Concept in Three Ways
 

@@ -54,9 +54,9 @@ By this stage in the chapter, students have learned the core mechanics of wave p
 
 ### Short video: Maxwell's Equations — A Shaking Charge Sheds Light
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/maxwell-equations.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/maxwell-equations.mp4"></video>
 
-Simulation of about 3 seconds: time-varying electric and magnetic fields induce each other and propagate outward as an electromagnetic wave, governed by $$\nabla \times \mathbf{E} = -\partial_t \mathbf{B}$$ and $$\nabla \times \mathbf{B} = \mu_0\varepsilon_0 \partial_t \mathbf{E}$$.
+Simulation of about 7 seconds: time-varying electric and magnetic fields induce each other and propagate outward as an electromagnetic wave, governed by $$\nabla \times \mathbf{E} = -\partial_t \mathbf{B}$$ and $$\nabla \times \mathbf{B} = \mu_0\varepsilon_0 \partial_t \mathbf{E}$$.
 
 ## Concept in Three Ways
 

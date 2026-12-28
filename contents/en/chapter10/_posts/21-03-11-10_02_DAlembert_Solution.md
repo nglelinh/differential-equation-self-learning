@@ -57,9 +57,9 @@ This formula immediately distinguishes wave propagation from diffusion. Instead 
 
 ### Short video: d'Alembert's Wave Equation — One Pluck, Two Waves
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/dalembert-wave.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/dalembert-wave.mp4"></video>
 
-Simulation of about 3 seconds: an initial pulse on the string splits into two waves traveling in opposite directions, the structure $$u(x,t) = \tfrac12 f(x-ct) + \tfrac12 f(x+ct)$$ of d'Alembert's solution.
+Simulation of about 7 seconds: an initial pulse on the string splits into two waves traveling in opposite directions, the structure $$u(x,t) = \tfrac12 f(x-ct) + \tfrac12 f(x+ct)$$ of d'Alembert's solution.
 
 ## Concept in Three Ways
 

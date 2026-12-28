@@ -43,9 +43,9 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ### Video ngắn: Hệ Navier–Stokes — Vì Sao Không Khí Cuộn Xoáy Sau Cánh
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/navier-stokes.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/navier-stokes.mp4"></video>
 
-Mô phỏng khoảng 3 giây: dòng chảy nhớt qua một cánh tạo các xoáy phía sau, theo $$\partial_t \mathbf{u} + (\mathbf{u}\cdot\nabla)\mathbf{u} = -\tfrac{1}{\rho}\nabla p + \nu \nabla^2 \mathbf{u}$$. Mô hình dòng chảy thế trong bài này bỏ qua độ nhớt và chuyển động xoáy, nên không mô tả được hiện tượng này.
+Mô phỏng khoảng 7 giây: dòng chảy nhớt qua một cánh tạo các xoáy phía sau, theo $$\partial_t \mathbf{u} + (\mathbf{u}\cdot\nabla)\mathbf{u} = -\tfrac{1}{\rho}\nabla p + \nu \nabla^2 \mathbf{u}$$. Mô hình dòng chảy thế trong bài này bỏ qua độ nhớt và chuyển động xoáy, nên không mô tả được hiện tượng này.
 
 Trong dòng chảy chất lỏng thực, độ nhớt, chuyển động xoáy và lớp biên khiến bài toán trở nên phức tạp. Tuy nhiên, nếu xét mô hình lý tưởng gồm chất lỏng không nén được và không xoáy, trường vận tốc có thể biểu diễn qua một thế vận tốc điều hòa — đưa bài toán quay về phương trình Laplace.
 

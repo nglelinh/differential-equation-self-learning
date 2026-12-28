@@ -44,15 +44,15 @@ Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 
 ### Video ngắn: Bảy Phương Trình Đạo Hàm Riêng Nổi Tiếng
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/pde-seven-overview.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/pde-seven-overview.mp4"></video>
 
-Đoạn tổng quan dài khoảng 28 giây: bảy phương trình đạo hàm riêng — nhiệt Fourier, sóng d'Alembert, Maxwell, Schrödinger, Navier–Stokes, đàn hồi Cauchy và phản ứng–khuếch tán Fisher — được mô phỏng liên tiếp, mỗi phương trình kèm một đoạn mô phỏng riêng trong các bài học tương ứng.
+Đoạn tổng quan dài khoảng 24 giây: bảy phương trình đạo hàm riêng — nhiệt Fourier, sóng d'Alembert, Maxwell, Schrödinger, Navier–Stokes, đàn hồi Cauchy và phản ứng–khuếch tán Fisher — được mô phỏng liên tiếp, mỗi phương trình kèm một đoạn mô phỏng riêng trong các bài học tương ứng.
 
 ### Video ngắn: Phương Trình Nhiệt Fourier — Nhiệt Luôn Lan Tỏa
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/fourier-heat.mp4"></video>
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#F7F4EC;" src="{{ site.baseurl }}/public/videos/reels/fourier-heat.mp4"></video>
 
-Mô phỏng khoảng 2 giây: các vùng nhiệt độ cao lan rộng và san bằng dần theo phương trình $$u_t = \alpha \nabla^2 u$$.
+Mô phỏng khoảng 7 giây: các vùng nhiệt độ cao lan rộng và san bằng dần theo phương trình $$u_t = \alpha \nabla^2 u$$.
 
 Trong nhiều tài liệu, phương trình nhiệt thường được viết ngay dưới dạng $$ u_t=\alpha^2u_{xx} $$ hoặc $$ u_t=\alpha^2\Delta u $$ rồi chuyển thẳng sang phần tìm nghiệm. Nếu tiếp cận theo cách đó, người học dễ nhớ công thức mà không hiểu vì sao đạo hàm bậc nhất theo thời gian lại liên hệ với đạo hàm bậc hai theo không gian. Bài học này làm rõ mối liên hệ đó.
 
