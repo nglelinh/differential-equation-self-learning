@@ -2,93 +2,70 @@
 layout: default
 ---
 
-{% assign seo_bc_lang = page.lang | default: site.default_lang | default: 'vi' %}
-<nav class="seo-breadcrumb" aria-label="Breadcrumb">
-  <a href="{{ '/' | relative_url }}">{% if seo_bc_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
-  <span aria-hidden="true">/</span>
-  <span>{{ page.title }}</span>
-</nav>
-<h1>{{page.chapter}}. {{page.title}}</h1>
-
-{% assign full_name = page.chapter | prepend: "chapter" %}
+{% comment %}
+  Chapter landing page (contents/{lang}/chapterXX/index.html) or a plain page.
+  Front matter: title, chapter ("XX"), lang. Optional: subtitle, summary,
+  posts_category (list posts of another category, e.g. "reference"; chapter "26" defaults to reference).
+  The page body (if any) is shown under the header; the lesson list is generated
+  from posts in the same language and chapter, sorted by `order`.
+{% endcomment %}
 {% assign current_lang = page.lang | default: site.default_lang %}
-{% assign empty_list = "" | split: "" %}
-{% assign all_posts = site.categories[full_name] | default: empty_list %}
-{% assign all_posts = all_posts | sort: "order" %}
-{% assign post_list = all_posts | where: "lang", current_lang %}
 
-{% if page.chapter == "26" %}
-  {% assign full_name = "reference" %}
-  {% assign all_posts = site.categories[full_name] | default: empty_list %}
-  {% assign all_posts = all_posts | sort: "order" %}
-  {% assign post_list = all_posts | where: "lang", current_lang %}
-{% endif %}
-
-{% if page.chapter == "26" %}
-  {% assign first_post = post_list | first %}
-  {{ first_post.content }}
-
-  {% assign post_list = post_list | shift %}
-
-  <ul style="list-style: none;">
-  {% for post in post_list %}
-    {% assign title_parts = post.title | split: " " %}
-    {% assign subchapter = title_parts | first %}
-    {% assign subchapter_level = subchapter | split: "-" %}
-    {% if subchapter_level.size < 3 %}
-      <li style="text-align:left; vertical-align: middle; margin-left: -2em; margin-top: 5px;">
-        <a href="{{ post.url | absolute_url }}">{{ post.title }}</a>
-      </li>
-    {% endif %}
-    {% if subchapter_level.size >= 3 %}
-      <li style="text-align:left; vertical-align: middle; margin-left: 0em;">
-        <a href="{{ post.url | absolute_url }}">{{ post.title }}</a>
-      </li>
-    {% endif %}
+{% if page.chapter %}
+  {% assign chapter_num = page.chapter | plus: 0 %}
+  {% assign chapter_key = chapter_num | append: "" %}
+  {% if page.posts_category %}
+    {% assign cat_name = page.posts_category %}
+  {% elsif page.chapter == "26" %}
+    {% assign cat_name = "reference" %}{% comment %} legacy: chapter 26 = reference/_posts {% endcomment %}
+  {% else %}
+    {% assign cat_name = page.chapter | prepend: "chapter" %}
+  {% endif %}
+  {% assign chapter_posts = "" | split: "" %}
+  {% for p in site.categories[cat_name] %}
+    {% if p.lang == current_lang or p.lang == nil %}{% assign chapter_posts = chapter_posts | push: p %}{% endif %}
   {% endfor %}
-  </ul>
+  {% assign chapter_posts = chapter_posts | sort: "date" | sort: "order" %}
+
+<article class="textbook-chapter-page">
+  <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">{% if current_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title }}</span>
+  </nav>
+  <header class="textbook-chapter-header">
+    {% unless cat_name == "reference" %}<p class="textbook-chapter-label">{% t chapter_label %} {{ chapter_num }}</p>{% endunless %}
+    <h1 class="textbook-chapter-title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="textbook-chapter-subtitle">{{ page.subtitle }}</p>{% endif %}
+  </header>
+
+  {% if page.summary %}
+  <div class="textbook-chapter-overview">{{ page.summary | markdownify }}</div>
+  {% endif %}
+
+  {{ content }}
+
+  {% if chapter_posts.size > 0 %}
+  <section class="textbook-toc">
+    <h2 class="textbook-toc-heading">{% t chapter_contents %}</h2>
+    <ol class="textbook-toc-list">
+      {% for post in chapter_posts %}
+      <li class="textbook-toc-item">
+        <span class="textbook-toc-number">{{ chapter_num }}.{{ post.order }}</span>
+        <div class="textbook-toc-body">
+          <a class="textbook-toc-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% else %}
+  {% endif %}
+</article>
+
 {% else %}
-  {% assign first_post = post_list | first %}
-  {% assign last_post = post_list | last %}
-  {% assign chapter_intro = content | strip %}
-  {% assign has_custom_intro = false %}
-  {% if page.custom_intro == true and chapter_intro != "" %}
-    {% assign has_custom_intro = true %}
-  {% endif %}
-
-  <div style="margin: 1.25rem 0; padding: 1rem 1.25rem; background-color: #f8f9fa; border-left: 4px solid #268bd2;">
-    {% if has_custom_intro %}
-      {{ content }}
-    {% else %}
-      {% if current_lang == "vi" %}
-        <p><strong>Tổng quan chương.</strong> Đây là bài giới thiệu ngắn cho chương {{ page.chapter }}. Chương này tập trung vào {{ page.title }} và hiện có {{ post_list.size }} bài học theo lộ trình từ nền tảng đến ứng dụng.</p>
-      {% else %}
-        <p><strong>Chapter overview.</strong> This is a short introduction to Chapter {{ page.chapter }}. The chapter focuses on {{ page.title }} and currently contains {{ post_list.size }} lessons arranged from foundations to applications.</p>
-      {% endif %}
-    {% endif %}
-
-    {% if first_post and last_post %}
-      {% if current_lang == "vi" %}
-        <p>Bạn có thể bắt đầu từ <a href="{{ first_post.url | absolute_url }}">{{ first_post.title }}</a> và học tuần tự đến <a href="{{ last_post.url | absolute_url }}">{{ last_post.title }}</a>.</p>
-      {% else %}
-        <p>You can start with <a href="{{ first_post.url | absolute_url }}">{{ first_post.title }}</a> and continue in order through <a href="{{ last_post.url | absolute_url }}">{{ last_post.title }}</a>.</p>
-      {% endif %}
-    {% endif %}
-  </div>
-
-  {% assign trimmed_content = content | strip %}
-  {% if trimmed_content != "" %}
-    <div class="chapter-page-content" style="margin: 1.25rem 0;">
-      {{ content }}
-    </div>
-  {% endif %}
-
-  <h2>{% if current_lang == "vi" %}Các Bài Trong Chương{% else %}Lessons in This Chapter{% endif %}</h2>
-  <ul style="list-style: none; padding-left: 0;">
-  {% for post in post_list %}
-    <li style="text-align:left; vertical-align: middle; margin-top: 8px;">
-      <a href="{{ post.url | absolute_url }}">{{ post.order }}. {{ post.title }}</a>
-    </li>
-  {% endfor %}
-  </ul>
+<div class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  {{ content }}
+</div>
 {% endif %}

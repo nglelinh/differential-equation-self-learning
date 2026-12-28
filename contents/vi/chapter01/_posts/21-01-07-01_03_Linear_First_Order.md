@@ -128,7 +128,7 @@ $$
 y(t)=e^{-t}.
 $$
 
-Ví dụ này cho thấy trong một số trường hợp, điều kiện đầu có thể làm triệt tiêu hòan toàn thành phần thuần nhất.
+Ví dụ này cho thấy trong một số trường hợp, điều kiện đầu có thể làm triệt tiêu hoàn toàn thành phần thuần nhất.
 
 ### Ví dụ 2: Hệ số biến thiên theo thời gian
 Giải phương trình

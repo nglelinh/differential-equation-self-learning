@@ -45,7 +45,7 @@ Một giọt mực nhỏ thả vào nước yên tĩnh có hệ số khuếch t�
 - Để mực tự khuếch tán qua khoảng cách $$1\text{ mm} = 10^{-3}\text{ m}$$: $$t_1 = \frac{x^2}{2\alpha} = \frac{10^{-6}}{2 \cdot 10^{-9}} = \mathbf{500\text{ giây}}$$ ($$\approx 8{,}3\text{ phút}$$).
 - Để mực tự khuếch tán qua khoảng cách gấp $$10\times$$ ($$1\text{ cm} = 10^{-2}\text{ m}$$): $$t_2 = \frac{10^{-4}}{2 \cdot 10^{-9}} = \mathbf{50.000\text{ giây}}$$ ($$\approx \mathbf{13{,}9\text{ giờ}}$$ — lâu gấp **$$100\times$$**!).
 
-Quy luật bình phương khoảng cách $$t \propto L^2$$ này giải thích vì sao tế bào sống chỉ có kích thước vài micromet (nơi khuếch tán diễn ra trong mili-giây), còn cơ thể người buộc phải tiến hóa hệ tuần hòan bơm máu!
+Quy luật bình phương khoảng cách $$t \propto L^2$$ này giải thích vì sao tế bào sống chỉ có kích thước vài micromet (nơi khuếch tán diễn ra trong mili-giây), còn cơ thể người buộc phải tiến hóa hệ tuần hoàn bơm máu!
 
 ## Mạch truyện lớn
 Lịch sử phương trình nhiệt khởi đầu từ nghiên cứu của Fourier vào đầu thế kỷ XIX. Xuất phát từ bài toán dẫn nhiệt trong vật rắn, ông phát triển chuỗi Fourier, phương pháp tách biến và một cách tiếp cận mới để giải PDE. Sự hòai nghi ban đầu của Biot, Laplace và Poisson có cơ sở rõ ràng: phương pháp của Fourier cho kết quả hiệu quả nhưng khi đó vẫn thiếu nền tảng hội tụ chặt chẽ.

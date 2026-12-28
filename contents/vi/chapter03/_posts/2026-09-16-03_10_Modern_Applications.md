@@ -10,12 +10,12 @@ categories:
 lesson_type: optional
 ---
 
-Trong khi Fourier Neural Operator (FNO) tỏa sáng với tín hiệu tuần hòan, phần lớn hệ thống kỹ thuật ngoài đời thực lại có **đáp ứng tắt dần, tín hiệu quá độ và lực gián đoạn**—những thứ mà biến đổi Fourier khó biểu diễn gọn. **Laplace Neural Operator (LNO)** cùng các mô hình không gian trạng thái sâu hiện đại (S4, Mamba) đã đưa mặt phẳng cực–không $$s$$ của thế kỷ XIX vào thẳng kiến trúc học sâu để học hàm truyền và giải PDE nhanh vượt trội!
+Trong khi Fourier Neural Operator (FNO) tỏa sáng với tín hiệu tuần hoàn, phần lớn hệ thống kỹ thuật ngoài đời thực lại có **đáp ứng tắt dần, tín hiệu quá độ và lực gián đoạn**—những thứ mà biến đổi Fourier khó biểu diễn gọn. **Laplace Neural Operator (LNO)** cùng các mô hình không gian trạng thái sâu hiện đại (S4, Mamba) đã đưa mặt phẳng cực–không $$s$$ của thế kỷ XIX vào thẳng kiến trúc học sâu để học hàm truyền và giải PDE nhanh vượt trội!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Biến đổi Laplace trong AI Khoa học
 
 1. **Laplace Neural Operator (LNO)**:
-   Phân tách nghiệm thành phần quá độ (tương ứng các cực hữu hạn $$s_k$$) và phần xác lập (tần số kích thích) ngay trong miền Laplace, khắc phục sai số biên của FNO trên tín hiệu không tuần hòan.
+   Phân tách nghiệm thành phần quá độ (tương ứng các cực hữu hạn $$s_k$$) và phần xác lập (tần số kích thích) ngay trong miền Laplace, khắc phục sai số biên của FNO trên tín hiệu không tuần hoàn.
 2. **Học Hàm truyền & Nhận dạng hệ thống (Neural Transfer Functions)**:
    Tham số hóa trực tiếp các cực $$p_k$$ (ràng buộc $$\operatorname{Re}(p_k) < 0$$ để **đảm bảo tuyệt đối tính ổn định**) và hệ số thặng dư $$r_k$$ từ dữ liệu cảm biến đầu vào–đầu ra.
 3. **Tích chập dài & Mô hình Không gian Trạng thái S4 / Mamba**:
@@ -35,7 +35,7 @@ Sinh viên cần nắm định nghĩa biến đổi Laplace, biến đổi của
 
 Biến đổi Laplace đưa bài toán giá trị đầu tuyến tính về đại số: đạo hàm trở thành phép nhân với $$s$$, tích chập trở thành phép nhân thông thường, và hàm truyền mã hóa toàn bộ ánh xạ vào–ra của hệ. Cấu trúc đại số gọn gàng này đặt ra một câu hỏi tự nhiên trong học máy khoa học: liệu một toán tử nơ-ron (neural operator) có nên hoạt động trực tiếp trong miền Laplace hay không?
 
-Cao, Goswami và Karniadakis đã đề xuất Laplace neural operator (LNO) năm 2023 ([arXiv:2303.10528](https://arxiv.org/abs/2303.10528)) và công bố phiên bản tạp chí trên *Nature Machine Intelligence* năm 2024 ([https://doi.org/10.1038/s42256-024-00844-4](https://doi.org/10.1038/s42256-024-00844-4)). LNO học các cực và thặng dư trong miền Laplace, nhờ đó một lớp duy nhất có thể biểu diễn cả đáp ứng quá độ lẫn đáp ứng xác lập, đồng thời xử lý tốt các đầu vào không tuần hòan — trường hợp mà Fourier neural operator thường gặp hạn chế. Về cấu trúc, đây chính là phiên bản học từ dữ liệu của phép khai triển phân thức hữu tỷ trong chương.
+Cao, Goswami và Karniadakis đã đề xuất Laplace neural operator (LNO) năm 2023 ([arXiv:2303.10528](https://arxiv.org/abs/2303.10528)) và công bố phiên bản tạp chí trên *Nature Machine Intelligence* năm 2024 ([https://doi.org/10.1038/s42256-024-00844-4](https://doi.org/10.1038/s42256-024-00844-4)). LNO học các cực và thặng dư trong miền Laplace, nhờ đó một lớp duy nhất có thể biểu diễn cả đáp ứng quá độ lẫn đáp ứng xác lập, đồng thời xử lý tốt các đầu vào không tuần hoàn — trường hợp mà Fourier neural operator thường gặp hạn chế. Về cấu trúc, đây chính là phiên bản học từ dữ liệu của phép khai triển phân thức hữu tỷ trong chương.
 
 Song song đó, Fourier neural operator (Li và cộng sự, ICLR 2021) cùng khung lý thuyết neural operator của Kovachki và cộng sự (*JMLR* 2023) đã chứng minh hiệu quả của các nhân tử phổ trong việc học ánh xạ giữa các không gian hàm. Miền Laplace là lựa chọn bổ sung tự nhiên cho các hệ động lực nhân quả, một phía theo thời gian — đúng bối cảnh mà Chương 03 sử dụng Laplace thay vì Fourier.
 
@@ -66,7 +66,7 @@ Theo định lý tích chập, phép nhân với $$G(s)$$ trong miền Laplace t
 
 ### Đầu vào gián đoạn và tác động xung
 
-Hàm bước đơn vị và hàm delta là lý do kinh điển khiến biến đổi Laplace được ưa chuộng, và chúng cũng là bài kiểm tra nhạy cho các mô hình học toán tử. Các mô hình Fourier trên đoạn hữu hạn tuần hòan hóa tín hiệu nên dễ biến bước nhảy thành dao động Gibbs; ngược lại, mô hình Laplace mang tính nhân quả một phía có thể giữ nguyên bước nhảy và mô tả đúng quá trình suy giảm qua các cực. Wang, Sankaran và Perdikaris (*CMAME*, 2024) cũng chỉ ra rằng trong mạng PINN, bỏ qua tính nhân quả theo thời gian gây khó khăn lớn khi huấn luyện — nhận xét này cũng có giá trị trực tiếp với học toán tử.
+Hàm bước đơn vị và hàm delta là lý do kinh điển khiến biến đổi Laplace được ưa chuộng, và chúng cũng là bài kiểm tra nhạy cho các mô hình học toán tử. Các mô hình Fourier trên đoạn hữu hạn tuần hoàn hóa tín hiệu nên dễ biến bước nhảy thành dao động Gibbs; ngược lại, mô hình Laplace mang tính nhân quả một phía có thể giữ nguyên bước nhảy và mô tả đúng quá trình suy giảm qua các cực. Wang, Sankaran và Perdikaris (*CMAME*, 2024) cũng chỉ ra rằng trong mạng PINN, bỏ qua tính nhân quả theo thời gian gây khó khăn lớn khi huấn luyện — nhận xét này cũng có giá trị trực tiếp với học toán tử.
 
 ### Từ một bài toán giá trị đầu đến cả họ bài toán tham số
 
@@ -75,7 +75,7 @@ Biến đổi Laplace cổ điển thường dùng để giải từng IVP riên
 ## Phương pháp và kỹ thuật
 
 - **PINN miền thời gian.** Xấp xỉ nghiệm $$y_\theta(t)$$ bằng mạng nơ-ron và phạt phần dư $$y'-f$$. Phù hợp với từng bài toán riêng lẻ nhưng kém hiệu quả khi cần suy luận trên họ lớn các đầu vào.
-- **Fourier neural operator.** Nhân với trọng số phức học được trong miền Fourier. Hoạt động tốt với các trường tuần hòan hoặc dừng thống kê, nhưng kém tự nhiên hơn với đáp ứng quá độ không tuần hòan.
+- **Fourier neural operator.** Nhân với trọng số phức học được trong miền Fourier. Hoạt động tốt với các trường tuần hoàn hoặc dừng thống kê, nhưng kém tự nhiên hơn với đáp ứng quá độ không tuần hoàn.
 - **Laplace neural operator.** Học trực tiếp biểu diễn cực–thặng dư trong miền Laplace. Phù hợp với bộ dao động tuyến tính và phi tuyến yếu, bài toán dầm và quá trình khuếch tán.
 
 Quy trình biến đổi ngược cổ điển vẫn hữu ích như một công cụ kiểm tra: nếu lớp LNO ước lượng được các cực $$\mu_n$$, ta có thể biến đổi ngược hàm hữu tỷ tương ứng bằng tay và so sánh đáp ứng xung lý thuyết với đầu ra của mạng trước một xung xấp xỉ delta.
@@ -88,7 +88,7 @@ Với phương trình $$y'+y=u(t)$$, hàm truyền là $$G(s)=1/(s+1)$$. Khi hu�
 
 ### Ví dụ 2: Vì sao lớp Fourier gặp khó khăn với hàm bước nhân quả
 
-Hàm bước $$u(t)=H(t)$$ không tuần hòan. Khi tuần hòan hóa trên đoạn $$[0,T]$$, một bước nhảy giả xuất hiện tại biên nối hai đầu đoạn, gây ra hiện tượng Gibbs trong phổ Fourier. Biểu diễn Laplace không tuần hòan hóa trục thời gian mà mã hóa trực tiếp bước nhảy qua thừa số $$1/s$$.
+Hàm bước $$u(t)=H(t)$$ không tuần hoàn. Khi tuần hoàn hóa trên đoạn $$[0,T]$$, một bước nhảy giả xuất hiện tại biên nối hai đầu đoạn, gây ra hiện tượng Gibbs trong phổ Fourier. Biểu diễn Laplace không tuần hoàn hóa trục thời gian mà mã hóa trực tiếp bước nhảy qua thừa số $$1/s$$.
 
 ### Ví dụ 3: Kiểm tra đáp ứng xung bằng Python
 

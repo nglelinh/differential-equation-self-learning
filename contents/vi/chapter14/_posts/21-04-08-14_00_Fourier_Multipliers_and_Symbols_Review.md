@@ -3,7 +3,7 @@ layout: post
 title: "Ôn Tập Nền Tảng: Bộ Nhân Fourier, Symbol, và Trực Giác Elliptic"
 chapter: '14'
 order: 0
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter14
@@ -136,7 +136,7 @@ $$ m(\xi)=\frac{1}{1+\lvert \xi\rvert^2}, $$
 
 thì $$ T $$ có tính chất của một toán tử nghịch đảo elliptic; còn nếu $$ m(\xi)=\lvert \xi\rvert^s $$, thì $$ T $$ đóng vai trò của một đạo hàm phân số.
 
-Những ví dụ này cho thấy nhu cầu xây dựng một lý thuyết rộng hơn là hòan toàn thực chất. Lớp toán tử nảy sinh tự nhiên từ PDE bao gồm cả toán tử làm trơn, toán tử nghịch đảo và lũy thừa phân số — chúng là thành phần chính chứ không phải các ví dụ ngoại lệ.
+Những ví dụ này cho thấy nhu cầu xây dựng một lý thuyết rộng hơn là hoàn toàn thực chất. Lớp toán tử nảy sinh tự nhiên từ PDE bao gồm cả toán tử làm trơn, toán tử nghịch đảo và lũy thừa phân số — chúng là thành phần chính chứ không phải các ví dụ ngoại lệ.
 
 ### Vì sao tính không địa phương xuất hiện
 

@@ -3,7 +3,7 @@ layout: post
 title: "Suy Ra Phương Trình Nhiệt"
 chapter: '09'
 order: 1
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter09

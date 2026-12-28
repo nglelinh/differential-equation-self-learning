@@ -3,14 +3,14 @@ layout: post
 title: "Ứng Dụng: Âm Thanh và Điện Từ"
 chapter: '10'
 order: 8
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter10
 lesson_type: optional
 ---
 
-Một tiếng vỗ tay vang qua sân trường ở tốc độ $$343\text{ m/s}$$ và một tín hiệu Wi-Fi băng qua căn phòng ở gần $$300.000\text{ km/s}$$ tưởng chừng thuộc về hai thế giới vật lý hòan toàn khác nhau—một bên là va chạm cơ học của phân tử không khí, bên kia là trường điện từ dao động ngay cả trong chân không tuyệt đối. Vậy mà khi đặt phương trình Euler tuyến tính hóa của âm học cạnh hệ phương trình Maxwell của điện từ học, cả hai đều rút gọn về **cùng một phương trình sóng duy nhất** $$\partial_{tt} u = c^2 \Delta u$$!
+Một tiếng vỗ tay vang qua sân trường ở tốc độ $$343\text{ m/s}$$ và một tín hiệu Wi-Fi băng qua căn phòng ở gần $$300.000\text{ km/s}$$ tưởng chừng thuộc về hai thế giới vật lý hoàn toàn khác nhau—một bên là va chạm cơ học của phân tử không khí, bên kia là trường điện từ dao động ngay cả trong chân không tuyệt đối. Vậy mà khi đặt phương trình Euler tuyến tính hóa của âm học cạnh hệ phương trình Maxwell của điện từ học, cả hai đều rút gọn về **cùng một phương trình sóng duy nhất** $$\partial_{tt} u = c^2 \Delta u$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính nối Âm học và Điện từ học qua Phương trình Sóng
 
@@ -21,7 +21,7 @@ Một tiếng vỗ tay vang qua sân trường ở tốc độ $$343\text{ m/s}$
 3. **Trở kháng đặc trưng và Năng lượng truyền tải**:
    Âm học dùng trở kháng âm $$Z = \rho_0 c_s$$ và cường độ $$I = p' v$$; điện từ học dùng trở kháng sóng $$\eta = \sqrt{\mu/\varepsilon}$$ và vector Poynting $$\mathbf{S} = \frac{1}{\mu}\mathbf{E} \times \mathbf{B}$$. Chính sự chênh lệch trở kháng tại mặt phân cách quyết định phần sóng phản xạ hay truyền qua.
 4. **Ống dẫn sóng, Hốc cộng hưởng và Điều kiện biên**:
-   Ống sáo (biên mở $$p' = 0$$ hay kín $$\partial_n p' = 0$$) và ống dẫn sóng vi ba (biên dẫn điện hòan hảo $$\mathbf{E}_\parallel = \mathbf{0}$$) đều tạo ra phổ tần số rời rạc và tần số cắt—cùng một bài toán trị riêng của toán tử Laplace!
+   Ống sáo (biên mở $$p' = 0$$ hay kín $$\partial_n p' = 0$$) và ống dẫn sóng vi ba (biên dẫn điện hoàn hảo $$\mathbf{E}_\parallel = \mathbf{0}$$) đều tạo ra phổ tần số rời rạc và tần số cắt—cùng một bài toán trị riêng của toán tử Laplace!
 
 ## Mục tiêu
 
@@ -81,7 +81,7 @@ trong đó $$ c $$ là tốc độ ánh sáng trong chân không.
 
 ## Những ngộ nhận thường gặp
 
-- "Âm thanh và điện từ là hai lĩnh vực hòan toàn tách biệt nên toán học cũng khác hẳn nhau." Sai; cả hai đều được mô tả bởi cùng một cấu trúc phương trình sóng.
+- "Âm thanh và điện từ là hai lĩnh vực hoàn toàn tách biệt nên toán học cũng khác hẳn nhau." Sai; cả hai đều được mô tả bởi cùng một cấu trúc phương trình sóng.
 - "Cộng hưởng chỉ là hiện tượng trong âm học." Không đúng; cộng hưởng mode riêng xuất hiện rộng rãi trong điện từ, cơ học kết cấu và nhiều hệ vật lý khác.
 - "Mode riêng chỉ là khái niệm trừu tượng trên giấy." Sai; chúng quyết định trực tiếp âm sắc, chất lượng truyền dẫn, tần số cắt và đáp ứng thực tế của thiết bị.
 - "Điều kiện biên chỉ ảnh hưởng đến biên độ sóng." Không đúng; điều kiện biên quyết định trực tiếp tập mode và tần số riêng nào được phép tồn tại.

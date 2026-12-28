@@ -23,45 +23,38 @@ layout: default
   </div>
 {% endif %}
 
-{% assign full_name = page.chapter | prepend: "chapter" %}
-{% assign all_posts = site.categories[full_name] | sort_natural: "order" %}
+{% comment %} Previous / next lesson in the same chapter and language, ordered by `order` (date breaks ties). {% endcomment %}
 {% assign current_lang = page.lang | default: site.default_lang %}
-{% assign post_list = all_posts | where: "lang", current_lang %}
-
-{% assign post_order = page.order%}
-
-{% assign post_before = page.order | minus: 1 %}
-{% assign post_after = page.order | plus: 1 %}
-
-{% if post_list.size >= 2 %}
-<div class="related">
-  <ul class="related-posts">
-    {% for post in post_list%}
-      {% if post.order == post_before %}
-        <li>
-          <h2>Previous Post</h2>
-          <h3>
-            <a href="{{ site.baseurl }}{{ post.url }}">
-              {{ post.title }}
-            </a>
-          </h3>
-        </li>
-      {% endif %}
+{% assign chapter_slug = "" %}
+{% for cat in page.categories %}
+  {% if cat contains "chapter" %}{% assign chapter_slug = cat %}{% endif %}
+{% endfor %}
+{% assign chapter_num = page.chapter | plus: 0 %}
+{% assign empty_posts = "" | split: "" %}
+{% assign siblings = empty_posts %}
+{% if chapter_slug != "" %}
+  {% assign siblings_index = site.data.posts_by_lang_category[current_lang] %}
+  {% if siblings_index %}
+    {% assign siblings = siblings_index[chapter_slug] | default: empty_posts %}
+  {% else %}
+    {% for p in site.posts %}
+      {% if p.lang == current_lang and p.categories contains chapter_slug %}{% assign siblings = siblings | push: p %}{% endif %}
     {% endfor %}
-    {% for post in post_list%}
-    {% if post.order == post_after %}
-      <li>
-        <h2>Next Post</h2>
-        <h3>
-          <a href="{{ site.baseurl }}{{ post.url }}">
-            {{ post.title }}
-          </a>
-        </h3>
-      </li>
-    {% endif %}
-  {% endfor %}
-  </ul>
-</div>
+    {% assign siblings = siblings | sort: "date" | sort: "order" %}
+  {% endif %}
 {% endif %}
+{% assign prev_post = nil %}{% assign next_post = nil %}{% assign found = false %}
+{% for p in siblings %}
+  {% if found and next_post == nil %}{% assign next_post = p %}{% endif %}
+  {% if p.url == page.url %}{% assign found = true %}{% endif %}
+  {% unless found %}{% assign prev_post = p %}{% endunless %}
+{% endfor %}
 
-
+{% if prev_post or next_post %}
+<nav class="related lesson-nav">
+  <ul class="related-posts">
+    {% if prev_post %}<li><h2>← {% t previous_lesson %}</h2><h3><a href="{{ prev_post.url | relative_url }}">{{ prev_post.title }}</a></h3></li>{% endif %}
+    {% if next_post %}<li><h2>{% t next_lesson %} →</h2><h3><a href="{{ next_post.url | relative_url }}">{{ next_post.title }}</a></h3></li>{% endif %}
+  </ul>
+</nav>
+{% endif %}

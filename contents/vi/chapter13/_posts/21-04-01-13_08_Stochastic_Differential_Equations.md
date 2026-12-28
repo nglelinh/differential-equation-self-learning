@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Vi Phân Ngẫu Nhiên"
 chapter: '13'
 order: 8
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter13
@@ -21,7 +21,7 @@ Một hạt phấn hoa lơ lửng trong cốc nước không bao giờ trượt 
 3. **Sơ đồ Số Euler–Maruyama và Milstein**:
    Euler–Maruyama rời rạc hóa $$dX_t = \mu\,dt + \sigma\,dW_t$$ thành $$X_{n+1} = X_n + \mu\Delta t + \sigma\sqrt{\Delta t}\,Z_n$$ ($$Z_n \sim \mathcal{N}(0,1)$$), đạt bậc hội tụ **mạnh $0{,}5$** và **yếu $1{,}0$**. Thêm số hạng hiệu chỉnh bậc hai $$\frac{1}{2}\sigma\sigma'(\Delta W_n^2 - \Delta t)$$ cho ra sơ đồ Milstein nâng bậc hội tụ mạnh lên $1{,}0$!
 4. **Liên kết SDE $$\leftrightarrow$$ PDE (Phương trình Fokker–Planck / Kolmogorov)**:
-   Trong khi mỗi đường đi $$X_t$$ là ngẫu nhiên, mật độ xác suất $$p(x, t)$$ của nó lại tiến hóa hòan toàn tất định theo một phương trình khuếch tán–đối lưu (Fokker–Planck)!
+   Trong khi mỗi đường đi $$X_t$$ là ngẫu nhiên, mật độ xác suất $$p(x, t)$$ của nó lại tiến hóa hoàn toàn tất định theo một phương trình khuếch tán–đối lưu (Fokker–Planck)!
 
 ## Mục tiêu
 
@@ -39,7 +39,7 @@ Sinh viên cần nắm ODE, phương pháp Euler, phân phối chuẩn và trự
 
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng nhiều quỹ đạo ngẫu nhiên dưới tác động của nhiễu Brown dW_t.
 
-Nhiều hệ trong tự nhiên và tài chính không tiến hóa theo quy luật hòan toàn xác định: giá tài sản dao động bất định, hạt phấn chịu va chạm liên tục từ các phân tử chất lỏng, kích thước quần thể chịu tác động của biến động môi trường. ODE chỉ mô tả xu hướng xác định; để đưa nhiễu nội tại vào phương trình, ta cần đến SDE.
+Nhiều hệ trong tự nhiên và tài chính không tiến hóa theo quy luật hoàn toàn xác định: giá tài sản dao động bất định, hạt phấn chịu va chạm liên tục từ các phân tử chất lỏng, kích thước quần thể chịu tác động của biến động môi trường. ODE chỉ mô tả xu hướng xác định; để đưa nhiễu nội tại vào phương trình, ta cần đến SDE.
 
 SDE giữ lại thành phần xu hướng (drift) tương tự ODE và bổ sung thành phần nhiễu (diffusion). Sự xuất hiện của thành phần ngẫu nhiên làm thay đổi căn bản cách hiểu về nghiệm, quy tắc vi phân và cách xây dựng lược đồ số.
 

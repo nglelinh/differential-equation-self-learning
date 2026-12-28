@@ -85,4 +85,4 @@ Phân bố (*distributions*), tập mặt sóng (*wavefront set*), lan truyền 
 
 ---
 
-*English summary: **Differential Equations Self-Learning** spans **16 chapters (193 Vietnamese / 187 English lessons)** from first-order ODEs, Laplace transforms, dynamical systems, and Sturm–Liouville theory to the heat, wave, and Laplace PDEs, Sobolev spaces, numerical methods (FEM/FDM), pseudodifferential operators, and modern scientific machine learning (PINNs, Neural ODEs, FNOs). Begin with [Chapter 00 (English)]({{ site.baseurl }}/contents/en/chapter00/) or switch languages from any lesson.*
+*English summary: **Differential Equations Self-Learning** spans **16 chapters (193 Vietnamese / 193 English lessons)** from first-order ODEs, Laplace transforms, dynamical systems, and Sturm–Liouville theory to the heat, wave, and Laplace PDEs, Sobolev spaces, numerical methods (FEM/FDM), pseudodifferential operators, and modern scientific machine learning (PINNs, Neural ODEs, FNOs). Begin with [Chapter 00 (English)]({{ site.baseurl }}/contents/en/chapter00/) or switch languages from any lesson.*

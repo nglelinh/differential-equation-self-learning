@@ -3,7 +3,7 @@ layout: post
 title: "Tập Hợp Mặt Sóng (Wave Front Set)"
 chapter: '15'
 order: 1
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter15
@@ -21,7 +21,7 @@ Hãy tưởng tượng bạn đứng trên một cánh đồng phẳng có một
 3. **Tính Vi-địa phương (Microlocality) của $$\Psi$$DO**:
    Mạnh hơn cả tính giả-địa phương ở Chương 14: $$\operatorname{WF}(Pu) \subset \operatorname{WF}(u)$$ với mọi $$P \in \Psi^m$$—một toán tử giả vi phân không những không tạo điểm kỳ dị mới, mà còn **không bao giờ xoay chuyển hướng tần số kỳ dị**!
 4. **Phép nhân hai Phân phối nhờ Điều kiện Hörmander**:
-   Bình thường ta không thể nhân hai phân phối (như $$\delta_0^2$$ vô nghĩa!). Nhưng định lý Hörmander khẳng định: tích $$u \cdot v$$ **hòan toàn định nghĩa được** miễn là tổng hai hướng mặt sóng không bao giờ triệt tiêu nhau: $$(x, 0) \notin \operatorname{WF}(u) + \operatorname{WF}(v)$$!
+   Bình thường ta không thể nhân hai phân phối (như $$\delta_0^2$$ vô nghĩa!). Nhưng định lý Hörmander khẳng định: tích $$u \cdot v$$ **hoàn toàn định nghĩa được** miễn là tổng hai hướng mặt sóng không bao giờ triệt tiêu nhau: $$(x, 0) \notin \operatorname{WF}(u) + \operatorname{WF}(v)$$!
 
 ## Mục tiêu
 
@@ -257,7 +257,7 @@ Một hiểu nhầm phổ biến là chỉ cần biết vị trí không trơn l
 - $$ u_1(x_1, x_2) = H(x_1) $$ (hàm bước theo $$ x_1 $$)
 - $$ u_2(x_1, x_2) = H(x_2) $$ (hàm bước theo $$ x_2 $$)
 
-Cả hai đều có giá kỳ dị là một đường thẳng đi qua gốc tọa độ, nhưng tập mặt sóng của chúng hòan toàn khác nhau:
+Cả hai đều có giá kỳ dị là một đường thẳng đi qua gốc tọa độ, nhưng tập mặt sóng của chúng hoàn toàn khác nhau:
 $$
 WF(u_1) \subset \{x_1 = 0\} \times \{(\xi_1, 0) : \xi_1 \neq 0\},
 \quad

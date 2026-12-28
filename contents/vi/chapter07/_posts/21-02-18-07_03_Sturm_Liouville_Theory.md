@@ -63,7 +63,7 @@ Trong đại số tuyến tính, ma trận đối xứng thực có cấu trúc 
 
 ### Cách nhìn hình ảnh
 
-Khi vẽ các hàm riêng đầu tiên của một bài toán Sturm–Liouville, số không điểm (nút) bên trong miền tăng dần theo bậc trị riêng và các chế độ này không giao thoa lẫn nhau theo nghĩa tích phân có trọng số. Tích phân có trọng số của hai chế độ khác nhau triệt tiêu hòan toàn, thể hiện tính độc lập hình học giữa các chế độ.
+Khi vẽ các hàm riêng đầu tiên của một bài toán Sturm–Liouville, số không điểm (nút) bên trong miền tăng dần theo bậc trị riêng và các chế độ này không giao thoa lẫn nhau theo nghĩa tích phân có trọng số. Tích phân có trọng số của hai chế độ khác nhau triệt tiêu hoàn toàn, thể hiện tính độc lập hình học giữa các chế độ.
 
 ### Cách nhìn hình thức
 

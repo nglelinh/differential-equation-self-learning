@@ -3,14 +3,14 @@ layout: post
 title: "Không Gian Sobolev"
 chapter: '12'
 order: 3
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter12
 lesson_type: required
 ---
 
-Không gian $$L^2(\Omega)$$ đủ rộng và đầy đủ nhưng lại không hề kiểm soát đạo hàm; không gian $$C^1(\bar{\Omega})$$ kiểm soát được đạo hàm nhưng lại bị "thủng" khi lấy giới hạn (như phản ví dụ Weierstrass đã chỉ ra). **Không gian Sobolev $$W^{k,p}(\Omega)$$**—và đặc biệt là không gian Hilbert $$H^1(\Omega) = W^{1,2}(\Omega)$$—là giao điểm hòan hảo của cả hai thế giới: vừa đo được cả hàm lẫn các đạo hàm yếu tới bậc $$k$$, vừa **đầy đủ tuyệt đối**!
+Không gian $$L^2(\Omega)$$ đủ rộng và đầy đủ nhưng lại không hề kiểm soát đạo hàm; không gian $$C^1(\bar{\Omega})$$ kiểm soát được đạo hàm nhưng lại bị "thủng" khi lấy giới hạn (như phản ví dụ Weierstrass đã chỉ ra). **Không gian Sobolev $$W^{k,p}(\Omega)$$**—và đặc biệt là không gian Hilbert $$H^1(\Omega) = W^{1,2}(\Omega)$$—là giao điểm hoàn hảo của cả hai thế giới: vừa đo được cả hàm lẫn các đạo hàm yếu tới bậc $$k$$, vừa **đầy đủ tuyệt đối**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Không gian Sobolev $$W^{k,p}(\Omega)$$
 
@@ -19,7 +19,7 @@ Không gian $$L^2(\Omega)$$ đủ rộng và đầy đủ nhưng lại không h�
 2. **Không gian Hilbert $$H^k(\Omega) = W^{k,2}(\Omega)$$**:
    Khi $$p = 2$$, $$H^1(\Omega)$$ có tích vô hướng $$\langle u, v \rangle_{H^1} = \int_\Omega (uv + \nabla u \cdot \nabla v)\,dx$$. Trong vật lý, $$\int |\nabla u|^2\,dx$$ chính là năng lượng đàn hồi hay năng lượng tĩnh điện hữu hạn!
 3. **Không gian biên $0$: $$H_0^1(\Omega)$$ và Toán tử Vết (Trace Operator)**:
-   $$H_0^1(\Omega)$$ là bao đóng của $$C_c^\infty(\Omega)$$ trong $$H^1(\Omega)$$—nơi ở tự nhiên cho bài toán Dirichlet thuần nhất $$u|_{\partial\Omega} = 0$$. Dù phần tử $$H^1$$ chỉ xác định hầu khắp nơi, định lý Vết vẫn cho phép gán giá trị biên $$T u \in L^2(\partial\Omega)$$ một cách hòan toàn chặt chẽ!
+   $$H_0^1(\Omega)$$ là bao đóng của $$C_c^\infty(\Omega)$$ trong $$H^1(\Omega)$$—nơi ở tự nhiên cho bài toán Dirichlet thuần nhất $$u|_{\partial\Omega} = 0$$. Dù phần tử $$H^1$$ chỉ xác định hầu khắp nơi, định lý Vết vẫn cho phép gán giá trị biên $$T u \in L^2(\partial\Omega)$$ một cách hoàn toàn chặt chẽ!
 4. **Bất đẳng thức Poincaré trên $$H_0^1(\Omega)$$**:
    Trên miền bị chặn $$\Omega$$, $$\|u\|_{L^2} \le C_P \|\nabla u\|_{L^2}$$ với mọi $$u \in H_0^1(\Omega)$$—nghĩa là chỉ riêng nửa chuẩn năng lượng $$\|\nabla u\|_{L^2}$$ đã là một chuẩn tương đương trọn vẹn trên $$H_0^1(\Omega)$$!
 
@@ -93,7 +93,7 @@ Sai. Nhiều hàm có góc nhọn, như $$ \lvert x\rvert $$ trên khoảng hữ
 
 ### “$$ H^1_0 $$ nghĩa là hàm bằng 0 tại mọi điểm biên theo nghĩa cổ điển”
 
-Không hòan toàn đúng. Điều kiện biên trong không gian Sobolev được hiểu thông qua toán tử vết biên (trace) hoặc qua phép lấy bao đóng của các hàm trơn có giá compact.
+Không hoàn toàn đúng. Điều kiện biên trong không gian Sobolev được hiểu thông qua toán tử vết biên (trace) hoặc qua phép lấy bao đóng của các hàm trơn có giá compact.
 
 ### “Nhúng Sobolev luôn đảm bảo tính liên tục”
 

@@ -1,0 +1,22 @@
+{% comment %} Chapter rows of the sidebar (needs current_lang, chapter_pages, lang_posts, page_chapter_key). Pre-rendered once per language for pages outside any chapter by _plugins/site_indexes.rb. {% endcomment %}
+{% if site.data.course_parts.parts.size > 0 %}
+  {% for part in site.data.course_parts.parts %}
+    <div class="sidebar-subsection">
+      <h5 class="sidebar-part-heading">{% if current_lang == "vi" %}{{ part.title_vi }}{% else %}{{ part.title_en | default: part.title_vi }}{% endif %}</h5>
+      {% for num in part.chapters %}
+        {% assign want = num | plus: 0 | append: "" %}
+        {% for node in chapter_pages %}
+          {% assign node_key = node.chapter | plus: 0 | append: "" %}
+          {% if node_key == want %}{% include sidebar-chapter.html node=node %}{% endif %}
+        {% endfor %}
+      {% endfor %}
+    </div>
+  {% endfor %}
+{% else %}
+  {% for node in chapter_pages %}
+    {% if node.title and node.chapter %}{% include sidebar-chapter.html node=node %}{% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if chapter_pages.size == 0 %}
+{% endif %}

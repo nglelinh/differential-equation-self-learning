@@ -3,7 +3,7 @@ layout: post
 title: "Tiệm Cận Phổ"
 chapter: '15'
 order: 5
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter15
@@ -18,7 +18,7 @@ Năm 1911, Hermann Weyl chứng minh một định lý khiến giới vật lý 
    Theo nguyên lý bán cổ điển, mỗi trạng thái lượng tử chiếm đúng một ô thể tích $$(2\pi)^n$$ trong không gian pha $$T^*\Omega$$. Do đó số trị riêng $$\le \lambda$$ của $$-\Delta$$ tiệm cận bằng thể tích vùng $$\{(x, \xi) \in T^*\Omega : |\xi|^2 \le \lambda\}$$ chia cho $$(2\pi)^n$$:
    $$N(\lambda) \sim \frac{\omega_n \operatorname{Vol}(\Omega)}{(2\pi)^n}\,\lambda^{n/2}.$$
 2. **Số hạng Hiệu chỉnh Biên (Biên Dirichlet vs. Biên Neumann)**:
-   Giả thuyết Weyl (được Ivrii chứng minh năm 1980 dưới điều kiện tia phản xạ tuần hòan có độ đo $0$) cho biết số hạng bậc hai tiết lộ luôn **chu vi** $$|\partial\Omega|$$: dấu **trừ** cho biên Dirichlet ($$-\frac{|\partial\Omega|}{4\pi}\sqrt{\lambda}$$ ở 2D) và dấu **cộng** cho biên Neumann!
+   Giả thuyết Weyl (được Ivrii chứng minh năm 1980 dưới điều kiện tia phản xạ tuần hoàn có độ đo $0$) cho biết số hạng bậc hai tiết lộ luôn **chu vi** $$|\partial\Omega|$$: dấu **trừ** cho biên Dirichlet ($$-\frac{|\partial\Omega|}{4\pi}\sqrt{\lambda}$$ ở 2D) và dấu **cộng** cho biên Neumann!
 3. **Hai công cụ chứng minh: Vết Nhân Nhiệt (Tauberian) vs. Vết Sóng (FIO)**:
    Dùng vết nhiệt $$\operatorname{Tr}(e^{t\Delta}) = \sum e^{-t\lambda_k}$$ cho nhanh số hạng chính (nhưng phần dư yếu); dùng vết sóng $$\operatorname{Tr}(e^{it\sqrt{-\Delta}})$$ bằng FIO (Hörmander 1968) cho phần dư sắc bén $$O(\lambda^{(n-1)/2})$$!
 4. **Câu hỏi Mark Kac (1966): "Có nghe được hình dáng cái trống không?"**:
@@ -141,7 +141,7 @@ Nếu xem tập các cặp $$ \left(x,\xi\right) $$ thỏa $$ \lvert \xi\rvert^2
 
 1. Vì sao phổ năng lượng cao phản ánh hình học miền rõ nét hơn so với vài trị riêng đầu tiên?
 2. Vì sao định luật Weyl có thể xem là một phát biểu về thể tích không gian pha chứ không chỉ không gian vật lý?
-3. Vì sao biết tiệm cận hàm đếm trị riêng vẫn chưa đủ để khôi phục hòan toàn hình dạng miền?
+3. Vì sao biết tiệm cận hàm đếm trị riêng vẫn chưa đủ để khôi phục hoàn toàn hình dạng miền?
 
 ## Bài toán ứng dụng
 
@@ -205,7 +205,7 @@ Các tần số cộng hưởng trong phòng hoặc khoang nhạc cụ được 
 
 ## Trực giác hơn
 
-Định luật Weyl không đơn thuần là công thức đếm trị riêng mà diễn đạt nguyên lý rằng khi năng lượng lớn, số trạng thái dao động tỷ lệ với thể tích vùng tương ứng trong không gian pha. Số hạng dẫn đầu mô tả xu thế chung, còn các thông tin hình học tinh vi hơn (như diện tích biên hay quỹ đạo tuần hòan) ẩn trong phần dư bậc thấp hơn.
+Định luật Weyl không đơn thuần là công thức đếm trị riêng mà diễn đạt nguyên lý rằng khi năng lượng lớn, số trạng thái dao động tỷ lệ với thể tích vùng tương ứng trong không gian pha. Số hạng dẫn đầu mô tả xu thế chung, còn các thông tin hình học tinh vi hơn (như diện tích biên hay quỹ đạo tuần hoàn) ẩn trong phần dư bậc thấp hơn.
 
 ## Trực quan hóa bằng Python
 

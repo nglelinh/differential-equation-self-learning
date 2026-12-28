@@ -3,7 +3,7 @@ layout: post
 title: "Ứng Dụng: Quá Trình Khuếch Tán"
 chapter: '09'
 order: 9
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter09
@@ -21,7 +21,7 @@ Rời khỏi thanh kim loại, cùng một cấu trúc phương trình khuếch 
 3. **Phương trình Phản ứng – Khuếch tán (Reaction–Diffusion — Fisher–KPP & Turing Patterns)**:
    $$u_t = D u_{xx} + r u(1 - u)$$ sinh ra sóng lan truyền loài xâm lấn; hệ 2 chất phản ứng–khuếch tán của Alan Turing (1952) tự sinh ra **vằn ngựa vằn và đốm báo** từ trạng thái đồng nhất!
 4. **Xử lý ảnh (Scale-Space & Gaussian Blur)**:
-   Chạy phương trình nhiệt 2D $$I_t = \nabla^2 I$$ trên ma trận điểm ảnh $$I(x, y)$$ trong thời gian $$t$$ tương đương hòan toàn với tích chập bộ lọc Gaussian có độ lệch chuẩn $$\sigma = \sqrt{2t}$$!
+   Chạy phương trình nhiệt 2D $$I_t = \nabla^2 I$$ trên ma trận điểm ảnh $$I(x, y)$$ trong thời gian $$t$$ tương đương hoàn toàn với tích chập bộ lọc Gaussian có độ lệch chuẩn $$\sigma = \sqrt{2t}$$!
 
 ## Mục tiêu
 
@@ -81,7 +81,7 @@ Trong đó $$ D $$ là hệ số khuếch tán. Dù $$ u $$ đại diện cho nh
 
 - "Phương trình nhiệt chỉ dùng để mô tả nhiệt độ." Sai; đây là mô hình tiêu chuẩn của nhiều quá trình lan tỏa trong tự nhiên và kỹ thuật.
 - "Hễ có đạo hàm bậc hai theo không gian thì đó là phương trình sóng." Không đúng; sự kết hợp giữa đạo hàm bậc nhất theo thời gian và toán tử Laplace tạo ra khuếch tán, khác hẳn bản chất dao động của sóng.
-- "Các hiện tượng ở lĩnh vực khác nhau luôn cần những phương trình hòan toàn khác nhau." Không nhất thiết; nhiều mô hình chỉ khác nhau về tên biến và ý nghĩa vật lý của tham số.
+- "Các hiện tượng ở lĩnh vực khác nhau luôn cần những phương trình hoàn toàn khác nhau." Không nhất thiết; nhiều mô hình chỉ khác nhau về tên biến và ý nghĩa vật lý của tham số.
 - "Mọi quá trình lan tỏa đều là khuếch tán thuần túy." Sai; nhiều hệ thực tế còn có thêm các thành phần phản ứng, đối lưu, nguồn hoặc tính phi tuyến.
 
 ## Ví dụ được giải chi tiết

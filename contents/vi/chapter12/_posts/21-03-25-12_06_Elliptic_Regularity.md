@@ -3,7 +3,7 @@ layout: post
 title: "Tính Trơn Của Nghiệm Elliptic"
 chapter: '12'
 order: 6
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter12

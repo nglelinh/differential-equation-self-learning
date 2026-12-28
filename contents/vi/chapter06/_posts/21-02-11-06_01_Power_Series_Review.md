@@ -232,7 +232,7 @@ Có thể yêu cầu sinh viên giải thích vì sao hàm
 
 $$ \frac{1}{1+x^2} $$
 
-có chuỗi lũy thừa quanh 0 với bán kính hội tụ $$ R=1 $$ dù hàm hòan toàn trơn trên toàn trục thực. Điều này dẫn tới vai trò của các điểm kỳ dị phức ($$ x=\pm i $$) trong việc xác định bán kính hội tụ.
+có chuỗi lũy thừa quanh 0 với bán kính hội tụ $$ R=1 $$ dù hàm hoàn toàn trơn trên toàn trục thực. Điều này dẫn tới vai trò của các điểm kỳ dị phức ($$ x=\pm i $$) trong việc xác định bán kính hội tụ.
 
 ## Tóm tắt dễ nhớ
 

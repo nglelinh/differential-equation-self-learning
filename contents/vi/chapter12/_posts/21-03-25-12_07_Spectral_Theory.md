@@ -3,7 +3,7 @@ layout: post
 title: "Lý Thuyết Phổ"
 chapter: '12'
 order: 7
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter12
@@ -139,7 +139,7 @@ Với phương trình $$ u_t-u_{xx}=0,\qquad u(0,t)=u(1,t)=0 $$, khi khai triể
 
 ### Ví dụ 4: Ứng dụng vào phương trình sóng
 
-Với phương trình sóng cùng điều kiện biên, mỗi mode dao động với tần số góc $$ \sqrt{\lambda_n}=n\pi $$. So sánh với phương trình nhiệt cho thấy cùng một hệ phổ không gian nhưng cho ra hai dạng động lực thời gian hòan toàn khác nhau.
+Với phương trình sóng cùng điều kiện biên, mỗi mode dao động với tần số góc $$ \sqrt{\lambda_n}=n\pi $$. So sánh với phương trình nhiệt cho thấy cùng một hệ phổ không gian nhưng cho ra hai dạng động lực thời gian hoàn toàn khác nhau.
 
 ## Câu hỏi khái niệm
 

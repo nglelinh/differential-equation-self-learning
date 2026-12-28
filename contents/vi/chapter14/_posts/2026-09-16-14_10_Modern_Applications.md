@@ -21,7 +21,7 @@ Nhìn vào công thức của một tầng mạng Fourier Neural Operator (FNO):
 3. **Bậc $$m$$ của Ký hiệu quyết định Không gian Nguồn–Đích**:
    Theo Định lý Calderón–Vaillancourt và tính bị chặn Sobolev, nếu ký hiệu học được suy giảm như $$\langle\xi\rangle^m$$ thì toán tử ánh xạ liên tục $$H^s \to H^{s-m}$$—giúp chẩn đoán ngay mô hình đang học toán tử làm trơn ($$m < 0$$) hay toán tử vi phân ($$m > 0$$).
 4. **Parametrix Học được làm Bộ Tiền điều kiện (Neural Preconditioners)**:
-   Thay vì ép mạng thay thế hòan toàn bộ giải PDE, xu hướng tiên tiến nhất là dùng mạng học một **parametrix xấp xỉ** $$Q_\theta \approx P^{-1}$$ rồi dùng $$Q_\theta$$ làm bộ tiền điều kiện cho phương pháp lặp GMRES/CG đạt độ chính xác máy $10^{-12}$!
+   Thay vì ép mạng thay thế hoàn toàn bộ giải PDE, xu hướng tiên tiến nhất là dùng mạng học một **parametrix xấp xỉ** $$Q_\theta \approx P^{-1}$$ rồi dùng $$Q_\theta$$ làm bộ tiền điều kiện cho phương pháp lặp GMRES/CG đạt độ chính xác máy $10^{-12}$!
 
 ## Mục tiêu
 
@@ -37,7 +37,7 @@ Sinh viên cần nắm vững bộ nhân Fourier, các lớp ký hiệu, phép h
 
 ## Dẫn nhập
 
-Ở xấp xỉ bậc nhất, một toán tử giả vi phân cổ điển là một bộ nhân Fourier có ký hiệu $$a(x,\xi)$$ biến thiên chậm theo $$x$$ và có các đạo hàm theo $$\xi$$ được kiểm soát. Một lớp Fourier neural operator hoạt động như một bộ nhân Fourier với ký hiệu là mảng tham số huấn luyện $$R_\xi$$, theo sau bởi một phép biến đổi phi tuyến tác động từng điểm. Phép tương tự này không hòan toàn đồng nhất — tính phi tuyến và dải tần hữu hạn đưa mô hình ra ngoài khuôn khổ phép tính ΨDO tuyến tính — nhưng đây là cách nhìn rất hữu ích. Nó giải thích vì sao FNO hoạt động hiệu quả trên các bài toán elliptic và parabolic bất biến tịnh tiến, vì sao mô hình gặp khó khăn với hệ số không trơn, và vì sao aliasing là một vấn đề mang bản chất vi cục bộ chứ không đơn thuần là lỗi số học.
+Ở xấp xỉ bậc nhất, một toán tử giả vi phân cổ điển là một bộ nhân Fourier có ký hiệu $$a(x,\xi)$$ biến thiên chậm theo $$x$$ và có các đạo hàm theo $$\xi$$ được kiểm soát. Một lớp Fourier neural operator hoạt động như một bộ nhân Fourier với ký hiệu là mảng tham số huấn luyện $$R_\xi$$, theo sau bởi một phép biến đổi phi tuyến tác động từng điểm. Phép tương tự này không hoàn toàn đồng nhất — tính phi tuyến và dải tần hữu hạn đưa mô hình ra ngoài khuôn khổ phép tính ΨDO tuyến tính — nhưng đây là cách nhìn rất hữu ích. Nó giải thích vì sao FNO hoạt động hiệu quả trên các bài toán elliptic và parabolic bất biến tịnh tiến, vì sao mô hình gặp khó khăn với hệ số không trơn, và vì sao aliasing là một vấn đề mang bản chất vi cục bộ chứ không đơn thuần là lỗi số học.
 
 Kovachki và cộng sự (*JMLR* 2023) đã mô tả FNO như một họ toán tử tích phân tham số hóa với nhân bất biến tịnh tiến. Fanaskov và Oseledets (*Spectral Neural Operators*, 2022–2023; [arXiv:2205.10573](https://arxiv.org/abs/2205.10573)) trình bày phép tính phổ một cách tường minh hơn nữa. Bartolucci, de Bézenac, Raonić, Molinaro, Mishra và Alaifari (*Representation Equivalent Neural Operators*, NeurIPS 2023; [arXiv:2305.19913](https://arxiv.org/abs/2305.19913)) xây dựng khung lý thuyết cho việc học toán tử không aliasing: mô hình rời rạc phải là hạn chế đúng đắn của một toán tử liên tục, thay vì chỉ là một ánh xạ phụ thuộc vào lưới tính. Raonić, Molinaro, Rohner, Mishra và de Bézenac (*Convolutional Neural Operators*, ICLR 2024; [arXiv:2302.01178](https://arxiv.org/abs/2302.01178)) tiếp tục phát triển hướng sử dụng nhân tích chập nhất quán với bài toán liên tục.
 
@@ -65,7 +65,7 @@ Toán tử $$Au=\mathcal{F}^{-1}\bigl(a(\xi)\hat u(\xi)\bigr)$$ là trường h�
 
 ### Parametrix elliptic như toán tử nghịch đảo học được
 
-Nếu $$A$$ là toán tử elliptic, tồn tại một ΨDO $$B$$ sao cho $$BA-I$$ và $$AB-I$$ là các toán tử làm trơn. Một mạng nơ-ron học toán tử nghịch đảo, ánh xạ $$Au$$ về $$u$$ sai khác một phần dư trơn, chính là cách hiện thực hóa ý tưởng này bằng phương pháp số. Vì vậy, ta nên kiểm tra toán tử nghịch đảo học được trên các đầu vào dao động mạnh: ở tần số cao, ký hiệu học được phải nghịch đảo đúng ký hiệu chính, trong khi ở tần số thấp nó có thể tự do hơn — hòan toàn tương tự việc parametrix chỉ xác định duy nhất modulo các toán tử làm trơn.
+Nếu $$A$$ là toán tử elliptic, tồn tại một ΨDO $$B$$ sao cho $$BA-I$$ và $$AB-I$$ là các toán tử làm trơn. Một mạng nơ-ron học toán tử nghịch đảo, ánh xạ $$Au$$ về $$u$$ sai khác một phần dư trơn, chính là cách hiện thực hóa ý tưởng này bằng phương pháp số. Vì vậy, ta nên kiểm tra toán tử nghịch đảo học được trên các đầu vào dao động mạnh: ở tần số cao, ký hiệu học được phải nghịch đảo đúng ký hiệu chính, trong khi ở tần số thấp nó có thể tự do hơn — hoàn toàn tương tự việc parametrix chỉ xác định duy nhất modulo các toán tử làm trơn.
 
 ### Aliasing như phép lượng tử hóa sai lệch
 

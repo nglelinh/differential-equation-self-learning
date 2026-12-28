@@ -3,7 +3,7 @@ layout: post
 title: "Suy Ra Phương Trình Sóng"
 chapter: '10'
 order: 1
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter10
@@ -15,13 +15,13 @@ lesson_type: required
 ## Kiến thức cần nhớ: Bốn bước suy diễn Phương trình Sóng từ $$F = ma$$
 
 1. **Giả thiết dây đàn lý tưởng**:
-   Dây mềm hòan toàn (không chống uốn), khối lượng riêng dài đều $$\rho$$, dao động thẳng đứng nhỏ ($$\vert u_x \vert \ll 1 \implies \cos\theta \approx 1,\; \sin\theta \approx \tan\theta = u_x$$), nên lực căng ngang $$T$$ không đổi dọc dây.
+   Dây mềm hoàn toàn (không chống uốn), khối lượng riêng dài đều $$\rho$$, dao động thẳng đứng nhỏ ($$\vert u_x \vert \ll 1 \implies \cos\theta \approx 1,\; \sin\theta \approx \tan\theta = u_x$$), nên lực căng ngang $$T$$ không đổi dọc dây.
 2. **Hợp lực thẳng đứng trên đoạn $$[x, x + \Delta x]$$**:
    $$F_y = T\sin\theta(x + \Delta x) - T\sin\theta(x) \approx T\big[u_x(x + \Delta x, t) - u_x(x, t)\big].$$
 3. **Áp dụng $$F = ma$$ và lấy giới hạn $$\Delta x \to 0$$**:
    $$\rho \Delta x\, u_{tt} = T\big[u_x(x + \Delta x, t) - u_x(x, t)\big] \implies u_{tt} = \frac{T}{\rho} u_{xx} = c^2 u_{xx}, \qquad c = \sqrt{\frac{T}{\rho}}.$$
 4. **Phân loại PDE Hyperbolic vs. Parabolic**:
-   Khác với phương trình nhiệt ($$u_t = \alpha u_{xx}$$ — Parabolic, bất đối xứng thời gian), phương trình sóng ($$u_{tt} = c^2 u_{xx}$$ — Hyperbolic) **đối xứng hòan toàn khi đảo ngược thời gian $$t \to -t$$**, bảo toàn năng lượng và truyền tín hiệu với **tốc độ hữu hạn đúng bằng $$c$$**!
+   Khác với phương trình nhiệt ($$u_t = \alpha u_{xx}$$ — Parabolic, bất đối xứng thời gian), phương trình sóng ($$u_{tt} = c^2 u_{xx}$$ — Hyperbolic) **đối xứng hoàn toàn khi đảo ngược thời gian $$t \to -t$$**, bảo toàn năng lượng và truyền tín hiệu với **tốc độ hữu hạn đúng bằng $$c$$**!
 
 ## Mục tiêu
 
@@ -39,7 +39,7 @@ Sinh viên cần nắm đạo hàm riêng, định luật II Newton, khái niệ
 
 Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng lực căng đàn hồi kéo đoạn dây cong tạo sóng dao động liên tục.
 
-Ở chương trước, phương trình nhiệt xuất phát từ định luật bảo toàn năng lượng kết hợp với dòng khuếch tán. Sang chương này, ta xét một cơ chế vật lý hòan toàn khác: sự lan truyền do tương tác giữa quán tính và lực phục hồi. Khi kéo một sợi dây căng lệch khỏi vị trí cân bằng rồi thả ra, dây không phẳng dần ngay như nhiệt độ mà dao động, truyền xung dọc theo dây và bảo toàn cơ năng.
+Ở chương trước, phương trình nhiệt xuất phát từ định luật bảo toàn năng lượng kết hợp với dòng khuếch tán. Sang chương này, ta xét một cơ chế vật lý hoàn toàn khác: sự lan truyền do tương tác giữa quán tính và lực phục hồi. Khi kéo một sợi dây căng lệch khỏi vị trí cân bằng rồi thả ra, dây không phẳng dần ngay như nhiệt độ mà dao động, truyền xung dọc theo dây và bảo toàn cơ năng.
 
 Đây là điểm phân biệt cơ bản về mặt mô hình: trong phương trình nhiệt, nhiễu loạn bị san phẳng; trong phương trình sóng, nhiễu loạn được truyền đi. Vì vậy, bài mở đầu chương cần làm rõ cơ sở cơ học phía sau từng số hạng của phương trình.
 
@@ -82,7 +82,7 @@ $$ u_{tt}=c^2u_{xx}. $$
 
 - "Phương trình sóng chỉ mô tả sóng âm." Sai; nó còn mô tả nhiều hiện tượng lan truyền cơ học và trường điện từ.
 - "Hằng số $$ c $$ chỉ là một tham số hình thức." Không đúng; $$ c $$ chính là tốc độ truyền sóng do tính chất môi trường quyết định.
-- "Số hạng $$ u_{xx} $$ mang cùng ý nghĩa như trong phương trình nhiệt." Không hòan toàn; trong phương trình nhiệt nó xác định tốc độ làm mượt, còn trong phương trình sóng nó tạo ra gia tốc phục hồi.
+- "Số hạng $$ u_{xx} $$ mang cùng ý nghĩa như trong phương trình nhiệt." Không hoàn toàn; trong phương trình nhiệt nó xác định tốc độ làm mượt, còn trong phương trình sóng nó tạo ra gia tốc phục hồi.
 - "Dây càng nặng thì sóng truyền càng nhanh nhờ quán tính lớn hơn." Sai; khối lượng riêng $$ \rho $$ tăng làm tốc độ sóng $$ c=\sqrt{T/\rho} $$ giảm xuống.
 
 ## Ví dụ được giải chi tiết
@@ -97,7 +97,7 @@ Nếu $$ \rho $$ tăng trong khi $$ T $$ không đổi, tốc độ $$ c $$ gi�
 
 ### Ví dụ 3: Đối chiếu với phương trình nhiệt
 
-Phương trình nhiệt có dạng $$ u_t=\alpha^2u_{xx} $$, còn phương trình sóng có dạng $$ u_{tt}=c^2u_{xx} $$. Chỉ khác nhau ở bậc đạo hàm theo thời gian nhưng hành vi nghiệm hòan toàn khác biệt: một bên làm mượt dữ liệu theo thời gian, một bên truyền đi các dao động.
+Phương trình nhiệt có dạng $$ u_t=\alpha^2u_{xx} $$, còn phương trình sóng có dạng $$ u_{tt}=c^2u_{xx} $$. Chỉ khác nhau ở bậc đạo hàm theo thời gian nhưng hành vi nghiệm hoàn toàn khác biệt: một bên làm mượt dữ liệu theo thời gian, một bên truyền đi các dao động.
 
 ### Ví dụ 4: Dây đàn bị gảy tạo góc nhọn
 
@@ -107,7 +107,7 @@ Nếu hình dạng ban đầu của dây là một đường gấp khúc hình t
 
 1. Vì sao độ cong của sợi dây lại sinh ra gia tốc phục hồi?
 2. Hằng số $$ c $$ phản ánh những đặc tính vật lý nào của môi trường truyền sóng?
-3. Vì sao phương trình sóng có bản chất hòan toàn khác phương trình nhiệt mặc dù cả hai đều chứa $$ u_{xx} $$?
+3. Vì sao phương trình sóng có bản chất hoàn toàn khác phương trình nhiệt mặc dù cả hai đều chứa $$ u_{xx} $$?
 
 ## Bài toán ứng dụng
 
@@ -172,7 +172,7 @@ Mô phỏng khoảng 7 giây: một dầm công xôn bị uốn rồi dao độn
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Phương trình sóng khác phương trình nhiệt ở chỗ nó bảo toàn tính dao động của hệ: đạo hàm bậc hai theo thời gian gắn với quán tính, còn đạo hàm bậc hai theo không gian đo độ cong và lực phục hồi. Sóng và khuếch tán đại diện cho hai lớp động lực học hòan toàn khác nhau.
+Phương trình sóng khác phương trình nhiệt ở chỗ nó bảo toàn tính dao động của hệ: đạo hàm bậc hai theo thời gian gắn với quán tính, còn đạo hàm bậc hai theo không gian đo độ cong và lực phục hồi. Sóng và khuếch tán đại diện cho hai lớp động lực học hoàn toàn khác nhau.
 
 ### 3. Trực quan hóa bằng Python
 

@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Poisson"
 chapter: '11'
 order: 4
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter11

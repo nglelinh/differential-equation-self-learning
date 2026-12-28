@@ -71,7 +71,7 @@ Ta cũng có thể học trực tiếp phương trình cấp hai $$q''=f_\theta(
 
 ### Những điều chỉnh từ các phân tích giai đoạn 2022–2024
 
-Gruver và cộng sự (ICLR 2022) chỉ ra rằng một phần lợi thế từng được ghi nhận của mạng Hamiltonian thực chất đến từ việc bài toán dễ tích phân hơn hoặc lựa chọn hệ tọa độ phù hợp hơn, chứ không hòan toàn do bản thân giả định bảo toàn năng lượng. Nhận xét này có ý nghĩa sư phạm quan trọng: học bảo toàn cấu trúc chỉ hiệu quả khi dữ liệu thực sự gần với hệ Hamiltonian, cũng như phương pháp hệ số bất định chỉ áp dụng được khi hàm cưỡng bức thuộc đúng lớp hàm phù hợp.
+Gruver và cộng sự (ICLR 2022) chỉ ra rằng một phần lợi thế từng được ghi nhận của mạng Hamiltonian thực chất đến từ việc bài toán dễ tích phân hơn hoặc lựa chọn hệ tọa độ phù hợp hơn, chứ không hoàn toàn do bản thân giả định bảo toàn năng lượng. Nhận xét này có ý nghĩa sư phạm quan trọng: học bảo toàn cấu trúc chỉ hiệu quả khi dữ liệu thực sự gần với hệ Hamiltonian, cũng như phương pháp hệ số bất định chỉ áp dụng được khi hàm cưỡng bức thuộc đúng lớp hàm phù hợp.
 
 ## Phương pháp và kỹ thuật
 

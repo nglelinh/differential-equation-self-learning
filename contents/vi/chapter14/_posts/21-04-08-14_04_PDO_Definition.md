@@ -3,7 +3,7 @@ layout: post
 title: "Định Nghĩa Toán Tử Giả Vi Phân"
 chapter: '14'
 order: 4
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter14
@@ -47,7 +47,7 @@ Xét toán tử giả vi phân $$P = \operatorname{Op}(p)$$ với ký hiệu $$p
 1. **Biến đổi Fourier của $$u$$**: Trong $$\mathcal{S}'(\mathbb{R})$$, $$\widehat{u}(\xi) = 2\pi\,\delta(\xi - 2)$$.
 2. **Thay vào định nghĩa $$\operatorname{Op}(p)$$**:
    $$(Pu)(x) = \frac{1}{2\pi}\int_{-\infty}^{+\infty} e^{ix\xi}\frac{x}{1 + \xi^2}\,2\pi\delta(\xi - 2)\,d\xi = \frac{x}{1 + 2^2}e^{2ix} = \mathbf{\frac{x}{5}e^{2ix}}.$$
-3. **Nhận xét quan trọng về thứ tự tác động**: Trong lượng tử hóa trái (Kohn–Nirenberg), $$P$$ **áp dụng bộ nhân tần số $$(1 + D_x^2)^{-1}$$ trước** (biến $$e^{2ix}$$ thành $$\frac{1}{5}e^{2ix}$$), rồi **mới nhân hàm $$x$$ ở ngoài cùng**! Nếu đổi ngược thứ tự $$(1 + D_x^2)^{-1}(x e^{2ix})$$, kết quả sẽ khác hẳn do tính không giao hóan!
+3. **Nhận xét quan trọng về thứ tự tác động**: Trong lượng tử hóa trái (Kohn–Nirenberg), $$P$$ **áp dụng bộ nhân tần số $$(1 + D_x^2)^{-1}$$ trước** (biến $$e^{2ix}$$ thành $$\frac{1}{5}e^{2ix}$$), rồi **mới nhân hàm $$x$$ ở ngoài cùng**! Nếu đổi ngược thứ tự $$(1 + D_x^2)^{-1}(x e^{2ix})$$, kết quả sẽ khác hẳn do tính không giao hoán!
 ## Khái niệm theo ba cách
 
 ### Cách trực giác
@@ -105,7 +105,7 @@ Không hẳn. Điểm mở rộng chính là ký hiệu phụ thuộc đồng th
 
 ### “Toán tử giả vi phân luôn tương đương với phép nhân trực tiếp trong miền Fourier”
 
-Điều này chỉ đúng hòan toàn khi ký hiệu không phụ thuộc vào biến vị trí $$ x $$.
+Điều này chỉ đúng hoàn toàn khi ký hiệu không phụ thuộc vào biến vị trí $$ x $$.
 
 ### “Không gian Schwartz chỉ là lựa chọn phụ”
 
@@ -163,7 +163,7 @@ Xét ký hiệu
 
 $$ a(\xi)=\frac{1}{(1+\lvert \xi\rvert^2)^{1/2}}. $$
 
-Toán tử tương ứng là $$ (1-\Delta)^{-1/2} $$, có bậc $$ -1 $$. Đây không phải toán tử vi phân nhưng hòan toàn thuộc khuôn khổ giả vi phân.
+Toán tử tương ứng là $$ (1-\Delta)^{-1/2} $$, có bậc $$ -1 $$. Đây không phải toán tử vi phân nhưng hoàn toàn thuộc khuôn khổ giả vi phân.
 
 ### Ví dụ 4: Toán tử có hệ số biến thiên
 

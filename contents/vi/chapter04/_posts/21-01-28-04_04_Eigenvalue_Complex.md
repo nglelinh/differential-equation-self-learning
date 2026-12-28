@@ -246,7 +246,7 @@ c_2
 \cos t
 \end{pmatrix}.
 $$
-Các quỹ đạo là đường tròn quanh gốc, minh họa trực tiếp việc cặp trị riêng thuần ảo sinh ra chuyển động quay tuần hòan.
+Các quỹ đạo là đường tròn quanh gốc, minh họa trực tiếp việc cặp trị riêng thuần ảo sinh ra chuyển động quay tuần hoàn.
 
 ### 6. Phân tầng độ khó
 

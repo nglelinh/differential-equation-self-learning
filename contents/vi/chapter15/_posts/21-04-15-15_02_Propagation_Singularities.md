@@ -3,7 +3,7 @@ layout: post
 title: "Lan Truyền Kỳ Dị"
 chapter: '15'
 order: 2
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter15
@@ -135,7 +135,7 @@ Xét $$ u_t+cu_x=0 $$ với nghiệm $$ u(x,t)=u_0(x-ct) $$. Nếu dữ liệu b
 
 ### Ví dụ 2: Phương trình sóng một chiều
 
-Với phương trình sóng, một kỳ dị ở dữ liệu ban đầu tách thành hai nhánh chạy sang trái và sang phải. Kết quả này khớp hòan toàn với công thức d'Alembert và là minh họa cơ bản cho sự lan truyền kỳ dị.
+Với phương trình sóng, một kỳ dị ở dữ liệu ban đầu tách thành hai nhánh chạy sang trái và sang phải. Kết quả này khớp hoàn toàn với công thức d'Alembert và là minh họa cơ bản cho sự lan truyền kỳ dị.
 
 ### Ví dụ 3: Đối chiếu với toán tử elliptic
 

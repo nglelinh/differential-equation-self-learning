@@ -3,7 +3,7 @@ layout: post
 title: "Các Lớp Symbol"
 chapter: '14'
 order: 3
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter14

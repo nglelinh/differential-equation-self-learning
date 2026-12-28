@@ -3,7 +3,7 @@ layout: post
 title: "Biến Đổi Fourier và Symbol"
 chapter: '14'
 order: 2
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter14
@@ -17,10 +17,10 @@ Một toán tử vi phân hệ số biến thiên như $$P = a(x)(-\partial_x^2)
 1. **Công thức Tác động qua Ký hiệu Toàn phần**:
    $$\big(P u\big)(x) = \frac{1}{(2\pi)^n}\int_{\mathbb{R}^n} e^{i x \cdot \xi}\, p(x, \xi)\, \widehat{u}(\xi)\,d\xi,$$
    với $$p(x, \xi) = e^{-ix\cdot\xi} P(e^{ix\cdot\xi})$$! Đáng chú ý: hàm $$p(x, \xi)$$ sống trên **không gian pha** $$(x, \xi) \in \mathbb{R}^n_x \times \mathbb{R}^n_\xi$$!
-2. **Thứ tự tác động không giao hóan (Lượng tử hóa Trái / Kohn–Nirenberg vs. Weyl)**:
-   Vì $$x$$ và $$D_x$$ không giao hóan ($$[D_x, x] = -i$$), thứ tự viết $$a(x) D_x$$ (lượng tử hóa trái) khác $$D_x a(x)$$ (lượng tử hóa phải) một số hạng bậc thấp hơn; lượng tử hóa Weyl đặt $$\frac{x+y}{2}$$ đối xứng để toán tử có ký hiệu thực luôn tự liên hợp!
+2. **Thứ tự tác động không giao hoán (Lượng tử hóa Trái / Kohn–Nirenberg vs. Weyl)**:
+   Vì $$x$$ và $$D_x$$ không giao hoán ($$[D_x, x] = -i$$), thứ tự viết $$a(x) D_x$$ (lượng tử hóa trái) khác $$D_x a(x)$$ (lượng tử hóa phải) một số hạng bậc thấp hơn; lượng tử hóa Weyl đặt $$\frac{x+y}{2}$$ đối xứng để toán tử có ký hiệu thực luôn tự liên hợp!
 3. **Ký hiệu Chính (Principal Symbol) $$p_m(x, \xi)$$**:
-   Là phần bậc cao nhất $$m$$ theo $$\xi$$ của $$p(x, \xi)$$. Dù thứ tự lượng tử hóa hay phép đổi tọa độ làm thay đổi các số hạng bậc thấp, **ký hiệu chính $$p_m(x, \xi)$$ hòan toàn bất biến**—và quyết định toàn bộ tính elliptic hay đường đặc trưng của PDE!
+   Là phần bậc cao nhất $$m$$ theo $$\xi$$ của $$p(x, \xi)$$. Dù thứ tự lượng tử hóa hay phép đổi tọa độ làm thay đổi các số hạng bậc thấp, **ký hiệu chính $$p_m(x, \xi)$$ hoàn toàn bất biến**—và quyết định toàn bộ tính elliptic hay đường đặc trưng của PDE!
 4. **Đọc tính chất PDE ngay trên Ký hiệu $$p(x, \xi)$$**:
    Chỉ cần nhìn $$p_m(x, \xi)$$, ta phân loại ngay toán tử elliptic ($$p_m \neq 0\;\forall \xi \neq 0$$), hyperbolic ($$p_m$$ có nghiệm thực đơn theo $$\tau$$) hay parabolic!
 
@@ -103,7 +103,7 @@ Hàm $$ p(\xi) $$ chính là ký hiệu (symbol) của toán tử.
 
 ### “Biến đổi Fourier chỉ hữu ích cho hệ số hằng”
 
-Không hòan toàn đúng. Với hệ số biến thiên, biến đổi Fourier vẫn gợi ra dạng ký hiệu cục bộ $$ p(x,\xi) $$.
+Không hoàn toàn đúng. Với hệ số biến thiên, biến đổi Fourier vẫn gợi ra dạng ký hiệu cục bộ $$ p(x,\xi) $$.
 
 ### “Ký hiệu chỉ là một công thức phụ trợ”
 

@@ -3,7 +3,7 @@ layout: post
 title: "Phương Trình Laplace Trong Tọa Độ Cực"
 chapter: '11'
 order: 3
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter11
@@ -16,7 +16,7 @@ Trên một đĩa tròn hay hình vành khăn, hệ tọa độ Descartes $$(x, 
 
 1. **Biến đổi Toán tử Laplace sang $$(r, \theta)$$**:
    $$\Delta u = u_{rr} + \frac{1}{r} u_r + \frac{1}{r^2} u_{\theta\theta} = 0.$$
-   Tính tuần hòan góc $$u(r, \theta + 2\pi) = u(r, \theta)$$ tự động đóng vai trò "điều kiện biên" theo $$\theta$$, ép hằng số tách biến phải là số nguyên bình phương $$\lambda = n^2$$ ($$n = 0, 1, 2, \dots$$).
+   Tính tuần hoàn góc $$u(r, \theta + 2\pi) = u(r, \theta)$$ tự động đóng vai trò "điều kiện biên" theo $$\theta$$, ép hằng số tách biến phải là số nguyên bình phương $$\lambda = n^2$$ ($$n = 0, 1, 2, \dots$$).
 2. **Nghiệm Cauchy–Euler và Chọn nhánh theo Hình học Miền**:
    Với $$n = 0$$: $$R_0(r) = A_0 + B_0 \ln r$$; với $$n \ge 1$$: $$R_n(r) = A_n r^n + B_n r^{-n}$$.
    - **Trong đĩa tròn $$r < R$$**: đòi hỏi bị chặn tại $$r = 0$$ nên loại bỏ $$\ln r$$ và $$r^{-n}$$.
@@ -65,7 +65,7 @@ Nếu dữ liệu trên đường tròn biên biến thiên theo góc như một
 
 ### Cách nhìn hình ảnh
 
-Các mode góc $$ \cos(n\theta),\ \sin(n\theta) $$ tạo ra các dạng phân bố tuần hòan quanh tâm, còn nhân tử bán kính $$ r^n $$ quyết định biên độ của mode khi đi từ biên vào tâm. Mode có bậc $$ n $$ càng cao thì càng có nhiều thùy dao động theo góc và suy giảm càng nhanh gần tâm.
+Các mode góc $$ \cos(n\theta),\ \sin(n\theta) $$ tạo ra các dạng phân bố tuần hoàn quanh tâm, còn nhân tử bán kính $$ r^n $$ quyết định biên độ của mode khi đi từ biên vào tâm. Mode có bậc $$ n $$ càng cao thì càng có nhiều thùy dao động theo góc và suy giảm càng nhanh gần tâm.
 
 ### Cách nhìn hình thức
 
@@ -81,7 +81,7 @@ $$
 \frac{r^2R''+rR'}{R}=-\frac{\Theta''}{\Theta}=\lambda.
 $$
 
-Do tính tuần hòan $$ 2\pi $$ theo góc, ta có phương trình phần góc:
+Do tính tuần hoàn $$ 2\pi $$ theo góc, ta có phương trình phần góc:
 
 $$ \Theta''+n^2\Theta=0,
 \qquad n=0,1,2,\ldots $$

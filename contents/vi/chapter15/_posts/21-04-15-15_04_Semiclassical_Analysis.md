@@ -3,7 +3,7 @@ layout: post
 title: "Giới Thiệu Giải Tích Bán Cổ Điển"
 chapter: '15'
 order: 4
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter15
@@ -81,9 +81,9 @@ Ta khảo sát các họ toán tử phụ thuộc tham số nhỏ $$ h $$, tiêu
 
 Không đúng. Trong giải tích toán học, đây còn là công cụ nền tảng cho các bài toán tần số cao và bước sóng ngắn.
 
-### “Khi $$ h\to 0 $$ thì sóng biến mất hòan toàn, chỉ còn hạt”
+### “Khi $$ h\to 0 $$ thì sóng biến mất hoàn toàn, chỉ còn hạt”
 
-Không hòan toàn. Bản chất sóng vẫn tồn tại, nhưng cấu trúc định xứ và lan truyền của sóng phản ánh chặt chẽ động lực học cổ điển.
+Không hoàn toàn. Bản chất sóng vẫn tồn tại, nhưng cấu trúc định xứ và lan truyền của sóng phản ánh chặt chẽ động lực học cổ điển.
 
 ### “Giải tích bán cổ điển chỉ là phép đổi ký hiệu”
 
@@ -233,7 +233,7 @@ Trong thăm dò địa chấn, sóng tần số cao (chu kỳ $$ T $$ rất nh�
 
 ### 4. Vật lý laser và quang học lượng tử
 
-Trong buồng cộng hưởng laser, các mode dao động là trị riêng của toán tử Maxwell. Giải tích bán cổ điển dự đoán phân bố tần số mode thông qua các quỹ đạo ánh sáng tuần hòan trong buồng, làm cơ sở cho laser Fabry–Pérot và nhiều hệ quang học hiện đại.
+Trong buồng cộng hưởng laser, các mode dao động là trị riêng của toán tử Maxwell. Giải tích bán cổ điển dự đoán phân bố tần số mode thông qua các quỹ đạo ánh sáng tuần hoàn trong buồng, làm cơ sở cho laser Fabry–Pérot và nhiều hệ quang học hiện đại.
 
 ---
 

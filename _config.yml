@@ -25,6 +25,11 @@ t:
     switch_language: "Switch to Vietnamese"
     required: "Required"
     optional: "Optional"
+    chapter_label: "Chapter"
+    chapter_contents: "In this chapter"
+    previous_lesson: "Previous lesson"
+    next_lesson: "Next lesson"
+    back_to_chapter: "Back to Chapter Home"
   vi:
     title: "Tự học Phương trình Vi phân"
     description: "Tự học Phương trình Vi phân"
@@ -35,6 +40,11 @@ t:
     switch_language: "Chuyển sang tiếng Anh"
     required: "Bắt buộc"
     optional: "Tùy chọn"
+    chapter_label: "Chương"
+    chapter_contents: "Nội dung chương"
+    previous_lesson: "Bài trước"
+    next_lesson: "Bài tiếp theo"
+    back_to_chapter: "Quay lại đầu chương"
 
 # Gems
 plugins:
@@ -71,6 +81,16 @@ mezon_login:
   # Option B SEO: keep chapter/index pages public while gating individual lessons.
   public_chapters: true
 exclude:
+  - manim
+  - tools
+  - scripts
+  - src
+  - check_math.py
+  - docker-compose.yml
+  - "*.py"
+  - "**/*.py"
+  - vendor
+  - node_modules
   - functions
   - tests
   - MEZON_LOGIN.md

@@ -2,6 +2,21 @@
      styles, `#sidebar-checkbox` for behavior. -->
 <input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox">
 
+{% comment %}
+  Chapters come from chapter index pages (layout: page, `chapter`, `lang`).
+  Lessons come from posts with the same `lang` and `chapter`, sorted by `order`
+  (date only breaks ties). Chapter numbers may be "01" (pages) or 1 (posts): compare with `plus: 0`.
+  Optional grouping into parts: _data/course_parts.yml (see the comment in that file).
+{% endcomment %}
+{% assign current_lang = page.lang | default: site.default_lang %}
+{% comment %} Indexes are precomputed once per build by _plugins/site_indexes.rb; fall back to the full scan if absent. {% endcomment %}
+{% assign chapter_pages = site.data.chapter_pages_by_lang[current_lang] %}
+{% unless chapter_pages %}{% assign chapter_pages = site.pages | where: "lang", current_lang | where: "layout", "page" | sort: "chapter" %}{% endunless %}
+{% assign lang_posts = site.data.lang_posts_by_lang[current_lang] %}
+{% unless lang_posts %}{% assign lang_posts = site.posts | where: "lang", current_lang %}{% endunless %}
+{% assign page_chapter_key = "" %}
+{% if page.chapter %}{% assign page_chapter_key = page.chapter | plus: 0 | append: "" %}{% endif %}
+
 <!-- Toggleable sidebar -->
 <div class="sidebar" id="sidebar">
   <div class="sidebar-close-row"><label for="sidebar-checkbox" class="sidebar-close" role="button" tabindex="0" title="{% if page.lang == 'en' %}Close menu{% else %}Đóng menu{% endif %}" aria-label="{% if page.lang == 'en' %}Close menu{% else %}Đóng menu{% endif %}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></label></div>
@@ -10,100 +25,21 @@
   </div>
 
   <nav class="sidebar-nav" aria-label="{% t chapters %}">
-    <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">{% t home %}</a>
+    <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">
+      <span class="sidebar-nav-label">{% t home %}</span>
+    </a>
 
-    {% comment %}
-      Chapter menus are generated from posts so a new lesson appears as soon as
-      it has `chapter`, `lang`, and `order`. Grouping uses where_exp because
-      Jekyll's where filter numeric-coerces "00"–"09" and then misses those pages.
-    {% endcomment %}
+    <div class="sidebar-section">
+      <h4 class="sidebar-section-heading">{% t chapters %}</h4>
 
-    {% assign current_lang = page.lang | default: site.default_lang %}
-    {% assign chapter_numbers = "00,01,02,03,04,05,06,07,08,09,10,11,12,13,14,15" | split: "," %}
-    {% assign chapter_titles_en = "Mathematical Foundations|First-Order ODEs|Higher-Order Linear ODEs|Laplace Transforms|Systems of ODEs|Nonlinear Dynamics & Stability|Series Solutions & Special Functions|Boundary Value Problems & Sturm-Liouville|Fourier Series & Orthogonal Expansions|The Heat Equation|The Wave Equation|Laplace & Poisson Equations|Functional Analysis for PDEs|Numerical Methods|Introduction to Pseudo-Differential Operators|Advanced Topics & Microlocal Analysis" | split: "|" %}
-    {% assign chapter_titles_vi = "Các Khái Niệm Toán Học Cơ Bản|Phương Trình Vi Phân Cấp Một|Phương Trình Vi Phân Tuyến Tính Cấp Cao|Biến Đổi Laplace|Hệ Phương Trình Vi Phân|Động Lực Học Phi Tuyến và Ổn Định|Nghiệm Chuỗi và Hàm Đặc Biệt|Bài Toán Biên và Lý Thuyết Sturm-Liouville|Chuỗi Fourier và Khai Triển Trực Giao|Phương Trình Nhiệt|Phương Trình Sóng|Phương Trình Laplace và Poisson|Giải Tích Hàm cho PDE|Phương Pháp Số|Nhập Môn Toán Tử Giả Vi Phân|Chuyên Đề Nâng Cao và Giải Tích Vi Địa Phương" | split: "|" %}
-    {% assign lang_posts = site.posts | where: "lang", current_lang %}
-    {% assign chapter_pages = site.pages | where: "lang", current_lang | where: "layout", "page" %}
-    {% assign has_sidebar_content = false %}
-
-    {% for chapter_num in chapter_numbers %}
-      {% assign chapter_posts = lang_posts | where_exp: "item", "item.chapter == chapter_num" | sort: "date" | sort: "order" %}
-      {% assign chapter_page = chapter_pages | where_exp: "item", "item.chapter == chapter_num" | first %}
-      {% assign is_hidden = chapter_page.hidden | default: false %}
-
-      {% if chapter_page or chapter_posts.size > 0 %}
-        {% unless is_hidden %}
-          {% assign has_sidebar_content = true %}
-          {% assign chapter_title = chapter_page.title %}
-          {% if chapter_title == nil or chapter_title == "" %}
-            {% if current_lang == "vi" %}
-              {% assign chapter_title = chapter_titles_vi[forloop.index0] %}
-            {% else %}
-              {% assign chapter_title = chapter_titles_en[forloop.index0] %}
-            {% endif %}
-          {% endif %}
-
-          {% assign chapter_url = chapter_page.url %}
-          {% if chapter_url == nil or chapter_url == "" %}
-            {% assign chapter_url = chapter_posts.first.url %}
-          {% endif %}
-
-          {% assign is_current_chapter = false %}
-          {% if page.chapter == chapter_num %}
-            {% assign is_current_chapter = true %}
-          {% endif %}
-
-          <details class="sidebar-chapter{% if is_current_chapter %} expanded{% endif %}"{% if is_current_chapter %} open{% endif %}>
-            <summary class="sidebar-chapter-header{% if chapter_page and page.url == chapter_page.url %} active{% endif %}">
-              <span class="sidebar-chapter-label">{{ chapter_num }}. {{ chapter_title }}</span>
-              {% if chapter_posts.size > 0 or chapter_url %}
-                <span class="sidebar-chapter-toggle" aria-hidden="true">
-                  <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16">
-                    <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
-                  </svg>
-                </span>
-              {% endif %}
-            </summary>
-
-            <div class="sidebar-submenu">
-              {% if chapter_url %}
-                <a class="sidebar-submenu-item sidebar-submenu-overview{% if chapter_page and page.url == chapter_page.url %} active{% endif %}" href="{{ chapter_url | absolute_url }}">
-                  {% t chapter_overview %}
-                </a>
-              {% endif %}
-              {% for post in chapter_posts %}
-                <a class="sidebar-submenu-item sidebar-submenu-lesson{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}">
-                  {{ post.order }}. {{ post.title }}
-                </a>
-              {% endfor %}
-            </div>
-          </details>
-        {% endunless %}
-      {% endif %}
-    {% endfor %}
-
-    {% unless has_sidebar_content %}
-      {% assign other_lang = current_lang == 'en' ? 'vi' : 'en' %}
-      {% assign other_pages = site.pages | where: "lang", other_lang | sort: "chapter" %}
-      {% if other_pages.size > 0 %}
-        <div class="sidebar-nav-item">
-          <a href="{{ '/contents/' | append: other_lang | append: '/chapter00/' | absolute_url }}" style="color: #268bd2;">
-            {% if current_lang == 'vi' %}
-              → Xem nội dung tiếng Anh
-            {% else %}
-              → View Vietnamese content
-            {% endif %}
-          </a>
-        </div>
-      {% endif %}
-    {% endunless %}
+      {% assign chapters_cache = site.data.chapter_sidebar_html[current_lang] %}
+      {% if page_chapter_key == "" and chapters_cache %}{{ chapters_cache }}{% else %}{% include sidebar-chapters.html %}{% endif %}
+    </div>
 
   {% include mezon-clan.html %}
   </nav>
 
   <div class="sidebar-item">
-    <p>
-      &copy; {{ site.time | date: '%Y' }}. All rights reserved.
-    </p>
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
   </div>
 </div>

@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Khác với dây đàn rung giữ nguyên năng lượng và dao động mãi mãi, nhiệt năng trong một thanh kim loại luôn tự san phẳng mọi chênh lệch cho đến khi đạt trạng thái cân bằng. Dùng đúng một bộ hàm riêng Sturm–Liouville như bài dây rung, nhưng đạo hàm bậc nhất theo thời gian $$u_t = \alpha u_{xx}$$ thay đổi hòan toàn định mệnh của nghiệm: mọi dao động biến thành **suy giảm hàm mũ cực nhanh**!
+Khác với dây đàn rung giữ nguyên năng lượng và dao động mãi mãi, nhiệt năng trong một thanh kim loại luôn tự san phẳng mọi chênh lệch cho đến khi đạt trạng thái cân bằng. Dùng đúng một bộ hàm riêng Sturm–Liouville như bài dây rung, nhưng đạo hàm bậc nhất theo thời gian $$u_t = \alpha u_{xx}$$ thay đổi hoàn toàn định mệnh của nghiệm: mọi dao động biến thành **suy giảm hàm mũ cực nhanh**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Bài toán Dẫn nhiệt 1D
 
@@ -64,7 +64,7 @@ Biên dạng nhiệt độ trạng thái dừng là phân bố nhiệt ổn đ�
 
 ### Cách nhìn hình ảnh
 
-Khi hai đầu thanh được giữ ở nhiệt độ cố định, đồ thị nhiệt độ bị ghim chặt ở hai đầu mút (Dirichlet). Nếu một đầu được cách nhiệt hòan toàn, tiếp tuyến của đồ thị tại đầu đó nằm ngang vì độ dốc bằng 0 (Neumann). Nếu đầu thanh trao đổi nhiệt đối lưu với môi trường, điều kiện Robin liên hệ trực tiếp cả giá trị lẫn độ dốc tại biên.
+Khi hai đầu thanh được giữ ở nhiệt độ cố định, đồ thị nhiệt độ bị ghim chặt ở hai đầu mút (Dirichlet). Nếu một đầu được cách nhiệt hoàn toàn, tiếp tuyến của đồ thị tại đầu đó nằm ngang vì độ dốc bằng 0 (Neumann). Nếu đầu thanh trao đổi nhiệt đối lưu với môi trường, điều kiện Robin liên hệ trực tiếp cả giá trị lẫn độ dốc tại biên.
 
 ### Cách nhìn hình thức
 
@@ -101,7 +101,7 @@ Phân bố nhiệt độ có dạng parabol đạt cực đại tại chính gi�
 
 ### Ví dụ 2: Đầu thanh cách nhiệt
 
-Khi một đầu thanh được cách nhiệt hòan toàn, dòng nhiệt đi qua biên triệt tiêu, tương ứng với điều kiện Neumann:
+Khi một đầu thanh được cách nhiệt hoàn toàn, dòng nhiệt đi qua biên triệt tiêu, tương ứng với điều kiện Neumann:
 $$ T'(0)=0. $$
 Điều kiện này không ấn định trực tiếp giá trị nhiệt độ tại biên mà ấn định độ dốc của biên dạng nhiệt độ bằng 0.
 

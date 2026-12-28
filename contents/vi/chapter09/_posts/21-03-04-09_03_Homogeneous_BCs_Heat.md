@@ -3,14 +3,14 @@ layout: post
 title: "Điều Kiện Biên Thuần Nhất"
 chapter: '09'
 order: 3
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter09
 lesson_type: required
 ---
 
-Cùng một thanh kim loại, cùng một nhiệt độ ban đầu $$f(x)$$, nhưng chỉ cần bạn bọc bông cách nhiệt hai đầu thanh (biên Neumann) thay vì nhúng chúng vào nước đá $$0^\circ\text{C}$$ (biên Dirichlet), số phận dài hạn của thanh thay đổi hòan toàn! Bài học này hệ thống hóa tác động của cả bốn loại **điều kiện biên thuần nhất**: Dirichlet, Neumann, Hỗn hợp và Tuần hòan (vòng nhẫn).
+Cùng một thanh kim loại, cùng một nhiệt độ ban đầu $$f(x)$$, nhưng chỉ cần bạn bọc bông cách nhiệt hai đầu thanh (biên Neumann) thay vì nhúng chúng vào nước đá $$0^\circ\text{C}$$ (biên Dirichlet), số phận dài hạn của thanh thay đổi hoàn toàn! Bài học này hệ thống hóa tác động của cả bốn loại **điều kiện biên thuần nhất**: Dirichlet, Neumann, Hỗn hợp và Tuần hoàn (vòng nhẫn).
 
 ## Kiến thức cần nhớ: Bốn chế độ Biên Thuần nhất của Phương trình Nhiệt
 
@@ -20,7 +20,7 @@ Cùng một thanh kim loại, cùng một nhiệt độ ban đầu $$f(x)$$, nh�
    Cơ sở $$\{1, \cos(n\pi x/L)\}$$, có thêm trị riêng **$$\lambda_0 = 0$$**! Khi $$t \to \infty$$, mọi mode $$n \ge 1$$ tắt hết, còn lại duy nhất giá trị trung bình ban đầu $$\frac{a_0}{2} = \frac{1}{L}\int_0^L f(x)\,dx$$ (bảo toàn tổng nhiệt lượng!).
 3. **Biên Hỗn hợp ($$u(0,t)=0,\; u_x(L,t)=0$$)**:
    Một đầu nhúng đá, một đầu cách nhiệt $$\implies$$ cơ sở $$\sin\!\left(\frac{(2n-1)\pi x}{2L}\right)$$; toàn bộ nhiệt cuối cùng vẫn thóat ra qua đầu $$x = 0$$ nên $$u \to 0$$ (nhưng chậm gấp 4 lần biên Dirichlet hai đầu!).
-4. **Biên Tuần hòan (Vòng nhẫn khép kín chu vi $$2L$$)**:
+4. **Biên Tuần hoàn (Vòng nhẫn khép kín chu vi $$2L$$)**:
    $$u(-L,t)=u(L,t)$$ và $$u_x(-L,t)=u_x(L,t)$$ → dùng chuỗi Fourier đầy đủ (cả $$\cos$$ và $$\sin$$, kể cả hằng số $$\lambda_0 = 0$$).
 
 ## Mục tiêu
@@ -135,7 +135,7 @@ $$
 X_n(x)=\cos\left(\frac{n\pi x}{L}\right),\quad n\ge 1.
 $$
 
-Mode hằng ứng với trị riêng $$ \lambda_0=0 $$ mang ý nghĩa vật lý rõ ràng: khi hai đầu cách nhiệt hòan toàn, nhiệt độ trung bình của thanh được bảo toàn theo thời gian.
+Mode hằng ứng với trị riêng $$ \lambda_0=0 $$ mang ý nghĩa vật lý rõ ràng: khi hai đầu cách nhiệt hoàn toàn, nhiệt độ trung bình của thanh được bảo toàn theo thời gian.
 
 ### Ví dụ 3: Điều kiện biên Robin và trao đổi nhiệt
 
@@ -160,7 +160,7 @@ Ví dụ này minh họa rằng thay đổi điều kiện biên làm thay đổ
 ## Bài toán ứng dụng
 
 1. Xét một thanh có hai đầu giữ ở nhiệt độ 0. Vì sao mọi mode riêng của nghiệm đều phải triệt tiêu tại hai đầu ở mọi thời điểm?
-2. Với một thanh cách nhiệt hòan toàn ở hai đầu, vì sao nhiệt độ trung bình của thanh được bảo toàn?
+2. Với một thanh cách nhiệt hoàn toàn ở hai đầu, vì sao nhiệt độ trung bình của thanh được bảo toàn?
 3. Khi mô hình hóa thanh kim loại trao đổi nhiệt với không khí, vì sao điều kiện Robin sát thực tế hơn điều kiện Dirichlet hoặc Neumann thuần túy?
 
 ## Chiến lược giảng dạy tương tác
@@ -203,7 +203,7 @@ Có thể yêu cầu sinh viên khảo sát sơ bộ phương trình siêu việ
 - Bài toán: Điều kiện biên Dirichlet thuần nhất mô tả hai đầu thanh được giữ ở cùng một mức nhiệt độ chuẩn hóa bằng 0.
 - Mô hình:
 $$ u(0,t)=u(L,t)=0. $$
-- Giả thiết và giới hạn: Nhiệt độ tại biên được giữ cố định hòan toàn theo thời gian.
+- Giả thiết và giới hạn: Nhiệt độ tại biên được giữ cố định hoàn toàn theo thời gian.
 - Diễn giải: Cơ sở sin là hệ mode tương thích.
 
 #### Thanh cách nhiệt ở hai đầu

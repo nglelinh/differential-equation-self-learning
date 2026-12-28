@@ -3,7 +3,7 @@ layout: post
 title: "Định Lý Lax-Milgram"
 chapter: '12'
 order: 5
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter12

@@ -1,0 +1,43 @@
+{% comment %} One chapter row with its collapsible lesson list. Called from sidebar.html. {% endcomment %}
+{% assign node = include.node %}
+{% unless node.hidden %}
+{% assign node_key = node.chapter | plus: 0 | append: "" %}
+{% assign chapter_posts_index = site.data.chapter_posts_by_lang_chapter[current_lang] %}
+{% if chapter_posts_index %}
+  {% assign chapter_posts = chapter_posts_index[node_key] | default: empty_posts %}
+{% else %}
+  {% assign chapter_posts = "" | split: "" %}
+  {% for p in lang_posts %}
+    {% assign p_key = p.chapter | plus: 0 | append: "" %}
+    {% if p_key == node_key %}{% assign chapter_posts = chapter_posts | push: p %}{% endif %}
+  {% endfor %}
+  {% assign chapter_posts = chapter_posts | sort: "date" | sort: "order" %}
+{% endif %}
+{% assign in_chapter = false %}
+{% if page_chapter_key == node_key %}{% assign in_chapter = true %}{% endif %}
+{% assign nav_id = "nav-" | append: current_lang | append: "-" | append: node.chapter %}
+<div class="sidebar-chapter{% if in_chapter %} is-current{% endif %}">
+  {% if chapter_posts.size > 0 %}
+  <input type="checkbox" class="sidebar-chapter-checkbox" id="{{ nav_id }}"{% if in_chapter %} checked{% endif %} aria-controls="lessons-{{ nav_id }}" aria-label="{{ node.title | escape }}">
+  {% endif %}
+  <div class="sidebar-chapter-head">
+    <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
+      <span class="sidebar-chapter-index">{{ node_key }}.</span>
+      <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">{{ node.title }}</span></span>
+    </a>
+    {% if chapter_posts.size > 0 %}
+    <label class="sidebar-chapter-toggle" for="{{ nav_id }}"><span class="sidebar-chapter-caret" aria-hidden="true"></span></label>
+    {% endif %}
+  </div>
+  {% if chapter_posts.size > 0 %}
+  <div class="sidebar-lessons" id="lessons-{{ nav_id }}">
+    {% for lesson in chapter_posts %}
+    <a class="sidebar-nav-item sidebar-lesson{% if page.url == lesson.url %} active{% endif %}" href="{{ lesson.url | absolute_url }}">
+      <span class="sidebar-lesson-num">{{ node_key }}.{{ lesson.order }}</span>
+      <span class="sidebar-lesson-title">{{ lesson.title | escape }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
+{% endunless %}

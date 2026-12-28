@@ -3,7 +3,7 @@ layout: post
 title: "Phương Pháp Số: Sai Phân Hữu Hạn"
 chapter: '09'
 order: 8
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter09
@@ -98,7 +98,7 @@ $$ u_j^{n+1}=u_j^n+r(u_{j+1}^n-2u_j^n+u_{j-1}^n). $$
 - "Phương pháp sai phân chỉ là thay đạo hàm bằng hiệu nên luôn hội tụ về nghiệm đúng." Sai; cần kiểm tra tính tương thích, tính ổn định và sự hội tụ.
 - "Sơ đồ tường minh dễ cài đặt hơn nên luôn tốt hơn." Không hẳn; sơ đồ tường minh chịu điều kiện ổn định rất chặt về bước thời gian.
 - "Nếu nghiệm chính xác trơn thì nghiệm số cũng tự động trơn." Không đúng; chọn bước lưới vi phạm điều kiện ổn định sẽ tạo ra dao động phi vật lý tăng nhanh.
-- "Sơ đồ ẩn luôn vượt trội về mọi mặt." Không hòan toàn; sơ đồ ẩn ổn định không điều kiện nhưng đòi hỏi giải hệ phương trình tuyến tính ở mỗi bước thời gian.
+- "Sơ đồ ẩn luôn vượt trội về mọi mặt." Không hoàn toàn; sơ đồ ẩn ổn định không điều kiện nhưng đòi hỏi giải hệ phương trình tuyến tính ở mỗi bước thời gian.
 
 ## Ví dụ được giải chi tiết
 

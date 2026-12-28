@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Một lò xo rung lên xuống hòan toàn thực trong phòng thí nghiệm, vậy tại sao phương trình đặc trưng của nó $$r^2 + \omega^2 = 0$$ lại trả về nghiệm "ảo" $$r = \pm i\omega$$? Bí mật đẹp nhất của giải tích nằm ở **công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$: số phức không hề "ảo", mà chính là phép quay hình học biến mọi bài toán dao động lượng giác rắc rối thành đại số hàm mũ cực kỳ gọn nhẹ!
+Một lò xo rung lên xuống hoàn toàn thực trong phòng thí nghiệm, vậy tại sao phương trình đặc trưng của nó $$r^2 + \omega^2 = 0$$ lại trả về nghiệm "ảo" $$r = \pm i\omega$$? Bí mật đẹp nhất của giải tích nằm ở **công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$: số phức không hề "ảo", mà chính là phép quay hình học biến mọi bài toán dao động lượng giác rắc rối thành đại số hàm mũ cực kỳ gọn nhẹ!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Số phức & Hàm mũ phức
 

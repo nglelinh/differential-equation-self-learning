@@ -46,7 +46,7 @@ Thay vì dùng trực tiếp công thức tích phân phức Bromwich, khóa h�
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-0303-inverse-laplace-poles.mp4"></video>
 
-Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách cực thực eᵗ và hòan thành bình phương (s+1)² + 4 cho dao động tắt dần e⁻ᵗ(cos 2t, sin 2t).
+Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tách cực thực eᵗ và hoàn thành bình phương (s+1)² + 4 cho dao động tắt dần e⁻ᵗ(cos 2t, sin 2t).
 
 1. **Phân tích mẫu và tách phân thức**:
    Lưu ý $$s^2 + 2s + 5 = (s + 1)^2 + 2^2$$ (vô nghiệm thực). Đặt:
@@ -75,7 +75,7 @@ Nếu $$ F(s)=\mathcal{L}\{f(t)\} $$, thì $$ f(t)=\mathcal{L}^{-1}\{F(s)\} $$. 
 3. Cộng các thành phần thu được để tạo hàm theo thời gian $$ f(t) $$.
 
 ## Những ngộ nhận thường gặp
-- "Biến đổi ngược chỉ là tra bảng." Chưa đủ: phần lớn bài toán cần phân tích phân thức đơn hoặc hòan thành bình phương trước khi tra bảng.
+- "Biến đổi ngược chỉ là tra bảng." Chưa đủ: phần lớn bài toán cần phân tích phân thức đơn hoặc hoàn thành bình phương trước khi tra bảng.
 - "Một biểu thức theo $$ s $$ chỉ có một cách tách." Sai: có thể biến đổi theo nhiều cách, miễn là đưa về đúng các dạng chuẩn trong bảng.
 - "Mẫu số bậc hai luôn cho hàm sin." Sai: tử số quyết định kết quả là sin, cos hay tổ hợp tuyến tính của cả hai.
 - "Tìm được $$ F(s) $$ là đã giải xong bài toán." Sai: ý nghĩa vật lý chỉ đầy đủ sau khi chuyển ngược về miền thời gian.
@@ -201,7 +201,7 @@ plt.show()
 
 ### 5. Bài toán mẫu có bối cảnh thực
 
-Tính $$ \mathcal{L}^{-1}\left\{\frac{2s+5}{s^2+4s+13}\right\} $$. Hòan thành bình phương ở mẫu: $$ s^2+4s+13=(s+2)^2+9 $$. Viết lại tử số theo $$ (s+2) $$: $$ 2s+5=2(s+2)+1 $$. Do đó
+Tính $$ \mathcal{L}^{-1}\left\{\frac{2s+5}{s^2+4s+13}\right\} $$. Hoàn thành bình phương ở mẫu: $$ s^2+4s+13=(s+2)^2+9 $$. Viết lại tử số theo $$ (s+2) $$: $$ 2s+5=2(s+2)+1 $$. Do đó
 $$
 \frac{2s+5}{(s+2)^2+9}
 =2\frac{s+2}{(s+2)^2+9}+\frac{1}{(s+2)^2+9}.
@@ -212,7 +212,7 @@ Kết quả là một dao động tắt dần điển hình, minh họa rõ mố
 
 ### 6. Phân tầng độ khó
 
-**Bậc đại học.** Thành thạo phân tích phân thức đơn, hòan thành bình phương và tra bảng biến đổi ngược.
+**Bậc đại học.** Thành thạo phân tích phân thức đơn, hoàn thành bình phương và tra bảng biến đổi ngược.
 
 **Bậc sau đại học.** Mở rộng sang cực bội, cực phức và phân tích tính ổn định từ vị trí cực trên mặt phẳng phức.
 

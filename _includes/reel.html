@@ -1,0 +1,22 @@
+{% comment %}
+  Vertical 9:16 reel rendered from manim/reels/.
+  Usage: {% include reel.html src="my-reel.mp4" caption="Một câu mô tả video." %}
+  src is a file name in public/videos/reels/ (or a full URL). caption is optional.
+{% endcomment %}
+{% assign reel_src = include.src %}
+{% unless reel_src contains "://" %}
+  {% assign reel_src = "/public/videos/reels/" | append: include.src | relative_url %}
+{% endunless %}
+{% assign has_vi_vtt = false %}
+{% if reel_src contains "/public/videos/reels/" and reel_src contains ".mp4" %}
+  {% unless reel_src contains "-en.mp4" %}
+    {% assign has_vi_vtt = true %}
+    {% assign vtt_src = reel_src | replace: ".mp4", ".vtt" %}
+  {% endunless %}
+{% endif %}
+<div class="reel-video">
+  <video controls playsinline preload="none" src="{{ reel_src }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}>
+    {% if has_vi_vtt %}<track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ vtt_src }}">{% endif %}
+  </video>
+  {% if include.caption %}<p class="reel-caption">{{ include.caption }}</p>{% endif %}
+</div>

@@ -326,7 +326,7 @@ Nghiệm này cho thấy với mật độ ban đầu $$ y(0)=4 $$ nằm dưới
 
 - Xem trước: [The Bernoulli Equation // Substitutions in Differential Equations](https://www.youtube.com/watch?v=iCN8nGXE29o) — Dr. Trefor Bazett, tiếng Anh. Trình bày phép thế Bernoulli đưa phương trình phi tuyến về dạng tuyến tính.
 - [Separation of Variables //  Differential Equations](https://www.youtube.com/watch?v=7Y-frhf-1Zk) — Dr. Trefor Bazett, tiếng Anh. Ôn phương pháp tách biến dùng ngay sau phép thế thuần nhất.
-- [Linear Differential Equations & the Method of Integrating Factors](https://www.youtube.com/watch?v=2H6BZHlD_3g) — Dr. Trefor Bazett, tiếng Anh. Ôn phương pháp nhân tử tích phân để hòan tất bước giải phương trình Bernoulli.
+- [Linear Differential Equations & the Method of Integrating Factors](https://www.youtube.com/watch?v=2H6BZHlD_3g) — Dr. Trefor Bazett, tiếng Anh. Ôn phương pháp nhân tử tích phân để hoàn tất bước giải phương trình Bernoulli.
 
 ## Tài liệu tham khảo
 - Boyce & DiPrima — *Elementary Differential Equations*: trình bày rõ các ví dụ Bernoulli và phương trình thuần nhất cơ bản.

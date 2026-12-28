@@ -25,7 +25,7 @@ lesson_type: optional
 
 ## Mục tiêu
 
-Bài học tùy chọn này kết nối ngôn ngữ giải tích, đại số tuyến tính và không gian hàm của Chương 00 với học máy khoa học (Scientific Machine Learning — SciML) giai đoạn 2022–2026. Sau bài học, sinh viên có thể nhìn nhận đạo hàm tự động như phiên bản tính toán của quy tắc dây chuyền, hiểu mạng nơ-ron như ánh xạ giữa các không gian Euclid hoặc không gian hàm, và giải thích vì sao tính tồn tại, tính duy nhất cùng tính đặt chỉnh vẫn đóng vai trò quyết định khi mô hình được học từ dữ liệu thay vì thiết lập hòan toàn bằng tay.
+Bài học tùy chọn này kết nối ngôn ngữ giải tích, đại số tuyến tính và không gian hàm của Chương 00 với học máy khoa học (Scientific Machine Learning — SciML) giai đoạn 2022–2026. Sau bài học, sinh viên có thể nhìn nhận đạo hàm tự động như phiên bản tính toán của quy tắc dây chuyền, hiểu mạng nơ-ron như ánh xạ giữa các không gian Euclid hoặc không gian hàm, và giải thích vì sao tính tồn tại, tính duy nhất cùng tính đặt chỉnh vẫn đóng vai trò quyết định khi mô hình được học từ dữ liệu thay vì thiết lập hoàn toàn bằng tay.
 
 ## Kiến thức nền
 

@@ -71,7 +71,7 @@ Năm công thức này là cơ sở cho phần lớn các bài toán đầu chư
 ## Những ngộ nhận thường gặp
 - "Phải thuộc lòng toàn bộ bảng ngay lập tức." Sai: chỉ cần nắm các mẫu gốc và quy tắc biến đổi để tự suy ra.
 - "Các công thức trong bảng không liên quan đến nhau." Sai: chúng phản ánh trực tiếp cấu trúc đạo hàm và tốc độ tăng trưởng của hàm.
-- "Sin và cos có công thức hòan toàn tách biệt." Sai: cả hai đều có chung mẫu số $$ s^2+b^2 $$.
+- "Sin và cos có công thức hoàn toàn tách biệt." Sai: cả hai đều có chung mẫu số $$ s^2+b^2 $$.
 - "Biến đổi của đa thức chỉ là quy tắc thay ký hiệu." Sai: nó thu được từ phép tích phân từng phần lặp lại.
 
 ## Ví dụ được giải chi tiết

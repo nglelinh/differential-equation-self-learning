@@ -3,7 +3,7 @@ layout: post
 title: "Tách Biến Trong Hình Chữ Nhật"
 chapter: '11'
 order: 2
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter11

@@ -3,7 +3,7 @@ layout: post
 title: "Ôn Tập Nền Tảng: Rời Rạc Hóa, Xấp Xỉ Taylor, và Trực Giác Ổn Định"
 chapter: '13'
 order: 0
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter13
@@ -117,7 +117,7 @@ Bài toán kiểm thử chuẩn là $$ y'=\lambda y $$ với $$ \operatorname{Re
 
 Từ đây rút ra bài học chính đầu tiên về ổn định số:
 
-> Một phương trình vi phân đặt chỉnh vẫn có thể sinh ra hành vi số sai lệch hòan toàn về định tính nếu bước thời gian và lược đồ không tương thích.
+> Một phương trình vi phân đặt chỉnh vẫn có thể sinh ra hành vi số sai lệch hoàn toàn về định tính nếu bước thời gian và lược đồ không tương thích.
 
 ## 5. Vì Sao Xuất Hiện Bài Toán Cứng
 

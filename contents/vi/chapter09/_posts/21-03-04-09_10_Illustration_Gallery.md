@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Chương 09"
 chapter: '09'
 order: 10
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter09
@@ -61,14 +61,14 @@ Với nguồn điểm ở gốc ($$\alpha = 1$$), đỉnh nhân nhiệt là $$\P
 ## Liên Kết Tới Các Bài Học Chính
 
 - [09.01 Suy ra phương trình nhiệt]({{ site.baseurl }}/contents/vi/chapter09/09_01_Derivation_Heat_Equation/)
-- [09.02 Phương pháp tách biến cho phương trình nhiệt]({{ site.baseurl }}/contents/vi/chapter09/09_02_Separation_of_Variables/)
-- [09.03 Điều kiện biên thuần nhất]({{ site.baseurl }}/contents/vi/chapter09/09_03_Homogeneous_Boundary_Conditions/)
-- [09.04 Bài toán nhiệt non-thuần nhất]({{ site.baseurl }}/contents/vi/chapter09/09_04_Nonhomogeneous_Problems/)
+- [09.02 Phương pháp tách biến cho phương trình nhiệt]({{ site.baseurl }}/contents/vi/chapter09/09_02_Separation_of_Variables_Heat/)
+- [09.03 Điều kiện biên thuần nhất]({{ site.baseurl }}/contents/vi/chapter09/09_03_Homogeneous_BCs_Heat/)
+- [09.04 Bài toán nhiệt non-thuần nhất]({{ site.baseurl }}/contents/vi/chapter09/09_04_Nonhomogeneous_Heat/)
 - [09.05 Phương trình nhiệt trên miền vô hạn]({{ site.baseurl }}/contents/vi/chapter09/09_05_Heat_Infinite_Domain/)
 - [09.06 Nghiệm cơ bản và hàm Green]({{ site.baseurl }}/contents/vi/chapter09/09_06_Fundamental_Solution_Greens_Functions/)
 - [09.07 Nguyên lý cực đại]({{ site.baseurl }}/contents/vi/chapter09/09_07_Maximum_Principles/)
-- [09.08 Phương pháp số: sai phân hữu hạn]({{ site.baseurl }}/contents/vi/chapter09/09_08_Numerical_Methods_Finite_Differences/)
-- [09.09 Ứng dụng: quá trình khuếch tán]({{ site.baseurl }}/contents/vi/chapter09/09_09_Applications_Diffusion_Processes/)
+- [09.08 Phương pháp số: sai phân hữu hạn]({{ site.baseurl }}/contents/vi/chapter09/09_08_Numerical_Methods_Heat_FD/)
+- [09.09 Ứng dụng: quá trình khuếch tán]({{ site.baseurl }}/contents/vi/chapter09/09_09_Applications_Diffusion/)
 
 ## Video tham khảo
 

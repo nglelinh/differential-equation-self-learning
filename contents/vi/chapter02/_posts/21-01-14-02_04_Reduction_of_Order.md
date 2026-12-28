@@ -114,7 +114,7 @@ Khi gặp phương trình có hệ số biến thiên không thể dùng phươn
 3. Vì sao phương pháp hạ bậc đặc biệt hữu ích khi phương trình có hệ số biến thiên?
 
 ## Bài toán ứng dụng
-1. Trong một mô hình vật lý có tính đối xứng cho sẵn một nghiệm hiển nhiên, vì sao hạ bậc là bước tự nhiên để hòan thiện không gian nghiệm?
+1. Trong một mô hình vật lý có tính đối xứng cho sẵn một nghiệm hiển nhiên, vì sao hạ bậc là bước tự nhiên để hoàn thiện không gian nghiệm?
 2. Một hệ cơ học có một thành phần nghiệm đã biết do điều kiện đặc biệt. Hãy giải thích vì sao vẫn cần nghiệm thứ hai để mô tả mọi trạng thái ban đầu.
 3. Trong bài toán sóng hoặc dao động, việc thiếu một nghiệm độc lập sẽ làm mất khả năng mô tả loại chuyển động nào?
 
@@ -160,7 +160,7 @@ Hạ bậc chuyển thông tin từ một nghiệm đã biết thành toàn bộ
 
 ### 2. Trực giác bổ sung và các kết nối
 
-Hạ bậc cho thấy cách tái sử dụng cấu trúc đã biết: thay vì tìm nghiệm thứ hai độc lập hòan toàn từ đầu, ta biểu diễn nó thông qua sự sai khác theo thời gian so với nghiệm thứ nhất. Phương pháp này cũng làm nổi bật vai trò thực chất của tính độc lập tuyến tính và nối thẳng sang định thức Wronskian — công cụ kiểm tra điều kiện độc lập đó.
+Hạ bậc cho thấy cách tái sử dụng cấu trúc đã biết: thay vì tìm nghiệm thứ hai độc lập hoàn toàn từ đầu, ta biểu diễn nó thông qua sự sai khác theo thời gian so với nghiệm thứ nhất. Phương pháp này cũng làm nổi bật vai trò thực chất của tính độc lập tuyến tính và nối thẳng sang định thức Wronskian — công cụ kiểm tra điều kiện độc lập đó.
 
 ### 3. Trực quan hóa bằng Python
 

@@ -3,7 +3,7 @@ layout: post
 title: "Toán Tử Tích Phân Fourier"
 chapter: '15'
 order: 3
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter15

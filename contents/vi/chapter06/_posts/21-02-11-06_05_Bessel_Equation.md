@@ -17,7 +17,7 @@ Mỗi khi bạn ném viên sỏi xuống mặt hồ phẳng lặng, gõ vào m�
 1. **Hàm Bessel loại I ($$J_\nu(x)$$) & Hàm Bessel loại II ($$Y_\nu(x)$$)**:
    Tại điểm kỳ dị chính quy $$x = 0$$, phương trình chỉ số $$r^2 - \nu^2 = 0$$ cho $$r = \pm \nu$$. Nghiệm hữu hạn tại gốc $$x = 0$$ là $$J_\nu(x) = \sum_{m=0}^\infty \frac{(-1)^m}{m!\,\Gamma(m+\nu+1)}\left(\frac{x}{2}\right)^{2m+\nu}$$, còn $$Y_\nu(x)$$ chứa $$\ln x$$ và tiến ra $$-\infty$$ tại $$x = 0$$ (nên thường bị loại trong bài toán đĩa tròn đặc!).
 2. **Dạng tiệm cận khi $$x$$ lớn**:
-   $$J_\nu(x) \approx \sqrt{\frac{2}{\pi x}}\cos\left(x - \frac{\nu\pi}{2} - \frac{\pi}{4}\right)$$ — dao động tuần hòan giống cosin nhưng biên độ suy giảm như $$1/\sqrt{x}$$ và có vô hạn nghiệm không $$j_{\nu, k}$$.
+   $$J_\nu(x) \approx \sqrt{\frac{2}{\pi x}}\cos\left(x - \frac{\nu\pi}{2} - \frac{\pi}{4}\right)$$ — dao động tuần hoàn giống cosin nhưng biên độ suy giảm như $$1/\sqrt{x}$$ và có vô hạn nghiệm không $$j_{\nu, k}$$.
 3. **Tính trực giao có trọng số $$w(x) = x$$**:
    Trên $$[0, a]$$, các hàm $$J_\nu(j_{\nu, k} x / a)$$ trực giao với trọng số $$x$$ ($$\int_0^a x J_\nu(\alpha_m x) J_\nu(\alpha_n x)\,dx = 0$$ khi $$m \neq n$$), tạo thành **chuỗi Fourier–Bessel**!
 4. **Hệ thức truy hồi & Đạo hàm gọn đẹp**:
@@ -62,7 +62,7 @@ Với một sợi dây đàn dao động trên đoạn thẳng, các chế độ
 
 ### Cách nhìn hình ảnh
 
-Đồ thị của $$ J_0(x) $$ dao động tương tự hàm cos nhưng biên độ tắt dần theo $$ x $$ và khoảng cách giữa các không điểm không hòan toàn đều nhau. Trên màng trống tròn, các đường nút dao động tạo thành những vòng tròn đồng tâm có bán kính xác định bởi các không điểm của hàm Bessel.
+Đồ thị của $$ J_0(x) $$ dao động tương tự hàm cos nhưng biên độ tắt dần theo $$ x $$ và khoảng cách giữa các không điểm không hoàn toàn đều nhau. Trên màng trống tròn, các đường nút dao động tạo thành những vòng tròn đồng tâm có bán kính xác định bởi các không điểm của hàm Bessel.
 
 ### Cách nhìn hình thức
 

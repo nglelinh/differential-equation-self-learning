@@ -3,14 +3,14 @@ layout: post
 title: "Giới Thiệu: Vượt Qua Toán Tử Vi Phân"
 chapter: '14'
 order: 1
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter14
 lesson_type: required
 ---
 
-Mọi toán tử vi phân truyền thống đều có hai "cái trần" không thể vượt qua: thứ nhất, bậc của chúng luôn phải là số nguyên không âm ($$0, 1, 2, \dots$$) nên không thể viết ra đạo hàm nửa bậc $$(-\Delta)^{1/2}$$ hay toán tử nghịch đảo $$(-\Delta)^{-1}$$; thứ hai, chúng hòan toàn **địa phương** nên không thể mô tả các hiện tượng tương tác xa như sóng mặt nước hay ánh xạ Dirichlet-to-Neumann! Bài học này chỉ rõ vì sao toán học bắt buộc phải bước ra khỏi biên giới toán tử vi phân để tiến vào đại số $$\Psi$$DO.
+Mọi toán tử vi phân truyền thống đều có hai "cái trần" không thể vượt qua: thứ nhất, bậc của chúng luôn phải là số nguyên không âm ($$0, 1, 2, \dots$$) nên không thể viết ra đạo hàm nửa bậc $$(-\Delta)^{1/2}$$ hay toán tử nghịch đảo $$(-\Delta)^{-1}$$; thứ hai, chúng hoàn toàn **địa phương** nên không thể mô tả các hiện tượng tương tác xa như sóng mặt nước hay ánh xạ Dirichlet-to-Neumann! Bài học này chỉ rõ vì sao toán học bắt buộc phải bước ra khỏi biên giới toán tử vi phân để tiến vào đại số $$\Psi$$DO.
 
 ## Kiến thức cần nhớ: Bốn động lực buộc ta phải vượt qua Toán tử Vi phân
 
@@ -84,7 +84,7 @@ Toán tử giả vi phân mở rộng ý tưởng này bằng cách cho phép $$
 
 ## Ngộ nhận thường gặp
 
-### “Toán tử giả vi phân hòan toàn xa lạ với toán tử vi phân”
+### “Toán tử giả vi phân hoàn toàn xa lạ với toán tử vi phân”
 
 Không đúng. Toán tử vi phân chỉ là một lớp con cơ bản nằm trong lớp toán tử giả vi phân.
 
@@ -283,7 +283,7 @@ Tiếp cận bài học như bước chuyển từ PDE cổ điển sang tư duy
 - Bài toán: Nhiều phép xử lý tín hiệu không thể biểu diễn bằng đạo hàm hữu hạn bậc mà cần mô tả trực tiếp theo miền tần số.
 - Mô hình: Toán tử nhân Fourier có dạng
 $$ \widehat{Tu}(\xi)=a(\xi)\hat u(\xi). $$
-- Giả thiết và giới hạn: Mô hình lý tưởng hóa trên miền vô hạn hoặc tuần hòan.
+- Giả thiết và giới hạn: Mô hình lý tưởng hóa trên miền vô hạn hoặc tuần hoàn.
 - Diễn giải: Toán tử giả vi phân mở rộng nguyên tắc “đạo hàm tương ứng với phép nhân bởi $$ i\xi $$” sang các bộ nhân tần số tổng quát hơn.
 
 #### Cơ học lượng tử và truyền sóng

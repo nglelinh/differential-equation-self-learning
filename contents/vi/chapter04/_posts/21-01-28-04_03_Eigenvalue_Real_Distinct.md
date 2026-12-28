@@ -151,7 +151,7 @@ cho hai trị riêng $$ \lambda_1=5 $$ và $$ \lambda_2=2 $$. Vì cả hai trị
 
 ### Ví dụ 3: Xác định thành phần chi phối dài hạn
 
-Với nghiệm $$ \mathbf{x}(t)=c_1\mathbf{v}_1e^{2t}+c_2\mathbf{v}_2e^{-t} $$, khi $$ t\to\infty $$, thành phần $$ e^{2t} $$ chi phối hòan toàn nếu $$ c_1\neq 0 $$. Điều này cho thấy các thành phần nghiệm không đóng góp ngang nhau trong hành vi dài hạn.
+Với nghiệm $$ \mathbf{x}(t)=c_1\mathbf{v}_1e^{2t}+c_2\mathbf{v}_2e^{-t} $$, khi $$ t\to\infty $$, thành phần $$ e^{2t} $$ chi phối hoàn toàn nếu $$ c_1\neq 0 $$. Điều này cho thấy các thành phần nghiệm không đóng góp ngang nhau trong hành vi dài hạn.
 
 ### Ví dụ 4: Điều kiện đầu chọn tổ hợp các thành phần riêng
 
@@ -172,7 +172,7 @@ Khi cho điều kiện đầu $$ \mathbf{x}(0)=\mathbf{x}_0 $$, ta giải hệ t
 ## Chiến lược giảng dạy tương tác
 
 - Cho sinh viên dự đoán hình thái quỹ đạo chỉ từ dấu của hai trị riêng trước khi giải chi tiết.
-- Xét một ma trận chéo trước rồi chuyển sang ma trận không chéo để thấy cách đọc động học từ trị riêng hòan toàn thống nhất.
+- Xét một ma trận chéo trước rồi chuyển sang ma trận không chéo để thấy cách đọc động học từ trị riêng hoàn toàn thống nhất.
 - Hỏi lớp: "Nếu xuất phát đúng trên một vector riêng, quỹ đạo sẽ di chuyển ra sao?"
 - Yêu cầu sinh viên vẽ hai đường thẳng bất biến trước khi viết công thức nghiệm tổng quát.
 

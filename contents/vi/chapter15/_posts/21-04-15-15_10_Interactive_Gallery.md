@@ -3,7 +3,7 @@ layout: post
 title: "Bộ Minh Họa Tương Tác Chương 15"
 chapter: '15'
 order: 13
-owner: Lê Minh Hòang
+owner: Lê Minh Hoàng
 lang: vi
 categories:
 - chapter15
