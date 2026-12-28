@@ -41,6 +41,12 @@ Sinh viên cần nắm phương trình sóng, khái niệm mode riêng, hiện t
 
 Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): mô phỏng dao động sóng âm và trường điện từ lan truyền.
 
+### Video ngắn: Hệ Phương Trình Maxwell — Điện Tích Dao Động Phát Ra Ánh Sáng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/maxwell-equations.mp4"></video>
+
+Mô phỏng khoảng 3 giây: điện trường và từ trường biến thiên cảm ứng lẫn nhau và lan truyền ra ngoài dưới dạng sóng điện từ, theo $$\nabla \times \mathbf{E} = -\partial_t \mathbf{B}$$ và $$\nabla \times \mathbf{B} = \mu_0\varepsilon_0 \partial_t \mathbf{E}$$.
+
 Nếu chỉ nhìn phương trình sóng qua mô hình dây đàn rung, ta dễ đánh giá thấp phạm vi ứng dụng của nó. Trên thực tế, cùng một cấu trúc toán học xuất hiện khi âm thanh truyền trong không khí, khi ánh sáng lan truyền trong không gian, khi sóng điện từ chạy trong ống dẫn sóng và khi phòng hòa nhạc hình thành các tần số cộng hưởng đặc trưng.
 
 Thông điệp xuyên suốt của bài học là tính thống nhất của toán học ứng dụng: dù đại lượng vật lý thay đổi, các khái niệm chính vẫn là sự lan truyền với tốc độ hữu hạn, hệ mode riêng, điều kiện biên và năng lượng.

@@ -57,6 +57,18 @@ The heat equation is one of the foundational PDEs of mathematical physics. Its m
 
 What makes this equation so important pedagogically is that it emerges directly from first principles. We do not guess it. We derive it by combining a balance law with a constitutive law that relates heat flux to temperature gradient.
 
+### Short video: Seven Famous Partial Differential Equations
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/pde-seven-overview.mp4"></video>
+
+Overview of about 28 seconds: seven partial differential equations — Fourier's heat equation, d'Alembert's wave equation, Maxwell's equations, the Schrödinger equation, the Navier–Stokes equations, Cauchy's elasticity equation, and Fisher's reaction–diffusion equation — are simulated in sequence. Each equation also has its own clip in the corresponding lesson.
+
+### Short video: Fourier's Heat Equation — Heat Always Spreads Out
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/fourier-heat.mp4"></video>
+
+Simulation of about 2 seconds: hot regions spread and flatten according to $$u_t = \alpha \nabla^2 u$$.
+
 ## Concept in Three Ways
 
 ### Intuitive View

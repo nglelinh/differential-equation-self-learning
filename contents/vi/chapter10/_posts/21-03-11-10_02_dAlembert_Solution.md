@@ -41,6 +41,12 @@ Sinh viên cần nắm phương trình sóng một chiều, kỹ thuật đổi 
 
 Video dài khoảng 23 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): một xung ban đầu tách đôi thành sóng phải f(x-ct) và sóng trái f(x+ct).
 
+### Video ngắn: Phương Trình Sóng d'Alembert — Một Lần Gảy, Hai Sóng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/dalembert-wave.mp4"></video>
+
+Mô phỏng khoảng 3 giây: một xung ban đầu trên dây tách thành hai sóng truyền ngược chiều nhau, đúng cấu trúc $$u(x,t) = \tfrac12 f(x-ct) + \tfrac12 f(x+ct)$$ của nghiệm d'Alembert.
+
 Nếu phương trình nhiệt mô tả quá trình làm mượt dữ liệu, thì nghiệm d'Alembert thể hiện một cơ chế hòan toàn khác: dữ liệu ban đầu tách thành hai thành phần và truyền đi theo hai chiều ngược nhau với tốc độ hữu hạn. Nhờ đặc tính này, phương trình sóng là mô hình tự nhiên cho sự truyền tín hiệu, sóng âm và xung cơ học.
 
 Công thức d'Alembert cho thấy cấu trúc nghiệm một cách trực tiếp mà không cần chuỗi vô hạn hay phân tích phổ: chỉ cần chuyển sang hệ tọa độ đặc trưng thích hợp, bản chất hình học của nghiệm sẽ hiện ra rõ ràng.

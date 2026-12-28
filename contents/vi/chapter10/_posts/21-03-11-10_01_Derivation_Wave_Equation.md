@@ -194,6 +194,12 @@ $$ u_{tt}=c^2u_{xx}, \qquad c=\sqrt{\frac{T}{\rho}}. $$
 - Giả thiết và giới hạn: Vật liệu đàn hồi tuyến tính, đồng nhất, biến dạng nhỏ.
 - Diễn giải: Cấu trúc toán học của dây rung xuất hiện tương tự trong nhiều môi trường đàn hồi khác.
 
+### Video ngắn: Phương Trình Đàn Hồi Cauchy — Uốn Cong Rồi Tự Hồi Phục
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/cauchy-elasticity.mp4"></video>
+
+Mô phỏng khoảng 3 giây: một dầm công xôn bị uốn rồi dao động và hồi phục về vị trí cân bằng, theo phương trình đàn hồi $$\rho \partial_t^2 \mathbf{u} = \nabla\cdot\boldsymbol{\sigma}$$, trong đó $$\boldsymbol{\sigma}$$ là tenxơ ứng suất.
+
 ### 2. Trực giác bổ sung và các kết nối
 
 Phương trình sóng khác phương trình nhiệt ở chỗ nó bảo toàn tính dao động của hệ: đạo hàm bậc hai theo thời gian gắn với quán tính, còn đạo hàm bậc hai theo không gian đo độ cong và lực phục hồi. Sóng và khuếch tán đại diện cho hai lớp động lực học hòan toàn khác nhau.

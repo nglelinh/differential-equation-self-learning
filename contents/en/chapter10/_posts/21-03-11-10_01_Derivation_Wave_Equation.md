@@ -189,6 +189,12 @@ $$ u_{tt}=c^2u_{xx}, \qquad c=\sqrt{\frac{T}{\rho}}. $$
 - Assumptions and limitations: Linear elasticity, homogeneous material, small strain.
 - Interpretation: The same PDE structure appears across many elastic media.
 
+### Short video: Cauchy's Elasticity Equation — Bend It, and It Pulls Itself Back
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/cauchy-elasticity.mp4"></video>
+
+Simulation of about 3 seconds: a cantilever beam is bent, then oscillates and returns toward equilibrium, governed by the elasticity equation $$\rho \partial_t^2 \mathbf{u} = \nabla\cdot\boldsymbol{\sigma}$$, where $$\boldsymbol{\sigma}$$ is the stress tensor.
+
 ### 2. Additional Intuition and Connections
 
 The wave equation differs from the heat equation because it preserves oscillatory behavior. The second time derivative encodes inertia, while the second space derivative encodes curvature and therefore restoring force. A common misconception is that waves and diffusion differ only cosmetically; in fact they belong to very different dynamical classes.

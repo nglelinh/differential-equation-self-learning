@@ -37,6 +37,12 @@ Potential flow is another major application of Laplace's equation. In an ideal f
 
 The lesson is valuable because it shows once again that elliptic PDEs are not tied to one narrow physical story. The same harmonic structure reappears in a completely different context.
 
+### Short video: Navier–Stokes Equations — Why Air Curls Behind a Wing
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/navier-stokes.mp4"></video>
+
+Simulation of about 3 seconds: viscous flow past a wing sheds vortices behind it, governed by $$\partial_t \mathbf{u} + (\mathbf{u}\cdot\nabla)\mathbf{u} = -\tfrac{1}{\rho}\nabla p + \nu \nabla^2 \mathbf{u}$$. The potential-flow model of this lesson neglects viscosity and vorticity, so it does not capture this behavior.
+
 ## Concept in Three Ways
 
 ### Intuitive View

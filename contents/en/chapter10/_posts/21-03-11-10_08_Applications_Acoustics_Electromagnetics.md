@@ -52,6 +52,12 @@ The wave equation is one of the most universal mathematical models in physics. I
 
 By this stage in the chapter, students have learned the core mechanics of wave propagation. This lesson broadens their viewpoint by showing that the same analytic ideas reappear in multiple scientific disciplines.
 
+### Short video: Maxwell's Equations — A Shaking Charge Sheds Light
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/maxwell-equations.mp4"></video>
+
+Simulation of about 3 seconds: time-varying electric and magnetic fields induce each other and propagate outward as an electromagnetic wave, governed by $$\nabla \times \mathbf{E} = -\partial_t \mathbf{B}$$ and $$\nabla \times \mathbf{B} = \mu_0\varepsilon_0 \partial_t \mathbf{E}$$.
+
 ## Concept in Three Ways
 
 ### Intuitive View

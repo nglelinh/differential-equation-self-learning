@@ -42,6 +42,18 @@ Sinh viên cần nắm vững đạo hàm riêng, đạo hàm bậc hai, tích p
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): liên hệ tốc độ biến thiên nhiệt độ u_t với độ cong không gian u_xx.
 
+### Video ngắn: Bảy Phương Trình Đạo Hàm Riêng Nổi Tiếng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/pde-seven-overview.mp4"></video>
+
+Đoạn tổng quan dài khoảng 28 giây: bảy phương trình đạo hàm riêng — nhiệt Fourier, sóng d'Alembert, Maxwell, Schrödinger, Navier–Stokes, đàn hồi Cauchy và phản ứng–khuếch tán Fisher — được mô phỏng liên tiếp, mỗi phương trình kèm một đoạn mô phỏng riêng trong các bài học tương ứng.
+
+### Video ngắn: Phương Trình Nhiệt Fourier — Nhiệt Luôn Lan Tỏa
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/fourier-heat.mp4"></video>
+
+Mô phỏng khoảng 2 giây: các vùng nhiệt độ cao lan rộng và san bằng dần theo phương trình $$u_t = \alpha \nabla^2 u$$.
+
 Trong nhiều tài liệu, phương trình nhiệt thường được viết ngay dưới dạng $$ u_t=\alpha^2u_{xx} $$ hoặc $$ u_t=\alpha^2\Delta u $$ rồi chuyển thẳng sang phần tìm nghiệm. Nếu tiếp cận theo cách đó, người học dễ nhớ công thức mà không hiểu vì sao đạo hàm bậc nhất theo thời gian lại liên hệ với đạo hàm bậc hai theo không gian. Bài học này làm rõ mối liên hệ đó.
 
 Ý chính bắt nguồn từ cân bằng vật lý: nhiệt lượng trong một phần vật thể chỉ thay đổi khi có dòng nhiệt truyền qua biên hoặc có nguồn nhiệt sinh ra bên trong. Khi mật độ dòng nhiệt tỷ lệ với độ dốc nhiệt độ, phương trình cân bằng năng lượng tự động dẫn đến đạo hàm bậc hai theo không gian — dấu hiệu toán học đặc trưng của quá trình khuếch tán.

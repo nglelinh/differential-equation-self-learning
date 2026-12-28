@@ -55,6 +55,12 @@ One of the most elegant explicit formulas in PDE theory is d'Alembert's solution
 
 This formula immediately distinguishes wave propagation from diffusion. Instead of smoothing out a profile, the wave equation transports information at finite speed.
 
+### Short video: d'Alembert's Wave Equation — One Pluck, Two Waves
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/dalembert-wave.mp4"></video>
+
+Simulation of about 3 seconds: an initial pulse on the string splits into two waves traveling in opposite directions, the structure $$u(x,t) = \tfrac12 f(x-ct) + \tfrac12 f(x+ct)$$ of d'Alembert's solution.
+
 ## Concept in Three Ways
 
 ### Intuitive View

@@ -57,6 +57,12 @@ The heat equation was first derived from thermal conduction, but its importance 
 
 This lesson helps students recognize the heat equation as a prototype rather than a narrow special case.
 
+### Short video: Fisher's Reaction–Diffusion Equation — How a Colony Takes Over
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/fisher-reaction-diffusion.mp4"></video>
+
+Simulation of about 2 seconds: colonies grow through the logistic term $$r u(1-u)$$ while diffusing, forming the traveling front of the Fisher–KPP equation $$u_t = D\nabla^2 u + r u(1-u)$$.
+
 ## Concept in Three Ways
 
 ### Intuitive View

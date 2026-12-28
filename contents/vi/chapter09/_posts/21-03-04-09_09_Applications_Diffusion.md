@@ -41,6 +41,12 @@ Sinh viên cần nắm bản chất khuếch tán của phương trình nhiệt,
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): từ khuếch tán phân tử đến mô hình định giá quyền chọn tài chính.
 
+### Video ngắn: Phương Trình Phản Ứng–Khuếch Tán Fisher — Một Quần Thể Lan Rộng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/fisher-reaction-diffusion.mp4"></video>
+
+Mô phỏng khoảng 2 giây: các cụm quần thể vừa sinh trưởng theo số hạng logistic $$r u(1-u)$$ vừa khuếch tán, tạo thành mặt sóng lan truyền của phương trình Fisher–KPP $$u_t = D\nabla^2 u + r u(1-u)$$.
+
 Tên gọi "phương trình nhiệt" dễ tạo cảm giác rằng mô hình này chỉ gắn với nhiệt độ. Trên thực tế, yếu tố chính nằm ở cơ chế toán học chung: một đại lượng được bảo toàn cục bộ và dịch chuyển từ nơi có mật độ cao sang nơi có mật độ thấp. Bất cứ khi nào cơ chế này xuất hiện, một phương trình dạng phương trình nhiệt thường hình thành.
 
 Việc tiếp cận bài học qua các ví dụ liên ngành giúp sinh viên thấy rằng nghiên cứu PDE không chỉ là học kỹ thuật giải phương trình, mà còn là khả năng nhận diện cùng một mô hình trong nhiều lĩnh vực khác nhau.

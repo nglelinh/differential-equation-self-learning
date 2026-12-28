@@ -37,6 +37,13 @@ Sinh viên nên nắm không gian Hilbert, bài toán trị riêng, toán tử t
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/de-1507-quantum-mechanics-commutator.mp4"></video>
 
+### Video ngắn: Phương Trình Schrödinger — Hạt Là Sóng Và Lan Rộng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-equation.mp4"></video>
+
+Mô phỏng khoảng 3 giây: một gói sóng tự do tiến hóa theo $$i\hbar \partial_t \psi = -\tfrac{\hbar^2}{2m}\nabla^2 \psi$$; mật độ xác suất $$\vert\psi\vert^2$$ lan rộng dần theo thời gian.
+
+
 ## Dẫn nhập
 
 Cơ học lượng tử là lĩnh vực mà lý thuyết toán tử không chỉ đóng vai trò công cụ toán học mà trực tiếp là ngôn ngữ diễn tả vật lý: trạng thái hệ được biểu diễn bởi hàm sóng, sự tiến hóa tuân theo phương trình Schrödinger, và các mức năng lượng được xác định bởi phổ của toán tử Hamilton. Nhờ vậy, lý thuyết phổ, tính tự liên hợp, giới hạn bán cổ điển và cấu trúc kỳ dị hội tụ rất tự nhiên tại đây.
