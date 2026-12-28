@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Các hướng nghiên cứu hiện đại sau microlocal analysis]({{ site.imgurl }}/chapter_img/chapter15/08_current_research_directions.svg)
-
 Kết thúc một hành trình dài từ phương trình vi phân cấp 1 đến tận phân tích vi địa phương, câu hỏi tự nhiên nhất sẽ là: *các nhà toán học PDE hàng đầu thế giới hôm nay đang giải quyết những bài toán mở nào?* Từ giải thưởng Thiên niên kỷ một triệu đô la về phương trình Navier–Stokes 3D, sự hình thành lỗ đen trong Thuyết Tương đối Rộng, đến giao thoa bùng nổ giữa Lý thuyết PDE với Học sâu Khoa học (SciML), bức tranh nghiên cứu hiện đại đang sôi động hơn bao giờ hết!
 
 ## Kiến thức cần nhớ: Bốn mũi nhọn nghiên cứu sôi động nhất của PDE Hiện đại
@@ -42,7 +40,6 @@ Sinh viên nên nắm các chủ đề chính của chương: tập mặt sóng,
 Đến cuối chương, trọng tâm đã dịch chuyển vượt ra khỏi các câu hỏi truyền thống như “nghiệm có tồn tại hay trơn không?” sang những câu hỏi tinh hơn: kỳ dị lan truyền theo quỹ đạo nào, phổ tiết lộ những bất biến hình học gì, dữ liệu đo ghi nhận được phần nào của cấu trúc ẩn, và giới hạn tần số cao nối với động lực học cổ điển ra sao. Đó chính là điểm xuất phát của nhiều hướng nghiên cứu hiện nay.
 
 Giải tích vi địa phương không đứng tách biệt mà giao thoa trực tiếp với hình học vi phân, vật lý lượng tử, khoa học ảnh y sinh, địa vật lý và phương pháp số cao tần.
-
 
 ### Giải thích: Tính nhanh giới hạn phân giải nhiễu xạ (Rayleigh) trong siêu âm y khoa—động lực của chụp ảnh siêu phân giải hiện đại
 

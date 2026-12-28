@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 07 Maximum Principles]({{ site.imgurl }}/chapter_img/chapter09/07_maximum_principles.svg)
-
 Chẳng cần giải ra một công thức nghiệm nào, trực giác vật lý mách bảo ta một điều hiển nhiên: trong một thanh kim loại không có nguồn nhiệt bên trong, **điểm nóng nhất không bao giờ có thể tự dưng bùng lên ở giữa thanh ở thời điểm sau**—nhiệt độ lớn nhất (và nhỏ nhất!) chắc chắn phải nằm ở **trạng thái ban đầu $$t = 0$$** hoặc trên **hai đầu biên $$x = 0, L$$**! Phát biểu hình học mộc mạc đó chính là **Nguyên lý Cực đại (Maximum Principle)**—vũ khí chứng minh **tính duy nhất** và **tính ổn định** nghiệm nhanh nhất toàn ngành PDE!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Nguyên lý Cực đại cho Phương trình Nhiệt

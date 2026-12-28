@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Dạng yếu của PDE qua hàm thử và tích phân từng phần]({{ site.imgurl }}/chapter_img/chapter12/04_weak_solutions_pdes.svg)
-
 Một tấm vật liệu ghép từ hai lớp đồng và sắt có hệ số dẫn nhiệt $$a(x)$$ nhảy bậc đột ngột tại mối nối: nghiệm nhiệt độ $$u(x)$$ bị gãy khúc đạo hàm ngay tại mối nối nên **không thể có đạo hàm bậc hai $$u''$$ theo nghĩa cổ điển**! Thế nhưng nhiệt độ ngoài đời thực vẫn tồn tại một cách hiển nhiên. **Công thức Nghiệm Yếu (Weak Formulation)** giải cứu hòan toàn tình thế: nhân PDE với hàm thử $$v$$, tích phân từng phần một lần để chia đều gánh nặng đạo hàm bậc hai thành **hai đạo hàm bậc nhất** $$\nabla u \cdot \nabla v$$!
 
 ## Kiến thức cần nhớ: Bốn bước chuyển PDE sang Dạng Biến phân (Weak Form)
@@ -45,7 +43,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Một PDE cổ điển đòi hỏi nghiệm đủ trơn để mọi đạo hàm xuất hiện trong phương trình đều tồn tại tại từng điểm. Tuy nhiên, nghiệm tự nhiên của nhiều bài toán thực tế chỉ có đạo hàm yếu; nếu giữ nguyên yêu cầu cổ điển, các nghiệm quan trọng này sẽ bị loại bỏ.
 
 Cách tiếp cận nghiệm yếu khắc phục điều này bằng cách nhân PDE với một hàm thử rồi tích phân từng phần để giảm bậc đạo hàm đặt lên nghiệm. Phương trình thu được đòi hỏi ít độ trơn hơn nhưng vẫn bảo toàn nguyên lý cân bằng hoặc bảo toàn của mô hình vật lý.
-
 
 ### Giải thích: Chuyển đổi và kiểm chứng trực tiếp nghiệm yếu của $$-u'' = 2$$ trên $(0, 1)$
 

@@ -50,8 +50,6 @@ Students should know model eigenvalue problems, integration by parts, and some l
 
 ## Introduction
 
-![Self-adjoint structure of Sturm-Liouville problems]({{ site.imgurl }}/chapter_img/chapter07/03_sturm_liouville_theory.svg)
-
 The fixed-string problem is only the beginning. Many important boundary value problems share a deeper common structure, and Sturm-Liouville theory is the framework that captures it. Once the problem is written in self-adjoint form, a remarkable collection of properties follows: real eigenvalues, orthogonality of eigenfunctions, and a clean mode expansion theory.
 
 This lesson is important because it explains why the eigenfunction machinery works so well. The good spectral behavior is not an accident. It is a consequence of the operator structure and the boundary conditions.
@@ -224,8 +222,6 @@ This is the model example of orthogonality in Sturm-Liouville theory.
 **Undergraduate level.** Understand the standard form, real spectrum, and orthogonality.
 
 **Graduate level.** Discuss self-adjoint operators, weighted Hilbert spaces, and the spectral theorem viewpoint.
-
-![Sturm-Liouville theory]({{ site.imgurl }}/chapter_img/chapter07/03_sturm_liouville_theory.svg)
 
 ## Video tham khảo
 

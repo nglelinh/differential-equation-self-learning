@@ -31,8 +31,6 @@ Four core ideas bridge deterministic ODEs to stochastic differential equations $
 
 ## Introduction
 
-![Stochastic differential equations]({{ site.imgurl }}/chapter_img/chapter13/08_stochastic_differential_equations.svg)
-
 Many systems evolve not only under deterministic laws but also under persistent random influence. Financial prices, molecular motion, noisy control systems, and ecological fluctuations all motivate differential models with randomness built into the dynamics.
 
 Stochastic differential equations extend ordinary differential equations by adding noise terms, and their numerical treatment requires new ideas beyond standard deterministic stepping.
@@ -98,7 +96,6 @@ This highlights the new nature of the problem.
 - Can they describe the idea behind Euler-Maruyama simulation?
 
 ## Worked Examples
-
 
 ### Worked example: Itô's Lemma and One Euler–Maruyama Step for Geometric Brownian Motion
 

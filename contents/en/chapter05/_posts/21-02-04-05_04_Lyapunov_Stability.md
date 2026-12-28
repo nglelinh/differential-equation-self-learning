@@ -53,8 +53,6 @@ Students should know equilibria, local stability, and basic multivariable differ
 
 ## Introduction
 
-![Lyapunov function as a decaying energy surface]({{ site.imgurl }}/chapter_img/chapter05/04_lyapunov_stability.svg)
-
 Many important nonlinear systems cannot be solved in closed form. If stability analysis required an explicit solution every time, much of nonlinear dynamics would be inaccessible. Lyapunov's method provides a different strategy: instead of solving for trajectories, we search for a scalar quantity that decreases along them.
 
 This is one of the most beautiful ideas in the subject. A suitable Lyapunov function acts like an energy or a measure of distance from equilibrium. If the system cannot increase that quantity, it cannot wander arbitrarily away from equilibrium. If the quantity strictly decreases, the motion is often driven toward equilibrium.

@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Fourier integral operators và biến đổi mặt sóng]({{ site.imgurl }}/chapter_img/chapter15/03_fourier_integral_operators.svg)
-
 Toán tử Giả vi phân ($$\Psi$$DO) ở Chương 14 có một điểm yếu chí mạng khi gặp phương trình sóng: vì pha của nó cố định là $$(x - y)\cdot\xi$$, mọi $$\Psi$$DO đều **giữ nguyên vị trí kỳ dị** ($$\operatorname{WF}(Pu) \subset \operatorname{WF}(u)$$), nên nó **không bao giờ có thể biểu diễn toán tử tiến hóa sóng** $$e^{it\sqrt{-\Delta}}$$ vốn dịch chuyển xung sóng từ $$y$$ sang $$x = y \pm ct$$! Để giải quyết bài toán này, Lars Hörmander thay pha tuyến tính $$(x - y)\cdot\xi$$ bằng một **hàm pha tổng quát $$\Phi(x, y, \theta)$$**—khai sinh **Toán tử Tích phân Fourier (FIO)**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Toán tử Tích phân Fourier (FIO)
@@ -42,7 +40,6 @@ Sinh viên nên nắm toán tử giả vi phân, tập mặt sóng và trực gi
 Toán tử giả vi phân rất hiệu quả nhưng về bản chất vẫn hành xử như các bộ lọc tần số cục bộ (giữ nguyên vị trí của tập mặt sóng). Trong các bài toán truyền sóng, điều đó chưa đủ vì sóng còn bị dịch chuyển, xoay pha, hội tụ, tán xạ và biến đổi hình học. Để mô tả các quá trình này, ta mở rộng sang lớp toán tử tích phân Fourier (FIO).
 
 Nếu ΨDO là ngôn ngữ của việc “điều chỉnh biên độ theo tần số tại chỗ”, thì FIO là ngôn ngữ của việc “vận chuyển và biến dạng mặt sóng”.
-
 
 ### Giải thích: Dùng điều kiện Pha dừng đọc ngay quan hệ chính tắc của FIO truyền sóng 1D
 

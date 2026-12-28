@@ -41,8 +41,6 @@ Sinh viên nên nắm vững phương trình vi phân tuyến tính cấp hai, b
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu IVP với BVP hai đầu mút y(0)=y(π)=0 cho họ nghiệm C·sin(x).
 
-![Bài toán giá trị biên hai điểm và ý nghĩa của điều kiện biên]({{ site.imgurl }}/chapter_img/chapter07/01_two_point_bvps.svg)
-
 Ở các chương trước, ta thường biết trạng thái của hệ tại một thời điểm ban đầu rồi dùng phương trình để xác định diễn biến tiếp theo — đó là bài toán giá trị đầu (IVP). Tuy nhiên, trong nhiều bài toán vật lý, thông tin cho trước lại là ràng buộc tại hai đầu không gian: một dây đàn cố định hai đầu, một thanh kim loại được giữ nhiệt độ tại hai mép hay một dầm đàn hồi được gối ở hai đầu. Những tình huống đó dẫn đến **bài toán giá trị biên** (BVP).
 
 Đặc điểm chính của BVP là nghiệm mang tính toàn cục: ta không thể giải tuần tự từ đầu trái rồi mặc nhiên khớp đầu phải, mà nghiệm phải thỏa mãn đồng thời phương trình vi phân và các ràng buộc ở cả hai đầu biên. Chính đặc điểm này mở đường sang các khái niệm trị riêng, hàm riêng và hàm Green.

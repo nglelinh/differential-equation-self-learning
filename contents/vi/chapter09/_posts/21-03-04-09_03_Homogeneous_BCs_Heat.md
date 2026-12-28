@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 03 Homogeneous Bcs Heat]({{ site.imgurl }}/chapter_img/chapter09/03_homogeneous_bcs_heat.svg)
-
 Cùng một thanh kim loại, cùng một nhiệt độ ban đầu $$f(x)$$, nhưng chỉ cần bạn bọc bông cách nhiệt hai đầu thanh (biên Neumann) thay vì nhúng chúng vào nước đá $$0^\circ\text{C}$$ (biên Dirichlet), số phận dài hạn của thanh thay đổi hòan toàn! Bài học này hệ thống hóa tác động của cả bốn loại **điều kiện biên thuần nhất**: Dirichlet, Neumann, Hỗn hợp và Tuần hòan (vòng nhẫn).
 
 ## Kiến thức cần nhớ: Bốn chế độ Biên Thuần nhất của Phương trình Nhiệt

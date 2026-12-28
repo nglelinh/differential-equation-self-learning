@@ -31,8 +31,6 @@ Four main parts explain how Runge–Kutta (RK) methods achieve dramatic accuracy
 
 ## Introduction
 
-![Runge-Kutta methods]({{ site.imgurl }}/chapter_img/chapter13/02_runge_kutta_methods.svg)
-
 Euler's method is simple, but its accuracy is limited. A natural idea is to sample the slope not only at the beginning of the time step, but also at carefully chosen intermediate points. Runge-Kutta methods realize this idea and greatly improve accuracy without requiring higher derivatives.
 
 Among them, RK4 is the most famous. It strikes a practical balance between computational cost and accuracy and is one of the most widely used numerical schemes in scientific computing.
@@ -98,7 +96,6 @@ Students should understand the practical tradeoff.
 - Can they compare Runge-Kutta and Euler conceptually?
 
 ## Worked Examples
-
 
 ### Worked example: Executing One Complete Classical RK4 Step by Hand
 

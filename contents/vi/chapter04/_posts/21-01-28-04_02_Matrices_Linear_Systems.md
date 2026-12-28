@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Viết từng dòng $$x_1' = a_{11}x_1 + a_{12}x_2 + \dots$$ không chỉ dài dòng mà còn che lấp hòan toàn cấu trúc hình học của hệ. Khi đưa vào ngôn ngữ **ma trận và ma trận cơ bản (fundamental matrix) $$\Phi(t)$$**, toàn bộ lý thuyết không gian nghiệm $$n$$ chiều, nguyên lý chồng chất, định thức Wronskian và công thức nghiệm cho mọi điều kiện đầu $$\mathbf{x}(t) = \Phi(t)\Phi(t_0)^{-1}\mathbf{x}_0$$ lập tức hiện ra trong suốt như pha lê!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Ma trận & Hệ Tuyến tính
@@ -33,8 +32,6 @@ Bài học này hướng dẫn cách viết hệ phương trình vi phân tuyế
 Sinh viên cần nắm vector, ma trận, phép nhân ma trận với vector và khái niệm độc lập tuyến tính. Kiến thức về ODE tuyến tính một ẩn giúp dễ dàng mở rộng nguyên lý chồng chất sang hệ nhiều chiều.
 
 ## Dẫn nhập
-
-![Ma trận điều khiển sự tiến hóa của hệ tuyến tính]({{ site.imgurl }}/chapter_img/chapter04/02_matrices_linear_systems.svg)
 
 Viết một hệ phương trình thành một đẳng thức ma trận duy nhất không chỉ giúp rút gọn ký hiệu, mà còn thể hiện rõ cấu trúc tương tác của toàn hệ: mỗi hàng của ma trận cho biết tốc độ thay đổi của một biến trạng thái phụ thuộc vào toàn bộ các biến như thế nào, còn mỗi cột cho biết một thành phần trạng thái tác động ra sao lên cả hệ.
 

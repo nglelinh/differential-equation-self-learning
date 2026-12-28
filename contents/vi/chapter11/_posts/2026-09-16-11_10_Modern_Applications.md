@@ -14,8 +14,6 @@ Mỗi khi kỹ sư hàng không đổi hình dạng cánh máy bay hay kỹ sư 
 
 ## Kiến thức cần nhớ: Bốn phần chính của Học Toán tử cho Phương trình Elliptic
 
-![Phương trình Laplace/Poisson trong Đồ họa & Xử lý Hình học]({{ site.imgurl }}/chapter_img/modern_apps/ma_11_laplace_geometry.svg)
-
 1. **Ánh xạ Hàm–sang–Hàm và Toán tử Green học được**:
    Với bài toán elliptic tuyến tính $$-\Delta u = f$$, nghiệm là phép tích phân $$u(x) = \int_\Omega G(x, y) f(y)\,dy$$. Các kiến trúc Neural Operator (GNO, FNO) mô phỏng trực tiếp cấu trúc toán tử tích phân phi địa phương này qua nhiều tầng phi tuyến.
 2. **Lọc Phổ Fourier (Fourier Neural Operator — FNO)**:
@@ -46,7 +44,6 @@ Phương trình elliptic không mô tả sự tiến hóa theo thời gian mà m
 Bài toán dòng Darcy — $$-\nabla\cdot(a\nabla u)=f$$ với độ thấm $$a$$ biến thiên mạnh — là ví dụ xuyên suốt trong công trình về Fourier neural operator của Li và cộng sự (ICLR 2021) và của Kovachki và cộng sự (*JMLR* 2023). Physics-informed DeepONet (Wang, Wang và Perdikaris, *Science Advances* 2021) cùng PINO (Li và cộng sự, [arXiv:2111.03794](https://arxiv.org/abs/2111.03794)) bổ sung thông tin phần dư của phương trình để ngay cả tập dữ liệu huấn luyện có độ phân giải thô vẫn cho ra trường thế độ phân giải cao. Bộ chuẩn PINNacle (Hao và cộng sự, NeurIPS 2024) cũng đưa các bài toán elliptic và gần elliptic vào khuôn khổ so sánh công khai.
 
 Tĩnh điện và dòng chảy không nén được, không xoáy — vốn đã xét trong chương — thực chất dùng cùng một toán tử dưới các ký hiệu khác nhau. Sinh viên đã biết cách viết hàm Green trên đĩa tròn tức là đã hiểu đối tượng toán học mà các mô hình mạng này đang cố gắng xấp xỉ.
-
 
 ### Giải thích: Tại sao FNO cắt bỏ tần số cao vẫn xấp xỉ cực tốt nghiệm phương trình Poisson?
 

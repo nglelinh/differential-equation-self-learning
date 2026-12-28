@@ -33,8 +33,6 @@ Four structural theorems make $$\Psi^*(\mathbb{R}^n) = \bigcup_m \Psi^m$$ a clos
 
 ## Introduction
 
-![Composition and adjoints]({{ site.imgurl }}/chapter_img/chapter14/05_composition_adjoints.svg)
-
 One of the reasons pseudo-differential operators are so useful is that they support a symbolic algebra. When operators are composed, one can describe the new operator in terms of the symbols of the original ones. Likewise, adjoints have a corresponding symbol-level description.
 
 These rules are what make the calculus operational rather than merely definitional.
@@ -98,7 +96,6 @@ This completes the basic operator algebra picture.
 - Can they describe the importance of lower-order correction terms?
 
 ## Worked Examples
-
 
 ### Worked example: Verifying the Composition Formula $$a \# b$$ on $$D_x^2 \circ x^2$$
 

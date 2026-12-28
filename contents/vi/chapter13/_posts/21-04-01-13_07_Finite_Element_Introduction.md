@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Lưới phần tử hữu hạn và các hàm cơ sở cục bộ]({{ site.imgurl }}/chapter_img/chapter13/07_finite_element_introduction.svg)
-
 Phương pháp sai phân hữu hạn (FDM) tuyệt vời trên hình vuông, nhưng hãy thử phủ lưới ô vuông lên một cánh tuabin máy bay hay động mạch chủ uốn lượn—biên cong sẽ bị cắt nham nhở như bậc thang! **Phương pháp Phần tử Hữu hạn (Finite Element Method — FEM)** kết hợp trực tiếp **Dạng yếu $$H^1$$** của Chương 12 với nghệ thuật chia miền thành các tam giác nhỏ linh hoạt và xấp xỉ nghiệm bằng tổ hợp tuyến tính của các "hàm mũ nón" địa phương—tạo nên công cụ mô phỏng kỹ thuật quyền năng nhất thế kỷ XX–XXI!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Phần tử Hữu hạn (FEM)
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nếu sai phân hữu hạn đặt câu hỏi "xấp xỉ đạo hàm tại nút lưới bằng hiệu như thế nào?", thì phần tử hữu hạn đặt câu hỏi "chọn không gian con hữu hạn chiều nào để tìm nghiệm xấp xỉ mà vẫn bảo toàn cấu trúc biến phân và năng lượng của bài toán?". Thay vì rời rạc hóa trực tiếp toán tử vi phân, FEM rời rạc hóa không gian hàm.
 
 Cách tiếp cận này đặc biệt hiệu quả khi miền có hình học phức tạp (biên cong, lỗ khoét) hoặc khi mô hình vật lý được phát biểu tự nhiên qua nguyên lý năng lượng như trong cơ học đàn hồi, truyền nhiệt và cơ học vật rắn.
-
 
 ### Giải thích: Lắp ghép và giải tay bài toán FEM 1 phần tử cho $$-u'' = 2$$ trên $(0, 1)$
 

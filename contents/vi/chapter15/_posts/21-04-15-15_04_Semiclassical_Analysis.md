@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Trực giác semiclassical khi tham số nhỏ tiến về 0]({{ site.imgurl }}/chapter_img/chapter15/04_semiclassical_analysis.svg)
-
 Làm sao một thế giới cơ học lượng tử đầy sóng xác suất, nhiễu xạ và bất định lại chuyển hóa êm ái thành thế giới cơ học cổ điển của Newton với các quỹ đạo hành tinh sắc nét khi hằng số Planck $$h \to 0$$? **Giải tích Bán cổ điển (Semiclassical Analysis)** đặt tham số nhỏ $$h \in (0, 1]$$ ngay trước mọi đạo hàm ($$h D_x = -ih\partial_x$$), biến ký hiệu $$\Psi$$DO thành hàm Hamilton cổ điển $$H(x, \xi) = \vert \xi\vert ^2 + V(x)$$ và cho phép ta quan sát trực tiếp **ranh giới giữa Sóng và Hạt**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Giải tích Bán cổ điển
@@ -44,7 +42,6 @@ Sinh viên nên nắm biến đổi Fourier, toán tử giả vi phân, trực g
 Giải tích bán cổ điển nghiên cứu hành vi của nghiệm PDE khi một tham số nhỏ — thường ký hiệu $$ h $$ hoặc $$ \hbar $$ — tiến về 0. Trong vật lý, đây là giới hạn chuyển từ cơ học lượng tử sang cơ học cổ điển; trong giải tích, đây cũng là cách khảo sát chế độ tần số rất cao hay bước sóng rất ngắn. Nhờ đó, giải tích bán cổ điển trở thành giao điểm của PDE, lý thuyết phổ và động lực học Hamilton.
 
 Ưu điểm lớn của lý thuyết này là quy tụ nhiều câu hỏi tưởng như tách biệt — sự định xứ của nghiệm, quỹ đạo cổ điển và phân bố phổ năng lượng cao — vào cùng một ngôn ngữ thống nhất.
-
 
 ### Giải thích: Rút ra phương trình năng lượng cổ điển từ phương trình Schrödinger bán cổ điển bằng phép tính WKB 2 dòng
 

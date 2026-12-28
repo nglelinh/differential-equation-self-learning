@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Trực giác của phương pháp Euler tiến và Euler lùi]({{ site.imgurl }}/chapter_img/chapter13/01_eulers_method.svg)
-
 Nếu bạn đang lái xe trong sương mù dày đặc và chỉ thấy độ dốc mặt đường ngay dưới bánh xe hiện tại, chiến lược đơn giản nhất là giữ nguyên hướng lái ấy đi thẳng một quãng ngắn $$h$$, rồi dừng lại đo độ dốc mới và lặp lại. Đó chính là **Phương pháp Euler (1768)**: $$y_{n+1} = y_n + h f(t_n, y_n)$$—thuật toán giải ODE lâu đời nhất, dễ hiểu nhất, và cũng là phòng thí nghiệm hòan hảo nhất để tận mắt thấy hiện tượng mất ổn định số!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Euler
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nếu biết vị trí và vận tốc hiện tại của một vật, ta có thể ước lượng vị trí sau một khoảng thời gian rất ngắn bằng cách giữ nguyên vận tốc đó — tức đi dọc theo tiếp tuyến. Phương pháp Euler áp dụng đúng ý tưởng ấy cho nghiệm của ODE trên từng bước nhỏ.
 
 Dù có công thức rất đơn giản, phương pháp Euler giữ vai trò nền tảng vì hầu hết các phương pháp bậc cao hơn đều là sự cải tiến hoặc mở rộng từ trực giác này. Hiểu rõ phương pháp Euler giúp nắm vững ngôn ngữ cơ bản của mô phỏng phương trình vi phân.
-
 
 ### Giải thích: Tính tay 2 bước Euler hiện trên $$y' = -2y$$ để thấy rõ cả hội tụ lẫn nổ tung
 

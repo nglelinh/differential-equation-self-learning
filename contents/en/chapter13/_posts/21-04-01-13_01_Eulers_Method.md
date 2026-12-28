@@ -31,8 +31,6 @@ Understanding Euler's method deeply prepares you for every modern Runge–Kutta 
 
 ## Introduction
 
-![Euler's method]({{ site.imgurl }}/chapter_img/chapter13/01_eulers_method.svg)
-
 Exact ODE solutions are elegant, but in applications they are often unavailable or impractical. Numerical methods begin with a simple idea: if we know the derivative at the current point, then for a short time we can approximate the true solution by its tangent line.
 
 Euler's method is the most basic realization of that idea. It is simple enough to derive in minutes and deep enough to launch the whole study of numerical differential equations.
@@ -102,7 +100,6 @@ Students should see immediately that computation is not only about producing num
 - Can they say why repeated small local errors accumulate into global error?
 
 ## Worked Examples
-
 
 ### Worked example: Halving the Step Size to Verify $$O(h)$$ Convergence
 

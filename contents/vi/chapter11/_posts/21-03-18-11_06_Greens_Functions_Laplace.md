@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 18 11 06 Greens Functions Laplace]({{ site.imgurl }}/chapter_img/chapter11/06_greens_functions_laplace.svg)
-
 Làm sao giải bài toán Dirichlet $$-\Delta u = f$$ với dữ liệu biên $$u\vert _{\partial\Omega} = g$$ một lần duy nhất cho *mọi* hàm $$f$$ và $$g$$ bất kỳ? George Green đã đưa ra một ý tưởng thiên tài: đặt một **điện tích điểm đơn vị** tại $$y$$ bên trong một vỏ kim loại nối đất ($$G = 0$$ trên $$\partial\Omega$$) và đo điện thế $$G(x, y)$$ nó sinh ra. Một khi biết được "phản ứng đơn vị" $$G(x, y)$$ ấy, mọi nghiệm phức tạp đến đâu cũng chỉ còn là phép xếp chồng tích phân!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Hàm Green cho Phương trình Laplace
@@ -46,7 +44,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Từ nghiệm cơ bản của toán tử Laplace trong toàn không gian, ta biết một nguồn điểm tạo ra trường thế như thế nào. Tuy nhiên, trong một miền có biên, ảnh hưởng của nguồn điểm bị biến dạng bởi điều kiện biên. Hàm Green chính là công cụ mô tả đầy đủ đáp ứng đó.
 
 Hàm Green không chỉ là một công thức giải bài toán, mà còn thể hiện cách nhìn toàn bộ miền như một hệ phản ứng trước xung điểm: biên không còn là điều kiện phụ tách rời mà được mã hóa trực tiếp vào nhân đáp ứng.
-
 
 ### Giải thích: Dựng và kiểm chứng bằng tay Hàm Green nửa mặt phẳng trên $$y > 0$$
 

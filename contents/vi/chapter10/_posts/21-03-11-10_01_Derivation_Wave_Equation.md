@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 11 10 01 Derivation Wave Equation]({{ site.imgurl }}/chapter_img/chapter10/01_derivation_wave_equation.svg)
-
 Để suy ra phương trình sóng 1D $$u_{tt} = c^2 u_{xx}$$, ta chẳng cần công cụ cao siêu nào ngoài **Định luật II Newton ($$F = ma$$)** áp dụng cho một đoạn dây đàn vô cùng ngắn $$[x, x + \Delta x]$$ dưới giả thiết dao động biên độ nhỏ ($$\vert u_x \vert \ll 1$$).
 
 ## Kiến thức cần nhớ: Bốn bước suy diễn Phương trình Sóng từ $$F = ma$$

@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Elliptic operator và parametrix xấp xỉ nghịch đảo]({{ site.imgurl }}/chapter_img/chapter14/06_elliptic_operators_parametrices.svg)
-
 Làm sao nghịch đảo một toán tử vi phân elliptic hệ số biến thiên $$P = -\nabla \cdot (a(x)\nabla) + \dots$$ khi ta không thể đơn giản chia cho đa thức như trường hợp hệ số hằng? Câu trả lời của đại số $$\Psi$$DO đẹp như một ván cờ: ta không cần tìm nghịch đảo chính xác ngay lập tức, mà xây dựng từng nấc một **nghịch đảo xấp xỉ tới sai số làm trơn** gọi là **Parametrix** $$Q \in \Psi^{-m}$$ sao cho $$PQ = I + R_1$$ và $$QP = I + R_2$$ với $$R_1, R_2 \in \Psi^{-\infty}$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Toán tử Elliptic và Xây dựng Parametrix
@@ -43,7 +41,6 @@ Sinh viên nên nắm vững ký hiệu chính, bậc của toán tử và phép
 Trong lý thuyết PDE cổ điển, toán tử elliptic được nhận diện thông qua điều kiện không triệt tiêu của phần bậc cao nhất. Khi chuyển sang ngôn ngữ ký hiệu, ý tưởng này trở nên rất rõ ràng: nếu ký hiệu chính không triệt tiêu ở tần số cao, ta có thể dựng một ký hiệu nghịch đảo xấp xỉ, và từ đó thu được toán tử nghịch đảo gần đúng gọi là parametrix.
 
 Điểm nổi bật của cách tiếp cận này là ta không cần tìm nghịch đảo chính xác; chỉ cần dựng một nghịch đảo gần đúng sao cho phần sai khác là một toán tử làm trơn. Trong lý thuyết elliptic, sai số làm trơn thường đã đủ để rút ra các kết luận giải tích quan trọng.
-
 
 ### Giải thích: Tính tay hai số hạng đầu tiên của Parametrix cho toán tử elliptic hệ số biến thiên
 

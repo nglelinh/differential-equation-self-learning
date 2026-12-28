@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 18 11 02 Separation Variables Rectangles]({{ site.imgurl }}/chapter_img/chapter11/02_separation_variables_rectangles.svg)
-
 Tưởng tượng một tấm kim loại hình chữ nhật có ba cạnh áp vào nước đá $$0^\circ\text{C}$$, còn cạnh trên cùng được nung theo một phân bố nhiệt độ cho trước $$f(x)$$. Làm sao biết chính xác nhiệt độ tại tâm tấm kim loại? Bí quyết tách biến $$u(x, y) = X(x)Y(y)$$ tách bài toán 2D thành hai ODE 1D với một nét đối lập tuyệt đẹp: **một chiều dao động bằng $$\sin/\cos$$**, còn **chiều vuông góc còn lại bắt buộc phải tăng–giảm đơn điệu bằng $$\sinh/\cosh$$**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Tách biến trên Miền Chữ nhật
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Trên hình chữ nhật, phương pháp tách biến phát huy hiệu quả rõ rệt đối với phương trình Laplace. Dù dữ liệu biên có thể phức tạp, hình học đều đặn của miền cho phép phân tích bài toán thành các mode riêng một chiều. Mỗi mode theo phương này sẽ phát triển sang phương còn lại theo một hàm hyperbolic tương ứng.
 
 Về mặt sư phạm, bài học này đánh dấu lần đầu sinh viên thấy trực tiếp một nghiệm elliptic được xây dựng từ dữ liệu biên thay vì dữ liệu ban đầu, từ đó hình thành trực giác khác biệt so với phương trình nhiệt và phương trình sóng.
-
 
 ### Giải thích: Tính tay nhiệt độ chính xác tại tâm hình vuông $$[0, \pi] \times [0, \pi]$$
 

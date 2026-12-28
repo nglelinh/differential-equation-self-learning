@@ -31,8 +31,6 @@ Four core concepts separate stiff ODEs from ordinary non-stiff problems:
 
 ## Introduction
 
-![Stiff equations]({{ site.imgurl }}/chapter_img/chapter13/04_stiff_equations.svg)
-
 Some ODEs are numerically difficult not because the exact solution is complicated, but because the problem contains widely separated time scales. A solution may decay smoothly and quietly while explicit numerical methods require absurdly small time steps just to remain stable. This is the hallmark of stiffness.
 
 Stiffness is one of the most important ideas in modern numerical ODE theory because it separates naive computation from genuinely robust computation.
@@ -98,7 +96,6 @@ The point is not only that stiffness exists, but that method choice must adapt t
 - Can they say why implicit methods help?
 
 ## Worked Examples
-
 
 ### Worked example: Explicit vs. Implicit Euler on a Stiff Decay-Forcing ODE
 

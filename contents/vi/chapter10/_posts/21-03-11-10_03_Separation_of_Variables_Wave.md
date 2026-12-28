@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 11 10 03 Separation Of Variables Wave]({{ site.imgurl }}/chapter_img/chapter10/03_separation_of_variables_wave.svg)
-
 Khi sợi dây có chiều dài hữu hạn $$[0, L]$$ bị kẹp chặt hai đầu, sóng chạy tới biên sẽ phản xạ qua lại liên tục. Lúc này **Phương pháp Tách biến** cho bức tranh trong sáng hơn hẳn d'Alembert: thay vì theo dõi vô số lần phản xạ, ta phân rã dao động thành chồng chất các **mode sóng đứng (normal modes)** $$\sin(n\pi x/L)$$ dao động điều hòa với hai bộ hệ số Fourier $$A_n$$ (từ vị trí đầu $$f(x)$$) và $$B_n$$ (từ vận tốc đầu $$g(x)$$)!
 
 ## Kiến thức cần nhớ: Bốn bước Tách biến cho Phương trình Sóng hữu hạn

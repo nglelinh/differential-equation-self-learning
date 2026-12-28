@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Muốn giải hệ tuyến tính hệ số hằng $$\mathbf{x}' = A\mathbf{x}$$, hãy thử đoán nghiệm có dạng $$\mathbf{x}(t) = e^{\lambda t}\mathbf{v}$$ (mọi thành phần cùng lớn lên hay co lại theo một nhịp mũ $$e^{\lambda t}$$ dọc theo hướng cố định $$\mathbf{v}$$). Khi thay vào hệ, đạo hàm biến mất và ta rơi thẳng vào phương trình đẹp nhất đại số tuyến tính: **$$A\mathbf{v} = \lambda\mathbf{v}$$**! Mỗi cặp trị riêng–vector riêng thực phân biệt trao ngay cho ta một nghiệm đường thẳng độc lập.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Trị riêng Thực Phân biệt
@@ -35,8 +34,6 @@ Bài học này hướng dẫn cách dùng trị riêng và vector riêng để 
 Sinh viên cần nắm phương trình đặc trưng của ODE hệ số hằng, khái niệm trị riêng, vector riêng và ma trận. Đây là bài đưa đại số tuyến tính vào trung tâm quá trình giải hệ ODE, nên trực giác về không gian vector rất quan trọng.
 
 ## Dẫn nhập
-
-![Nghiệm theo hai trị riêng thực phân biệt]({{ site.imgurl }}/chapter_img/chapter04/03_eigenvalue_real_distinct.svg)
 
 Với hệ tuyến tính $$ \mathbf{x}'=A\mathbf{x} $$, một câu hỏi tự nhiên là: tồn tại những phương nào mà khi hệ xuất phát dọc theo đó, quỹ đạo không bị bẻ lệch sang phương khác? Câu trả lời chính là các vector riêng của $$ A $$. Dọc theo những phương bất biến này, động lực học trở nên đơn giản nhất: trạng thái chỉ co lại hoặc giãn ra theo một hàm mũ.
 

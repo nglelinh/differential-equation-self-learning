@@ -31,8 +31,6 @@ Four foundational principles connect discrete PDE stencils to guaranteed converg
 
 ## Introduction
 
-![Stability and convergence CFL]({{ site.imgurl }}/chapter_img/chapter13/06_stability_convergence_cfl.svg)
-
 Once a numerical PDE scheme has been written down, three questions immediately arise. Is it consistent with the PDE? Is it stable under repeated iteration? And if both are true, does it actually converge to the correct solution? These questions form the backbone of numerical PDE analysis.
 
 For time-dependent hyperbolic and parabolic problems, the CFL condition is one of the most famous manifestations of these ideas.
@@ -96,7 +94,6 @@ This completes the theoretical structure.
 - Can they explain the intuitive meaning of a CFL condition?
 
 ## Worked Examples
-
 
 ### Worked example: Von Neumann Analysis of Explicit FTCS for the Heat Equation
 

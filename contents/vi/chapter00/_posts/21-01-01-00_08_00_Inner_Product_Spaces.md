@@ -10,12 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-
 Trong không gian định chuẩn, ta đo được độ dài nhưng chưa có khái niệm "góc vuông". Chỉ khi trang bị thêm **tích vô hướng $$\langle f, g\rangle$$**, toàn bộ hình học Euclid—định lý Pythagoras, phép chiếu vuông góc và trực giao hóa Gram–Schmidt—mới bừng sáng trong không gian hàm vô hạn chiều, mở thẳng cánh cửa tới chuỗi Fourier, đa thức Legendre và lý thuyết Sturm–Liouville!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Không gian Tích vô hướng & Hilbert
-
-![Không gian Tích vô hướng]({{ site.imgurl }}/chapter_img/chapter00/08_00_inner_product_spaces.svg)
 
 1. **Tích vô hướng $$\langle u, v\rangle$$ & Bất đẳng thức Cauchy–Schwarz**:
    Trên $$L^2([a, b])$$, tích vô hướng là $$\langle f, g\rangle = \int_a^b f(x)\overline{g(x)}\,dx$$; bất đẳng thức $$\vert\langle f, g\rangle\vert \le \|f\|\,\|g\|$$ đảm bảo khái niệm "góc giữa hai hàm số" luôn hợp lệ.

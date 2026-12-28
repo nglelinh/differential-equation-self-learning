@@ -51,8 +51,6 @@ Students should know matrix methods for linear systems, eigenvalues, and phase p
 
 ## Introduction
 
-![Linearization near an equilibrium point]({{ site.imgurl }}/chapter_img/chapter05/02_equilibria_linearization.svg)
-
 An equilibrium point is where a system can remain forever if placed exactly there. But the deeper question is what happens near that point. Does nearby motion drift away, spiral inward, or do something subtler? Linearization answers this by replacing the nonlinear system with its best local linear model.
 
 This lesson is a major conceptual bridge. It brings all the linear theory from the previous chapter back into play, but now only as a local approximation. The Jacobian matrix becomes the main tool for converting nonlinear geometry into a tractable local model.

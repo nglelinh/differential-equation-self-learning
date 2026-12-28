@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Trực giác về phương trình cứng và miền ổn định của phương pháp số]({{ site.imgurl }}/chapter_img/chapter13/04_stiff_equations.svg)
-
 Hãy hình dung một phản ứng hóa học có hai quá trình xảy ra đồng thời: một chất trung gian phân hủy sạch trong $10^{-6}$ giây, còn sản phẩm chính biến đổi chậm rãi suốt $10$ giây. Sau vài micro-giây đầu tiên, đường cong nghiệm trông phẳng lì và êm đềm—vậy mà nếu bạn chạy RK4 với bước $$h = 0{,}01$$ giây, nghiệm số lập tức nổ tung ra `NaN`! Chào mừng đến với thế giới **Phương trình Cứng (Stiff Equations)**—nơi **ổn định**, chứ không phải độ chính xác, mới là kẻ bóp nghẹt bước thời gian của mọi phương pháp hiện!
 
 ## Kiến thức cần nhớ: Bốn phần chính để nhận diện và thuần hóa Phương trình Cứng
@@ -45,7 +43,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Một tình huống thường gây ngạc nhiên khi mới học phương pháp số là có những ODE mà nghiệm chính xác rất trơn và suy giảm nhanh về trạng thái cân bằng, nhưng máy tính lại buộc phải dùng bước thời gian cực nhỏ để sơ đồ tường minh không bị bùng nổ. Hiện tượng đó gọi là độ cứng (stiffness): kích thước bước bị khống chế bởi điều kiện ổn định thay vì yêu cầu độ chính xác.
 
 Bài toán cứng thường xuất hiện ở các hệ có nhiều thang thời gian chênh lệch nhau lớn: một thành phần suy giảm rất nhanh có thể không còn đáng kể sau thời gian ngắn, nhưng vẫn ép sơ đồ tường minh phải duy trì bước thời gian cực nhỏ trong suốt quá trình tính.
-
 
 ### Giải thích: Đối đầu trực diện Euler Hiện vs. Euler Ẩn trên phương trình cứng $$y' = -1000y$$
 

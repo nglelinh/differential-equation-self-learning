@@ -31,8 +31,6 @@ Four core ideas govern the theory and practice of linear multistep methods $$\su
 
 ## Introduction
 
-![Multistep methods]({{ site.imgurl }}/chapter_img/chapter13/03_multistep_methods.svg)
-
 One-step methods use only the current state to compute the next value. Multistep methods go further: they reuse information from several previous steps. This can make them more efficient, because one does not need as many new function evaluations per step.
 
 At the same time, the method becomes more delicate. Starting values are needed, and stability behavior becomes subtler.
@@ -96,7 +94,6 @@ This distinguishes multistep methods sharply from one-step schemes.
 - Can they describe one difference between Adams-Bashforth and Adams-Moulton methods?
 
 ## Worked Examples
-
 
 ### Worked example: Deriving and Testing 2-Step Adams–Bashforth (AB2)
 

@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Symmetric diffusion equations can be solved by minimizing an energy functional—like a marble rolling to the bottom of a bowl. Add a wind current ($$b \cdot \nabla u$$) to the PDE, and the symmetry shatters: there is no longer any energy bowl to minimize! The **Lax–Milgram Theorem** rescues existence and uniqueness for non-symmetric elliptic PDEs by replacing energy minimization with a pure Hilbert-space fixed-point geometry.
 
-![The intuition of coercivity in the Lax-Milgram theorem]({{ site.imgurl }}/chapter_img/chapter12/05_lax_milgram_theorem.svg)
-
 ## Objectives
 
 This lesson presents the Lax-Milgram theorem as the fundamental existence-and-uniqueness tool for linear variational problems. After the lesson, students should be able to recognize the two key hypotheses, continuity and coercivity, understand their geometric meaning, and apply the theorem to model elliptic problems such as Poisson's equation.
@@ -102,7 +100,6 @@ Once the two hypotheses are checked, the existence and uniqueness of the weak so
 - Can they explain the estimate $$\lVert u\rVert_H\le \alpha^{-1}\lVert F\rVert_{H^*}$$ in words?
 
 ## Worked Examples
-
 
 ### Worked example: Checking Non-Symmetric Coercivity and Stability Constants
 

@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** Classical linear PDE theory is largely mapped out—so where do today's Fields Medalists and active researchers push the frontier? Into the wild territory where nonlinearity meets dispersion, geometry, and randomness: dispersive Strichartz estimates, black-hole stability in general relativity, Navier–Stokes regularity, and microlocal analysis on singular spaces.
 
-![Modern research directions after microlocal analysis]({{ site.imgurl }}/chapter_img/chapter15/08_current_research_directions.svg)
-
 ## Objectives
 
 This final lesson opens the door from textbook material to research. After the lesson, students should be able to identify several active directions emerging from microlocal analysis, spectral theory, semiclassical analysis, and inverse problems, understand why these topics are still vibrant, and carry away a mental map for deeper independent reading.
@@ -109,7 +107,6 @@ Students need not only topics, but also a way to continue learning.
 - Can they see the connections between the directions rather than remembering only a list?
 
 ## Worked Examples
-
 
 ### Worked example: Watching 1D Dispersive Decay at Work in the Free Schrödinger Equation
 

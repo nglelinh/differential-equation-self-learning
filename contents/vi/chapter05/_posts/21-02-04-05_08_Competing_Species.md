@@ -39,8 +39,6 @@ Sinh viên cần nắm vững mặt phẳng pha, đường nullcline, điểm c�
 
 Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hai đường nullcline cắt nhau tạo điểm cân bằng ổn định cho cả hai loài cùng tồn tại.
 
-![Hai loài cạnh tranh nguồn lực]({{ site.imgurl }}/chapter_img/chapter05/08_competing_species.svg)
-
 Không phải mọi tương tác sinh thái đều thuộc dạng săn mồi – con mồi. Trong nhiều trường hợp, hai loài không tiêu thụ nhau nhưng cùng khai thác một nguồn tài nguyên hữu hạn. Khi đó, tốc độ tăng trưởng của mỗi loài vừa bị giới hạn bởi mật độ của chính nó, vừa bị kìm hãm bởi sự hiện diện của loài kia. Câu hỏi động lực học đặt ra là: hai loài có thể cùng tồn tại lâu dài hay một loài sẽ chiếm ưu thế và đẩy loài còn lại đến tuyệt chủng?
 
 Mô hình cạnh tranh hai loài cho thấy chỉ với một số ít tham số định lượng, hệ đã có thể dẫn đến nhiều trường hợp sinh thái khác nhau. Qua đó, sinh viên thấy rằng "ổn định sinh thái" không phải khái niệm cảm tính mà là hệ quả trực tiếp của cấu trúc các hệ số tương tác.

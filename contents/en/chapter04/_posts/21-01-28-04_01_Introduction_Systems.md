@@ -51,8 +51,6 @@ Students should grasp first-order ODEs, second-order ODEs, the concept of initia
 
 ## Introduction
 
-![Diagram converting higher-order equation to state-space system]({{ site.imgurl }}/chapter_img/chapter04/01_introduction_systems.svg)
-
 In previous chapters, we typically solved a single equation for a single unknown function. But reality is rarely contained in one variable alone. An oscillating object needs both position and velocity. An electrical circuit needs charge and current. An ecological model may need to track multiple species simultaneously. When multiple quantities evolve together and influence each other, the natural viewpoint is no longer a single equation, but a system.
 
 The central idea of this chapter is: a system of differential equations is not just a more verbose version of a single ODE, but the right language for multi-state models. Once we accept viewing state as a vector, many useful tools emerge: matrices, eigenvalues, phase portraits, matrix exponentials, and ultimately a geometric reading of dynamics.

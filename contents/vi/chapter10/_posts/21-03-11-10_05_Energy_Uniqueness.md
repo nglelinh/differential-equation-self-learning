@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 11 10 05 Energy Uniqueness]({{ site.imgurl }}/chapter_img/chapter10/05_energy_uniqueness.svg)
-
 Với phương trình nhiệt (Chương 9), ta chứng minh tính duy nhất nghiệm bằng Nguyên lý Cực đại. Nhưng phương trình sóng **không** thỏa Nguyên lý Cực đại (hai sóng nhỏ gặp nhau có thể cộng hưởng tạo đỉnh cao gấp đôi!). Thay vào đó, vũ khí sắc bén nhất cho phương trình sóng là **Phương pháp Năng lượng (Energy Method)**: chứng minh tổng động năng + thế năng không đổi (hoặc không tăng) theo thời gian!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Năng lượng cho Phương trình Sóng

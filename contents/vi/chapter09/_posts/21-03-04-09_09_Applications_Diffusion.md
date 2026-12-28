@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![21 03 04 09 09 Applications Diffusion]({{ site.imgurl }}/chapter_img/chapter09/09_applications_diffusion.svg)
-
 Rời khỏi thanh kim loại, cùng một cấu trúc phương trình khuếch tán $$c_t = D c_{xx}$$ (có thể kèm dòng chảy đối lưu $$v c_x$$ và phản ứng hóa học/sinh học $$R(c)$$) xuất hiện khắp mọi ngóc ngách khoa học: **Định luật Fick** trong kỹ thuật hóa học, lan truyền thuốc trong mạch máu, định giá quyền chọn **Black–Scholes** trong tài chính, và **làm mờ Gaussian (Gaussian Blur)** trong xử lý ảnh!
 
 ## Kiến thức cần nhớ: Bốn miền ứng dụng lớn của Phương trình Khuếch tán

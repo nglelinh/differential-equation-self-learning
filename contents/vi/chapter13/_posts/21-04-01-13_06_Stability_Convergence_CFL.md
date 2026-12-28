@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Trực giác về ổn định, hội tụ và điều kiện CFL]({{ site.imgurl }}/chapter_img/chapter13/06_stability_convergence_cfl.svg)
-
 Một sơ đồ sai phân trông hòan hảo trên giấy, nhất quán bậc hai hẳn hoi, nhưng khi bấm chạy thì chỉ sau 15 bước thời gian toàn bộ màn hình biến thành răng cưa dao động $10^{30}$! Vì sao? Vì **Nhất quán một mình không bao giờ đủ cho Hội tụ**! Định lý Tương đương Lax–Richtmyer và điều kiện CFL là bộ đôi định luật tối cao giải mã trọn vẹn bí ẩn quan trọng này của mô phỏng PDE.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Ổn định, Hội tụ và Điều kiện CFL
@@ -48,7 +46,6 @@ Ba tiêu chí nền tảng gồm:
 - **Tính nhất quán (consistency)**: lược đồ có thực sự xấp xỉ phương trình gốc khi bước lưới tiến về 0 hay không;
 - **Tính ổn định (stability)**: sai số có được chặn mà không bị khuếch đại vô hạn hay không;
 - **Sự hội tụ (convergence)**: khi làm mịn lưới, nghiệm số có tiến về nghiệm chính xác hay không.
-
 
 ### Giải thích: Tính tay bước thời gian tối đa $$\Delta t_{\max}$$ và cú sốc "chia đôi lưới"
 

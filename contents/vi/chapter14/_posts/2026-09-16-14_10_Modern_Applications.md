@@ -14,8 +14,6 @@ Nhìn vào công thức của một tầng mạng Fourier Neural Operator (FNO):
 
 ## Kiến thức cần nhớ: Bốn phần chính nối Toán tử Giả vi phân với Neural Operators
 
-![Toán tử Giả vi phân (PDO) trong Xử lý Ảnh & Tomographic]({{ site.imgurl }}/chapter_img/modern_apps/ma_14_pdo_imaging.svg)
-
 1. **Tầng FNO như Toán tử Giả vi phân Hệ số Hằng**:
    Phép toán $$\mathcal{F}^{-1}\big(R(\xi)\widehat{u}(\xi)\big)$$ chính là $$\operatorname{Op}(R)$$ với ký hiệu chỉ phụ thuộc $$\xi$$. Cắt cụt tần số cao $$|\xi| \le k_{\max}$$ hoạt động như một toán tử làm trơn thuộc $$\Psi^{-\infty}$$!
 2. **Ký hiệu Phụ thuộc Không gian $$p(x, \xi)$$ và Kiến trúc Đa thang**:
@@ -44,7 +42,6 @@ Sinh viên cần nắm vững bộ nhân Fourier, các lớp ký hiệu, phép h
 Kovachki và cộng sự (*JMLR* 2023) đã mô tả FNO như một họ toán tử tích phân tham số hóa với nhân bất biến tịnh tiến. Fanaskov và Oseledets (*Spectral Neural Operators*, 2022–2023; [arXiv:2205.10573](https://arxiv.org/abs/2205.10573)) trình bày phép tính phổ một cách tường minh hơn nữa. Bartolucci, de Bézenac, Raonić, Molinaro, Mishra và Alaifari (*Representation Equivalent Neural Operators*, NeurIPS 2023; [arXiv:2305.19913](https://arxiv.org/abs/2305.19913)) xây dựng khung lý thuyết cho việc học toán tử không aliasing: mô hình rời rạc phải là hạn chế đúng đắn của một toán tử liên tục, thay vì chỉ là một ánh xạ phụ thuộc vào lưới tính. Raonić, Molinaro, Rohner, Mishra và de Bézenac (*Convolutional Neural Operators*, ICLR 2024; [arXiv:2302.01178](https://arxiv.org/abs/2302.01178)) tiếp tục phát triển hướng sử dụng nhân tích chập nhất quán với bài toán liên tục.
 
 Các công trình này trở nên dễ tiếp cận hơn nhiều khi người học đã nắm lớp ký hiệu $$S^m_{\rho,\delta}$$ và cách xây dựng parametrix. Về bản chất, việc học toán tử nghịch đảo của một toán tử elliptic từ dữ liệu chính là nỗ lực xấp xỉ một parametrix.
-
 
 ### Giải thích: Đọc trực tiếp ký hiệu $$p(x, \xi)$$ của một tầng FNO điều biến không gian
 

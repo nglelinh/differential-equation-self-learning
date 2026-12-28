@@ -54,8 +54,6 @@ Students should know two-point BVPs, second-order linear ODEs, and matrix eigenv
 
 ## Introduction
 
-![Sturm-Liouville eigenvalue problem]({{ site.imgurl }}/chapter_img/chapter07/02_eigenvalue_problems.svg)
-
 In an ordinary BVP we usually ask whether a solution exists for given forcing and given boundary conditions. In an eigenvalue problem, a parameter enters the equation and the question changes: for which parameter values does a nontrivial solution exist? This is the beginning of spectral theory.
 
 The idea is closely parallel to matrix algebra. For a matrix $$ A $$, only special numbers $$ \lambda $$ allow a nonzero vector to satisfy
@@ -238,8 +236,6 @@ $$ \mu=\frac{n\pi}{L}. $$
 **Undergraduate level.** Solve the model problem and interpret eigenvalues and eigenfunctions as frequencies and mode shapes.
 
 **Graduate level.** Connect the problem to spectral theory of self-adjoint operators on function spaces.
-
-![Eigenvalue problems]({{ site.imgurl }}/chapter_img/chapter07/02_eigenvalue_problems.svg)
 
 ## Video tham khảo
 

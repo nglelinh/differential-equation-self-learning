@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 02 Separation Of Variables Heat]({{ site.imgurl }}/chapter_img/chapter09/02_separation_of_variables_heat.svg)
-
 Đứng trước một phương trình đạo hàm riêng $$u_t = \alpha u_{xx}$$ nơi hai biến $$x$$ và $$t$$ quyện chặt vào nhau, **Phương pháp Tách biến (Separation of Variables)** của Fourier thực hiện một nước đi táo bạo: thử tìm các nghiệm cơ sở có dạng tích $$u(x, t) = X(x)T(t)$$, tách một PDE khó thành **hai ODE dễ giải**, rồi cộng chồng chất vô hạn chúng lại bằng Chuỗi Fourier để khớp điều kiện ban đầu!
 
 ## Kiến thức cần nhớ: Bốn bước chuẩn mực của Phương pháp Tách biến

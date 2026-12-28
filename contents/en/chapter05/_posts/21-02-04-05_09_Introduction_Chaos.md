@@ -48,8 +48,6 @@ Students should know nonlinear systems, phase-plane reasoning, and at least a ba
 
 ## Introduction
 
-![Chaotic structure and sensitivity to initial conditions]({{ site.imgurl }}/chapter_img/chapter05/09_introduction_chaos.svg)
-
 In everyday language, chaos is often taken to mean total randomness. In dynamical systems, chaos means almost the opposite: the model is fully deterministic, but long-term prediction becomes practically impossible because tiny initial errors are amplified dramatically.
 
 This lesson matters philosophically as well as mathematically. It shows students that "having the equations" does not guarantee long-term forecasting power. A model may be exact and still generate trajectories whose future becomes effectively unpredictable after enough time.

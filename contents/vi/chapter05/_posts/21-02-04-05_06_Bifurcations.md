@@ -39,8 +39,6 @@ Sinh viên cần nắm vững khái niệm điểm cân bằng, tính ổn đị
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): khi tham số μ vượt 0, một điểm cân bằng tách làm hai nhánh ổn định ±√μ.
 
-![Bifurcation diagram cho hệ tham số]({{ site.imgurl }}/chapter_img/chapter05/06_bifurcations.svg)
-
 Một hệ động lực không chỉ phụ thuộc vào điều kiện đầu mà còn phụ thuộc vào các tham số của mô hình. Thông thường, thay đổi rất nhỏ ở tham số chỉ làm quỹ đạo dịch chuyển nhẹ. Tuy nhiên, tại một số giá trị ngưỡng, một thay đổi rất nhỏ của tham số có thể làm thay đổi số lượng điểm cân bằng, đảo ngược tính ổn định hoặc làm xuất hiện một dao động tuần hòan mới. Hiện tượng đó được gọi là **phân nhánh** (bifurcation).
 
 Lý thuyết phân nhánh cung cấp ngôn ngữ toán học để phân tích các giá trị ngưỡng, sự chuyển trạng thái và cơ chế mất ổn định. Thay vì chỉ hỏi hệ đang vận hành ra sao ở một bộ tham số cố định, ta còn đánh giá xem cấu trúc động học của hệ có biến đổi định tính khi điều kiện môi trường thay đổi hay không.

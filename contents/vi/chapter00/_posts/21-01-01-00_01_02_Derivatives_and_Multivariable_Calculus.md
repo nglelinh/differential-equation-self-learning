@@ -10,12 +10,9 @@ categories:
 lesson_type: required
 ---
 
-
 Trong không gian một chiều, đạo hàm chỉ là độ dốc của một đường tiếp tuyến; nhưng thế giới thực của phương trình vi phân là không gian nhiều biến—nơi nhiệt độ thay đổi theo cả vị trí lẫn thời gian, và hệ động lực có hàng chục trạng thái tương tác lẫn nhau. Khi bước lên nhiều chiều, đạo hàm biến hóa thành **ma trận Jacobi**, **vector gradient** và **vi phân toàn phần**—chiếc kính hiển vi tuyến tính hóa cục bộ mọi hiện tượng phi tuyến.
 
 ## Kiến thức cần nhớ: Bốn công cụ chính của Giải tích Đa biến
-
-![Đạo hàm và Giải tích Nhiều biến]({{ site.imgurl }}/chapter_img/chapter00/01_02_derivatives_and_multivariable_calculus.svg)
 
 1. **Đạo hàm riêng & Gradient ($$\nabla f$$)**:
    Đạo hàm riêng đo tốc độ biến thiên dọc từng trục tọa độ; vector $$\nabla f$$ chỉ hướng tăng nhanh nhất của hàm vô hướng và vuông góc với mọi đường đồng mức $$f(x, y) = C$$.

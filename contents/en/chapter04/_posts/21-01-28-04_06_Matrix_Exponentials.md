@@ -52,8 +52,6 @@ Students should be comfortable with power series for the scalar exponential, eig
 
 ## Introduction
 
-![Matrix exponential as the flow map of a linear system]({{ site.imgurl }}/chapter_img/chapter04/06_matrix_exponentials.svg)
-
 For the scalar equation $$ y'=ay $$, the function $$ e^{at} $$ is natural because differentiating it reproduces the equation. For a linear system
 $$ \mathbf{x}'=A\mathbf{x}, $$
 we want the matrix-valued analogue of the same idea. The answer is the matrix exponential $$ e^{At} $$. It is more than a compact notation. It is the object that advances every initial state forward in time.

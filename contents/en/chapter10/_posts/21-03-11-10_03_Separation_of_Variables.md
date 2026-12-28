@@ -50,8 +50,6 @@ Students should know separation of variables from the heat equation and basic ei
 
 ## Introduction
 
-![Separation of variables for wave equation]({{ site.imgurl }}/chapter_img/chapter10/03_separation_of_variables_wave.svg)
-
 On a bounded interval, wave motion no longer looks like unrestricted traveling pulses. Fixed endpoints impose constraints, and only certain spatial shapes are compatible with those constraints. These shapes are standing-wave modes.
 
 Separation of variables is the method that reveals them. It transforms the wave equation into a boundary-value eigenproblem in space and an oscillatory ODE in time.

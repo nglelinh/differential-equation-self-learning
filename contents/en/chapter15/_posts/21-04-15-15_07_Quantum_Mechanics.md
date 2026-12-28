@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** Why doesn't a hydrogen atom's electron spiral into the positively charged nucleus in a billionth of a second, as classical electrodynamics predicts? Because in quantum mechanics, squeezing a wavefunction $$\psi(x)$$ into a tiny ball around the origin forces its Fourier transform $$\hat{\psi}(\xi)$$ to explode outward—raising its kinetic energy $$\int \vert \nabla\psi\vert ^2\,dx$$ faster than the Coulomb potential $$-1/\vert x\vert $$ can drop. Quantum stability is literally a PDE uncertainty inequality.
 
-![The Schrodinger equation and the quantum meaning of spectral ideas]({{ site.imgurl }}/chapter_img/chapter15/07_quantum_mechanics.svg)
-
 ## Objectives
 
 This optional lesson connects the ideas of the chapter with quantum mechanics. After the lesson, students should understand the role of the Hamiltonian as a self-adjoint operator, the physical meaning of spectral data, and how semiclassical analysis and spectral theory enter the Schrodinger equation.
@@ -114,7 +112,6 @@ Small $$ \hbar $$ reveals the classical geometric structure behind the quantum d
 - Can they see why semiclassical analysis links quantum and classical pictures?
 
 ## Worked Examples
-
 
 ### Worked example: Verifying $$[\hat{x}, \hat{p}] = i\hbar$$ and Exact Uncertainty Saturation
 

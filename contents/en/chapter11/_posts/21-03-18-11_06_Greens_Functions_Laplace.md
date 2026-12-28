@@ -31,8 +31,6 @@ Green's functions unify boundary-value problems into a single integral operator 
 
 ## Introduction
 
-![Green's functions for Laplace equation]({{ site.imgurl }}/chapter_img/chapter11/06_greens_functions_laplace.svg)
-
 Green's functions provide one of the most powerful ways to solve elliptic PDEs. Instead of solving directly for the full field, we first ask: what is the response to a point source? Once that response is known, more general sources and boundary data can be assembled from it.
 
 This idea is one of the great unifying themes of mathematical physics. The solution of a complicated boundary-value problem is reconstructed from the response to idealized elementary inputs.
@@ -96,7 +94,6 @@ This gives a concrete and memorable example of boundary correction.
 - Can they describe how a source term is reconstructed from point-source responses?
 
 ## Worked Examples
-
 
 ### Worked example: Method of Images and the 3D Half-Space Poisson Kernel
 

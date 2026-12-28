@@ -49,8 +49,6 @@ Students should know the derivation of the wave equation and be comfortable with
 
 ## Introduction
 
-![d'Alembert solution]({{ site.imgurl }}/chapter_img/chapter10/02_dalembert_solution.svg)
-
 One of the most elegant explicit formulas in PDE theory is d'Alembert's solution of the one-dimensional wave equation on the whole line. It shows that wave motion can be understood as a superposition of profiles traveling left and right without changing shape.
 
 This formula immediately distinguishes wave propagation from diffusion. Instead of smoothing out a profile, the wave equation transports information at finite speed.

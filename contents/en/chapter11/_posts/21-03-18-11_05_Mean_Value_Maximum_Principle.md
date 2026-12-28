@@ -31,8 +31,6 @@ Four interlocking theorems turn the local statement $$\Delta u = 0$$ into global
 
 ## Introduction
 
-![Mean value property and maximum principle]({{ site.imgurl }}/chapter_img/chapter11/05_mean_value_maximum_principle.svg)
-
 One of the most remarkable aspects of Laplace's equation is how rigid its solutions are. Harmonic functions do not behave like arbitrary smooth functions. They satisfy strong average and extremum properties that reveal how tightly the interior is controlled by the surrounding values.
 
 The mean value property and the maximum principle are two of the most elegant expressions of this rigidity. Together, they explain why harmonic functions are so special and why elliptic equations are dominated by boundary behavior.
@@ -96,7 +94,6 @@ This is where the theory becomes operational.
 - Can they connect these principles to uniqueness of solutions?
 
 ## Worked Examples
-
 
 ### Worked example: Direct Verification of the Mean Value Property and Boundary Bounds
 

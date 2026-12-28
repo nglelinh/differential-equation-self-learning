@@ -10,12 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-
 Trong khi Fourier Neural Operator (FNO) tỏa sáng với tín hiệu tuần hòan, phần lớn hệ thống kỹ thuật ngoài đời thực lại có **đáp ứng tắt dần, tín hiệu quá độ và lực gián đoạn**—những thứ mà biến đổi Fourier khó biểu diễn gọn. **Laplace Neural Operator (LNO)** cùng các mô hình không gian trạng thái sâu hiện đại (S4, Mamba) đã đưa mặt phẳng cực–không $$s$$ của thế kỷ XIX vào thẳng kiến trúc học sâu để học hàm truyền và giải PDE nhanh vượt trội!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Biến đổi Laplace trong AI Khoa học
-
-![Biến đổi Laplace & Mô hình Không gian Trạng thái (S4 / Mamba)]({{ site.imgurl }}/chapter_img/modern_apps/ma_03_laplace_s4.svg)
 
 1. **Laplace Neural Operator (LNO)**:
    Phân tách nghiệm thành phần quá độ (tương ứng các cực hữu hạn $$s_k$$) và phần xác lập (tần số kích thích) ngay trong miền Laplace, khắc phục sai số biên của FNO trên tín hiệu không tuần hòan.

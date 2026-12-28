@@ -31,8 +31,6 @@ Four foundational main parts link Sobolev spaces directly to industrial-strength
 
 ## Introduction
 
-![Finite element introduction]({{ site.imgurl }}/chapter_img/chapter13/07_finite_element_introduction.svg)
-
 Finite differences are simple and powerful on structured grids, but many practical domains are irregular and geometrically complex. The finite element method addresses this by building the approximation space from local basis functions attached to a mesh.
 
 The method is one of the most important bridges between functional analysis and numerical computation.
@@ -96,7 +94,6 @@ This clarifies why finite elements are so valuable.
 - Can they describe one advantage of finite elements over finite differences?
 
 ## Worked Examples
-
 
 ### Worked example: Assembling and Solving a 1D $$P_1$$ Finite Element System
 

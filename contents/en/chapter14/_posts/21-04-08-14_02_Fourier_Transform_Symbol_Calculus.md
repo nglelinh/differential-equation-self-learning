@@ -31,8 +31,6 @@ Four main parts anchor the Fourier-transform quantization $$a(x,D)$$ of symbols 
 
 ## Introduction
 
-![Fourier transform and symbol calculus]({{ site.imgurl }}/chapter_img/chapter14/02_fourier_transform_symbol.svg)
-
 The Fourier transform turns differential operators into multiplication operators. Symbol calculus extends that principle: an operator is studied through a function of position and frequency, called its symbol. This is the language that makes pseudo-differential analysis systematic.
 
 Symbol calculus is powerful because it translates operator questions into frequency-space algebra.
@@ -96,7 +94,6 @@ This gives direction to the next lessons.
 - Can they describe why symbol calculus is useful for operator algebra?
 
 ## Worked Examples
-
 
 ### Worked example: Ordering Ambiguity and Exact Left Symbol of a Symmetrized Operator
 

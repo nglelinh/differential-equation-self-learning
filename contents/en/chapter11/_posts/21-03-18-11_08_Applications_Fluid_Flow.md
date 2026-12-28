@@ -31,8 +31,6 @@ Ideal fluid mechanics connects directly to harmonic analysis through four main p
 
 ## Introduction
 
-![Applications in fluid flow]({{ site.imgurl }}/chapter_img/chapter11/08_applications_fluid_flow.svg)
-
 Potential flow is another major application of Laplace's equation. In an ideal fluid that is incompressible and irrotational, the velocity field can be described by a scalar potential satisfying an elliptic equation. This makes fluid flow another natural home for harmonic functions.
 
 The lesson is valuable because it shows once again that elliptic PDEs are not tied to one narrow physical story. The same harmonic structure reappears in a completely different context.
@@ -102,7 +100,6 @@ Obstacles and channel walls should be understood as boundary conditions on the p
 - Can they describe why boundaries matter for potential flow?
 
 ## Worked Examples
-
 
 ### Worked example: Uniform Potential Flow Past a Circular Cylinder
 

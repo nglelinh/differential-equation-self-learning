@@ -50,8 +50,6 @@ Students should know the wave equation, standing-wave solutions, and the general
 
 ## Introduction
 
-![Energy and uniqueness for wave equation]({{ site.imgurl }}/chapter_img/chapter10/05_energy_uniqueness.svg)
-
 One of the great strengths of the wave equation is that it possesses a natural conserved energy. This energy combines kinetic and potential contributions and remains constant in time under appropriate boundary conditions. The resulting identity is not only physically elegant, but also mathematically powerful.
 
 Energy methods provide one of the most robust tools in PDE analysis. Even when explicit formulas are unavailable, energy can still prove uniqueness and establish strong control over solutions.

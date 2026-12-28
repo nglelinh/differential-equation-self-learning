@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![21 03 18 11 08 Applications Fluid Flow]({{ site.imgurl }}/chapter_img/chapter11/08_applications_fluid_flow.svg)
-
 Làm thế nào các kỹ sư khí động học thời kỳ đầu có thể phác họa chính xác đường dòng không khí lướt quanh thân tàu ngầm hay cánh máy bay mà chưa hề có siêu máy tính CFD? Họ nhận ra một phép màu toán học: với dòng chảy lý tưởng **không nén được** ($$\nabla \cdot \mathbf{v} = 0$$) và **không xoáy** ($$\nabla \times \mathbf{v} = \mathbf{0}$$), vận tốc chất lỏng là gradient của một **thế vận tốc** $$\mathbf{v} = \nabla \phi$$ thỏa mãn đúng phương trình Laplace $$\Delta \phi = 0$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Dòng chảy Thế (Potential Flow)
@@ -50,7 +48,6 @@ Mô phỏng khoảng 7 giây: dòng chảy nhớt qua một cánh tạo các xo�
 Trong dòng chảy chất lỏng thực, độ nhớt, chuyển động xoáy và lớp biên khiến bài toán trở nên phức tạp. Tuy nhiên, nếu xét mô hình lý tưởng gồm chất lỏng không nén được và không xoáy, trường vận tốc có thể biểu diễn qua một thế vận tốc điều hòa — đưa bài toán quay về phương trình Laplace.
 
 Thay vì theo dõi chuyển động của từng phần tử chất lỏng riêng lẻ, ta mô tả toàn bộ trường vận tốc bằng một hàm vô hướng. Các đường dòng, điểm dừng (stagnation) và cách dòng chảy vòng quanh vật cản đều thể hiện trực tiếp qua nghiệm của bài toán elliptic này.
-
 
 ### Giải thích: Tính tay vận tốc tại đỉnh và mũi một trụ tròn đặt trong dòng chảy đều
 

@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 11 10 06 Reflection Transmission]({{ site.imgurl }}/chapter_img/chapter10/06_reflection_transmission.svg)
-
 Tại sao bạn nhìn thấy bóng mình phản chiếu qua cửa kính trong khi vẫn nhìn xuyên được ra ngoài phố? Tại sao khi nối hai sợi dây có độ dày khác nhau (hoặc cáp mạng có trở kháng lệch nhau), một phần tín hiệu bị **dội ngược lại** gây nhiễu còn một phần đi tiếp? Mọi hiện tượng **Phản xạ và Truyền qua (Reflection & Transmission)** đều được quyết định chính xác bởi hai điều kiện nối liên tục tại mặt phân cách $$x = 0$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phản xạ & Truyền qua Sóng 1D

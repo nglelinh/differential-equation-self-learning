@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 11 10 04 Wave Higher Dimensions]({{ site.imgurl }}/chapter_img/chapter10/04_wave_higher_dimensions.svg)
-
 Khi bước từ sợi dây 1D sang mặt trống 2D ($$u_{tt} = c^2(u_{xx} + u_{yy})$$) và không gian âm thanh/ánh sáng 3D ($$u_{tt} = c^2 \nabla^2 u$$), một hiện tượng vật lý ngoạn mục xuất hiện: **Nguyên lý Huygens**! Tại sao ta có thể nói chuyện rõ ràng trong không gian 3D (tiếng vỗ tay đi qua là dứt hẳn, không kéo đuôi), nhưng nếu sống trong thế giới phẳng 2D (như mặt ao nước), mọi âm thanh đều để lại một "cái đuôi vang" mờ ảo kéo dài vô tận?
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương trình Sóng 2D & 3D

@@ -31,8 +31,6 @@ Four clean steps turn high-frequency invertibility into an explicit parametrix $
 
 ## Introduction
 
-![Elliptic operators and parametrices]({{ site.imgurl }}/chapter_img/chapter14/06_elliptic_operators_parametrices.svg)
-
 Ellipticity means that the principal symbol does not vanish away from zero frequency. In pseudo-differential language, this opens the possibility of symbolic inversion. One may not get an exact inverse globally, but one can often construct an approximate inverse called a parametrix.
 
 This is one of the central achievements of the calculus because it links symbolic nonvanishing to analytic regularity.
@@ -96,7 +94,6 @@ This is the important analytic consequence.
 - Can they connect parametrices to regularity?
 
 ## Worked Examples
-
 
 ### Worked example: Computing the First Two Terms of a Parametrix
 

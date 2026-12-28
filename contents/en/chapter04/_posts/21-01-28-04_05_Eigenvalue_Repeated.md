@@ -51,8 +51,6 @@ Students need to grasp eigenvalues, eigenvectors, solutions for systems with rea
 
 ## Introduction
 
-![Repeated eigenvalue and generalized eigenvector]({{ site.imgurl }}/chapter_img/chapter04/05_eigenvalue_repeated.svg)
-
 When eigenvalues are repeated, many students tend to think the system is just the old case but with fewer different numbers. In reality this is a much more subtle step. If the matrix still has enough eigenvectors, things remain fairly smooth. But if there are not enough eigenvectors, the system cannot be diagonalized, and dynamics exhibit a new component that is no longer pure exponential: terms with an additional factor of $$ t $$.
 
 This is when students clearly see that linear algebra not only allows solving problems, but also tells when a system has a structure lacking "eigen-directions" and must be supplemented by generalized directions. The geometry of trajectories also changes: there is a principal direction and a sliding effect along that direction.

@@ -30,7 +30,6 @@ Bài học này giúp sinh viên sử dụng phương trình đặc trưng để
 Sinh viên cần nắm nguyên lý chồng chất, tính chất của hàm mũ và đạo hàm của $$ e^{rt} $$. Việc quen với cách thử một dạng nghiệm rồi thay vào kiểm tra từ chương trước sẽ giúp phương trình đặc trưng trở nên dễ hiểu hơn.
 
 ## Dẫn nhập
-![Sơ đồ minh họa cho bài 02-02 Hệ số Hằng: Nghiệm Thực Phân biệt]({{ site.imgurl }}/chapter_img/chapter02/02_02_constant_coeff_real_roots.svg)
 
 Khi các hệ số của phương trình là hằng số, phép đạo hàm giữ nguyên dạng của hàm mũ. Vì vậy, với mô hình
 $$ ay''+by'+cy=0, $$

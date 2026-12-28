@@ -47,8 +47,6 @@ Students should know Newton's second law, partial derivatives, and the basic ide
 
 ## Introduction
 
-![Derivation of the wave equation]({{ site.imgurl }}/chapter_img/chapter10/01_derivation_wave_equation.svg)
-
 The wave equation is one of the most important PDEs in mathematics and physics. It describes vibrations of strings, sound waves in air, electromagnetic radiation, elastic oscillations, and many other propagation phenomena. What distinguishes it from the heat equation is that it preserves oscillatory behavior rather than smoothing it away.
 
 Its derivation is a beautiful example of mathematical modeling. A stretched string experiences tension, and when displaced, small pieces of the string feel a restoring force due to curvature. Newton's law then turns that force balance into a second-order PDE.

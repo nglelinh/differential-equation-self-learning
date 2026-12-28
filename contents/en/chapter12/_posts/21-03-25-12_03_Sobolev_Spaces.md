@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Knowing a vibrating membrane has small $$L^2$$ displacement does not prevent it from hiding microscopic, infinitely jagged oscillations with infinite elastic energy. **Sobolev spaces** $$W^{k,p}(\Omega)$$ solve this by measuring both a function and its weak derivatives together in one complete norm—creating the exact natural home for PDE solutions.
 
-![The intuition behind Sobolev spaces and weak gradients]({{ site.imgurl }}/chapter_img/chapter12/03_sobolev_spaces.svg)
-
 ## Objectives
 
 This lesson builds Sobolev spaces as the setting in which we measure both a function and its weak derivatives. After the lesson, students should understand the definition of $$ W^{k,p} $$, the special role of $$ H^k=W^{k,2} $$, the meaning of $$ H^1_0 $$ in boundary-value problems, and the intuition that Sobolev spaces connect energy control to regularity.
@@ -106,7 +104,6 @@ Controlling weak derivatives forces extra structure. This is the bridge from ene
 - Can they say why dimension matters for Sobolev embedding?
 
 ## Worked Examples
-
 
 ### Worked example: Computing the $$H^1(0,1)$$ Norm and Verifying Poincaré's Inequality
 

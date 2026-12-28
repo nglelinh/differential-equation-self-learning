@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Điều gì xảy ra khi ma trận $$A$$ cỡ $$2\times 2$$ có trị riêng kép $$\lambda$$, nhưng khi giải $$(A - \lambda I)\mathbf{v} = \mathbf{0}$$ ta chỉ tìm được **duy nhất một hướng vector riêng**? Ta đang thiếu mất một nghiệm để tạo đủ không gian nghiệm 2 chiều! Lời giải không phải là nhân $$t$$ đơn thuần vào $$e^{\lambda t}\mathbf{v}$$ (thử thay vào sẽ thấy sai ngay!), mà là xây dựng một **vector riêng suy rộng (generalized eigenvector)** $$\mathbf{w}$$ thỏa $$(A - \lambda I)\mathbf{w} = \mathbf{v}$$ để tạo ra cặp nghiệm hòan hảo $$(t\mathbf{v} + \mathbf{w})e^{\lambda t}$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Trị riêng Trùng
@@ -35,8 +34,6 @@ Bài học này hướng dẫn cách giải hệ tuyến tính khi ma trận có
 Sinh viên cần nắm khái niệm trị riêng, vector riêng, cách giải hệ có trị riêng thực phân biệt và tính độc lập tuyến tính. Đây là nơi cấu trúc khối Jordan xuất hiện cụ thể trong động lực học.
 
 ## Dẫn nhập
-
-![Trị riêng lặp và vector riêng tổng quát]({{ site.imgurl }}/chapter_img/chapter04/05_eigenvalue_repeated.svg)
 
 Khi đa thức đặc trưng có nghiệm lặp, cách xử lý phụ thuộc vào số vector riêng độc lập tuyến tính tìm được. Nếu ma trận vẫn có đủ vector riêng (chéo hóa được), nghiệm vẫn chỉ gồm các hàm mũ thuần túy. Ngược lại, nếu thiếu vector riêng, ma trận không chéo hóa được và nghiệm xuất hiện thêm thành phần nhân với $$ t $$.
 

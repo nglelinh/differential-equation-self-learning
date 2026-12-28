@@ -10,12 +10,9 @@ categories:
 lesson_type: required
 ---
 
-
 Nếu bạn từng ngạc nhiên khi thấy không gian nghiệm của phương trình vi phân tuyến tính bậc $$n$$ giống hệt không gian vector $$\mathbb{R}^n$$, thì đó không hề là sự trùng hợp! Đại số tuyến tính không chỉ là công cụ tính định thức—nó chính là **bộ khung kiến trúc** của mọi phương trình vi phân tuyến tính, từ nguyên lý chồng chất đến phương pháp trị riêng–vector riêng giải hệ phương trình.
 
 ## Kiến thức cần nhớ: Bốn phần chính Đại số Tuyến tính trong PTVP
-
-![Đại số Tuyến tính Chính]({{ site.imgurl }}/chapter_img/chapter00/03_00_linear_algebra_essentials.svg)
 
 1. **Không gian vector, Độc lập tuyến tính & Cơ sở**:
    Tập nghiệm của PTVP tuyến tính thuần nhất cấp $$n$$ là một không gian vector $$n$$ chiều; tìm nghiệm tổng quát thực chất là tìm một **cơ sở gồm $$n$$ nghiệm độc lập tuyến tính**.

@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Trong thực tế kỹ thuật, hệ mạch điện nhiều nhánh hay chuỗi ngăn chứa hóa chất luôn chịu nguồn bơm, điện áp xoay chiều hoặc nhiễu ngoại lai $$\mathbf{g}(t)$$ tác động liên tục—dẫn đến **hệ không thuần nhất** $$\mathbf{x}' = A\mathbf{x} + \mathbf{g}(t)$$. Điều tuyệt vời là ta có tới **ba vũ khí sắc bén** để giải quyết hệ này: **Chéo hóa tách biến** (đưa về $$n$$ phương trình cấp một độc lập), **Biến thiên hằng số vector** (công thức Duhamel vạn năng), và **Hệ số bất định vector**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Hệ Tuyến tính Không thuần nhất
@@ -35,8 +34,6 @@ Bài học này hướng dẫn giải hệ tuyến tính không thuần nhất, 
 Sinh viên cần nắm cách giải hệ thuần nhất, ma trận nghiệm cơ bản, ma trận mũ và phép lấy tích phân hàm vector. Sự phân tách giữa phần tự do và phần cưỡng bức từ ODE một ẩn sẽ hỗ trợ trực tiếp cho bài này.
 
 ## Dẫn nhập
-
-![Hệ tuyến tính không thuần nhất với lực cưỡng bức]({{ site.imgurl }}/chapter_img/chapter04/08_nonhomogeneous_systems.svg)
 
 Các hệ thực tế hiếm khi tiến hóa hòan toàn cô lập mà thường chịu tác động từ nguồn ngoài, dòng vào, tín hiệu điều khiển hoặc nhiễu. Khi đó, thay vì $$ \mathbf{x}'=A\mathbf{x} $$, ta có hệ không thuần nhất
 $$ \mathbf{x}'=A\mathbf{x}+\mathbf{g}(t). $$

@@ -39,8 +39,6 @@ Sinh viên nên nắm vững hệ phương trình vi phân hai chiều, hệ tuy
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): giao điểm hai đường nullcline x' = 0 và y' = 0 xác định các điểm cân bằng.
 
-![Mặt phẳng pha của hệ tự trị hai chiều]({{ site.imgurl }}/chapter_img/chapter05/01_autonomous_phase_plane.svg)
-
 ### Động lực học phi tuyến là gì?
 
 **Động lực học phi tuyến** (nonlinear dynamics) nghiên cứu cách các hệ thống biến đổi theo thời gian khi các thành phần tương tác **không theo quan hệ tỷ lệ thuận**. Trong hệ tuyến tính, khi đầu vào tăng gấp đôi thì đầu ra cũng tăng gấp đôi; tuy nhiên, nhiều hiện tượng thực tế không tuân theo tính chất này:

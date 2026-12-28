@@ -31,8 +31,6 @@ Four concrete phenomena force modern analysis beyond purely local differential o
 
 ## Introduction
 
-![Motivation beyond differential operators]({{ site.imgurl }}/chapter_img/chapter14/01_motivation_beyond.svg)
-
 Classical differential operators such as $$ \partial_x $$ or $$ -\Delta $$ are central in PDE, but modern analysis often needs a more flexible language. Many natural operations act like differentiation in frequency space without being ordinary differential operators in physical space. To describe them properly, we need the broader framework of pseudo-differential operators.
 
 This chapter begins by asking why the classical operator viewpoint is not always enough.
@@ -96,7 +94,6 @@ The chapter's broader purpose should already be visible.
 - Can they describe one reason these operators matter in elliptic or microlocal theory?
 
 ## Worked Examples
-
 
 ### Worked example: Computing the Nonlocal Kernel of $$(1 - \frac{d^2}{dx^2})^{-1}$$
 

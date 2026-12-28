@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** A forward PDE problem asks: given the rock layers beneath the Earth's crust, how do seismic waves travel to surface sensors? An **inverse problem** flips the arrow backward: listening *only* to surface echoes or boundary electrical currents, can you reconstruct the hidden interior? The catch is that forward operators smooth away fine details—so inverting them magnifies microscopic measurement noise exponentially unless you regularize.
 
-![Inverse problems: reconstructing hidden parameters from measured data]({{ site.imgurl }}/chapter_img/chapter15/06_inverse_problems.svg)
-
 ## Objectives
 
 This optional lesson introduces inverse problems as a natural application area of microlocal analysis and PDE. After the lesson, students should be able to distinguish forward and inverse problems, explain why inverse problems are often unstable, and see the roles of regularization, propagation of singularities, and incomplete data in reconstruction.
@@ -115,7 +113,6 @@ Propagation and wave front ideas explain what the data can really detect.
 - Can they explain why visibility of singularities is central?
 
 ## Worked Examples
-
 
 ### Worked example: Hadamard's Classic Instability Example for Boundary Recovery
 

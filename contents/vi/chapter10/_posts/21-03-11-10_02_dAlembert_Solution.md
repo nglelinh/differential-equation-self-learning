@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 11 10 02 Dalembert Solution]({{ site.imgurl }}/chapter_img/chapter10/02_dalembert_solution.svg)
-
 Khác với phương trình nhiệt phải viết dưới dạng chuỗi vô hạn hay tích phân Gaussian, phương trình sóng 1D trên toàn trục thực $$\mathbb{R}$$ sở hữu một công thức nghiệm **đóng, sơ cấp và trong suốt tuyệt đối**: **Công thức d'Alembert**. Chỉ bằng một phép đổi biến tọa độ đặc trưng $$\xi = x - ct,\; \eta = x + ct$$, phương trình sóng rút gọn thành $$u_{\xi\eta} = 0$$ và giải xong trong đúng 3 dòng!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Nghiệm d'Alembert & Đường Đặc trưng

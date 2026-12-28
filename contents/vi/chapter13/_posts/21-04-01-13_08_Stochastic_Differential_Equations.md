@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Trực giác của phương trình vi phân ngẫu nhiên và đường đi Brownian]({{ site.imgurl }}/chapter_img/chapter13/08_stochastic_differential_equations.svg)
-
 Một hạt phấn hoa lơ lửng trong cốc nước không bao giờ trượt theo đường cong trơn mà giật cục hỗn loạn dưới hàng tỷ cú va chạm phân tử; giá cổ phiếu trên sàn giao dịch cũng nhảy múa từng giây bởi tin tức bất ngờ. Để mô tả những hệ động lực chịu tác động của nhiễu ngẫu nhiên liên tục, ta bổ sung thêm số hạng chuyển động Brown $$dW_t$$ vào ODE để có **Phương trình Vi phân Ngẫu nhiên (SDE)**—nơi quy tắc đạo hàm cổ điển bị phá vỡ bởi một luật chơi kỳ diệu mang tên **Bổ đề Itô**: $$(dW_t)^2 = dt$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương trình Vi phân Ngẫu nhiên (SDE)
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nhiều hệ trong tự nhiên và tài chính không tiến hóa theo quy luật hòan toàn xác định: giá tài sản dao động bất định, hạt phấn chịu va chạm liên tục từ các phân tử chất lỏng, kích thước quần thể chịu tác động của biến động môi trường. ODE chỉ mô tả xu hướng xác định; để đưa nhiễu nội tại vào phương trình, ta cần đến SDE.
 
 SDE giữ lại thành phần xu hướng (drift) tương tự ODE và bổ sung thành phần nhiễu (diffusion). Sự xuất hiện của thành phần ngẫu nhiên làm thay đổi căn bản cách hiểu về nghiệm, quy tắc vi phân và cách xây dựng lược đồ số.
-
 
 ### Giải thích: Tính tay 1 bước Euler–Maruyama cho Chuyển động Brown Hình học (Giá cổ phiếu)
 

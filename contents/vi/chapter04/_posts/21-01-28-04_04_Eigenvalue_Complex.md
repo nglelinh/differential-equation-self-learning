@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Khi ma trận thực $$A$$ không có hướng thẳng nào giữ nguyên mà xoay toàn bộ mặt phẳng, phương trình đặc trưng của nó sẽ trả về một cặp **trị riêng phức liên hợp** $$\lambda = \alpha \pm i\beta$$! Thay vì phải tính cả hai cặp phức, bạn chỉ cần làm việc với **duy nhất một trị riêng $$\lambda = \alpha + i\beta$$** và một vector riêng phức $$\mathbf{v} = \mathbf{a} + i\mathbf{b}$$: tách phần thực và phần ảo của $$e^{(\alpha + i\beta)t}(\mathbf{a} + i\mathbf{b})$$ sẽ trao ngay cho bạn trọn bộ hai nghiệm thực độc lập!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương pháp Trị riêng Phức
@@ -36,8 +35,6 @@ Bài học này hướng dẫn cách giải hệ tuyến tính khi ma trận có
 Sinh viên cần nắm kiến thức cơ bản về số phức, công thức Euler và phương pháp trị riêng cho trường hợp trị riêng thực phân biệt. Liên hệ với bài nghiệm phức của ODE cấp hai ở Chương 02 sẽ giúp nắm bài nhanh hơn.
 
 ## Dẫn nhập
-
-![Quỹ đạo xoắn khi trị riêng là phức liên hợp]({{ site.imgurl }}/chapter_img/chapter04/04_eigenvalue_complex.svg)
 
 Ở phương trình một ẩn, nghiệm đặc trưng phức dẫn đến dao động. Trong hệ tuyến tính, ý nghĩa hình học còn trực quan hơn: khi ma trận có cặp trị riêng phức liên hợp, quỹ đạo trên mặt phẳng pha quay quanh gốc tọa độ; nếu phần thực khác 0, quỹ đạo vừa quay vừa co lại hoặc giãn ra tạo thành đường xoắn ốc.
 

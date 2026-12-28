@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 04 Nonhomogeneous Heat]({{ site.imgurl }}/chapter_img/chapter09/04_nonhomogeneous_heat.svg)
-
 Ngoài đời thực, hiếm khi hai đầu thanh kim loại đều giữ đúng ở $$0^\circ\text{C}$$ và không có nguồn nhiệt bên trong. Một thanh đồng có thể có đầu trái nhúng nước sôi $$100^\circ\text{C}$$, đầu phải giữ $$20^\circ\text{C}$$, lại có dòng điện chạy qua tự sinh nhiệt $$q(x)$$! Khi đó ta không thể tách biến trực tiếp—mà dùng một phép tách cực kỳ thanh lịch: **Trạng thái Dừng $$v(x)$$ + Phần Quá độ $$w(x, t)$$**!
 
 ## Kiến thức cần nhớ: Bốn bước giải Bài toán Nhiệt Không Thuần nhất

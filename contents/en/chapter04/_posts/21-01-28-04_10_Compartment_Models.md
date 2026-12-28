@@ -54,8 +54,6 @@ Students should know linear systems, source terms, and the basic modeling idea o
 
 ## Introduction
 
-![Compartment model with transfers between storage regions]({{ site.imgurl }}/chapter_img/chapter04/10_compartment_models.svg)
-
 Not every important system comes from mechanics. Another major class of applications is the compartment model, where each state variable tracks the amount of material, population, drug, or pollutant in a storage region, and coefficients describe transfer rates between those regions.
 
 The beauty of compartment models is that they make systems feel concrete. The variables answer "how much is in each place," while the arrows answer "where is it going." The central modeling questions are therefore not only whether a quantity grows or decays, but where it is leaving, where it is entering, and whether total mass is conserved.

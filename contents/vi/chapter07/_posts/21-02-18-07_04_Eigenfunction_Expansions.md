@@ -40,8 +40,6 @@ Sinh viên nên nắm vững tính trực giao, hàm trọng số và khái ni�
 
 Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cộng dần các hàm riêng sin(nx) để dựng lại hàm mục tiêu f(x).
 
-![Khai triển theo hàm riêng như Fourier tổng quát]({{ site.imgurl }}/chapter_img/chapter07/04_eigenfunction_expansions.svg)
-
 Chuỗi Fourier cho thấy một hàm phức tạp có thể được phân tích thành tổng các sóng sin và cos cơ bản. Khai triển theo hàm riêng mở rộng trực tiếp ý tưởng đó: thay vì luôn cố định cơ sở lượng giác, ta sử dụng chính họ hàm riêng do toán tử vi phân và điều kiện biên của bài toán sinh ra.
 
 Nhờ vậy, nhiều bài toán BVP không thuần nhất và PDE tách biến được giải gọn gàng: thay vì xử lý toàn bộ phương trình cùng lúc, ta chiếu dữ liệu lên từng chế độ riêng rồi giải từng phương trình độc lập.

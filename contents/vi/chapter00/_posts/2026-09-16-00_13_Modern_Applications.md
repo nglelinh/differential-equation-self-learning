@@ -10,12 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-
 Đằng sau những mô hình Học máy Khoa học (Scientific Machine Learning) gây tiếng vang những năm 2020—như mạng nơ-ron tích hợp vật lý (PINN) hay Neural Operator—không phải là phép màu hộp đen, mà chính là các công cụ kinh điển của Chương 00: đạo hàm riêng, tích vô hướng $$L^2$$, chuẩn Sobolev và đạo hàm tự động (Autodiff). Khi bạn hiểu nền tảng giải tích và đại số tuyến tính ở mức độ hình học, bạn sẽ nhìn xuyên qua mọi kiến trúc AI vật lý hiện đại.
 
 ## Kiến thức cần nhớ: Bốn phần chính toán học của Học máy Khoa học hiện đại
-
-![Nền tảng Giải tích – Đại số trong PINNs & Neural Operators]({{ site.imgurl }}/chapter_img/modern_apps/ma_00_foundations.svg)
 
 1. **Giải tích đa biến & Đạo hàm tự động (Automatic Differentiation)**:
    Quy tắc dây chuyền (chain rule) áp dụng trên đồ thị tính toán cho phép tính chính xác đạo hàm riêng $$\partial_t u_\theta, \partial_{xx} u_\theta$$ đến sai số máy $10^{-16}$ mà không cần sai phân hữu hạn.

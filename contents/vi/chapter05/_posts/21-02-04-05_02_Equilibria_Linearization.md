@@ -39,8 +39,6 @@ Sinh viên cần nắm hệ phương trình vi phân tuyến tính hai chiều, 
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): phóng to quanh gốc (0, 0) của con lắc θ'' + sin θ = 0 để thấy hệ phi tuyến xấp xỉ tuyến tính.
 
-![Tuyến tính hóa gần điểm cân bằng]({{ site.imgurl }}/chapter_img/chapter05/02_equilibria_linearization.svg)
-
 Hệ phi tuyến thường rất khó giải trực tiếp. Tuy nhiên, trong nhiều ứng dụng, ta không cần biết toàn bộ quỹ đạo ở mọi nơi mà chỉ cần hiểu diễn biến gần một **trạng thái quan trọng, chẳng hạn trạng thái cân bằng sinh học, vị trí đứng yên của cơ hệ hay điểm vận hành của một mạch điện**. Khi đó, tuyến tính hóa là công cụ phân tích tự nhiên và hiệu quả nhất.
 
 Ý tưởng của tuyến tính hóa khá trực tiếp: khi xét đủ gần một điểm cân bằng, số hạng bậc nhất trong khai triển Taylor giữ vai trò chi phối, còn các số hạng phi tuyến bậc cao chỉ tạo ra hiệu chỉnh nhỏ. Nhờ vậy, ma trận Jacobian đóng vai trò như một bản xấp xỉ tuyến tính cục bộ của hệ phi tuyến.

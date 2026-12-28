@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![21 03 11 10 08 Applications Acoustics Em]({{ site.imgurl }}/chapter_img/chapter10/08_applications_acoustics_em.svg)
-
 Một tiếng vỗ tay vang qua sân trường ở tốc độ $$343\text{ m/s}$$ và một tín hiệu Wi-Fi băng qua căn phòng ở gần $$300.000\text{ km/s}$$ tưởng chừng thuộc về hai thế giới vật lý hòan toàn khác nhau—một bên là va chạm cơ học của phân tử không khí, bên kia là trường điện từ dao động ngay cả trong chân không tuyệt đối. Vậy mà khi đặt phương trình Euler tuyến tính hóa của âm học cạnh hệ phương trình Maxwell của điện từ học, cả hai đều rút gọn về **cùng một phương trình sóng duy nhất** $$\partial_{tt} u = c^2 \Delta u$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính nối Âm học và Điện từ học qua Phương trình Sóng
@@ -50,7 +48,6 @@ Mô phỏng khoảng 7 giây: điện trường và từ trường biến thiên
 Nếu chỉ nhìn phương trình sóng qua mô hình dây đàn rung, ta dễ đánh giá thấp phạm vi ứng dụng của nó. Trên thực tế, cùng một cấu trúc toán học xuất hiện khi âm thanh truyền trong không khí, khi ánh sáng lan truyền trong không gian, khi sóng điện từ chạy trong ống dẫn sóng và khi phòng hòa nhạc hình thành các tần số cộng hưởng đặc trưng.
 
 Thông điệp xuyên suốt của bài học là tính thống nhất của toán học ứng dụng: dù đại lượng vật lý thay đổi, các khái niệm chính vẫn là sự lan truyền với tốc độ hữu hạn, hệ mode riêng, điều kiện biên và năng lượng.
-
 
 ### Giải thích: So sánh trực tiếp bước sóng âm thanh và sóng điện từ bằng phép tính tay
 

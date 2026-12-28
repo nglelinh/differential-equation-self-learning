@@ -52,8 +52,6 @@ Students should already know basic systems of differential equations, the interp
 
 ## Introduction
 
-![Phase plane of a two-dimensional autonomous system]({{ site.imgurl }}/chapter_img/chapter05/01_autonomous_phase_plane.svg)
-
 In earlier chapters, many models could be understood by solving for functions of time explicitly. Nonlinear dynamics changes the emphasis. The key questions become: where do trajectories go, what structures organize them, and how does the system behave qualitatively over long times? These are geometric questions more than computational ones.
 
 An autonomous system is the natural place to begin because the right-hand side does not depend explicitly on time. That means the geometry of the motion depends only on the current state. Instead of graphing each variable against time, we plot the state directly in the phase plane. This is the main conceptual transition of the chapter.

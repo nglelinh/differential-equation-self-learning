@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Động lực vượt qua toán tử vi phân cổ điển]({{ site.imgurl }}/chapter_img/chapter14/01_motivation_beyond.svg)
-
 Mọi toán tử vi phân truyền thống đều có hai "cái trần" không thể vượt qua: thứ nhất, bậc của chúng luôn phải là số nguyên không âm ($$0, 1, 2, \dots$$) nên không thể viết ra đạo hàm nửa bậc $$(-\Delta)^{1/2}$$ hay toán tử nghịch đảo $$(-\Delta)^{-1}$$; thứ hai, chúng hòan toàn **địa phương** nên không thể mô tả các hiện tượng tương tác xa như sóng mặt nước hay ánh xạ Dirichlet-to-Neumann! Bài học này chỉ rõ vì sao toán học bắt buộc phải bước ra khỏi biên giới toán tử vi phân để tiến vào đại số $$\Psi$$DO.
 
 ## Kiến thức cần nhớ: Bốn động lực buộc ta phải vượt qua Toán tử Vi phân
@@ -42,7 +40,6 @@ Sinh viên nên nắm vững biến đổi Fourier ở mức cơ bản, các to�
 Các toán tử vi phân cổ điển đóng vai trò nền tảng trong phần lớn khóa học: chúng biểu diễn các quy luật vật lý qua đạo hàm, dẫn tới phương trình nhiệt, phương trình sóng, phương trình Laplace, phương trình Poisson và lý thuyết chính quy cơ bản. Tuy nhiên, khi đi sâu vào các bài toán về nghịch đảo xấp xỉ, tính chính quy tinh và phân tích điểm kỳ dị, ta sớm gặp một rào cản: nhiều toán tử quan trọng không còn nằm trong lớp toán tử vi phân.
 
 Ví dụ điển hình là toán tử nghịch đảo của một toán tử elliptic. Toán tử $$ (1-\Delta)^{-1} $$ không phải toán tử vi phân, nhưng lại là đối tượng trung tâm khi giải phương trình $$ (1-\Delta)u=f $$. Nói cách khác, quá trình giải PDE tự nhiên dẫn ta tới một lớp toán tử rộng hơn nhiều so với lớp toán tử ban đầu tạo nên phương trình.
-
 
 ### Giải thích: So sánh trực tiếp Toán tử Laplace $$-\Delta$$ (địa phương) và Căn bậc hai $$(-\Delta)^{1/2}$$ (giả vi phân)
 

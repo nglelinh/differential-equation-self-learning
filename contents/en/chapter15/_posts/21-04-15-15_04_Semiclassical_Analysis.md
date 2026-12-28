@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** As Planck's constant $$h \to 0$$ (or equivalently, as the frequency of light approaches infinity), quantum wavefunctions stop behaving like diffuse clouds and concentrate tightly along Newton's classical particle trajectories. **Semiclassical analysis** turns that physical correspondence principle into a razor-sharp $$h$$-dependent pseudo-differential calculus.
 
-![Semiclassical intuition when a small parameter tends to zero]({{ site.imgurl }}/chapter_img/chapter15/04_semiclassical_analysis.svg)
-
 ## Objectives
 
 This optional lesson introduces semiclassical analysis as the link between high frequency, PDE, and classical mechanics. After the lesson, students should understand the meaning of a small parameter $$ h $$, why the limit $$ h\to 0 $$ matters, and how classical trajectories, wave packets, and the Schrodinger operator fit into one picture.
@@ -110,7 +108,6 @@ High-energy spectral questions are often reinterpreted as semiclassical limits.
 - Can they describe why wave packets are central?
 
 ## Worked Examples
-
 
 ### Worked example: Deriving the WKB Eikonal and Transport Equations from Scratch
 

@@ -48,8 +48,6 @@ Students should know the heat equation on the whole line and have some familiari
 
 ## Introduction
 
-![Fundamental solution and Green's functions]({{ site.imgurl }}/chapter_img/chapter09/06_fundamental_solution_greens_functions.svg)
-
 Among the most beautiful objects in PDE theory is the fundamental solution of the heat equation, also called the heat kernel. It describes how a point-source concentration of heat spreads out over time. Once this response is known, more general initial data can be handled by superposition.
 
 This is one of the moments where PDE theory becomes conceptually elegant. A complicated solution can be built by integrating point-source responses against the initial profile.

@@ -50,8 +50,6 @@ Students should know autonomous phase-plane methods, equilibria, and linearizati
 
 ## Introduction
 
-![Two species competing for limited resources]({{ site.imgurl }}/chapter_img/chapter05/08_competing_species.svg)
-
 Predator-prey systems describe interaction through consumption. Competition models describe a different mechanism: both populations suffer because they rely on the same limited resources. This makes the geometry of the phase plane especially instructive, since nullclines reveal directly whether coexistence is likely or whether one population will exclude the other.
 
 Competition models are important because they generalize one-dimensional logistic growth. Each species now has its own self-limitation and an additional cross-competition term. This creates a mathematically clean setting for discussing survival, dominance, and coexistence.

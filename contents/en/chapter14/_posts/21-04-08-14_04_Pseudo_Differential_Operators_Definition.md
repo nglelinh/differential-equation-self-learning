@@ -31,8 +31,6 @@ Four core properties establish $$\Psi^m(\mathbb{R}^n)$$ as a rock-solid class of
 
 ## Introduction
 
-![Pseudo-differential operator definition]({{ site.imgurl }}/chapter_img/chapter14/04_pdo_definition.svg)
-
 Once symbols have been introduced, the next question is how they actually act on functions. A pseudo-differential operator is the operator associated with a symbol through an oscillatory integral formula. This is the central definition of the chapter.
 
 The importance of the definition is not merely formal. It makes visible how frequency-space information is transported back into physical-space operator action.
@@ -96,7 +94,6 @@ This helps anchor the generalization.
 - Can they identify Fourier multipliers and differential operators as special cases?
 
 ## Worked Examples
-
 
 ### Worked example: Evaluating the Fractional Laplacian $$(-\Delta)^{1/2}$$ as a $$\Psi\text{DO}$$
 

@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Trực giác của Runge-Kutta bậc bốn]({{ site.imgurl }}/chapter_img/chapter13/02_runge_kutta_methods.svg)
-
 Nhược điểm chí mạng của phương pháp Euler là nó mù quáng tin vào độ dốc tại đầu đoạn $$[t_n, t_n + h]$$ trong khi đường cong nghiệm đang uốn lượn liên tục. Vậy nếu ta thử bước ra giữa đoạn, thăm dò độ dốc tại đó, sửa lại ước lượng một lần nữa, rồi lấy **trung bình có trọng số** của 4 độ dốc thăm dò thì sao? Bạn vừa phát minh lại **Runge–Kutta bậc 4 (RK4)**—cỗ máy giải ODE kinh điển thống trị khoa học kỹ thuật suốt hơn một thế kỷ!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Họ Phương pháp Runge–Kutta
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nếu phương pháp Euler chỉ dựa vào hướng đi tại điểm xuất phát của mỗi đoạn đường, thì phương pháp Runge–Kutta quan sát thêm độ dốc ở giữa đoạn và cuối đoạn trước khi quyết định bước cập nhật. Thay vì chỉ dùng độ dốc đầu bước, ta tìm một độ dốc đại diện tốt hơn cho cả khoảng $$ [t_n, t_{n+1}] $$.
 
 Chỉ bằng cách lấy một vài mẫu độ dốc có chọn lọc trong mỗi bước, Runge–Kutta nâng cao bậc chính xác đáng kể mà không cần tính đạo hàm bậc cao của $$ f $$. Nhờ ưu điểm này, họ Runge–Kutta trở thành công cụ tiêu chuẩn cho nhiều bài toán ODE không cứng.
-
 
 ### Giải thích: Thực hành tay trọn vẹn 1 bước RK4 và đối chiếu độ chính xác đến $10^{-6}$
 

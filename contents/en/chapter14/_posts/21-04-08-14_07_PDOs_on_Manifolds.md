@@ -31,8 +31,6 @@ Four geometric main parts make pseudo-differential operators completely coordina
 
 ## Introduction
 
-![Pseudo-differential operators on manifolds]({{ site.imgurl }}/chapter_img/chapter14/07_manifolds.svg)
-
 Many PDE problems live naturally on curved spaces rather than flat Euclidean domains. If pseudo-differential operators are to support geometric analysis, they must be formulated in a way that respects coordinate changes and manifold structure.
 
 This lesson shows how the symbolic calculus extends beyond local coordinates into a genuinely geometric setting.
@@ -96,7 +94,6 @@ The cotangent bundle becomes the natural home of the symbol.
 - Can they say why the cotangent bundle is the natural symbol space?
 
 ## Worked Examples
-
 
 ### Worked example: Checking Principal Symbol Invariance Under a Nonlinear Change of Coordinates
 

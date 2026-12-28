@@ -48,8 +48,6 @@ Students should know Fourier series, the idea of separation on bounded intervals
 
 ## Introduction
 
-![Heat equation on an infinite domain]({{ site.imgurl }}/chapter_img/chapter09/05_heat_infinite_domain.svg)
-
 On a finite rod, separation of variables leads to discrete eigenmodes. On the whole real line, the situation changes completely. There are no endpoint boundary conditions to quantize the frequencies, so the harmonic structure becomes continuous instead of discrete.
 
 This is where the Fourier transform enters naturally. The infinite-domain heat equation is one of the clearest and most important examples of transform-based PDE solution.

@@ -39,8 +39,6 @@ Sinh viên nên nắm vững phương pháp Frobenius, khái niệm điểm kỳ
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): J₀(x) và J₁(x) dao động tắt dần xác định các vòng nút trên mặt trống tròn.
 
-![Phương trình Bessel và các hàm Bessel]({{ site.imgurl }}/chapter_img/chapter06/05_bessel_equation.svg)
-
 Khi giải các bài toán có đối xứng tròn hoặc trụ — chẳng hạn dao động màng trống, truyền nhiệt trong thanh trụ, sóng trong ống dẫn tròn hay thế năng trong miền trụ — phương trình theo phương bán kính gần như luôn dẫn về phương trình Bessel. Điều này cho thấy hàm Bessel không phải một hàm nhân tạo, mà là nghiệm tự nhiên của giải tích trong hình học tròn.
 
 Nếu ở các chương đầu nghiệm quen thuộc là sin, cos và hàm mũ, thì ở đây ta thấy mỗi hình học đặc trưng sẽ sinh ra một họ hàm dao động riêng: với đoạn thẳng là sin và cos, còn với hình tròn và hình trụ là họ hàm Bessel.

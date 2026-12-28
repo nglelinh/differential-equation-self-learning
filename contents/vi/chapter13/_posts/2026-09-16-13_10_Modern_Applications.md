@@ -14,8 +14,6 @@ lesson_type: optional
 
 ## Kiến thức cần nhớ: Bốn phần chính của Bộ giải Khả vi & Neural SDE
 
-![Phương trình Vi phân Ngẫu nhiên (SDE) & Tài chính Định lượng]({{ site.imgurl }}/chapter_img/modern_apps/ma_13_sde_score.svg)
-
 1. **Neural ODE ($$y'(t) = f_\theta(y(t), t)$$) như giới hạn liên tục của ResNet**:
    Mỗi tầng mạng phần dư $$y_{k+1} = y_k + h f_{\theta_k}(y_k)$$ chính là một bước Euler; cho $$h \to 0$$ biến mạng sâu thành một ODE liên tục với bộ giải thích nghi bước thời gian!
 2. **Hai chiến lược tính Gradient: Discretize-then-Optimize vs. Optimize-then-Discretize**:
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Một phương pháp số thực chất là ánh xạ từ trường vector và bước lưới sang quỹ đạo rời rạc. Nếu ánh xạ đó khả vi, ta có thể đặt nó trực tiếp bên trong vòng lặp huấn luyện để tối ưu hóa tham số của trường vector, bộ điều khiển hoặc số hạng đóng (closure) bằng hạ gradient. Chen và cộng sự (NeurIPS 2018) đã phổ biến phương pháp liên hợp (adjoint) cho neural ODE. Luận án năm 2022 của Kidger ([arXiv:2202.02435](https://arxiv.org/abs/2202.02435)) cùng thư viện Diffrax ([https://docs.kidger.site/diffrax/](https://docs.kidger.site/diffrax/)) đã đưa toàn bộ hệ thống bộ giải của chương này — ODE hiện và ẩn, CDE, SDE, bước thích nghi — thành các thành phần tính toán gốc trong JAX; `torchdiffeq` thực hiện mục tiêu tương tự trong PyTorch.
 
 Ở nhánh ngẫu nhiên, Kidger, Foster, Li và Lyons (*Neural SDEs as Infinite-Dimensional GANs*, ICML 2021; *Efficient and Accurate Gradients for Neural SDEs*, NeurIPS 2021) chỉ ra cách lan truyền ngược qua bộ giải SDE. Song và cộng sự (ICLR 2021) sử dụng SDE khuếch tán làm mô hình sinh dữ liệu. Các vấn đề giải tích số chính vẫn giữ nguyên như trong chương: sai số mạnh so với sai số yếu, độ cứng và tính ổn định của lược đồ Euler–Maruyama.
-
 
 ### Giải thích: Tính tay gradient bằng Phương pháp Liên hợp (Adjoint) mà không cần lưu lịch sử bước
 

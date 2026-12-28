@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Symbol calculus cho composition và adjoint của ΨDO]({{ site.imgurl }}/chapter_img/chapter14/05_composition_adjoints.svg)
-
 Sức mạnh thực sự của Toán tử Giả vi phân không nằm ở từng toán tử đơn lẻ, mà ở chỗ chúng tạo thành một **đại số có phép nhân và phép lấy liên hợp khép kín**: hợp thành của $$P \in \Psi^{m_1}$$ với $$Q \in \Psi^{m_2}$$ lại là một $$\Psi$$DO thuộc $$\Psi^{m_1 + m_2}$$, và ký hiệu của nó—thay vì chỉ là tích $$p\cdot q$$—được cho bởi chuỗi tiệm cận Kohn–Nirenberg kỳ diệu, trong đó số hạng hiệu chỉnh bậc nhất chính là **ngoặc Poisson** của cơ học cổ điển!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phép Hợp thành & Toán tử Liên hợp trong $$\Psi$$DO
@@ -46,7 +44,6 @@ Sinh viên nên nắm khái niệm ký hiệu, lớp $$ S^m_{1,0} $$ và định
 Một lý thuyết toán tử chỉ thực sự phát huy hiệu quả khi nó đóng dưới các phép toán tự nhiên: hợp thành hai toán tử, lấy toán tử liên hợp và so sánh với toán tử đồng nhất. Với toán tử vi phân, các tính chất này đã quen thuộc; điểm đáng chú ý là toán tử giả vi phân cũng sở hữu một phép tính tương tự với cấu trúc phong phú hơn.
 
 Tính chất đóng này giữ vai trò nền tảng vì các công cụ trọng tâm như parametrix hay tính chính quy đều dựa trên khả năng thao tác đại số trên ký hiệu thay vì phải xử lý trực tiếp tích phân dao động của từng toán tử.
-
 
 ### Giải thích: Kiểm chứng tay Công thức Hợp thành Kohn–Nirenberg và Ngoặc Poisson cho $$x$$ và $$D_x$$
 

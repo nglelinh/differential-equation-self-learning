@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 18 11 01 Laplace Equation Introduction]({{ site.imgurl }}/chapter_img/chapter11/01_laplace_equation_introduction.svg)
-
 Hãy nhúng một khung dây thép uốn cong bất kỳ vào chậu nước xà phòng rồi nhấc lên: màng xà phòng căng mịn hiện ra trong nháy mắt không có một đỉnh nhọn hay hố lõm nào bên trong. Ở trạng thái cân bằng, mọi điểm trên màng chỉ làm đúng một việc đơn giản: **trung bình hóa độ cao của các điểm lân cận quanh nó**. Khi viết sự cân bằng ấy thành ngôn ngữ vi phân, ta thu được **Phương trình Laplace** $$\Delta u = u_{xx} + u_{yy} = 0$$—phần chính của thế giới PDE elliptic!
 
 ## Kiến thức cần nhớ: Bốn trực giác chính để làm chủ Phương trình Laplace
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Với phương trình nhiệt, ta khảo sát hệ tiến hóa theo thời gian như thế nào. Với phương trình sóng, ta quan tâm nhiễu loạn lan truyền ra sao. Tuy nhiên, trong nhiều bài toán vật lý, hệ đã đạt trạng thái ổn định: không còn biến thiên theo thời gian, không còn quán tính và cũng không còn quá trình khuếch tán tiếp diễn. Khi đó, ta cần tìm một cấu hình cân bằng hòan toàn do điều kiện biên quyết định — đó là phạm vi của phương trình Laplace.
 
 Đáng chú ý là cùng một phương trình $$ \Delta u=0 $$ lại xuất hiện trong nhiều lĩnh vực khác nhau: điện thế trong vùng không có điện tích, nhiệt độ ổn định khi không có nguồn nhiệt và thế vận tốc của dòng chảy không nén được, không xoáy. Bài học này giúp sinh viên nhận thấy sự thống nhất đó ngay từ đầu.
-
 
 ### Giải thích: Kiểm tra bằng tay hàm nào là hàm điều hòa và hình dáng mặt yên ngựa
 

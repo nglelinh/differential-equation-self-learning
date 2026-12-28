@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![21 03 04 09 08 Numerical Methods Heat Fd]({{ site.imgurl }}/chapter_img/chapter09/08_numerical_methods_heat_fd.svg)
-
 Khi thanh kim loại có độ dẫn nhiệt thay đổi theo vị trí $$\alpha(x)$$ hoặc hình dạng 2D/3D phức tạp, nghiệm chuỗi Fourier không còn viết nổi bằng tay nữa. Lúc này máy tính vào cuộc bằng **Phương pháp Sai phân Hữu hạn (Finite Difference Method)**: thay không gian liên tục bằng lưới điểm cách đều $$\Delta x$$, thay thời gian bằng bước $$\Delta t$$, và xấp xỉ đạo hàm bằng hiệu chia đơn giản—nhưng chỉ cần chọn bước thời gian $$\Delta t$$ hơi quá tay, nghiệm số sẽ **nổ tung thành dao động vô cùng**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Sai phân Hữu hạn cho Phương trình Nhiệt

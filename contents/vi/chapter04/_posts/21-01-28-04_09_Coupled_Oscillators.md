@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Gắn hai con lắc với nhau bằng một lò xo nhỏ rồi kéo lệch một bên: bạn sẽ chứng kiến màn "chuyền năng lượng" mê hoặc khi con lắc thứ nhất dừng hẳn lại để truyền toàn bộ dao động sang con lắc thứ hai, rồi lại nhận ngược về! Bí mật đằng sau chuyển động tưởng như rối rắm ấy—từ phân tử $$\text{CO}_2$$ đến hệ thống treo ô tô 4 bánh—nằm ở các **chế độ chuẩn (normal modes)** và **tần số riêng $$\omega_k$$** của ma trận độ cứng!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Dao động Liên kết
@@ -33,8 +32,6 @@ Bài học này minh họa cách hệ phương trình và bài toán trị riên
 Sinh viên cần nắm hệ phương trình tuyến tính, trị riêng, vector riêng và dao động điều hòa cơ bản. Các kiến thức vật lý về định luật Hooke và định luật II Newton là đủ để theo dõi bài học.
 
 ## Dẫn nhập
-
-![Dao động liên kết và các mode riêng]({{ site.imgurl }}/chapter_img/chapter04/09_coupled_oscillators.svg)
 
 Khi hai vật dao động được nối với nhau bằng lò xo, chuyển động của vật này phụ thuộc trực tiếp vào vị trí của vật kia. Thay vì phân tích rời rạc từng vật, câu hỏi trọng tâm là cả hệ có thể dao động đồng bộ theo những kiểu tự nhiên nào. Các kiểu dao động tự nhiên đó gọi là các chế độ dao động chuẩn (mode chuẩn) và được xác định trực tiếp qua bài toán trị riêng.
 

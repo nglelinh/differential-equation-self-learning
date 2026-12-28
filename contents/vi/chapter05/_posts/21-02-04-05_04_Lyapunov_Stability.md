@@ -41,8 +41,6 @@ Sinh viên cần nắm vững khái niệm điểm cân bằng, đạo hàm theo
 
 Video dài khoảng 13 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quỹ đạo trượt xuống đáy các đường đồng mức năng lượng V(x, y) = c khi V'(t) < 0.
 
-![Hàm Lyapunov như năng lượng suy giảm]({{ site.imgurl }}/chapter_img/chapter05/04_lyapunov_stability.svg)
-
 Nhiều hệ phi tuyến quan trọng không thể giải được bằng công thức tường minh. Nếu chỉ xét tính ổn định sau khi tìm được nghiệm đóng, ta sẽ không thể phân tích phần lớn các mô hình thực tế. Phương pháp Lyapunov mở ra một hướng tiếp cận khác: thay vì theo dõi trực tiếp quỹ đạo, ta xây dựng một hàm vô hướng đóng vai trò tương tự năng lượng rồi khảo sát xem đại lượng đó tăng, giảm hay giữ nguyên dọc theo chuyển động.
 
 Ý chính là tìm một "thước đo độ lệch khỏi vị trí cân bằng" mà hệ không thể làm tăng lên. Nếu thước đo này giảm nghiêm ngặt theo thời gian, ta suy ra hệ bị kéo dần về điểm cân bằng. Cách tiếp cận này vừa có ý nghĩa hình học và vật lý rõ ràng, vừa có tính ứng dụng cao.

@@ -31,8 +31,6 @@ Understanding $$-\Delta u = f$$ requires connecting four core mathematical conce
 
 ## Introduction
 
-![Poisson equation]({{ site.imgurl }}/chapter_img/chapter11/04_poisson_equation.svg)
-
 Laplace's equation describes source-free equilibrium. But many physical systems are not source free. Charges generate electric potential, mass generates gravitational potential, and internal heating generates nontrivial equilibrium temperature distributions. In such cases, the correct elliptic model is Poisson's equation.
 
 Poisson's equation is therefore the natural next step after Laplace's equation. It adds the effect of internal generation while preserving the basic elliptic equilibrium viewpoint.
@@ -100,7 +98,6 @@ This shows where the lesson is heading next.
 - Can they identify application areas where sources naturally appear?
 
 ## Worked Examples
-
 
 ### Worked example: Viscous Pipe Flow / Uniformly Loaded Membrane on the Unit Disk
 

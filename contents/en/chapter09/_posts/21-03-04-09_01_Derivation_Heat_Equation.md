@@ -51,8 +51,6 @@ Students should know derivatives, flux ideas, and basic conservation laws. Some 
 
 ## Introduction
 
-![Derivation of the heat equation]({{ site.imgurl }}/chapter_img/chapter09/01_derivation_heat_equation.svg)
-
 The heat equation is one of the foundational PDEs of mathematical physics. Its meaning is simple and profound: temperature evolves because heat flows from regions of high temperature to regions of low temperature. Unlike the wave equation, which preserves oscillatory motion, the heat equation describes a smoothing process. Peaks flatten, valleys fill in, and sharp distinctions gradually disappear.
 
 What makes this equation so important pedagogically is that it emerges directly from first principles. We do not guess it. We derive it by combining a balance law with a constitutive law that relates heat flux to temperature gradient.

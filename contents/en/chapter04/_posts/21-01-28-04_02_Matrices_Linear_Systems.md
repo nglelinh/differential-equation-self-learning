@@ -50,8 +50,6 @@ Students need to grasp vectors, matrices, matrix-vector multiplication, and the 
 
 ## Introduction
 
-![Matrix governing evolution of linear system]({{ site.imgurl }}/chapter_img/chapter04/02_matrices_linear_systems.svg)
-
 When we write a system of many equations as a single matrix expression, what we gain is not just tidiness. We gain a structural map of interactions. Each row of the matrix tells how the rate of change of one state variable depends on the entire state, while each column tells how one state component influences the whole system.
 
 This is a very important cognitive step. Previously, students may have viewed a system as a list of equations placed side by side. After this lesson, the system should be seen as a single linear entity with an evolution operator, the matrix $$ A $$.

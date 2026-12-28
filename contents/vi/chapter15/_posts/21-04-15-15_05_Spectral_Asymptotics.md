@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Asymptotics của phổ và đếm eigenvalue]({{ site.imgurl }}/chapter_img/chapter15/05_spectral_asymptotics.svg)
-
 Năm 1911, Hermann Weyl chứng minh một định lý khiến giới vật lý và toán học kinh ngạc: nếu bạn chỉ được nghe toàn bộ danh sách các tần số dao động riêng $$\lambda_1 \le \lambda_2 \le \dots$$ của một mặt trống phẳng $$\Omega$$ mà **không hề nhìn thấy hình dạng của nó**, bạn vẫn có thể tính chính xác **diện tích** của cái trống! Công thức đếm $$N(\lambda) \sim \frac{\operatorname{Area}(\Omega)}{4\pi}\lambda$$—**Định luật Weyl**—là viên ngọc mở đầu cho **Tiệm cận Phổ (Spectral Asymptotics)**, nơi giải tích vi địa phương đọc ra hình học của không gian từ âm thanh của nó!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Tiệm cận Phổ & Định luật Weyl
@@ -43,7 +41,6 @@ Sinh viên nên nắm bài toán trị riêng, toán tử Laplace, không gian H
 Khi xét từng trị riêng riêng lẻ, phổ toán tử có vẻ như một dãy số phức tạp. Tuy nhiên, ở quy mô năng lượng lớn, một quy luật hình học rõ rệt xuất hiện: số lượng trị riêng nhỏ hơn một ngưỡng cao tăng theo một hàm lũy thừa phụ thuộc trực tiếp vào số chiều không gian và bậc của toán tử. Đó là nội dung của tiệm cận phổ.
 
 Điểm đáng chú ý là phổ không chỉ mô tả các tần số dao động mà còn mã hóa thông tin về hình học miền, metric và thể tích không gian pha, đặt bài toán phổ vào giao điểm của PDE, hình học và vật lý.
-
 
 ### Giải thích: Kiểm chứng số trực tiếp Định luật Weyl (2 số hạng) trên hình vuông $$[0, \pi]^2$$
 

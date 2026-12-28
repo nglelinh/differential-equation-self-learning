@@ -48,8 +48,6 @@ Students should know the derivation of the heat equation, ordinary differential 
 
 ## Introduction
 
-![Separation of variables for heat equation]({{ site.imgurl }}/chapter_img/chapter09/02_separation_of_variables_heat.svg)
-
 Once the heat equation has been derived, the next major question is how to solve it. One of the most beautiful classical methods is separation of variables. The idea is to search for solutions whose dependence on space and time factors into separate pieces. This turns the PDE into two ODE problems linked by a separation constant.
 
 What makes the method so important is not only that it gives explicit solutions, but that it reveals the modal structure of diffusion. Each spatial eigenfunction evolves in time by exponential decay, and the full solution is a superposition of those decaying modes.

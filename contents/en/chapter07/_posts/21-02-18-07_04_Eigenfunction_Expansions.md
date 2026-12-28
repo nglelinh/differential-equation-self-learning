@@ -51,8 +51,6 @@ Students should know orthogonality, basic Fourier series, and the eigenvalue pro
 
 ## Introduction
 
-![Eigenfunction expansion as generalized Fourier analysis]({{ site.imgurl }}/chapter_img/chapter07/04_eigenfunction_expansions.svg)
-
 Once we have a family of orthogonal eigenfunctions, we can do more than classify modes. We can expand general functions in terms of those modes. This is the natural extension of Fourier series from sine and cosine to operator-adapted bases.
 
 This idea is central because it turns many PDEs into decoupled scalar equations for coefficients. The initial or boundary data are projected onto eigenmodes, and each mode then evolves independently according to its own parameter.
@@ -235,8 +233,6 @@ This is the classical example of an eigenfunction expansion and the template for
 **Undergraduate level.** Compute coefficients and interpret the expansion as a mode decomposition.
 
 **Graduate level.** Discuss completeness, convergence in $$ L^2_w $$, and the spectral resolution viewpoint.
-
-![Eigenfunction expansions]({{ site.imgurl }}/chapter_img/chapter07/04_eigenfunction_expansions.svg)
 
 ## Video tham khảo
 

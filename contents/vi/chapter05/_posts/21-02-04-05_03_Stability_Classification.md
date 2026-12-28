@@ -39,8 +39,6 @@ Sinh viên cần nắm vững phép tuyến tính hóa và trị riêng của ma
 
 Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu trực tiếp 3 loại quỹ đạo trong vùng (δ, ε) quanh điểm cân bằng.
 
-![Phân loại ổn định từ phổ của Jacobian]({{ site.imgurl }}/chapter_img/chapter05/03_stability_classification.svg)
-
 Trong ngôn ngữ đời thường, từ "ổn định" thường được dùng khá mơ hồ. Tuy nhiên, trong động lực học, khái niệm này cần được định nghĩa chặt chẽ. Khi tác động một nhiễu nhỏ làm hệ lệch khỏi vị trí cân bằng, hệ sẽ duy trì gần vị trí đó, quay trở về đúng vị trí đó, hay rời xa dần? Ba tình huống này tuy gần nhau về trực giác nhưng tương ứng với ba khái niệm toán học khác biệt.
 
 Bài học này giúp sinh viên chuyển từ cách hiểu cảm tính sang phân tích chính xác tính ổn định thông qua phổ trị riêng của ma trận Jacobian và hình dạng chân dung pha.

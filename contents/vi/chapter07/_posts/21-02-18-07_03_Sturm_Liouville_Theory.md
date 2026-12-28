@@ -39,8 +39,6 @@ Sinh viên nên nắm vững bài toán trị riêng cơ bản, kỹ thuật tí
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): tích của hai hàm riêng khác trị riêng có phần dương triệt tiêu đúng phần âm.
 
-![Cấu trúc tự liên hợp của bài toán Sturm-Liouville]({{ site.imgurl }}/chapter_img/chapter07/03_sturm_liouville_theory.svg)
-
 Đằng sau nhiều bài toán trị riêng có tham số trong vật lý toán tồn tại một cấu trúc chung rất chặt chẽ: một toán tử vi phân tự liên hợp, một hàm trọng số dương, một phổ trị riêng thực và một hệ hàm riêng trực giao. Lý thuyết mô tả cấu trúc tổng quát đó gọi là **lý thuyết Sturm–Liouville**.
 
 Nhờ lý thuyết này, các kết quả về hàm Bessel, đa thức Legendre, chuỗi Fourier tổng quát và khai triển theo hàm riêng được đặt vào cùng một hệ thống thống nhất thay vì tách rời từng công thức.

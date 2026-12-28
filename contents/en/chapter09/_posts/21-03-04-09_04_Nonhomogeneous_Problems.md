@@ -52,8 +52,6 @@ Students should know separation of variables for homogeneous heat problems and t
 
 ## Introduction
 
-![Nonhomogeneous heat equation problems]({{ site.imgurl }}/chapter_img/chapter09/04_nonhomogeneous_heat.svg)
-
 Real heat problems are rarely perfectly homogeneous. A rod may have nonzero endpoint temperatures, external heat sources, or nonuniform environmental forcing. In such cases, the pure homogeneous framework is no longer enough, but the core ideas of separation of variables still survive through decomposition.
 
 The standard strategy is to split the solution into a steady component and a transient component. This turns a more complicated problem into one that is structurally familiar.

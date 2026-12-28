@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** Suppose a weak solution $$u$$ on $$\mathbb{R}^n$$ has finite gradient energy $$\int \vert \nabla u\vert ^p\,dx < \infty$$. Does that force $$u$$ to be bounded, or continuous, or at least integrable to a higher power $$q > p$$? **Sobolev Theory** answers with breathtaking precision: everything is governed by a cosmic tug-of-war between differentiability $$k$$, integrability $$p$$, and spatial dimension $$n$$.
 
-![Sobolev theory: embeddings, compactness, and traces]({{ site.imgurl }}/chapter_img/chapter12/10_sobolev_theory.svg)
-
 ## Objectives
 
 This optional lesson extends Lesson 12.03 on Sobolev spaces to the results that make Sobolev theory the backbone of modern PDE: Sobolev embeddings, Rellich-type compactness, trace theorems, and the Poincare inequality. After this lesson, students should understand not only what it means for a function to have weak derivatives in $$ L^p $$, but also what that information buys in terms of continuity, compactness, and meaningful boundary values.
@@ -134,7 +132,6 @@ Show students why weak solutions can still satisfy meaningful boundary condition
 - Can students say why trace needs its own theory and is not just point evaluation?
 
 ## Worked Examples
-
 
 ### Worked example: Deriving the Critical Sobolev Exponent $$p^*$$ by Pure Scaling
 

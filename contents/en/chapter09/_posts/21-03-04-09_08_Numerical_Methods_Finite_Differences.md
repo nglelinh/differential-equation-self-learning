@@ -53,8 +53,6 @@ Students should know the heat equation, partial derivatives, and the basic idea 
 
 ## Introduction
 
-![Finite differences for heat equation]({{ site.imgurl }}/chapter_img/chapter09/08_numerical_methods_heat_fd.svg)
-
 Exact PDE solutions are invaluable, but they are not always available in realistic geometries or with complicated forcing. Numerical methods provide the practical bridge from mathematical model to computation. For the heat equation, finite differences are the classical first method to learn.
 
 The key idea is simple: replace derivatives by grid-based approximations in space and time, then evolve the discrete system numerically.

@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** Strike a circular drumhead and it rings at a discrete ladder of pure pitches—never a continuous smear of frequencies. Why does an infinite-dimensional differential operator behave like a finite symmetric matrix with real eigenvalues and an orthonormal eigenbasis? **Spectral theory** reveals the hidden compactness of the inverse operator $$(-\Delta)^{-1}$$, turning elliptic PDEs into infinite-dimensional linear algebra.
 
-![The spectrum of an elliptic operator and its basic eigenmodes]({{ site.imgurl }}/chapter_img/chapter12/07_spectral_theory.svg)
-
 ## Objectives
 
 This lesson introduces spectral theory as a way of understanding differential operators through their eigenmodes. After the lesson, students should understand eigenvalues, eigenfunctions, orthogonality, and why self-adjoint operators on Hilbert spaces play a role similar to symmetric matrices in finite dimensions. This lesson is optional, but it forms a major link between functional analysis, Fourier methods, and PDE.
@@ -98,7 +96,6 @@ Once eigenfunctions are known, solutions can be expanded mode by mode.
 - Can they explain why orthogonality matters?
 
 ## Worked Examples
-
 
 ### Worked example: Estimating $$\lambda_1$$ with a One-Line Rayleigh Quotient
 

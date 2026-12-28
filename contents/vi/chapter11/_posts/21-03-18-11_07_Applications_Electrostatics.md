@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 18 11 07 Applications Electrostatics]({{ site.imgurl }}/chapter_img/chapter11/07_applications_electrostatics.svg)
-
 Mỗi chiếc tụ điện trên bo mạch chủ, lồng Faraday chống sét cho máy bay hay ống cáp đồng trục dẫn tín hiệu Internet đều được thiết kế bằng chính những công cụ bạn vừa học trong Chương 11. Khi điện tích đứng yên, trường tĩnh điện $$\mathbf{E}$$ hòan toàn không xoáy ($$\nabla \times \mathbf{E} = \mathbf{0}$$), nên mọi thông tin của trường vector 3 chiều thu gọn vào một hàm thế vô hướng duy nhất $$\varphi$$ thỏa mãn phương trình Poisson $$-\Delta \varphi = \rho / \varepsilon_0$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính kết nối PDE Elliptic với Tĩnh điện học
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Trong tĩnh điện học, ta không quan sát trực tiếp điện trường bằng mắt thường, nhưng tác dụng của nó thể hiện rõ qua lực tương tác, điện thế và năng lượng tích trữ trong phân bố điện tích. Toàn bộ cấu trúc đó được mô tả gọn bằng một PDE elliptic: trong vùng không có điện tích, điện thế là hàm điều hòa; trong vùng có điện tích, điện thế thỏa mãn phương trình Poisson.
 
 Bài học này cho thấy PDE không chỉ là công cụ giải tích mà còn là ngôn ngữ mô tả trực tiếp trường vật lý: điện thế, điện trường, năng lượng và điều kiện biên của vật dẫn đều liên kết trong cùng một cấu trúc toán học.
-
 
 ### Giải thích: Tính tay phân bố điện thế và cường độ điện trường trong cáp đồng trục
 

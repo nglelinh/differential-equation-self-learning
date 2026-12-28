@@ -53,8 +53,6 @@ Students should know linear BVPs, superposition, and the qualitative idea of a D
 
 ## Introduction
 
-![Green's function as the impulse response of a boundary value problem]({{ site.imgurl }}/chapter_img/chapter07/05_greens_functions_bvp.svg)
-
 If we know how a system responds to a point impulse, then by superposition we can reconstruct its response to a general distributed source. That is the core idea of Green's functions. Instead of solving a new boundary value problem from scratch for every forcing term, we solve one structured problem and then integrate.
 
 Conceptually, Green's functions sit at a beautiful intersection of analysis, physics, and operator theory. They are both impulse responses and integral kernels of inverse operators.
@@ -246,8 +244,6 @@ $$ y(x)=\frac{x(1-x)}{2}. $$
 **Undergraduate level.** Construct simple one-dimensional Green's functions and use them to write solutions.
 
 **Graduate level.** Emphasize Green's functions as inverse kernels, symmetry, and connections to the resolvent of an operator.
-
-![Green's functions for BVPs]({{ site.imgurl }}/chapter_img/chapter07/05_greens_functions_bvp.svg)
 
 ## Video tham khảo
 

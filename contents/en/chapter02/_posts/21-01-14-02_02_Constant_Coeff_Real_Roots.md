@@ -49,7 +49,6 @@ This lesson helps students use the characteristic equation to solve second-order
 Students need to grasp the principle of superposition, knowledge of exponential functions and the derivative of $$ e^{rt} $$. Familiarity with the "try a solution form and verify" approach from the previous chapter will make the characteristic equation appear as a very natural idea.
 
 ## Introduction
-![Diagram for Lesson 02-02 Constant Coefficients: Distinct Real Roots]({{ site.imgurl }}/chapter_img/chapter02/02_02_constant_coeff_real_roots.svg)
 
 When the coefficients of an equation are constant, we have a major advantage: differentiation does not change the nature of the exponential function. Therefore, if the model has the form
 $$ ay''+by'+cy=0, $$

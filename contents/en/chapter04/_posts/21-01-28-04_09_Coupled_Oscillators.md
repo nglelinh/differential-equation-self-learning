@@ -50,8 +50,6 @@ Students should know linear systems, eigenvalues, eigenvectors, and the basic id
 
 ## Introduction
 
-![Coupled oscillators and normal modes]({{ site.imgurl }}/chapter_img/chapter04/09_coupled_oscillators.svg)
-
 A single oscillator is already rich, but two oscillators connected together reveal something deeper: the system has preferred collective patterns of motion. Rather than asking only how each mass moves, we ask how the whole system vibrates in its natural shapes. Those natural shapes are the normal modes, and they are found through an eigenvalue problem.
 
 This lesson is powerful because the linear algebra from the chapter suddenly acquires direct physical meaning. Eigenvalues become natural frequencies. Eigenvectors become mode shapes. Linear combinations of modes become the actual motions we observe in experiments. When the frequencies are close, beats appear as a visible and audible exchange of energy.

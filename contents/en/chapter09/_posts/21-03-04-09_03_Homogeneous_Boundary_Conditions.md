@@ -47,8 +47,6 @@ Students should know separation of variables for the heat equation and basic eig
 
 ## Introduction
 
-![Homogeneous boundary conditions for heat equation]({{ site.imgurl }}/chapter_img/chapter09/03_homogeneous_bcs_heat.svg)
-
 The heat equation does not live in the interior of the domain alone. Its solution is shaped decisively by the conditions imposed at the boundary. Once separation of variables is introduced, one immediately sees that the boundary conditions determine which spatial eigenfunctions are admissible.
 
 This makes homogeneous boundary conditions conceptually central. They do not merely simplify the algebra. They encode the physical interaction between the rod and its environment and determine the modal structure of the solution.

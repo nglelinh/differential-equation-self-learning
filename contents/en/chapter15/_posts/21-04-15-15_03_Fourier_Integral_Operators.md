@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Pseudo-differential operators are strictly **pseudolocal**—they can never move a singularity from point $$y$$ to point $$x \neq y$$. That makes them powerless to represent wave propagators $$e^{it\sqrt{-\Delta}}$$, which physically transport singularities across space! Replacing the flat phase $$(x-y)\cdot\xi$$ by a general nonlinear phase function $$\phi(x,y,\xi)$$ unlocks **Fourier Integral Operators (FIOs)**, the exact language of wave evolution and caustics.
 
-![Fourier integral operators and the transformation of wave fronts]({{ site.imgurl }}/chapter_img/chapter15/03_fourier_integral_operators.svg)
-
 ## Objectives
 
 This lesson introduces Fourier integral operators as the natural class of operators describing wave propagation and wave-front transformation. After the lesson, students should understand how FIO differ from pseudodifferential operators, the roles of phase functions and amplitudes, and why FIO are the right language for propagation of singularities.
@@ -105,7 +103,6 @@ Many solution operators for hyperbolic PDE can be represented microlocally by FI
 - Can they connect FIO with propagation of singularities?
 
 ## Worked Examples
-
 
 ### Worked example: Computing the Canonical Relation of the 1D Half-Wave Propagator
 

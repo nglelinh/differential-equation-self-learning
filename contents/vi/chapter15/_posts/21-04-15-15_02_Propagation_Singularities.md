@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Lan truyền singularity dọc theo đặc tuyến của PDE]({{ site.imgurl }}/chapter_img/chapter15/02_propagation_singularities.svg)
-
 Một tia chớp lóe lên trên bầu trời và tiếng sấm sắc gọn truyền đến tai bạn sau vài giây mà không hề tan loãng thành tiếng ù mờ như sự khuếch tán nhiệt. Tại sao phương trình sóng lại **vận chuyển các điểm kỳ dị đi xa nguyên vẹn** dọc theo những quỹ đạo sắc nét? **Định lý Lan truyền Kỳ dị của Hörmander (1971)** tiết lộ câu trả lời đầy kinh ngạc: tập mặt sóng $$\operatorname{WF}(u)$$ của nghiệm $$Pu = 0$$ bị giam chặt trong tập đặc trưng $$\operatorname{Char}(P)$$ và **chảy theo đúng phương trình Hamilton của cơ học cổ điển**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Định lý Lan truyền Kỳ dị
@@ -46,7 +44,6 @@ Sinh viên nên nắm vững tập mặt sóng (wave front set), ký hiệu chí
 Một kết quả chính của giải tích vi địa phương là điểm kỳ dị có quỹ đạo xác định. Khi nghiệm của một PDE chứa kỳ dị, kỳ dị đó không biến mất hay phân tán hỗn loạn mà di chuyển dọc theo các đường quỹ đạo quyết định bởi ký hiệu chính của toán tử. Đây là phiên bản sắc nét hơn nhiều của trực giác “sóng truyền theo đường đặc trưng”.
 
 Kết quả này vừa sâu sắc về mặt lý thuyết vừa giàu ứng dụng thực tiễn, làm nền tảng cho phân tích truyền sóng, bài toán ngược, quang học hình học và chụp cắt lớp.
-
 
 ### Giải thích: Giải tay hệ phương trình Hamilton để tìm quỹ đạo lan truyền kỳ dị của phương trình sóng 1D
 

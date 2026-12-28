@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Pluck a guitar string at its midpoint and release it: at the instant of release, the string forms a sharp triangular tent with a corner right in the middle. Classical calculus throws up its hands—no derivative exists at the tip! Yet the string has finite elastic tension and obeys the wave equation effortlessly. **Weak derivatives** resolve this paradox by shifting differentiation onto infinitely smooth test functions via integration by parts.
 
-![Weak derivatives understood through integration by parts]({{ site.imgurl }}/chapter_img/chapter12/02_weak_derivatives.svg)
-
 ## Objectives
 
 This lesson explains why weak derivatives are needed, how they are defined using test functions, and why they mark the decisive shift from classical calculus to modern PDE. After the lesson, students should be able to compute basic weak derivatives and explain how weak differentiation is connected to integration by parts and weak solutions.
@@ -109,7 +107,6 @@ Corners and kinks are the right place to build intuition because they show exact
 - Can they say why weak differentiation is the right language for PDE?
 
 ## Worked Examples
-
 
 ### Worked example: Why $$\vert x\vert $$ Has a Weak Derivative While the Step Function Does Not
 

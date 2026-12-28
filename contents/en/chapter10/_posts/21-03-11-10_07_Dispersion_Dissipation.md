@@ -54,8 +54,6 @@ Students should know basic traveling-wave ideas and the distinction between unda
 
 ## Introduction
 
-![Dispersion and dissipation]({{ site.imgurl }}/chapter_img/chapter10/07_dispersion_dissipation.svg)
-
 Not all waves preserve their shape as they travel. In some media, different frequencies move at different speeds, causing a localized packet to spread out. This is dispersion. In other settings, energy is lost over time, causing amplitudes to decay. This is dissipation.
 
 The two mechanisms are easy to confuse, but mathematically and physically they are distinct.

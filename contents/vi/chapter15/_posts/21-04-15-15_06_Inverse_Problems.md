@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Bài toán ngược: tái dựng tham số từ dữ liệu quan sát]({{ site.imgurl }}/chapter_img/chapter15/06_inverse_problems.svg)
-
 Mọi bài toán thuận từ Chương 1 đến Chương 14 đều đi theo chiều xuôi: biết vật liệu bên trong, dự đoán kết quả đo bên ngoài. **Bài toán Ngược (Inverse Problems)** lật ngược toàn bộ câu hỏi: bác sĩ chỉ đo tia X hay dòng điện **trên mặt da**, nhà địa chất chỉ nghe sóng rung **trên mặt đất**, vậy có thể suy ngược ra chính xác hình ảnh cơ quan nội tạng hay túi dầu nằm sâu bên trong không? Câu hỏi tưởng giản dị ấy lại ẩn chứa thách thức lớn nhất của toán ứng dụng: **tính đặt không chỉnh (ill-posedness)** theo nghĩa Hadamard!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Bài toán Ngược trong PDE
@@ -44,7 +42,6 @@ Sinh viên nên nắm định lý lan truyền kỳ dị, các phương trình s
 Trong bài toán thuận, ta biết phương trình, hệ số và nguồn, từ đó tính ra nghiệm hoặc dữ liệu quan sát. Trong bài toán ngược, chiều suy luận đảo lại: từ dữ liệu đo ở bên ngoài, ta tìm cách suy ra cấu trúc bên trong. Đây là bản chất của chụp cắt lớp vi tính, địa chấn phản xạ, siêu âm, radar và nhiều kỹ thuật đo đạc hiện đại.
 
 Thách thức lớn nhất của bài toán ngược là tính không ổn định: một nhiễu rất nhỏ trong dữ liệu đo có thể dẫn tới sai lệch lớn trong kết quả tái tạo. Vì thế, đây là điểm giao thoa thực tiễn giữa giải tích PDE, thống kê và tính toán khoa học.
-
 
 ### Giải thích: Tận mắt thấy sự khuếch đại nhiễu khủng khiếp trong bài toán ngược truyền nhiệt
 

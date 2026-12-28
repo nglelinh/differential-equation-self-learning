@@ -39,8 +39,6 @@ Sinh viên cần nắm vững phương pháp nghiệm chuỗi quanh điểm thư
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): phương trình chỉ số xác định bậc r và khi r₁ - r₂ ∈ ℤ có thể xuất hiện ln(x).
 
-![Phương pháp Frobenius gần điểm kỳ dị chính quy]({{ site.imgurl }}/chapter_img/chapter06/04_frobenius_method.svg)
-
 Khi các hệ số của phương trình vi phân không giải tích tại điểm xét, liệu phương pháp chuỗi có hòan toàn bất lực? Câu trả lời là không. Trong nhiều trường hợp quan trọng, nghiệm vẫn giữ được cấu trúc chuỗi có quy luật, chỉ khác là nó không còn khởi đầu bằng một chuỗi lũy thừa nguyên thông thường.
 
 Phương pháp Frobenius giải quyết tình huống này bằng cách nhân thêm một lũy thừa $$ x^r $$ (với số mũ $$ r $$ chưa biết) vào trước chuỗi lũy thừa thông thường. Chính phương trình vi phân sẽ xác định giá trị $$ r $$ thông qua phương trình chỉ số. Phần lớn các họ hàm đặc biệt cổ điển trong vật lý toán đều xuất phát từ khuôn khổ này.

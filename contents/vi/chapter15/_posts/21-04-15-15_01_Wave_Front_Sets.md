@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Wave front set như mô tả vị trí và hướng của singularity]({{ site.imgurl }}/chapter_img/chapter15/01_wave_front_sets.svg)
-
 Hãy tưởng tượng bạn đứng trên một cánh đồng phẳng có một rãnh nứt kéo dài theo hướng Bắc–Nam. Nếu bạn đi dọc theo hướng Bắc–Nam, mặt đất phẳng lì trơn tru; nhưng nếu bạn bước ngang hướng Đông–Tây băng qua rãnh, bạn lập tức vấp phải bước nhảy! **Tập Mặt sóng $$\operatorname{WF}(u)$$ (Wave Front Set)** của Lars Hörmander nắm bắt chính xác trực giác ấy: nó không chỉ đánh dấu vị trí rãnh nứt $$x$$, mà còn chỉ rõ **hướng tần số $$\xi$$ nào bị vấp kỳ dị**—một bước nâng cấp vĩ đại biến không gian vị trí thành không gian pha $$T^*\mathbb{R}^n \setminus 0$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Tập Mặt sóng $$\operatorname{WF}(u)$$
@@ -42,7 +40,6 @@ Sinh viên nên nắm vững phân phối, biến đổi Fourier, hàm cắt tr�
 Giá kỳ dị chỉ cho biết một phân phối không trơn ở đâu, chứ chưa cho biết nó không trơn theo hướng nào. Thông tin hướng này lại giữ vai trò quyết định đối với cách kỳ dị lan truyền dưới tác động của PDE: một góc nhọn, một biên cạnh hay một nguồn điểm có thể nằm tại cùng một vị trí nhưng có cấu trúc tần số rất khác nhau.
 
 Tập mặt sóng ra đời để bổ sung đúng phần thông tin còn thiếu đó, cung cấp bản đồ kỳ dị trên không gian pha cục bộ, nơi mỗi vị trí được gắn kèm các hướng tần số mà tính trơn bị vi phạm.
-
 
 ### Giải thích: Tính trực tiếp Tập Mặt sóng $$\operatorname{WF}(u)$$ của hàm bước nhảy 2D $$u(x_1, x_2) = H(x_1)$$
 

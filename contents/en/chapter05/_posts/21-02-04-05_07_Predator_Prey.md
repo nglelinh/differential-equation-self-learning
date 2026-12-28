@@ -52,8 +52,6 @@ Students should know phase-plane analysis, equilibria, and linearization. Some b
 
 ## Introduction
 
-![Lotka-Volterra predator-prey model]({{ site.imgurl }}/chapter_img/chapter05/07_predator_prey.svg)
-
 Predator-prey systems are among the most famous examples in mathematical biology. They are simple enough to analyze qualitatively, but rich enough to display cyclical behavior, feedback, and nonlinear interaction.
 
 What makes the model memorable is that neither population can be understood in isolation. Prey growth feeds predator growth, while predator abundance suppresses prey. The result is a coupled dynamical story rather than two independent population curves.

@@ -31,8 +31,6 @@ To appreciate why $$\Delta u = 0$$ behaves so differently from time-evolution PD
 
 ## Introduction
 
-![Laplace equation introduction]({{ site.imgurl }}/chapter_img/chapter11/01_laplace_equation_introduction.svg)
-
 Laplace's equation sits at the center of classical PDE theory. It governs equilibrium temperature distributions, electrostatic potentials, gravitational potentials in source-free regions, and idealized incompressible irrotational flow. Unlike the heat equation or the wave equation, it has no time variable. It describes a state that has already settled into balance.
 
 This makes Laplace's equation the natural next step after time-dependent PDEs. Once transient dynamics have died away, the remaining configuration often satisfies an elliptic equilibrium equation. The mathematics becomes less about evolution and more about global structure, rigidity, and boundary influence.
@@ -104,7 +102,6 @@ The equation belongs naturally to a boundary-value setting rather than an initia
 - Can they distinguish elliptic behavior from parabolic and hyperbolic behavior?
 
 ## Worked Examples
-
 
 ### Worked example: Verifying Harmonicity, Zero Net Flux, and Dirichlet Energy
 

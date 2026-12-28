@@ -10,12 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-
 Nếu bạn huấn luyện một mạng nơ-ron thông thường để dự đoán chuyển động con lắc, chỉ sau vài chục chu kỳ, năng lượng dự đoán sẽ tự phình to hoặc tắt lịm—vì mạng không biết gì về định luật bảo toàn năng lượng! **Hamiltonian Neural Networks (HNN)** và **Lagrangian Neural Networks (LNN)** khắc phục triệt để điều này bằng cách nhúng thẳng cấu trúc phương trình vi phân cấp hai bảo toàn năng lượng vào kiến trúc mạng nơ-ron.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Mạng nơ-ron Cấp Hai & Bảo toàn Vật lý
-
-![ODE Bậc 2 & Động lực Học sâu (Momentum / Hamiltonian NN)]({{ site.imgurl }}/chapter_img/modern_apps/ma_02_second_order_flow.svg)
 
 1. **Hamiltonian Neural Networks (HNN)**:
    Thay vì học trực tiếp $$(\dot{q}, \dot{p})$$, mạng học một hàm vô hướng duy nhất—năng lượng $$H_\theta(q, p)$$—rồi suy ra động lực qua phương trình Hamilton $$\dot{q} = \frac{\partial H_\theta}{\partial p},\; \dot{p} = -\frac{\partial H_\theta}{\partial q}$$, bảo toàn $$H_\theta$$ chính xác theo cấu trúc!

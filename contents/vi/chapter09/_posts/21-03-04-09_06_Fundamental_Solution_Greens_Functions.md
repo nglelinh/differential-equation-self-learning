@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 06 Fundamental Solution Greens Functions]({{ site.imgurl }}/chapter_img/chapter09/06_fundamental_solution_greens_functions.svg)
-
 Điều gì xảy ra nếu ta tập trung toàn bộ một đơn vị nhiệt năng vào **đúng một điểm duy nhất** $$x = 0$$ lúc $$t = 0$$ (xung Dirac $$\delta(x)$$) rồi thả ra? Ngọn lửa điểm vô cùng sắc nhọn đó lập tức tỏa rộng thành một đường cong chuông Gaussian mượt mà: chính là **Nghiệm Cơ bản (Fundamental Solution)** $$\Phi(x, t)$$—thành phần cơ bản tạo ra mọi nghiệm của phương trình nhiệt cả khi có nguồn ngoài $$q(x, t)$$ lẫn trên miền nửa trục $$[0, \infty)$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Nghiệm Cơ bản & Hàm Green Nhiệt

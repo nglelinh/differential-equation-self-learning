@@ -56,8 +56,6 @@ Students need to grasp basic complex numbers, Euler's formula, and the real dist
 
 ## Introduction
 
-![Spiral trajectories when eigenvalues are complex conjugates]({{ site.imgurl }}/chapter_img/chapter04/04_eigenvalue_complex.svg)
-
 In single-variable systems, complex solutions often signal oscillation. This continues to hold for linear systems, but now the geometric meaning is even clearer. When eigenvalues are complex, trajectories do not just grow or decay along a line, but rotate around the origin. If there is simultaneous contraction or expansion, trajectories become spirals.
 
 This lesson is very rich in intuition. Just from the pair of numbers

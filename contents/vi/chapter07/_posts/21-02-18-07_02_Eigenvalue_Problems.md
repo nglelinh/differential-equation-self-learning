@@ -39,8 +39,6 @@ Sinh viên cần nắm vững BVP hai điểm, phương trình vi phân tuyến 
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): chỉ những tần số rời rạc λₙ = n² mới khép vừa vào hai đầu dây cố định.
 
-![Bài toán trị riêng Sturm-Liouville]({{ site.imgurl }}/chapter_img/chapter07/02_eigenvalue_problems.svg)
-
 Trong một BVP thông thường, phương trình và điều kiện biên được cho trước để tìm nghiệm. Khi phương trình thuần nhất chứa một tham số chưa biết $$ \lambda $$, bài toán chuyển thành câu hỏi mới: với những giá trị nào của $$ \lambda $$ thì bài toán tồn tại nghiệm không tầm thường thỏa mãn điều kiện biên? Đó là **bài toán trị riêng**.
 
 Cấu trúc này hòan toàn song song với đại số tuyến tính: thay vì tìm $$ \lambda $$ để phương trình ma trận $$ A\mathbf{v}=\lambda \mathbf{v} $$ có vector riêng khác 0, ở đây ta tìm các giá trị $$ \lambda $$ để toán tử vi phân có nghiệm khác không thỏa điều kiện biên. Các nghiệm đó là **hàm riêng**, và trong vật lý chúng tương ứng với các chế độ dao động tự nhiên hoặc trạng thái dừng.

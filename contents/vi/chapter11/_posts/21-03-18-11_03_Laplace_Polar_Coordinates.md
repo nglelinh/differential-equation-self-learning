@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 18 11 03 Laplace Polar Coordinates]({{ site.imgurl }}/chapter_img/chapter11/03_laplace_polar_coordinates.svg)
-
 Trên một đĩa tròn hay hình vành khăn, hệ tọa độ Descartes $$(x, y)$$ trở nên vụng về vì biên cong không khớp với lưới vuông góc. Chuyển sang tọa độ cực $$(r, \theta)$$ làm hình học trở nên gọn gàng ngay lập tức, nhưng đổi lại xuất hiện một "người khách quen" đầy thú vị từ Chương 6: phương trình hướng kính biến thành **phương trình Cauchy–Euler** $$r^2 R'' + r R' - n^2 R = 0$$, kéo theo công thức tích phân Poisson tuyệt đẹp cho giá trị tại mọi điểm bên trong hình tròn!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương trình Laplace trong Tọa độ Cực
@@ -48,7 +46,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nếu giải bài toán trên đĩa tròn bằng tọa độ Descartes, công thức và hình học của miền sẽ không khớp nhau, khiến việc áp đặt điều kiện biên trở nên cồng kềnh. Ngược lại, tọa độ cực khớp tự nhiên với miền tròn và làm lộ rõ cấu trúc nghiệm: chuỗi Fourier theo góc kết hợp với lũy thừa theo bán kính.
 
 Về mặt khái niệm, bài học này cho thấy việc chọn hệ tọa độ không chỉ rút gọn phép tính mà còn làm nổi bật tính đối xứng của bài toán. Hình học tròn khiến nghiệm biểu diễn tự nhiên nhất theo góc và bán kính.
-
 
 ### Giải thích: Giải nhanh bằng tay bài toán Dirichlet trên đĩa tròn bán kính $$R = 2$$
 

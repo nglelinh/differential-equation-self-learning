@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 05 Heat Infinite Domain]({{ site.imgurl }}/chapter_img/chapter09/05_heat_infinite_domain.svg)
-
 Điều gì xảy ra nếu thanh kim loại dài vô hạn trên cả trục thực $$(-\infty, +\infty)$$? Không còn biên hai đầu để tạo ra các tần số rời rạc $$n\pi/L$$ nữa—thay vào Chuỗi Fourier, ta dùng **Biến đổi Fourier** và thu được một công thức nghiệm tích phân tuyệt đẹp: **Tích chập giữa nhiệt độ ban đầu $$f(x)$$ với Nhân Nhiệt Gaussian (Heat Kernel)**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Phương trình Nhiệt trên $$\mathbb{R}$$

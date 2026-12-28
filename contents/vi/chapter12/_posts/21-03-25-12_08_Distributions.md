@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Phân phối như nguồn kỳ dị và đạo hàm của hàm bước]({{ site.imgurl }}/chapter_img/chapter12/08_distributions.svg)
-
 Khi Paul Dirac giới thiệu "hàm" $$\delta(x)$$ bằng $0$ ở mọi nơi trừ $$x = 0$$ nhưng tích phân lại bằng $1$, các nhà toán học truyền thống lắc đầu vì không một hàm thực thụ nào làm nổi điều đó. Thế nhưng các nhà vật lý vẫn dùng nó tính toán chính xác tuyệt đối! Phải đến năm 1945, Laurent Schwartz mới giải oan ngoạn mục cho Dirac: $$\delta_0$$ không phải một hàm gán giá trị tại từng điểm, mà là một **phiếm hàm tuyến tính liên tục tác động lên các hàm thử trơn**—khai sinh **Lý thuyết Phân phối (Distributions)**, nơi *mọi* hàm khả tích đều khả vi vô hạn lần!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Phân phối $$\mathcal{D}'(\Omega)$$
@@ -42,7 +40,6 @@ Sinh viên cần nắm không gian hàm thử $$ C_c^\infty(\Omega) $$, đạo h
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): cho phép lấy đạo hàm vô hạn lần mọi hàm gián đoạn qua hàm thử.
 
 Nhiều đối tượng vật lý quen thuộc không thể biểu diễn bằng hàm thông thường: điện tích điểm, xung lực tức thời hay khối lượng tập trung tại một điểm. Lý thuyết phân phối giải quyết vấn đề này bằng cách không mô tả đối tượng thông qua giá trị tại từng điểm, mà thông qua tác động tuyến tính của nó lên các hàm thử trơn.
-
 
 ### Giải thích: Tính tay đạo hàm bậc nhất và bậc hai của hàm bậc thang Heaviside $$H(x)$$ trong $$\mathcal{D}'(\mathbb{R})$$
 

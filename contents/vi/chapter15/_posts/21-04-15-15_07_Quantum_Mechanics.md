@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Schrödinger equation và cách nhìn lượng tử của phổ]({{ site.imgurl }}/chapter_img/chapter15/07_quantum_mechanics.svg)
-
 Nhiều người bất ngờ khi biết rằng hàng loạt khái niệm chính của giải tích hiện đại—không gian Hilbert, toán tử tự liên hợp, lý thuyết phổ, ký hiệu $$\Psi$$DO và giải tích bán cổ điển—đều trưởng thành song hành cùng **Cơ học Lượng tử**! Phương trình Schrödinger $$i\hbar \partial_t \psi = \hat{H}\psi$$ không chỉ là một PDE vật lý, mà là tấm gương phản chiếu sâu sắc nhất toàn bộ lý thuyết toán tử ta đã xây dựng suốt khóa học.
 
 ## Kiến thức cần nhớ: Bốn phần chính kết nối Lý thuyết PDE với Cơ học Lượng tử
@@ -43,13 +41,11 @@ Sinh viên nên nắm không gian Hilbert, bài toán trị riêng, toán tử t
 
 Mô phỏng khoảng 7 giây: một gói sóng tự do tiến hóa theo $$i\hbar \partial_t \psi = -\tfrac{\hbar^2}{2m}\nabla^2 \psi$$; mật độ xác suất $$\vert\psi\vert^2$$ lan rộng dần theo thời gian.
 
-
 ## Dẫn nhập
 
 Cơ học lượng tử là lĩnh vực mà lý thuyết toán tử không chỉ đóng vai trò công cụ toán học mà trực tiếp là ngôn ngữ diễn tả vật lý: trạng thái hệ được biểu diễn bởi hàm sóng, sự tiến hóa tuân theo phương trình Schrödinger, và các mức năng lượng được xác định bởi phổ của toán tử Hamilton. Nhờ vậy, lý thuyết phổ, tính tự liên hợp, giới hạn bán cổ điển và cấu trúc kỳ dị hội tụ rất tự nhiên tại đây.
 
 Bài học này không nhằm trình bày toàn bộ vật lý lượng tử mà tập trung làm rõ mối liên hệ mật thiết giữa PDE hiện đại và cơ học lượng tử.
-
 
 ### Giải thích: Tính tay Giao hóan tử Chính tắc $$[\hat{x}, \hat{p}] = i\hbar$$ và ý nghĩa Bất định
 

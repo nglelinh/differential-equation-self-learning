@@ -39,8 +39,6 @@ Sinh viên cần thành thạo chuỗi lũy thừa, đổi chỉ số tổng, đ
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): hệ thức truy hồi cho hàm Airy dao động khi x < 0 và suy giảm khi x > 0.
 
-![Nghiệm chuỗi quanh điểm thường của phương trình vi phân]({{ site.imgurl }}/chapter_img/chapter06/02_series_ordinary_points.svg)
-
 Khi các hệ số của phương trình vi phân có tính giải tích quanh một điểm, nghiệm của phương trình cũng giải tích quanh điểm đó, nghĩa là có thể khai triển thành chuỗi lũy thừa. Khi đó, phương trình vi phân không còn phải giải trực tiếp bằng công thức sơ cấp, mà đóng vai trò như quy tắc sinh ra dãy hệ số của chuỗi thông qua hệ thức truy hồi.
 
 Đây là một bước chuyển tư duy quan trọng: thay vì đoán dạng nghiệm sơ cấp ngay từ đầu, ta giả sử nghiệm có dạng

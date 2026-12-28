@@ -39,8 +39,6 @@ Sinh viên nên nắm khái niệm hàm đặc biệt như một họ nghiệm c
 
 Video dài khoảng 10 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): các hàm sóng ψₙ(x) = Hₙ(x)e^(-x²/2) với số nút tăng dần theo mức năng lượng.
 
-![Một số hàm đặc biệt trong các bài toán vật lý toán]({{ site.imgurl }}/chapter_img/chapter06/07_other_special_functions.svg)
-
 Sau khi học Bessel và Legendre, một câu hỏi tự nhiên là còn bao nhiêu họ hàm đặc biệt khác và chúng liên hệ với nhau ra sao. Thực tế có nhiều họ hàm đặc biệt, nhưng chúng không tồn tại rời rạc: mỗi họ là nghiệm tự nhiên của một lớp phương trình vi phân gắn với một cấu trúc đối xứng, điều kiện biên và trọng số trực giao cụ thể.
 
 Các đa thức Hermite, Laguerre và Chebyshev là ba đại diện tiêu biểu mở rộng bức tranh phổ đó sang toàn trục thực, nửa trục dương và bài toán xấp xỉ trên đoạn hữu hạn.

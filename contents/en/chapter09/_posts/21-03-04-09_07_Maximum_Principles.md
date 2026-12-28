@@ -47,8 +47,6 @@ Students should know the heat equation, boundary conditions, and the basic quali
 
 ## Introduction
 
-![Maximum principles for heat equation]({{ site.imgurl }}/chapter_img/chapter09/07_maximum_principles.svg)
-
 Not every important result in PDE is an explicit formula. Some of the strongest results are qualitative. Maximum principles are a prime example. They tell us that for the heat equation, new interior maxima do not arise spontaneously as time evolves. Diffusion smooths extremes; it does not create sharper peaks.
 
 This principle has remarkable consequences. From it one can prove uniqueness, derive comparison theorems, and build strong physical intuition about the direction of thermal evolution.

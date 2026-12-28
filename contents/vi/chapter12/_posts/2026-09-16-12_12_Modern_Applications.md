@@ -14,8 +14,6 @@ Một mạng nơ-ron huấn luyện bằng sai số $$L^2$$ có thể dự đoá
 
 ## Kiến thức cần nhớ: Bốn phần chính của Học Toán tử trong Không gian Sobolev
 
-![Không gian Sobolev & Hội tụ của Mạng Nơ-ron Vật lý]({{ site.imgurl }}/chapter_img/modern_apps/ma_12_sobolev_pinn.svg)
-
 1. **Chuẩn $$H^s$$ kiểm soát đồng thời giá trị và đạo hàm**:
    Sai số trong $$L^2$$ mù trước các dao động nhỏ biên độ nhưng tần số cao; chuẩn Sobolev $$\|e\|_{H^1}^2 = \|e\|_{L^2}^2 + \|\nabla e\|_{L^2}^2$$ trừng phạt ngay lập tức mọi nhiễu răng cưa phá hủy gradient vật lý.
 2. **Ánh xạ liên tục giữa các không gian Sobolev**:
@@ -46,7 +44,6 @@ Mạng nơ-ron trên lưới chỉ là ánh xạ giữa các không gian hữu h
 Lanthaler, Mishra và Karniadakis (*Error estimates for DeepONets*, *Transactions of Mathematics and Its Applications*, 2022) đưa ra các ước lượng tốc độ sai số định lượng theo kích thước mạng trunk và branch trong chuẩn vô hạn chiều. De Hoop, Kovachki, Nelsen và Stuart (*Convergence rates for learning linear operators from noisy data*, *SIAM/ASA JUQ*, 2023; [arXiv:2108.12515](https://arxiv.org/abs/2108.12515)) khảo sát trường hợp tuyến tính như bài toán ngược thống kê trên không gian Hilbert. Tài liệu tổng quan năm 2023 của Boullé và Townsend hệ thống hóa các kết quả này theo ngôn ngữ giải tích.
 
 Chương 12 chính là nền tảng mà các công trình đó sử dụng. Khái niệm đạo hàm yếu cho thấy một mô hình có thể hội tụ trong $$L^2$$ nhưng gradient vẫn sai lệch hòan toàn. Định lý Lax–Milgram khẳng định toán tử nghiệm thực bị chặn từ $$H^{-1}$$ vào $$H^1_0$$; do đó một toán tử học được chỉ bị chặn trên không gian vector nút $$\ell^2$$ thực chất đang trả lời một câu hỏi khác.
-
 
 ### Giải thích: Một nhiễu nhỏ $$1\%$$ trong $$L^2$$ có thể phá nát đạo hàm trong $$H^1$$ như thế nào?
 

@@ -52,8 +52,6 @@ Students should know second-order linear ODEs, initial value problems, and basic
 
 ## Introduction
 
-![Two-point boundary value problem and the meaning of boundary conditions]({{ site.imgurl }}/chapter_img/chapter07/01_two_point_bvps.svg)
-
 In earlier chapters, we often specified the state of a system at an initial moment and let the differential equation determine the future. That is the logic of an initial value problem. But in many physical models, what we know is not an initial state, but information at two ends of a spatial interval. A string may be fixed at both endpoints. A rod may have controlled temperatures at its two ends. A static field may satisfy conditions on the boundary of a region. These are naturally boundary value problems.
 
 The key difference is that a BVP is global. We cannot simply start at one end and assume the other end will be satisfied automatically. The solution must negotiate with both boundaries at once. This is why BVPs open the way to eigenvalues, eigenfunctions, and Green's functions.
@@ -245,8 +243,6 @@ This very simple example already shows the distinctive logic of a BVP: the const
 **Undergraduate level.** Distinguish IVPs from BVPs, identify Dirichlet/Neumann/Robin conditions, and solve simple linear examples.
 
 **Graduate level.** Emphasize boundary operators, Fredholm structure, and links between existence-uniqueness and spectral theory.
-
-![Two-point BVP]({{ site.imgurl }}/chapter_img/chapter07/01_two_point_bvps.svg)
 
 ## Video tham khảo
 

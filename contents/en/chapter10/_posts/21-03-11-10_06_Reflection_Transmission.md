@@ -51,8 +51,6 @@ Students should know traveling-wave ideas, basic bounded-domain wave behavior, a
 
 ## Introduction
 
-![Reflection and transmission]({{ site.imgurl }}/chapter_img/chapter10/06_reflection_transmission.svg)
-
 When a wave encounters a boundary or a change in medium, it does not simply continue unchanged. Part of the wave may reflect, part may transmit, and the exact behavior depends on the physical matching conditions at the interface.
 
 This is one of the most tangible wave phenomena in physics. Echoes, partial reflections, and transmitted signals all arise from this same mathematical structure.

@@ -51,8 +51,6 @@ Students should know equilibria, Jacobians, and the classification of linear pla
 
 ## Introduction
 
-![Stability classification from the spectrum of the Jacobian]({{ site.imgurl }}/chapter_img/chapter05/03_stability_classification.svg)
-
 Finding an equilibrium is only the beginning. The real dynamical question is whether nearby states are attracted, repelled, or mixed in their behavior. Stability classification gives a language for this local geometry.
 
 The central idea is that the local behavior of a smooth nonlinear system is often inherited from the linearized system. If the Jacobian has a saddle structure, the nonlinear system also behaves like a saddle nearby. If the Jacobian has eigenvalues with negative real part, nearby trajectories are pulled toward the equilibrium. This makes classification one of the most practical diagnostic tools in nonlinear dynamics.

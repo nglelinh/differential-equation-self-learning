@@ -50,8 +50,6 @@ Students should know homogeneous linear systems, the matrix exponential, and bas
 
 ## Introduction
 
-![Linear system with external forcing]({{ site.imgurl }}/chapter_img/chapter04/08_nonhomogeneous_systems.svg)
-
 Real systems rarely evolve in total isolation. They are pushed by inputs, external forces, source terms, control signals, or noise. So instead of
 $$ \mathbf{x}'=A\mathbf{x}, $$
 we study

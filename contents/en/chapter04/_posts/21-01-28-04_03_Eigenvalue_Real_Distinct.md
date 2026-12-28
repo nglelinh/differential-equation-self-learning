@@ -54,8 +54,6 @@ Students need to grasp the characteristic equation of constant-coefficient ODEs,
 
 ## Introduction
 
-![Solutions along two real distinct eigenvalues]({{ site.imgurl }}/chapter_img/chapter04/03_eigenvalue_real_distinct.svg)
-
 If a linear system is written as
 $$ \mathbf{x}'=A\mathbf{x}, $$
 then the natural question is: are there directions such that if the system starts moving exactly along them, it will not be deflected to other directions? The answer is precisely the eigenvectors. Along these special directions, dynamics become as simple as possible: the system is only contracted or stretched by an exponential function.

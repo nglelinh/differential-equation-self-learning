@@ -14,8 +14,6 @@ Khi máy chụp cắt lớp CT bệnh viện chỉ quay được một góc hạ
 
 ## Kiến thức cần nhớ: Bốn phần chính của Bài toán Ngược Học được & Prior Vi cục bộ
 
-![Giải tích Vi địa phương, Tán xạ & Hệ lượng tử]({{ site.imgurl }}/chapter_img/modern_apps/ma_15_microlocal_quantum.svg)
-
 1. **Biến đổi Radon như một Toán tử Tích phân Fourier (FIO)**:
    Chụp CT đo tích phân đường thẳng $$Rf(\theta, s)$$ của mật độ mô $$f(x)$$; quan hệ chính tắc của $$R$$ chỉ ra một cạnh ảnh ở $$(x, \xi)$$ chỉ được ghi nhận nếu có tia X đi **tiếp tuyến với cạnh** (tức vuông góc với pháp tuyến $$\xi$$)!
 2. **Phân loại Kỳ dị Nhìn thấy (Visible) vs. Bị mù (Invisible)**:
@@ -44,7 +42,6 @@ Giải tích vi địa phương được xây dựng nhằm trả lời bài to�
 Ba hướng phát triển trong giai đoạn 2022–2024 minh họa rõ giao điểm này. Molinaro, Yang, Li, Azizzadenesheli, Anandkumar và Stuart (*Neural Inverse Operators*, 2023; [arXiv:2201.12904](https://arxiv.org/abs/2201.12904)) học nghịch đảo chính quy hóa của ánh xạ thuận PDE, bao gồm tái tạo ảnh kiểu Helmholtz. Song, Shen và cộng sự đưa mô hình sinh dựa trên hàm score vào bài toán ngược y khoa (ICLR 2022), còn Chung, Kim, Mccann, Klasky và Ye (*Diffusion Posterior Sampling*, ICLR 2023; [arXiv:2209.14687](https://arxiv.org/abs/2209.14687)) đề xuất công thức phổ biến để kết hợp tiên nghiệm khuếch tán với toán tử thuận. Rasht-Behesht và cộng sự (JGR 2022) cùng các phương pháp nghịch đảo dùng PINN giải quyết bài toán nghịch đảo dạng sóng đầy đủ (full-waveform inversion) trong địa chấn thông qua phần dư vật lý.
 
 Trong mọi trường hợp trên, ánh xạ thuận ở tần số cao là một FIO hoặc hợp thành các FIO. Một nghịch đảo học được không tôn trọng quan hệ chính tắc không phải là một lý thuyết ảnh học mới; nó chỉ là một tiên nghiệm (prior) có thể phản ánh đúng hoặc sai những gì dữ liệu đo thực sự chứa.
-
 
 ### Giải thích: Kiểm tra nhanh bằng góc tia X xem cạnh mô nào "nhìn thấy" hay "bị mù" trong CT góc hạn chế
 

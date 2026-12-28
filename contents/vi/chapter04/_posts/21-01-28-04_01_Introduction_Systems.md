@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Trong tự nhiên, hiếm khi nào một đại lượng biến đổi trong cô lập: số lượng thỏ ảnh hưởng đến số lượng cáo, dòng điện ở nhánh mạch này cảm ứng sang nhánh kia, và chuyển động của con lắc kéo theo phản lực lên điểm treo. **Hệ phương trình vi phân thường** gom tất cả những mối tương tác đan xen đó vào một vector trạng thái duy nhất $$\mathbf{x}(t) \in \mathbb{R}^n$$—và đáng kinh ngạc hơn nữa, **mọi** phương trình vi phân bậc $$n$$ bất kỳ đều quy đổi tương đương hòan toàn về một hệ bậc một!
 
 ## Kiến thức cần nhớ: Bốn thành phần cơ bản của Hệ PTVP
@@ -33,8 +32,6 @@ Bài học này mở đầu chương về hệ phương trình vi phân, giúp s
 Sinh viên nên nắm ODE cấp một, ODE cấp hai, khái niệm điều kiện đầu và kiến thức cơ bản về vector, ma trận. Trực giác vật lý về vị trí, vận tốc, dòng chảy hoặc các quần thể tương tác sẽ giúp bài học dễ tiếp cận hơn.
 
 ## Dẫn nhập
-
-![Sơ đồ chuyển từ phương trình bậc cao sang hệ trạng thái]({{ site.imgurl }}/chapter_img/chapter04/01_introduction_systems.svg)
 
 Ở các chương trước, ta thường xét một phương trình cho một hàm ẩn duy nhất. Tuy nhiên, nhiều hiện tượng thực tế đòi hỏi nhiều biến cùng tiến hóa: một vật dao động cần cả vị trí và vận tốc, một mạch điện cần điện tích và dòng điện, còn một mô hình sinh thái cần theo dõi đồng thời nhiều loài. Khi nhiều đại lượng ảnh hưởng lẫn nhau, mô tả tự nhiên nhất là một hệ phương trình vi phân.
 

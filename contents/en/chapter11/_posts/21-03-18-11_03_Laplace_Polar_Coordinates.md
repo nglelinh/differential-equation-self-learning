@@ -31,8 +31,6 @@ Mastering Laplace's equation on disks, annuli, and wedges relies on four structu
 
 ## Introduction
 
-![Laplace equation in polar coordinates]({{ site.imgurl }}/chapter_img/chapter11/03_laplace_polar_coordinates.svg)
-
 Rectangles are not the only natural domains in elliptic PDEs. Many important problems occur in disks, annuli, or radially symmetric settings. In such cases, Cartesian coordinates obscure the geometry, while polar coordinates reveal it immediately.
 
 This lesson shows one of the most important principles in PDE analysis: choose coordinates that respect the domain symmetry. When the geometry is circular, polar coordinates turn the structure of Laplace's equation into something far more transparent.
@@ -100,7 +98,6 @@ Students should connect the formulas back to disks and annuli.
 - Can they distinguish radial and angular contributions to the solution?
 
 ## Worked Examples
-
 
 ### Worked example: Solving the Disk Dirichlet Problem and Verifying Directly
 

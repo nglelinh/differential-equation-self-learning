@@ -31,8 +31,6 @@ Solving $$\Delta u = 0$$ on a rectangle $$[0,a]\times[0,b]$$ weaves together fou
 
 ## Introduction
 
-![Separation of variables in rectangles]({{ site.imgurl }}/chapter_img/chapter11/02_separation_variables_rectangles.svg)
-
 One of the most classical exact methods for Laplace's equation is separation of variables in a rectangle. The method is familiar in spirit from the heat and wave equations, but the elliptic setting gives it a different interpretation. Here, the goal is not to track evolution in time, but to find a harmonic equilibrium profile that fits prescribed boundary data.
 
 The rectangular domain is especially important because it is one of the simplest settings where geometry, boundary conditions, and harmonic expansions interact in a clean and explicit way.
@@ -100,7 +98,6 @@ Students should connect the separated modes to the final equilibrium profile.
 - Can they distinguish the elliptic setting from time-dependent PDE separation problems?
 
 ## Worked Examples
-
 
 ### Worked example: Exact Two-Mode Equilibrium on $$[0,\pi]\times[0,1]$$
 

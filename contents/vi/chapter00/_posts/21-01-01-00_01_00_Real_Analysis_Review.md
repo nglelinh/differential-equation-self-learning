@@ -10,12 +10,9 @@ categories:
 lesson_type: required
 ---
 
-
 Tại sao ta có thể yên tâm rằng phương trình vi phân $$y' = f(t, y)$$ thực sự có một nghiệm liên tục thay vì "rơi vào lỗ hổng" trên trục số? Câu trả lời nằm ở tính **đầy đủ (completeness)** của tập số thực $$\mathbb{R}$$—tính chất tinh tế ngăn không cho một dãy xấp xỉ hội tụ tiến tới một điểm... không tồn tại!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Giải tích Thực cho PTVP
-
-![Ôn tập Giải tích Thực]({{ site.imgurl }}/chapter_img/chapter00/01_00_real_analysis_review.svg)
 
 1. **Tiên đề Cận trên đúng (Supremum) & Tính đầy đủ của $$\mathbb{R}$$**:
    Mọi tập con khác rỗng bị chặn trên trong $$\mathbb{R}$$ đều có $$\sup$$, và mọi dãy Cauchy trong $$\mathbb{R}$$ đều hội tụ về một số thực—cơ sở cho phép lặp Picard và phương pháp Euler.

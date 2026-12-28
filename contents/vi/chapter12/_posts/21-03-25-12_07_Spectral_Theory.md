@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Phổ của toán tử elliptic và các mode riêng cơ bản]({{ site.imgurl }}/chapter_img/chapter12/07_spectral_theory.svg)
-
 Tại sao phương pháp tách biến ở các chương trước luôn "may mắn" tìm ra một họ hàm riêng $$\{\sin(n\pi x/L)\}$$ vừa trực giao, vừa đầy đủ để khai triển **mọi** hàm $$L^2$$ trên miền hình chữ nhật, hình tròn hay bất kỳ hình dạng méo mó nào? Bí mật nằm ở **Lý thuyết Phổ của Toán tử Compact Tự liên hợp**: nghịch đảo $$T = (-\Delta)^{-1}$$ là một toán tử compact đối xứng trên $$L^2(\Omega)$$, nên định lý phổ vô hạn chiều đảm bảo tồn tại một cơ sở trực chuẩn đầy đủ các hàm riêng—y hệt định lý chéo hóa ma trận đối xứng trong Đại số Tuyến tính!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Phổ cho Toán tử PDE
@@ -42,7 +40,6 @@ Sinh viên cần nắm không gian Hilbert, tích vô hướng, tính trực gia
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): phổ rời rạc của (-Δ)⁻¹ tạo cơ sở trực giao đầy đủ cho không gian nghiệm.
 
 Khi một hệ dao động hoặc khuếch tán được phân tách thành các mode cơ bản, mỗi mode tiến hóa theo quy luật đơn giản hơn rất nhiều. Lý thuyết phổ hệ thống hóa ý tưởng này: thay vì xem toán tử như một khối phức tạp, ta phân rã nó theo các phương riêng mà trên đó tác động của toán tử chỉ quy về phép nhân với một hằng số.
-
 
 ### Giải thích: Đối chiếu trực tiếp phổ của $$-\Delta$$ và nghịch đảo compact $$T = (-\Delta)^{-1}$$ trên $$(0, \pi)$$
 

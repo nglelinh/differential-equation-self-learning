@@ -46,8 +46,6 @@ Students should know the basic wave equation, traveling-wave ideas, and the role
 
 ## Introduction
 
-![Applications in acoustics and electromagnetics]({{ site.imgurl }}/chapter_img/chapter10/08_applications_acoustics_em.svg)
-
 The wave equation is one of the most universal mathematical models in physics. It describes sound in air, vibrations in solids, and electromagnetic radiation in vacuum and media. This universality is one of the great lessons of PDE theory: the same mathematical structure can organize very different physical phenomena.
 
 By this stage in the chapter, students have learned the core mechanics of wave propagation. This lesson broadens their viewpoint by showing that the same analytic ideas reappear in multiple scientific disciplines.

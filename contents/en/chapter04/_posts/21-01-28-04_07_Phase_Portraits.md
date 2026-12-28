@@ -52,8 +52,6 @@ Students should know the solution forms for planar systems with real distinct, c
 
 ## Introduction
 
-![Phase portrait of a two-dimensional linear system]({{ site.imgurl }}/chapter_img/chapter04/07_phase_portraits.svg)
-
 An explicit solution formula can be exact without being visually informative. A phase portrait reverses that emphasis. It compresses algebra and enlarges geometry. We immediately see whether trajectories spiral, approach the origin, move away, or align with preferred directions.
 
 This is where qualitative analysis becomes central. From a matrix

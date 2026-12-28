@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 18 11 04 Poisson Equation]({{ site.imgurl }}/chapter_img/chapter11/04_poisson_equation.svg)
-
 Nếu phương trình Laplace $$\Delta u = 0$$ mô tả một căn phòng cân bằng nhiệt không có lò sưởi hay máy lạnh bên trong, thì **Phương trình Poisson** $$-\Delta u = f$$ là lúc ta bật nguồn nhiệt phân bố $$f(x, y)$$ ngay giữa phòng—hoặc đặt điện tích mật độ $$\rho(x, y)$$ vào không gian, hay đổ tải trọng $$f$$ lên màng đàn hồi. Nhờ tính tuyến tính, bài toán phức tạp này luôn tách gọn thành hai mảnh ghép rõ ràng: tìm một nghiệm riêng chịu trách nhiệm cho nguồn $$f$$, rồi cộng thêm nghiệm điều hòa để chỉnh đúng điều kiện biên!
 
 ## Kiến thức cần nhớ: Bốn phần chính giải Phương trình Poisson $$-\Delta u = f$$
@@ -44,7 +42,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Nếu phương trình Laplace mô tả trạng thái cân bằng thuần túy không có nguồn bên trong, thì phương trình Poisson là bước mở rộng tự nhiên khi trong miền xuất hiện cơ chế phát sinh hoặc tiêu hao nội tại. Phân bố điện tích trong tĩnh điện, nguồn nhiệt ổn định trong tấm kim loại hay nhiều mô hình trường thế khác đều dẫn đến phương trình Poisson.
 
 Cần lưu ý rằng phương trình Poisson vẫn nằm trọn trong khuôn khổ elliptic: phương trình Laplace là trường hợp riêng với vế phải bằng 0, còn số hạng nguồn $$ f $$ là tác nhân làm uốn cong trường thế bên trong miền.
-
 
 ### Giải thích: Giải trọn vẹn bằng tay phương trình Poisson đối xứng tâm trên đĩa đơn vị
 

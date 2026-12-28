@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Load a steel beam with a sudden step-change in weight, and classical PDE theory stalls immediately: if the forcing $$f$$ has a jump discontinuity, then $$u''$$ must jump too, so no twice-differentiable $$C^2$$ solution can exist. Yet the beam still bends smoothly to a unique equilibrium! **Weak solutions** shift the PDE from pointwise equality to integral energy balance, unlocking existence for discontinuous loads, composite materials, and finite-element meshes.
 
-![A weak PDE formulation through test functions and integration by parts]({{ site.imgurl }}/chapter_img/chapter12/04_weak_solutions_pdes.svg)
-
 ## Objectives
 
 This lesson explains how a classical PDE is rewritten in weak form, why weak solutions are the right notion for many elliptic problems, and how weak formulations lead directly to existence theorems such as Lax-Milgram. After the lesson, students should be able to derive weak forms for standard model problems.
@@ -115,7 +113,6 @@ The weak form only works if the solution and test functions live in a space wher
 - Can they distinguish weak solutions from approximate or numerical ones?
 
 ## Worked Examples
-
 
 ### Worked example: Solving a Discontinuous-Load BVP Weakly
 

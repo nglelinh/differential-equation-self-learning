@@ -39,8 +39,6 @@ Sinh viên nên nắm vững hệ phi tuyến, mặt phẳng pha, chu trình gi�
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): dựng tập hút lạ Lorenz 3D bằng ống phát sáng và giải thích sự phân kỳ theo hàm mũ.
 
-![Cấu trúc hỗn loạn và độ nhạy điều kiện đầu]({{ site.imgurl }}/chapter_img/chapter05/09_introduction_chaos.svg)
-
 Trong đời sống hằng ngày, từ "hỗn loạn" thường bị đồng nhất với sự ngẫu nhiên hòan toàn và không theo quy luật nào. Tuy nhiên, trong động lực học, hỗn loạn mang ý nghĩa khác hẳn: hệ hòan toàn tuân theo các phương trình tất định, không hề có yếu tố ngẫu nhiên, nhưng vẫn rất khó dự báo dài hạn do độ nhạy rất lớn đối với sai số ở điều kiện đầu.
 
 Bài học này mang lại một nhận thức quan trọng cho toàn khóa học: sở hữu một mô hình toán học chính xác và tất định không đồng nghĩa với khả năng dự báo vô hạn trong tương lai. Động lực học phi tuyến có thể khuếch đại những sai lệch ban đầu cực nhỏ đến mức dự báo dài hạn mất ý nghĩa thực tiễn.

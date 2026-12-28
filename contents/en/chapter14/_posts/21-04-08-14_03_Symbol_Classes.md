@@ -31,8 +31,6 @@ Four structural principles explain why the $$S^m_{1,0}$$ inequalities are writte
 
 ## Introduction
 
-![Symbol classes]({{ site.imgurl }}/chapter_img/chapter14/03_symbol_classes.svg)
-
 If symbols are to form a genuine calculus, we need a systematic way to classify them. Not every function of $$ x $$ and $$ \xi $$ is equally useful. Some symbols behave like differential operators of a certain order; others grow too wildly or differentiate too badly to support a stable theory.
 
 Symbol classes provide the framework that distinguishes analytically meaningful symbols from arbitrary functions.
@@ -100,7 +98,6 @@ Students should see the chapter-wide purpose of these classes.
 - Can they say why the class structure is needed for operator calculus?
 
 ## Worked Examples
-
 
 ### Worked example: Proving $$\langle\xi\rangle^s \in S^s_{1,0}(\mathbb{R})$$ Directly
 

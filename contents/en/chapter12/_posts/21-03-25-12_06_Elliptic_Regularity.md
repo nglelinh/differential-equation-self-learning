@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Lax–Milgram hands you a weak solution $$u \in H^1(\Omega)$$—a function guaranteed to have only one weak derivative in $$L^2$$. At first glance, that seems miles away from a classical $$C^2$$ or $$C^\infty$$ solution. Yet for elliptic equations, a remarkable miracle occurs: every extra derivative you feed into the right-hand side $$f$$ buys *two* extra derivatives on $$u$$, bootstrapping a rough weak solution all the way to $$C^\infty$$.
 
-![Elliptic regularity: smoother data often gives smoother solutions]({{ site.imgurl }}/chapter_img/chapter12/06_elliptic_regularity.svg)
-
 ## Objectives
 
 This lesson introduces the regularity phenomenon for elliptic equations: good data often forces the solution to be better than initially expected. After the lesson, students should understand the intuition that elliptic operators smooth, distinguish interior regularity from boundary regularity, and see how regularity upgrades a weak solution toward a more classical one.
@@ -109,7 +107,6 @@ Regularity is what justifies moving from weak formulations back toward more clas
 - Can they explain why domain shape matters?
 
 ## Worked Examples
-
 
 ### Worked example: Seeing the Exact Two-Derivative Gain in Fourier Space
 

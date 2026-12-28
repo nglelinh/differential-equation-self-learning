@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Elliptic regularity: dữ liệu trơn kéo theo nghiệm trơn hơn]({{ site.imgurl }}/chapter_img/chapter12/06_elliptic_regularity.svg)
-
 Định lý Lax–Milgram mới chỉ hứa hẹn rằng nghiệm yếu $$u$$ nằm trong $$H^1(\Omega)$$—một không gian vẫn chứa đầy những hàm gãy khúc không có đạo hàm bậc hai! Vậy làm sao ta biết khi nguồn $$f$$ trơn thì nghiệm $$u$$ thực sự là nghiệm cổ điển $$C^2$$, thậm chí trơn vô hạn $$C^\infty$$? Câu trả lời nằm ở phép màu của **Tính Trơn Elliptic (Elliptic Regularity)**: toán tử elliptic bậc hai luôn **tặng thêm đúng 2 bậc đạo hàm** cho nghiệm so với vế phải $$f$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Tính Trơn Elliptic
@@ -42,7 +40,6 @@ Sinh viên cần nắm khái niệm nghiệm yếu, không gian Sobolev, bài to
 Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): nghiệm yếu của phương trình elliptic tự động nâng bậc trơn lên H² và C^∞.
 
 Khi dữ liệu đầu vào đủ tốt, phương trình elliptic có xu hướng cải thiện độ trơn của nghiệm. Dù ban đầu ta chỉ chứng minh được nghiệm yếu thuộc $$ H^1 $$, các kết quả về tính chính quy cho phép suy ra nghiệm thực chất thuộc $$ H^2 $$, hoặc cao hơn nữa nếu nguồn và biên trơn hơn. Nói cách khác, toán tử elliptic không chỉ đảm bảo tồn tại nghiệm mà còn nâng bậc độ trơn của nghiệm so với dữ liệu nguồn.
-
 
 ### Giải thích: Tận mắt thấy nghiệm tăng đúng 2 bậc trơn từ một nguồn $$f$$ gián đoạn!
 

@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** An operator like the wave equation $$\partial_t^2 - \partial_x^2$$ fails to be elliptic, so classical elliptic regularity walks away empty-handed. Yet at almost every direction $$(\tau,\xi)$$ in phase space—everywhere *off* the light cone $$\vert \tau\vert  = \vert \xi\vert $$—the wave symbol $$-\tau^2 + \xi^2$$ is completely nonzero! **Microlocal elliptic theory** rescues elliptic regularity cone by cone, proving that even hyperbolic equations smooth out every non-characteristic direction.
 
-![Microlocal elliptic theory]({{ site.imgurl }}/chapter_img/chapter15/09_microlocal_elliptic_theory.svg)
-
 ## Objectives
 
 This optional lesson introduces elliptic theory at the microlocal level, meaning that invertibility is tested in phase space rather than only in physical space. After this lesson, students should understand what the elliptic set is, why a parametrix is the central tool, and why an elliptic operator cannot hide singularities in directions where its principal symbol does not vanish.
@@ -118,7 +116,6 @@ State clearly that elliptic regions remove singularities, while characteristic r
 - Can they paraphrase $$ WF(u)\subset WF(Pu)\cup \operatorname{Char}(P) $$ in plain language?
 
 ## Worked Examples
-
 
 ### Worked example: Microlocal Ellipticity of the Wave Operator Off the Light Cone
 

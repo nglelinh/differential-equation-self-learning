@@ -31,8 +31,6 @@ Electrostatics translates directly into elliptic PDE theory through four core br
 
 ## Introduction
 
-![Applications in electrostatics]({{ site.imgurl }}/chapter_img/chapter11/07_applications_electrostatics.svg)
-
 Electrostatics is one of the classical homes of elliptic PDE theory. In charge-free regions, the electric potential is harmonic. In regions containing charge density, the potential satisfies Poisson's equation. This makes electrostatics one of the clearest physical realizations of the mathematical theory developed in this chapter.
 
 The lesson is valuable because it connects abstract elliptic ideas to concrete physical meaning: potential, source, field, and boundary influence all become visible and interpretable.
@@ -96,7 +94,6 @@ This shows how the theory becomes computationally useful.
 - Can they connect boundary conditions to physical conductor behavior?
 
 ## Worked Examples
-
 
 ### Worked example: Coaxial Cable Potential, Capacitance, and Field Energy
 

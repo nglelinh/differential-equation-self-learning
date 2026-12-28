@@ -41,8 +41,6 @@ Sinh viên nên nắm vững phương trình vi phân tuyến tính cấp hai h�
 
 Video dài khoảng 11 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu 3 dạng nghiệm xʳ, xʳ ln x và x^α cos(β ln x) qua phép thế x = eᵗ.
 
-![Phương trình Euler-Cauchy và dạng nghiệm lũy thừa]({{ site.imgurl }}/chapter_img/chapter06/03_euler_equations.svg)
-
 Phương trình Euler có hệ số biến thiên theo $$ x $$, khác với phương trình hệ số hằng. Tuy nhiên, cấu trúc của nó rất đặc biệt: mỗi đạo hàm bậc $$ k $$ đều nhân với $$ x^k $$, nhờ đó phương trình bất biến dưới phép co giãn biến độc lập. Tính chất đối xứng này khiến hàm lũy thừa $$ x^r $$ xuất hiện một cách tự nhiên, tương tự như hàm mũ $$ e^{rx} $$ đối với phương trình hệ số hằng (bất biến theo phép tịnh tiến).
 
 Qua đó, sinh viên thấy rằng việc chọn dạng nghiệm thử không phải thủ thuật tùy tiện mà phản ánh trực tiếp tính đối xứng ẩn của phương trình — ở đây là đối xứng co giãn.

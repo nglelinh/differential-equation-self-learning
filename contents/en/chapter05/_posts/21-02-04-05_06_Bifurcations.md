@@ -49,8 +49,6 @@ Students should know equilibria, local stability, and phase-plane reasoning. Fam
 
 ## Introduction
 
-![Bifurcation diagram for a parameter-dependent system]({{ site.imgurl }}/chapter_img/chapter05/06_bifurcations.svg)
-
 Dynamics depends not only on initial state, but also on parameters. Sometimes a small parameter change causes only a small quantitative change in motion. But sometimes crossing a critical value changes the number of equilibria, flips stability, or creates an oscillation that did not exist before. That phenomenon is called bifurcation.
 
 Bifurcation theory is important because it gives mathematics a language for thresholds and regime shifts. We are no longer asking only what a system does, but how its qualitative structure changes when the environment or model parameters vary.

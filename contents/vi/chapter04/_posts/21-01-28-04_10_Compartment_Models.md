@@ -10,7 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-
 Khi bạn uống một viên thuốc, hoạt chất đi từ dạ dày vào máu, phân tán sang các mô rồi mới được gan thận thải trừ; tương tự, ô nhiễm hóa học luân chuyển giữa chuỗi hồ thông nhau hay carbon tuần hòan giữa khí quyển và đại dương. Tất cả đều được mô tả bởi **Mô hình Ngăn (Compartment Models)**—một lớp hệ tuyến tính $$\mathbf{x}' = A\mathbf{x} + \mathbf{b}$$ có cấu trúc ma trận cực kỳ đẹp đảm bảo nồng độ không bao giờ âm và hệ luôn hội tụ về cân bằng bền vững!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Mô hình Ngăn
@@ -34,8 +33,6 @@ Bài học này cho thấy hệ phương trình vi phân là ngôn ngữ tự nh
 Sinh viên cần nắm hệ tuyến tính, khái niệm nguồn ngoài và nguyên tắc cân bằng "lượng vào trừ lượng ra". Kỹ năng kiểm tra đơn vị và diễn giải dấu của các hệ số quan trọng ngang với kỹ thuật giải hệ.
 
 ## Dẫn nhập
-
-![Mô hình ngăn với dòng chuyển giữa các khoang]({{ site.imgurl }}/chapter_img/chapter04/10_compartment_models.svg)
 
 Bên cạnh dao động và cơ học, một lớp ứng dụng rộng lớn khác của hệ ODE là mô hình ngăn (compartment model). Trong đó, mỗi biến trạng thái đo lượng vật chất, dân số, thuốc hoặc chất ô nhiễm trong một khoang, còn các hệ số biểu diễn tốc độ chuyển dịch giữa các khoang.
 

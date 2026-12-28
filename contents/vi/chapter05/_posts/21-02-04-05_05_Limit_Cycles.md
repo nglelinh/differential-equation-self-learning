@@ -39,8 +39,6 @@ Sinh viên cần nắm vững mặt phẳng pha, điểm cân bằng, tính ổn
 
 Video dài khoảng 12 giây (phong cách 3D phát sáng + nhạc nền nhẹ nhàng): quỹ đạo từ bên trong xoắn ra và từ bên ngoài xoắn vào cùng hội tụ về vòng kín duy nhất.
 
-![Chu trình giới hạn và quỹ đạo lân cận]({{ site.imgurl }}/chapter_img/chapter05/05_limit_cycles.svg)
-
 Không phải mọi hệ động lực đều hội tụ về một điểm cân bằng. Nhiều hệ thực tế — từ nhịp đập của tim, mạch dao động điện tử tự kích đến các phản ứng hóa học dao động — duy trì chuyển động lặp lại theo chu kỳ và bền vững trước nhiễu nhỏ. Trong động lực học, quỹ đạo như vậy thường là một chu trình giới hạn.
 
 Đặc trưng quan trọng nhất của chu trình giới hạn là tính cô lập. Một tâm tuyến tính cũng có vô số quỹ đạo khép kín, nhưng chúng không cô lập và rất dễ bị phá vỡ khi mô hình thay đổi nhỏ. Ngược lại, chu trình giới hạn là một quỹ đạo đóng cô lập mà các quỹ đạo lân cận bị hút vào hoặc đẩy ra, nên mang ý nghĩa động lực học bền vững hơn nhiều.

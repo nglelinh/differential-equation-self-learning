@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Lý thuyết elliptic vi địa phương]({{ site.imgurl }}/chapter_img/chapter15/09_microlocal_elliptic_theory.svg)
-
 Ở Chương 14, nếu ký hiệu chính $$p_m(x, \xi)$$ triệt tiêu dù chỉ theo *một* hướng $$\xi$$ duy nhất, ta buộc phải gán nhãn toàn bộ toán tử là "không elliptic" và bỏ cuộc! **Lý thuyết Elliptic Vi địa phương (Microlocal Elliptic Theory)** cứu vãn tình thế một cách đầy tinh tế: một toán tử hòan toàn có thể **elliptic theo hướng này** và **không elliptic theo hướng kia** ngay tại cùng một điểm $$x_0$$—và tại mọi hướng elliptic, ta vẫn dựng được parametrix vi địa phương để khóa chặt kỳ dị ra khỏi vùng đó!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Elliptic Vi địa phương
@@ -46,7 +44,6 @@ Trong lý thuyết PDE cổ điển, toán tử elliptic có tính làm trơn r�
 Nói ngắn gọn, lý thuyết elliptic vi địa phương khẳng định rằng tại các điểm pha nơi ký hiệu chính không triệt tiêu, toán tử có thể nghịch đảo xấp xỉ nhờ một parametrix vi địa phương. Do đó, nếu $$ Pu $$ trơn vi địa phương tại một điểm pha mà $$ P $$ elliptic, thì $$ u $$ cũng phải trơn vi địa phương tại đó.
 
 Cách tiếp cận này tách bạch rõ hai chế độ khác nhau: trong vùng elliptic, kỳ dị không thể tự tồn tại mà chỉ có thể xuất phát từ vế phải; ngược lại, trên tập đặc trưng, kỳ dị có thể lan truyền tự do dọc theo các đường song đặc trưng.
-
 
 ### Giải thích: Xác định vùng Elliptic Vi địa phương của toán tử sóng 1D $$P = \partial_t^2 - \partial_x^2$$
 

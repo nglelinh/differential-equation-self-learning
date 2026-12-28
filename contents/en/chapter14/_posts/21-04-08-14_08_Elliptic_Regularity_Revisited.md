@@ -31,8 +31,6 @@ Four ingredients combine to make the $$\Psi\text{DO}$$ proof of elliptic regular
 
 ## Introduction
 
-![Elliptic regularity revisited]({{ site.imgurl }}/chapter_img/chapter14/08_elliptic_regularity_review.svg)
-
 Students first meet elliptic regularity in classical PDE theory, often through estimates or specialized arguments. Pseudo-differential theory revisits the same phenomenon from a broader and more conceptual perspective. Instead of proving regularity by direct differential manipulation, we use symbolic inversion and smoothing remainders.
 
 This lesson is where the whole chapter pays off. The abstract symbolic machinery returns to illuminate a familiar theorem in a clearer and more powerful way.
@@ -98,7 +96,6 @@ This prepares for the final transition into Chapter 15.
 - Can they compare classical and pseudo-differential proofs conceptually?
 
 ## Worked Examples
-
 
 ### Worked example: The Four-Line Parametrix Proof and Exact Sobolev Gain
 

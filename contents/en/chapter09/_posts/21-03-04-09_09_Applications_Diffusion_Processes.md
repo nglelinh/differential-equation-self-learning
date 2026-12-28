@@ -51,8 +51,6 @@ Students should know the heat equation, its qualitative smoothing behavior, and 
 
 ## Introduction
 
-![Applications of diffusion processes]({{ site.imgurl }}/chapter_img/chapter09/09_applications_diffusion.svg)
-
 The heat equation was first derived from thermal conduction, but its importance reaches far beyond heat. Diffusion is one of the most universal mechanisms in science. Whenever a quantity spreads from regions of concentration to regions of scarcity, a diffusion-type PDE is likely nearby.
 
 This lesson helps students recognize the heat equation as a prototype rather than a narrow special case.

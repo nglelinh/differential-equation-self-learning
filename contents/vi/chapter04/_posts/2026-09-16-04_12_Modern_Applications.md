@@ -10,12 +10,9 @@ categories:
 lesson_type: optional
 ---
 
-
 Dữ liệu y tế trong phòng hồi sức tích cực, cảm biến rung trên tuabin gió hay chuỗi quỹ đạo tài chính thường có hàng chục biến đo không đều theo thời gian và bị thiếu dữ liệu. Các mô hình **Latent ODE**, **Koopman Operator (DMD)** và **State-Space Models (S4/Mamba)** hiện đại giải quyết bài toán này bằng chính ngôn ngữ của Chương 04: chiếu thế giới phức tạp vào một không gian ẩn $$\mathbf{z}(t) \in \mathbb{R}^d$$ nơi động lực vận hành theo một hệ phương trình vi phân gọn gàng $$\mathbf{z}' = A\mathbf{z} + B\mathbf{u}$$!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Hệ PTVP trong AI & Khoa học Dữ liệu
-
-![Hệ Phương trình Vi phân trong Sinh học Hệ thống & Khống chế]({{ site.imgurl }}/chapter_img/modern_apps/ma_04_systems_ecology.svg)
 
 1. **Latent ODE (Rubanova et al.)**:
    Mã hóa chuỗi thời gian lấy mẫu bất quy tắc thành trạng thái ẩn ban đầu $$\mathbf{z}_0$$, tiến hóa liên tục qua $$\dot{\mathbf{z}} = f_\theta(\mathbf{z}, t)$$, rồi giải mã tại bất kỳ thời điểm $$t$$ nào để dự báo hoặc điền khuyết.

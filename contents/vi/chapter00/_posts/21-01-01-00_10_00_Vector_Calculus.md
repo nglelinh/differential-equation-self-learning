@@ -10,12 +10,9 @@ categories:
 lesson_type: required
 ---
 
-
 Nhiệt chảy từ nơi nóng sang nơi lạnh, chất lỏng xoáy quanh trụ cầu, còn điện trường tỏa ra từ điện tích—mọi định luật bảo toàn của vật lý đều được viết bằng ngôn ngữ của **giải tích vector**. Nắm vững bộ ba toán tử $$\nabla$$ (Gradient, Divergence, Curl) cùng hai định lý Gauss và Stokes chính là chiếc cầu trực tiếp biến định luật bảo toàn vật lý thành phương trình đạo hàm riêng (PDE) ở các chương cuối.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Giải tích Vector
-
-![Giải tích Vector]({{ site.imgurl }}/chapter_img/chapter00/10_00_vector_calculus.svg)
 
 1. **Bộ ba toán tử vi phân ($$\nabla f$$, $$\nabla \cdot \mathbf{F}$$, $$\nabla \times \mathbf{F}$$)**:
    Gradient đo độ dốc cực đại của trường vô hướng; Divergence đo mật độ "nguồn phát / hút" cục bộ của dòng chảy; Curl đo độ xoáy cục bộ quanh từng điểm.

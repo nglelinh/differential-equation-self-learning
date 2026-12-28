@@ -10,8 +10,6 @@ categories:
 lesson_type: optional
 ---
 
-![Elliptic regularity nhìn qua parametrix và symbol calculus]({{ site.imgurl }}/chapter_img/chapter14/08_elliptic_regularity_review.svg)
-
 Ở Chương 12, để chứng minh một nghiệm yếu của PDE elliptic hệ số biến thiên thực sự trơn $$C^\infty$$, ta phải xoay xở với các thương sai phân (difference quotients), hàm cắt và ước lượng năng lượng dài nhiều trang giấy. Đến Chương 14, toàn bộ chứng minh ấy bỗng thu gọn lại thành **đúng 3 dòng đại số thần kỳ** nhờ Parametrix của $$\Psi$$DO! Bài học này nhìn lại Định lý Tính Chính quy Elliptic từ đỉnh cao của lý thuyết toán tử giả vi phân.
 
 ## Kiến thức cần nhớ: Bốn phần chính của Chứng minh Tính Chính quy Elliptic bằng $$\Psi$$DO
@@ -44,7 +42,6 @@ Sinh viên nên nắm vững không gian Sobolev, tính elliptic, khái niệm p
 Ở các chương trước, tính chính quy elliptic thường được chứng minh thông qua ước lượng năng lượng, tích phân từng phần và lập luận nâng bậc (bootstrap) khá dài. Phép tính giả vi phân mang lại một cách tiếp cận gọn gàng hơn: nếu một toán tử elliptic có parametrix, thì nghiệm của phương trình chỉ sai khác ảnh của vế phải qua một toán tử bậc âm đúng một thành phần làm trơn. Nhờ đó, tính chính quy hiện ra gần như trực tiếp.
 
 Đây là một trong những lý do chính khiến toán tử giả vi phân trở thành ngôn ngữ chuẩn của lý thuyết elliptic hiện đại.
-
 
 ### Giải thích: Theo dõi từng bậc Sobolev trong chứng minh 3 dòng cho phương trình bậc 4 (Biharmonic)
 

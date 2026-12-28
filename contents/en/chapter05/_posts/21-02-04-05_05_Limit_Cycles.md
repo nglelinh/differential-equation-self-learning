@@ -52,8 +52,6 @@ Students should know planar phase portraits, equilibria, local stability, and th
 
 ## Introduction
 
-![Limit cycle with nearby trajectories]({{ site.imgurl }}/chapter_img/chapter05/05_limit_cycles.svg)
-
 Oscillation is one of the most important recurring patterns in applied mathematics. But not all oscillations are alike. A linear center produces a whole family of closed orbits, while many nonlinear systems possess a single isolated periodic orbit that attracts nearby motion. That isolated periodic orbit is called a limit cycle.
 
 Limit cycles matter because they explain self-sustained rhythms. A system may neither settle to equilibrium nor wander chaotically. Instead, it may lock onto a stable repeating pattern that persists despite perturbations. This is the mathematical language behind many biological, chemical, and engineering oscillators.

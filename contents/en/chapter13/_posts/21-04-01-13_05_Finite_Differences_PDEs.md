@@ -31,8 +31,6 @@ Four structural concepts govern finite-difference discretizations of elliptic, p
 
 ## Introduction
 
-![Finite differences for PDEs]({{ site.imgurl }}/chapter_img/chapter13/05_finite_differences_pdes.svg)
-
 Partial differential equations describe variation in both space and time, so numerical approximation must now discretize more than one independent variable. Finite differences provide the most direct route: replace derivatives by local grid formulas and compute on a mesh.
 
 This lesson extends the numerical viewpoint from ODE stepping to full grid-based PDE computation.
@@ -96,7 +94,6 @@ Boundary treatment is part of the numerical method, not an afterthought.
 - Can they compare the grid treatment of heat, wave, and Laplace equations?
 
 ## Worked Examples
-
 
 ### Worked example: Solving the 1D Discrete Poisson System by Hand
 

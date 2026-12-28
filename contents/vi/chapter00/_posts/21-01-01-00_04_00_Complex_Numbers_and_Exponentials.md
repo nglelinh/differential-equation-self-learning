@@ -10,12 +10,9 @@ categories:
 lesson_type: required
 ---
 
-
 Một lò xo rung lên xuống hòan toàn thực trong phòng thí nghiệm, vậy tại sao phương trình đặc trưng của nó $$r^2 + \omega^2 = 0$$ lại trả về nghiệm "ảo" $$r = \pm i\omega$$? Bí mật đẹp nhất của giải tích nằm ở **công thức Euler** $$e^{i\theta} = \cos\theta + i\sin\theta$$: số phức không hề "ảo", mà chính là phép quay hình học biến mọi bài toán dao động lượng giác rắc rối thành đại số hàm mũ cực kỳ gọn nhẹ!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Số phức & Hàm mũ phức
-
-![Số phức và Hàm mũ Phức]({{ site.imgurl }}/chapter_img/chapter00/04_00_complex_numbers_and_exponentials.svg)
 
 1. **Dạng đại số & Dạng cực ($$z = a + bi = r e^{i\theta}$$)**:
    Phép cộng là tịnh tiến vector trên mặt phẳng Argand, còn phép nhân $$z_1 z_2 = r_1 r_2 e^{i(\theta_1 + \theta_2)}$$ là **co giãn theo môđun $$r$$ kết hợp quay theo góc pha $$\theta$$**.

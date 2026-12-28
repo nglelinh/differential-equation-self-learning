@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![21 03 04 09 01 Derivation Heat Equation]({{ site.imgurl }}/chapter_img/chapter09/01_derivation_heat_equation.svg)
-
 Phương trình nhiệt $$u_t = \alpha u_{xx}$$ không rơi từ trên trời xuống—nó là kết quả trực tiếp của đúng **hai định luật vật lý sơ cấp**: định luật **Bảo toàn Năng lượng** trên một lát cắt vô cùng mỏng $$[x, x+\Delta x]$$ và **Định luật Fourier về Dẫn nhiệt** (nhiệt luôn chảy từ nơi nóng sang nơi lạnh tỷ lệ với độ dốc nhiệt độ).
 
 ## Kiến thức cần nhớ: Bốn bước suy diễn Phương trình Nhiệt từ Nguyên lý Đầu tiên

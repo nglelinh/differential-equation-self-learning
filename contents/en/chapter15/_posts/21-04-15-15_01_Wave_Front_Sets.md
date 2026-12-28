@@ -12,8 +12,6 @@ lesson_type: required
 
 > **Storytelling Hook:** Two very different singularities—a point needle-poke $$\delta_{(0,0)}$$ and a straight knife-edge jump $$H(x)$$—both look singular at the origin $(0,0)$. Yet when you hit them with a wave equation, the needle-poke bursts outward in all directions while the knife-edge marches strictly perpendicular to its blade. Lars Hörmander's **wave front set** $$\operatorname{WF}(u) \subset T^*\Omega \setminus \{0\}$$ captures that exact directional DNA.
 
-![Wave front set as a description of the location and direction of singularities]({{ site.imgurl }}/chapter_img/chapter15/01_wave_front_sets.svg)
-
 ## Objectives
 
 This lesson opens the microlocal chapter with its most important concept: the wave front set. After the lesson, students should understand why singular support is not enough, why wave front sets must record both location and frequency direction, and why this idea becomes the central tool for tracking singularities in modern PDE.
@@ -121,7 +119,6 @@ PDE rarely moves singular support as one large block. It moves singular directio
 - Can they explain why the decay test is performed inside an open cone rather than across all of frequency space?
 
 ## Worked Examples
-
 
 ### Worked example: Computing $$\operatorname{WF}(\delta(x_1))$$ on $$\mathbb{R}^2$$ Explicitly
 

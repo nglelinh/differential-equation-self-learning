@@ -50,8 +50,6 @@ Students should know compartment models, nonlinear systems, and basic intuition 
 
 ## Introduction
 
-![SIR epidemiology model and compartment flows]({{ site.imgurl }}/chapter_img/chapter05/10_sir_epidemiology.svg)
-
 An epidemic is not just a list of case counts over time. It is a flow of people between states: susceptible, infected, and removed or recovered. The SIR model is simple enough to teach clearly and rich enough to reveal the most important qualitative ideas in epidemic dynamics.
 
 The model is especially valuable because it makes threshold thinking concrete. An outbreak does not grow simply because infected people exist. It grows only when transmission is strong enough relative to recovery and the remaining susceptible population. This gives rise to the idea of the basic reproduction threshold and, from there, herd immunity.

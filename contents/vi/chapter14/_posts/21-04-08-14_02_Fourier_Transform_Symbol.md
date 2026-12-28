@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Fourier transform như bước chuyển từ đạo hàm sang symbol]({{ site.imgurl }}/chapter_img/chapter14/02_fourier_transform_symbol.svg)
-
 Một toán tử vi phân hệ số biến thiên như $$P = a(x)(-\partial_x^2) + b(x)(-i\partial_x) + c(x)$$ vừa nhân với hàm theo vị trí $$x$$, vừa lấy đạo hàm tương ứng với tần số $$\xi$$. Làm sao biểu diễn nó qua Biến đổi Fourier khi $$a(x)$$ không còn là hằng số để kéo ra ngoài dấu tích phân? Bí quyết vô cùng thanh lịch: viết $$u(x)$$ thành tổng sóng phẳng $$e^{ix\xi}\widehat{u}(\xi)$$ trước, rồi để $$P$$ tác động trực tiếp lên $$e^{ix\xi}$$—hệ số hiện ra chính là **ký hiệu toàn phần $$p(x, \xi)$$**!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Biểu diễn Biến đổi Fourier và Ký hiệu $$p(x, \xi)$$
@@ -43,7 +41,6 @@ Sinh viên nên nắm vững biến đổi Fourier ở mức tính toán cơ b�
 Biến đổi Fourier mang lại một cách tiếp cận rất hiệu quả cho phương trình đạo hàm riêng (PDE): thay vì xử lý trực tiếp phép lấy đạo hàm, ta chuyển sang miền tần số nơi nhiều toán tử có dạng đại số đơn giản. Với phép lấy đạo hàm, biến đổi Fourier chuyển nó thành phép nhân theo biến tần số, và từ đó khái niệm ký hiệu xuất hiện một cách tự nhiên.
 
 Trong chương này, biến đổi Fourier không chỉ là một công cụ tính tích phân mà còn là khung biểu diễn giúp ta đọc bản chất của toán tử thông qua tác động của nó lên từng mode tần số.
-
 
 ### Giải thích: Đọc chính xác Ký hiệu toàn phần và Ký hiệu chính của một toán tử hệ số biến thiên
 

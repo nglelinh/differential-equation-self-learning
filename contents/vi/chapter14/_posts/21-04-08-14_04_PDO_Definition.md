@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Định nghĩa toán tử giả vi phân từ symbol]({{ site.imgurl }}/chapter_img/chapter14/04_pdo_definition.svg)
-
 Đã có lớp ký hiệu $$S^m$$, bước tiếp theo là biến mỗi hàm $$p(x, \xi) \in S^m$$ thành một toán tử tuyến tính $$P = \operatorname{Op}(p)$$ tác động lên hàm số và phân phối—nhưng có một rắc rối kỹ thuật tinh tế: khi bậc $$m \ge 0$$, tích phân $$\int e^{ix\cdot\xi} p(x, \xi)\widehat{u}(\xi)\,d\xi$$ và nhân phân phối $$K(x, y) = \int e^{i(x-y)\cdot\xi} p(x, \xi)\,d\xi$$ không hội tụ tuyệt đối theo nghĩa Lebesgue! Cách vượt qua rắc rối này—**Tích phân Dao động (Oscillatory Integrals)**—chính là phần chính của định nghĩa Toán tử Giả vi phân.
 
 ## Kiến thức cần nhớ: Bốn phần chính trong Định nghĩa Toán tử Giả vi phân $$\Psi^m$$
@@ -42,7 +40,6 @@ Sinh viên nên nắm khái niệm ký hiệu $$ a(x,\xi) $$, biến đổi Four
 Sau khi có ngôn ngữ ký hiệu, câu hỏi trọng tâm đặt ra là: từ một ký hiệu cho trước $$ a(x,\xi) $$, làm thế nào để dựng lại toán tử tương ứng? Câu trả lời là một tích phân dao động kết hợp đồng thời biến vị trí và biến tần số.
 
 Đây là bước chuyển từ mô tả sang cơ chế tác động: ký hiệu không còn chỉ là nhãn đại số mà trực tiếp sinh ra toán tử thông qua phép lượng tử hóa.
-
 
 ### Giải thích: Tính tay tác động của một $$\Psi$$DO hệ số biến thiên bậc $-2$ lên sóng phẳng
 

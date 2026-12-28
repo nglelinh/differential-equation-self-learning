@@ -10,7 +10,6 @@ categories:
 lesson_type: required
 ---
 
-
 Đứng trước một hệ hai phương trình vi phân tuyến tính $$\mathbf{x}' = A\mathbf{x}$$, bạn không cần máy tính hay hàng trang giấy tính toán để biết toàn bộ bức tranh vận động của nó. Chỉ cần liếc qua hai con số—vết $$\tau = a + d$$ và định thức $$\Delta = ad - bc$$—kèm hướng của hai vector riêng (nếu thực), bạn có thể phác thảo bằng tay **chân dung pha (phase portrait)** chính xác gần như tuyệt đối trong vòng một phút!
 
 ## Kiến thức cần nhớ: Bốn chìa khóa đọc & vẽ Chân dung Pha 2D
@@ -36,8 +35,6 @@ Bài học này hướng dẫn cách đọc và phác họa chân dung pha của
 Sinh viên cần nắm trị riêng thực, trị riêng phức và các dạng nghiệm cơ bản của hệ tuyến tính hai chiều. Trực giác về trường vector và đường quỹ đạo từ chương phương trình tự trị là nền tảng rất hữu ích.
 
 ## Dẫn nhập
-
-![Chân dung pha của hệ tuyến tính hai chiều]({{ site.imgurl }}/chapter_img/chapter04/07_phase_portraits.svg)
 
 Một công thức nghiệm tường minh cho giá trị chính xác tại từng thời điểm nhưng không phải lúc nào cũng giúp hình dung nhanh tổng quan. Chân dung pha làm điều ngược lại: bỏ qua chi tiết đại số để thể hiện trực tiếp hình học của chuyển động — quỹ đạo đi về đâu, rời khỏi đâu, có xoắn hay không và có những phương bất biến nào.
 

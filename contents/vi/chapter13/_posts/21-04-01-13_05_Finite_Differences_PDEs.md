@@ -10,8 +10,6 @@ categories:
 lesson_type: required
 ---
 
-![Lưới sai phân cho PDE và xấp xỉ đạo hàm cục bộ]({{ site.imgurl }}/chapter_img/chapter13/05_finite_differences_pdes.svg)
-
 Làm sao dạy máy tính giải phương trình Poisson $$-\Delta u = f$$ hay phương trình nhiệt $$u_t = \alpha u_{xx}$$ khi máy tính chỉ hiểu mảng số hữu hạn? **Phương pháp Sai phân Hữu hạn (Finite Difference Method — FDM)** phủ lên miền $$\Omega$$ một mạng lưới tọa độ bước $$h$$, thay mọi đạo hàm riêng bằng tổ hợp tuyến tính của vài nút lân cận (*stencil*), và biến PDE vô hạn chiều thành một **hệ phương trình đại số tuyến tính $$A\mathbf{u} = \mathbf{b}$$** có ma trận cực thưa!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Sai phân Hữu hạn cho PDE
@@ -46,7 +44,6 @@ Video dài khoảng 22 giây (phong cách 3D phát sáng + nhạc nền nhẹ nh
 Máy tính không xử lý trực tiếp miền liên tục vô hạn điểm mà chỉ tính toán trên hữu hạn nút lưới. Do đó, bước đầu tiên trong giải số PDE là thay miền liên tục bằng một lưới điểm và thay các đạo hàm bằng hiệu giữa giá trị tại các nút lân cận. Phương pháp sai phân hữu hạn cung cấp khung công thức trực tiếp cho bước chuyển đổi đó.
 
 Việc lựa chọn công thức sai phân không chỉ là thao tác hình thức: nó quyết định bậc chính xác, tính ổn định và khả năng bảo toàn tính chất vật lý của PDE gốc.
-
 
 ### Giải thích: Giải tay trọn vẹn hệ ma trận sai phân 3 điểm cho $$-u'' = 2$$ trên $(0, 1)$
 

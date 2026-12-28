@@ -12,8 +12,6 @@ lesson_type: optional
 
 > **Storytelling Hook:** Why can you draw circles, measure distances, and talk about convergence in $$L^p$$ for $$p \ge 1$$, yet the entire geometric edifice collapses if $$p = 1/2$$? Everything hinges on a single inequality—**Minkowski's inequality**—which guarantees that the straight line is still the shortest path in infinite-dimensional function spaces.
 
-![Minkowski inequality and $$ L^p $$ geometry]({{ site.imgurl }}/chapter_img/chapter12/09_minkowski_inequality.svg)
-
 ## Objectives
 
 This optional lesson treats the Minkowski inequality as a central geometric idea in $$ L^p $$ spaces rather than a short technical remark. After this lesson, students should understand why Minkowski is the triangle inequality for the $$ L^p $$ norm, how it connects to Holder's inequality, and how it is used to estimate sums, errors, and decomposed solutions in PDE and functional analysis.
@@ -140,7 +138,6 @@ Show students that the inequality appears naturally whenever a solution, approxi
 - Can students distinguish the proofs for $$ p=1 $$, $$ p=2 $$, and $$ p=\infty $$ at the level of ideas?
 
 ## Worked Examples
-
 
 ### Worked example: Verifying Minkowski for $$p=3$$ and Watching It Fail for $$p=1/2$$
 
