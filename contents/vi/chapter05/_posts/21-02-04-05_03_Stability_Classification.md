@@ -80,30 +80,6 @@ $$ \tau^2-4\Delta $$
 - "Yên ngựa chỉ là tên gọi hình học, không liên quan đến tính ổn định." Sai. Điểm yên ngựa luôn là điểm cân bằng không ổn định.
 - "Chỉ cần quan sát hình vẽ là đủ, không cần định nghĩa hình thức." Không nên. Định nghĩa chính xác giúp tránh nhầm lẫn giữa việc quỹ đạo "ở gần" và việc quỹ đạo "hội tụ về".
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Phân biệt các khái niệm ổn định
-
-Diễn đạt rành mạch sự khác nhau giữa ổn định Lyapunov, ổn định tiệm cận và không ổn định trước khi tính toán.
-
-### Bước 2: Dùng Jacobian hoặc cặp vết–định thức
-
-Xác định phổ trị riêng của ma trận Jacobian tại điểm cân bằng.
-
-### Bước 3: Liên kết phổ trị riêng với chân dung pha
-
-Kết hợp kết quả đại số với hình dạng quỹ đạo trên mặt phẳng pha.
-
-### Bước 4: Diễn giải ý nghĩa động học
-
-Xác định rõ quỹ đạo sẽ duy trì gần cân bằng, hội tụ về cân bằng hay phân kỳ ra xa.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt được ổn định Lyapunov và ổn định tiệm cận hay không.
-- Sinh viên có áp dụng đúng tiêu chuẩn $$ \tau,\Delta $$ để phân loại điểm cân bằng hay không.
-- Sinh viên có gắn đúng từng dạng phổ trị riêng với chân dung pha tương ứng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Yên ngựa không ổn định

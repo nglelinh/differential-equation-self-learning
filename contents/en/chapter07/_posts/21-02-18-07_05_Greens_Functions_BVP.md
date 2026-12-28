@@ -85,30 +85,6 @@ $$ y(x)=\int_a^b G(x,\xi)f(\xi)\,d\xi. $$
 - "The Green's function must be smooth everywhere." Wrong. The derivative jump is essential.
 - "Green's functions only help computationally." Wrong. They also reveal how influence propagates through the system.
 
-## Suggested Learning Path
-
-### Step 1: Recall Superposition
-
-The Green's approach depends completely on linearity.
-
-### Step 2: Accept the Point-Source Model
-
-Students should become comfortable with the idea of a concentrated source.
-
-### Step 3: Construct the Two Branches
-
-This is the main one-dimensional technique.
-
-### Step 4: Read the Integral Formula
-
-Students should understand the integral as a continuous superposition of point responses.
-
-### Checkpoints
-
-- Can students explain Green's functions in words without relying on formulas?
-- Do they remember continuity and derivative jump conditions?
-- Can they connect Green's functions to inverse operators?
-
 ## Worked Examples
 
 ### Example 1: The Simplest Green's Function

@@ -95,24 +95,6 @@ $$
 - "If there are sine-cosine terms then the system is definitely stable." Wrong. It still depends on the real part $$ \alpha $$.
 - "All oscillations have constant amplitude." Wrong. Damped and growing oscillations arise naturally when $$ \alpha\neq 0 $$.
 
-## Suggested Learning Progression
-### Step 1: Solve the characteristic equation
-Check for negative discriminant to recognize complex roots.
-
-### Step 2: Write the solution in complex exponential form
-This is an intermediate step, not the final destination.
-
-### Step 3: Use Euler's formula to convert to real solution
-This is the important link between algebra and geometry.
-
-### Step 4: Interpret the real and imaginary parts
-The real part controls amplitude, the imaginary part controls frequency.
-
-### Checkpoints
-- Can the student correctly convert from $$ e^{(\alpha+i\beta)t} $$ to sine-cosine form?
-- Can the student explain the roles of $$ \alpha $$ and $$ \beta $$?
-- Can the student recognize the difference between harmonic oscillation and damped oscillation?
-
 ## Worked Examples
 ### Example 1: Pure Harmonic Oscillation
 Solve

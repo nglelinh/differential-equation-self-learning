@@ -80,30 +80,6 @@ $$ \dot{z}=xy-bz. $$
 - "Every nonlinear system is chaotic." Wrong. Chaos is special, not generic in the elementary sense.
 - "Chaos has no structure." Wrong. Chaotic systems often possess strong global geometric organization.
 
-## Suggested Learning Path
-
-### Step 1: Separate Determinism from Predictability
-
-This conceptual distinction is the foundation of the lesson.
-
-### Step 2: Understand Sensitive Dependence
-
-Students should focus on the role of amplified initial error.
-
-### Step 3: Study a Classical Example
-
-The Lorenz system provides the standard doorway.
-
-### Step 4: Connect to Real Forecast Limits
-
-Applications such as weather prediction make the idea concrete.
-
-### Checkpoints
-
-- Can students explain how chaos differs from randomness?
-- Do students understand why initial error matters so much?
-- Can students describe why chaos usually appears in higher-dimensional continuous systems rather than simple planar ones?
-
 ## Worked Examples
 
 ### Example 1: Exponential Growth of Error

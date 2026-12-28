@@ -78,24 +78,6 @@ $$
 - "Biết hàm truyền là có ngay đồ thị đầu ra." Chưa đủ: cần nhân với ảnh Laplace của đầu vào cụ thể rồi biến đổi ngược về miền thời gian.
 - "Vị trí cực chỉ là chi tiết đại số." Sai: vị trí cực quyết định trực tiếp các chế độ dao động và tính ổn định của hệ.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Viết ODE đầu vào – đầu ra
-Xác định rõ tín hiệu đầu vào $$ x(t) $$ và tín hiệu đầu ra $$ y(t) $$.
-
-### Bước 2: Lấy biến đổi Laplace với điều kiện đầu bằng 0
-Tách đặc tính nội tại của hệ khỏi trạng thái ban đầu.
-
-### Bước 3: Lập tỷ số $$ H(s)=Y(s)/X(s) $$
-Thu được hàm truyền dạng phân thức hữu tỷ.
-
-### Bước 4: Đọc đáp ứng xung và vị trí cực
-Liên hệ mẫu số hàm truyền với hành vi thời gian và tính ổn định.
-
-### Các checkpoint
-- Sinh viên có phân biệt rõ hàm truyền với nghiệm thời gian hay không.
-- Sinh viên có giải thích được lý do cần điều kiện đầu bằng 0 hay không.
-- Sinh viên có đọc được mối liên hệ giữa cực của hàm truyền và các thành phần nghiệm hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Mạch RC đơn giản
 Xét mạch RC với điện áp đầu vào $$ x(t) $$ và điện áp đầu ra trên tụ $$ y(t) $$:

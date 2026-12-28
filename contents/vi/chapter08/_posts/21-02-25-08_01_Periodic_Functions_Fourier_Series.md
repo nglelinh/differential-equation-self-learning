@@ -92,30 +92,6 @@ Ký hiệu $$ \sim $$ nhấn mạnh rằng đây là sự biểu diễn theo m�
 - "Các hàm sin và cos được chọn một cách tùy ý." Sai; chúng tạo thành hệ mode trực giao tự nhiên trên đoạn tuần hòan.
 - "Chuỗi Fourier luôn hội tụ đúng bằng giá trị của hàm tại mọi điểm." Không đúng; tính hội tụ còn phụ thuộc vào tính liên tục của hàm và loại hội tụ đang xét.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Hiểu hàm tuần hòan
-
-Sinh viên cần phân biệt rõ chu kỳ, chu kỳ cơ bản và ý nghĩa lặp lại của đồ thị.
-
-### Bước 2: Xem sin và cos như các dao động cơ bản
-
-Thay vì chỉ coi sin và cos là các hàm lượng giác quen thuộc, hãy nhìn chúng như các mode nền tảng.
-
-### Bước 3: Biểu diễn chuỗi Fourier như tổng các mode
-
-Ở bước này, bài toán mô tả tín hiệu được chuyển thành bài toán xác định các hệ số khai triển.
-
-### Bước 4: Kết nối với tính trực giao
-
-Ý tưởng phép chiếu trực giao là bản chất chính của bài học.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được bằng lời vì sao một hàm tuần hòan có thể gắn với các thành phần tần số hay không.
-- Sinh viên có nhận ra vai trò khác nhau giữa mode tần số thấp và mode tần số cao hay không.
-- Sinh viên có hiểu chuỗi Fourier là một phép chiếu trực giao chứ không phải mẹo đoán công thức hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hàm lượng giác cơ bản tự biểu diễn chính nó

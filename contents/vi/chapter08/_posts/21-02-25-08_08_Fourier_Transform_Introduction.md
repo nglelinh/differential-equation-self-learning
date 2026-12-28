@@ -86,30 +86,6 @@ Ta có thể hiểu $$ \hat f(\omega) $$ là mật độ đóng góp của tần
 - "Biến đổi Fourier chỉ dành cho kỹ thuật tín hiệu." Sai; công cụ này giữ vai trò trung tâm trong PDE, lý thuyết xác suất, quang học, cơ học lượng tử và nhiều ngành khoa học khác.
 - "Hàm càng tập trung trong không gian thì càng tập trung trong miền tần số." Thực tế thường ngược lại.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xuất phát từ chuỗi Fourier phức
-
-Nhắc lại phổ rời rạc và hệ mode $$ e^{inx} $$.
-
-### Bước 2: Hình dung quá trình chu kỳ tiến ra vô hạn
-
-Đây là trực giác chính giải thích bước chuyển từ tổng rời rạc sang tích phân.
-
-### Bước 3: Nắm các tính chất cơ bản
-
-Tính tuyến tính, quy tắc đạo hàm và định lý tích chập là ba tính chất cần ghi nhớ trước tiên.
-
-### Bước 4: Liên hệ với PDE trên $$ \mathbb{R} $$
-
-Đây là động lực chính của biến đổi Fourier trong học phần này.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được bằng lời vì sao phổ chuyển từ rời rạc sang liên tục hay không.
-- Sinh viên có hiểu $$ \hat f(\omega) $$ đo mức đóng góp của tần số $$ \omega $$ trong tín hiệu hay không.
-- Sinh viên có thấy rõ lợi thế của việc biến đạo hàm thành phép nhân hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hàm cửa sổ

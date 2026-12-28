@@ -88,25 +88,6 @@ This is the time-shifting theorem, which is the center of the entire lesson.
 - "The factor $$ e^{-as} $$ is something to memorize mechanically." Wrong. It directly reflects the signal being time-delayed.
 - "Discontinuous problems must be solved on each interval." No longer true when using Laplace.
 
-## Suggested Learning Sequence
-### Step 1: Learn to write piecewise functions using Heaviside
-This is the most important modeling step.
-
-### Step 2: Convert to the form
-$$ u(t-a)f(t-a) $$
-to use the shifting formula.
-
-### Step 3: Apply Laplace and solve algebra as usual
-No need to change the major workflow.
-
-### Step 4: Return to time domain
-Read the meaning of on/off signals in the final solution.
-
-### Checkpoints
-- Can students correctly write a piecewise function using Heaviside?
-- Do students understand why the argument must be shifted to $$ t-a $$?
-- Can students explain the meaning of the factor $$ e^{-as} $$?
-
 ## Detailed Examples
 ### Example 1: Writing Piecewise Functions with Heaviside
 Consider the function

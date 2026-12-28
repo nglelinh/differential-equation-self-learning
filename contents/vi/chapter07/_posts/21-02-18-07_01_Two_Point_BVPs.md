@@ -92,30 +92,6 @@ Khác với IVP, sự trơn tru của các hệ số và hai điều kiện biê
 - "Điều kiện biên chỉ là chi tiết kỹ thuật phụ thêm." Sai. Chúng biểu diễn trực tiếp các ràng buộc vật lý chính của mô hình.
 - "Điều kiện Dirichlet luôn đơn giản hơn Neumann về mọi mặt." Không hẳn; mỗi loại phản ánh một cơ chế tương tác vật lý riêng ở biên.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: So sánh với bài toán giá trị đầu
-
-Làm rõ sự chuyển đổi từ điều kiện tại một điểm sang điều kiện tại hai đầu miền.
-
-### Bước 2: Nhận diện các loại điều kiện biên
-
-Gắn các điều kiện Dirichlet, Neumann và Robin với ý nghĩa vật lý cụ thể (cố định vị trí/nhiệt độ, cách nhiệt/đầu tự do, đối lưu nhiệt).
-
-### Bước 3: Nắm tính toàn cục của nghiệm
-
-Nhấn mạnh yêu cầu nghiệm phải tương thích đồng thời với cả hai biên.
-
-### Bước 4: Khảo sát các trường hợp vô nghiệm và vô số nghiệm
-
-Chuẩn bị nền tảng trực tiếp cho bài toán trị riêng ở bài học tiếp theo.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt rõ IVP và BVP về cả phát biểu lẫn trực giác hay không.
-- Sinh viên có nhận diện chính xác loại điều kiện biên từ đề bài hay không.
-- Sinh viên có giải thích được vì sao BVP có thể vô nghiệm hoặc có vô số nghiệm hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: BVP Dirichlet đơn giản

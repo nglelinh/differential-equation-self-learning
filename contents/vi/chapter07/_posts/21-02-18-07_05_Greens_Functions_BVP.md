@@ -86,34 +86,6 @@ $$ G(x,\xi)=G(\xi,x). $$
 - "Hàm Green phải khả vi trơn tại mọi điểm." Sai. Chính bước nhảy của đạo hàm tại $$ x=\xi $$ mới thể hiện nguồn delta Dirac.
 - "Hàm Green chỉ hữu ích để tính toán nghiệm số." Sai. Nó còn cho biết trực tiếp cơ chế lan truyền ảnh hưởng giữa các điểm trong miền.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn tập nguyên lý chồng chất
-
-Khẳng định tính tuyến tính là nền tảng cho phép tổng hợp nghiệm từ các đáp ứng điểm.
-
-### Bước 2: Hiểu mô hình nguồn điểm
-
-Tiếp cận hàm delta Dirac như giới hạn lý tưởng hóa của một nguồn tập trung đơn vị.
-
-### Bước 3: Xây dựng hàm Green hai nhánh
-
-Luyện quy trình ghép hai nghiệm thuần nhất thỏa biên trái, biên phải, tính liên tục và điều kiện bước nhảy đạo hàm.
-
-### Bước 4: Áp dụng công thức tích phân nghiệm
-
-Diễn giải tích phân $$ \int_a^b G(x,\xi)f(\xi)\,d\xi $$ như sự chồng chất liên tục các đáp ứng xung.
-
-### Bước 5: Liên hệ với tính đối xứng và tự liên hợp
-
-Kết nối tính đối xứng $$ G(x,\xi)=G(\xi,x) $$ với cấu trúc toán tử tự liên hợp Sturm–Liouville.
-
-### Các điểm kiểm tra
-
-- Sinh viên có diễn đạt được ý nghĩa của hàm Green bằng lời mà không cần dùng công thức hay không.
-- Sinh viên có nắm vững điều kiện liên tục và điều kiện bước nhảy đạo hàm tại $$ x=\xi $$ hay không.
-- Sinh viên có hiểu hàm Green là biểu diễn nghịch đảo của toán tử vi phân hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hàm Green cho bài toán Dirichlet cơ bản

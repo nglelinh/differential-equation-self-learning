@@ -86,30 +86,6 @@ where $$ J(\mathbf{x}_*) $$ is the Jacobian matrix of first partial derivatives 
 - "Every equilibrium can be classified reliably by linearization." Not always. Nonhyperbolic equilibria require extra care.
 - "The Jacobian is just a computational trick." Wrong. It encodes the local geometry of the vector field.
 
-## Suggested Learning Path
-
-### Step 1: Find Equilibria
-
-Solve the nonlinear algebraic system obtained by setting all derivatives equal to zero.
-
-### Step 2: Compute the Jacobian
-
-Students should treat this as the local derivative of the vector field.
-
-### Step 3: Evaluate the Jacobian at Each Equilibrium
-
-This gives the linear model governing nearby perturbations.
-
-### Step 4: Classify the Linearized System
-
-Use eigenvalues and phase-portrait ideas from the linear chapter.
-
-### Checkpoints
-
-- Can students compute a Jacobian accurately?
-- Can students explain why the linearization is only local?
-- Do students know when a nonhyperbolic equilibrium is a warning sign?
-
 ## Worked Examples
 
 ### Example 1: Damped Pendulum Near the Bottom

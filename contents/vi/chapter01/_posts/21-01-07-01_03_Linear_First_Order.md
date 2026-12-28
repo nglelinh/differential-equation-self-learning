@@ -107,28 +107,6 @@ Bên cạnh đó, phương trình thuần nhất tương ứng $$ \frac{dy}{dt}+
 - "Cần giữ hằng số tích phân khi tính $$ \mu(t) $$." Không cần. Mọi bội khác $$ 0 $$ của $$ \mu(t) $$ đều rút gọn khi nhân cả hai vế của phương trình.
 - "Có thể đọc thẳng $$ p(t) $$ mà không cần đưa về dạng chuẩn." Sai. Nếu hệ số trước $$ y' $$ khác $$ 1 $$, cần chia hai vế cho hệ số đó trước khi xác định $$ p(t) $$ và $$ q(t) $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận diện tính tuyến tính
-Kiểm tra xem $$ y $$ và $$ y' $$ chỉ xuất hiện ở bậc nhất và không nhân với nhau.
-
-### Bước 2: Đưa về dạng chuẩn
-Chia hai vế cho hệ số của $$ y' $$ để viết rõ dạng $$ \frac{dy}{dt}+p(t)y=q(t) $$.
-
-### Bước 3: Dựng nhân tử tích phân
-Từ điều kiện $$ \mu'=p\mu $$, tính $$ \mu(t)=e^{\int p(t)dt} $$.
-
-### Bước 4: Đưa vế trái về đạo hàm của tích
-Nhân hai vế với $$ \mu(t) $$ và viết gọn vế trái thành $$ \frac{d}{dt}\left(\mu y\right) $$.
-
-### Bước 5: Tích phân và áp dụng điều kiện đầu
-Lấy tích phân hai vế, giải ra $$ y(t) $$, thay điều kiện đầu và kiểm tra lại bằng cách thế vào ODE gốc.
-
-### Các checkpoint
-- Bạn có tự giải thích được vì sao điều kiện $$ \frac{d}{dt}(\mu y)=\mu y'+\mu' y $$ dẫn đến $$ \mu'=p\mu $$ không?
-- Bạn có nhớ chia về hệ số $$ 1 $$ trước $$ y' $$ để xác định đúng $$ p(t) $$ không?
-- Bạn có phân biệt được phần ảnh hưởng của điều kiện đầu với phần ảnh hưởng của ngoại lực trong nghiệm không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phương trình tuyến tính hệ số hằng

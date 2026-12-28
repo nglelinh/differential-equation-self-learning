@@ -86,26 +86,6 @@ trong đó $$ c $$ là tốc độ ánh sáng trong chân không.
 - "Mode riêng chỉ là khái niệm trừu tượng trên giấy." Sai; chúng quyết định trực tiếp âm sắc, chất lượng truyền dẫn, tần số cắt và đáp ứng thực tế của thiết bị.
 - "Điều kiện biên chỉ ảnh hưởng đến biên độ sóng." Không đúng; điều kiện biên quyết định trực tiếp tập mode và tần số riêng nào được phép tồn tại.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận diện phương trình sóng trong từng lĩnh vực
-
-Đặt song song ba mô hình: dây rung cơ học, sóng âm và sóng điện từ.
-
-### Bước 2: Tập trung vào mode riêng và cộng hưởng
-
-Đây là hai khái niệm thống nhất mạnh nhất giữa các lĩnh vực.
-
-### Bước 3: Liên hệ hình học miền với thiết kế kỹ thuật
-
-Nhìn nhận phòng hòa nhạc, ống dẫn sóng và hốc cộng hưởng như các miền biên PDE.
-
-### Các điểm kiểm tra
-
-- Sinh viên có chỉ ra được điểm chung toán học giữa âm học tuyến tính và điện từ học hay không.
-- Sinh viên có giải thích được vì sao hình học căn phòng hoặc tiết diện ống dẫn ảnh hưởng trực tiếp đến hệ mode hay không.
-- Sinh viên có hiểu cộng hưởng là hệ quả của việc kích thích gần một tần số riêng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Âm học phòng

@@ -94,30 +94,6 @@ $$ G(x,\xi,t)=\Phi(x-\xi,t). $$
 - "Hàm Gaussian xuất hiện chỉ vì thuận tiện cho biến đổi Fourier." Không chỉ vậy; nó phản ánh trực tiếp quy luật lan tỏa vật lý của một xung nhiệt.
 - "Hàm Green chỉ bổ sung thêm một công thức tích phân." Không đúng; nó cung cấp cách nhìn tổng quát về toán tử nghịch đảo của phương trình nhiệt.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Hiểu mô hình nguồn điểm
-
-Làm quen với ý nghĩa vật lý của hàm delta Dirac như một xung nhiệt lý tưởng hóa.
-
-### Bước 2: Khảo sát nghiệm cơ bản trên toàn trục thực
-
-Đây là trường hợp tiêu chuẩn và gọn gàng nhất.
-
-### Bước 3: Mở rộng sang hàm Green
-
-Dịch chuyển vị trí xung từ gốc tọa độ sang điểm $$ \xi $$ bất kỳ.
-
-### Bước 4: Biểu diễn nghiệm tổng quát qua hàm Green
-
-Sử dụng phép tích chập và công thức Duhamel để xử lý cả điều kiện đầu lẫn nguồn nhiệt.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được ý nghĩa vật lý của nghiệm cơ bản hay không.
-- Sinh viên có biết vì sao tích phân toàn miền của nhân Gaussian luôn bằng 1 hay không.
-- Sinh viên có hiểu công thức Green như sự chồng chất của vô số đáp ứng xung hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Bảo toàn tổng nhiệt lượng

@@ -97,30 +97,6 @@ No. Boundary conditions determine the allowable eigenvalues.
 
 No. Different eigenvalues produce different decay rates.
 
-## Suggested Learning Path
-
-### Step 1: Try the product ansatz
-
-Students should see why the guess $$ u=XT $$ is natural.
-
-### Step 2: Separate the variables
-
-The PDE becomes two linked ODEs with a separation constant.
-
-### Step 3: Solve the spatial eigenvalue problem
-
-Boundary conditions determine the admissible spatial modes.
-
-### Step 4: Solve the temporal decay equation
-
-Each mode decays exponentially in time.
-
-### Checkpoints
-
-- Can students explain why the separation constant appears?
-- Do they understand that the spatial equation is an eigenvalue problem?
-- Can they describe the physical meaning of the time factor?
-
 ## Worked Examples
 
 ### Example 1: Dirichlet Boundary Conditions

@@ -89,25 +89,6 @@ Phương trình $$ \frac{dy}{dt}+p(t)y=q(t) $$ là phương trình tuyến tính
 - "Chỉ cần tìm được một công thức thỏa mãn phương trình là hòan tất." Chưa đủ. Ta cần xem xét miền xác định, điều kiện đầu và tính hợp lý của nghiệm trong bối cảnh bài toán.
 - "Hai đường cong nghiệm khác nhau có thể cắt nhau tại một điểm bất kỳ." Sai trong các bài toán giá trị đầu thỏa mãn điều kiện duy nhất nghiệm: khi đó qua mỗi điểm chỉ có đúng một đường cong nghiệm đi qua.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại ý nghĩa đạo hàm như tốc độ biến thiên
-Kết nối trực giác từ giải tích: đạo hàm đo tốc độ thay đổi tức thời, còn tích phân đo lượng thay đổi tích lũy.
-
-### Bước 2: Đọc phương trình như một quy luật tiến hóa
-Thay vì vội hỏi "công thức nghiệm là gì?", hãy hỏi "hệ đang thay đổi theo quy luật nào?". Đây là bước chuyển tư duy quan trọng ở đầu chương.
-
-### Bước 3: Phân loại cấu trúc phương trình
-Luyện nhận diện nhanh bậc, tính tuyến tính và tính tự trị để định hướng phương pháp giải phù hợp ở các bài sau.
-
-### Bước 4: Gắn điều kiện đầu
-Từ họ nghiệm tổng quát, sử dụng dữ kiện ban đầu để xác định nghiệm riêng của bài toán.
-
-### Các checkpoint
-- Bạn có diễn giải được bằng lời ý nghĩa của phương trình $$ \frac{dy}{dt}=f(t,y) $$ không?
-- Bạn có phân biệt được phương trình tuyến tính với phi tuyến qua các ví dụ cơ bản không?
-- Bạn có giải thích được vì sao điều kiện đầu là thành phần thiết yếu của mô hình chứ không phải chi tiết phụ không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Kiểm tra một hàm có phải là nghiệm hay không

@@ -81,30 +81,6 @@ or flux-based alternatives. This is a boundary value problem for the equilibrium
 - "Boundary conditions only specify temperatures." Wrong. Flux and mixed conditions are also physically natural.
 - "This topic is separate from Sturm-Liouville theory." Wrong. It uses the same operator ideas in equilibrium form.
 
-## Suggested Learning Path
-
-### Step 1: Interpret the Physical Setup
-
-Students should identify the source term, conductivity, and endpoint conditions.
-
-### Step 2: Write the BVP
-
-The mathematical model should clearly separate interior balance from boundary data.
-
-### Step 3: Solve Simple Cases Directly
-
-Constant-source examples are especially instructive.
-
-### Step 4: Connect to Later PDE Theory
-
-This is the equilibrium shadow of the heat equation.
-
-### Checkpoints
-
-- Can students distinguish temperature conditions from flux conditions?
-- Do they understand why steady-state removes time from the model?
-- Can they solve a basic profile problem and interpret its shape physically?
-
 ## Worked Examples
 
 ### Example 1: Uniform Internal Heating

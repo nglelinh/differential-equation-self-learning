@@ -76,24 +76,6 @@ Một khái niệm cần chú ý khác là miền hội tụ. Biến đổi Lapl
 - "Biến đổi Laplace làm mất thông tin thời gian." Sai: thông tin thời gian được mã hóa trong miền $$ s $$ và có thể khôi phục lại qua biến đổi ngược.
 - "Laplace chỉ dùng để giải ODE." Sai: đây còn là công cụ chuẩn trong lý thuyết hệ thống, điều khiển tự động và xử lý tín hiệu.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Hiểu định nghĩa tích phân có trọng số
-Bắt đầu từ vai trò của nhân tử $$ e^{-st} $$ trước khi sử dụng bảng công thức.
-
-### Bước 2: Kiểm tra miền hội tụ trên vài ví dụ đơn giản
-Làm rõ sự phụ thuộc của điều kiện $$ s>a $$ vào tốc độ tăng trưởng của hàm.
-
-### Bước 3: Nắm vững hai tính chất nền tảng
-Tính tuyến tính và tính dịch chuyển theo hàm mũ.
-
-### Bước 4: Liên hệ với mục tiêu của chương
-Đặt nền cho bước chuyển đạo hàm thành biểu thức đại số chứa sẵn điều kiện đầu.
-
-### Các checkpoint
-- Sinh viên có giải thích được vai trò của nhân tử $$ e^{-st} $$ hay không.
-- Sinh viên có phân biệt được hàm có biến đổi Laplace với hàm không hội tụ hay không.
-- Sinh viên có nhận thức rõ $$ F(s) $$ là một hàm theo biến $$ s $$ chứ không phải một số cố định hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Biến đổi của hàm hằng
 Tính $$ \mathcal{L}\{1\} $$. Theo định nghĩa:

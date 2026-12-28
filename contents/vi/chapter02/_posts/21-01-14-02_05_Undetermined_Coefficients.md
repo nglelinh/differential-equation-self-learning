@@ -74,24 +74,6 @@ nghiệm tổng quát có dạng $$ y=y_h+y_p $$. Phương pháp hệ số bất
 - "Mọi vế phải đều dùng được hệ số bất định." Sai: phương pháp chỉ áp dụng cho các họ hàm đóng dưới phép đạo hàm.
 - "Cộng hưởng chỉ là khái niệm vật lý." Sai: nó biểu hiện trực tiếp về mặt đại số khi dạng thử trùng với nghiệm thuần nhất.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Giải phương trình thuần nhất
-Luôn thực hiện bước này trước để biết có xảy ra cộng hưởng hay không.
-
-### Bước 2: Nhận diện vế phải và chọn họ hàm thử
-Liệt kê đầy đủ các số hạng có thể xuất hiện sau khi lấy đạo hàm.
-
-### Bước 3: Kiểm tra sự trùng lặp với nghiệm thuần nhất
-Nếu có thành phần trùng, nhân thêm $$ t $$ hoặc bậc cao hơn.
-
-### Bước 4: Thay vào phương trình để tìm hệ số
-Đồng nhất hệ số hai vế một cách gọn gàng, có hệ thống.
-
-### Các checkpoint
-- Sinh viên có chọn đủ các số hạng trong họ hàm thử hay không.
-- Sinh viên có phát hiện kịp thời trường hợp cộng hưởng hay không.
-- Sinh viên có phân biệt rõ nghiệm riêng và nghiệm tổng quát hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Vế phải đa thức
 Giải phương trình $$ y''-3y'+2y=t $$. Nghiệm thuần nhất là $$ y_h=c_1e^t+c_2e^{2t} $$. Vì vế phải là đa thức bậc nhất, ta thử $$ y_p=At+B $$. Khi đó $$ y_p'=A $$ và $$ y_p''=0 $$. Thế vào phương trình:

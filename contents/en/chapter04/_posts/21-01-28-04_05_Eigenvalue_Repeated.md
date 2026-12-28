@@ -85,31 +85,6 @@ $$
 - "Generalized eigenvectors are just formal tricks." Wrong. They compensate for missing eigen-directions.
 - "Two matrices with the same repeated eigenvalue will have the same geometry." Not true. The number of eigenvectors determines large differences.
 
-## Suggested Learning Path
-
-### Step 1: Find Repeated Eigenvalue
-
-Recognize that the characteristic polynomial has repeated roots.
-
-### Step 2: Check Number of Eigenvectors
-
-This is the most important branching step.
-
-### Step 3: If Eigenvectors Are Lacking, Find Generalized Eigenvector
-
-Solve
-$$ (A-\lambda I)\mathbf{w}=\mathbf{v}. $$
-
-### Step 4: Write General Solution
-
-Remember the appearance of $$ t\mathbf{v}+\mathbf{w} $$.
-
-### Checkpoints
-
-- Can students distinguish between repeated but diagonalizable and repeated non-diagonalizable?
-- Can students correctly find generalized eigenvectors?
-- Do students understand why the factor $$ t $$ appears?
-
 ## Worked Examples
 
 ### Example 1: Repeated Eigenvalue but Enough Eigenvectors

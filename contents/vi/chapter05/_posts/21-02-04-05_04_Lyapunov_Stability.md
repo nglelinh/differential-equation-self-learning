@@ -86,30 +86,6 @@ nghiêm ngặt ngoài điểm cân bằng, điểm cân bằng ổn định ti�
 - "Nếu $$ \dot{V}=0 $$ thì không kết luận được gì." Không đúng; khi $$ \dot{V}=0 $$ ta đã có ổn định Lyapunov, và trong nhiều trường hợp $$ \dot{V}\le 0 $$ còn có thể kết hợp thêm nguyên lý bất biến LaSalle để suy ra ổn định tiệm cận.
 - "Phương pháp Lyapunov chỉ dùng trong cơ học." Sai. Nó được ứng dụng rộng rãi trong lý thuyết điều khiển, sinh học, mạch điện và nhiều lớp hệ phi tuyến khác.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Chọn ứng viên $$ V $$
-
-Thường bắt đầu từ những dạng tương tự năng lượng như $$ x^2+y^2 $$.
-
-### Bước 2: Kiểm tra tính xác định dương
-
-Đảm bảo $$ V(0,0)=0 $$ và $$ V(x,y)>0 $$ ngoài gốc, để $$ V $$ thực sự đo được độ lệch khỏi cân bằng.
-
-### Bước 3: Tính đạo hàm $$ \dot{V} $$ dọc theo quỹ đạo
-
-Sử dụng quy tắc dây chuyền để thay $$ \dot{x}=f(x,y) $$ và $$ \dot{y}=g(x,y) $$.
-
-### Bước 4: Rút ra kết luận ổn định phù hợp
-
-Phân biệt rõ trường hợp suy ra ổn định Lyapunov với trường hợp suy ra ổn định tiệm cận.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt rõ hai điều kiện $$ V>0 $$ và $$ \dot{V}<0 $$ hay không.
-- Sinh viên có tính chính xác đạo hàm theo quỹ đạo hay không.
-- Sinh viên có tránh việc kết luận quá mạnh từ điều kiện chưa đủ (chẳng hạn chỉ có $$ \dot{V}\le 0 $$) hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hệ tuyến tính có tắt dần

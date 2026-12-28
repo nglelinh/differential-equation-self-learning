@@ -90,24 +90,6 @@ These two pieces of data directly reflect the fact that a second-order system ne
 - "A nonzero right-hand side just makes the solution longer." Wrong. It changes the nature of the problem, as we must separate natural and forced solutions.
 - "If we have two initial conditions then the problem always has a global solution." Not necessarily. It still depends on coefficients and the domain of definition.
 
-## Suggested Learning Progression
-### Step 1: Recognize second-order linear form
-Students need to identify the coefficients of $$ y'' $$, $$ y' $$, and $$ y $$.
-
-### Step 2: Distinguish homogeneous from nonhomogeneous
-This boundary determines the solution method in subsequent lessons.
-
-### Step 3: Understand the principle of superposition
-The homogeneous solution space is a two-dimensional vector space.
-
-### Step 4: Connect with initial conditions
-Two initial conditions select exactly one trajectory from the family of general solutions.
-
-### Checkpoints
-- Can the student explain why a second-order equation requires two initial conditions?
-- Can the student distinguish between general solution, particular solution, and homogeneous solution?
-- Can the student see the physical meaning of acceleration in the model?
-
 ## Worked Examples
 ### Example 1: Simple Harmonic Oscillation
 Consider

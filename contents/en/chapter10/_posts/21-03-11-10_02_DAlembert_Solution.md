@@ -95,30 +95,6 @@ Not in the undamped whole-line model. The traveling pieces preserve shape.
 
 No. It expresses the essential transport structure of the one-dimensional wave equation.
 
-## Suggested Learning Path
-
-### Step 1: Introduce the characteristic variables
-
-Students should see why the combinations $$ x-ct $$ and $$ x+ct $$ are natural.
-
-### Step 2: Derive the traveling-wave form
-
-This reveals the left- and right-moving decomposition.
-
-### Step 3: Incorporate initial data
-
-The explicit formula becomes meaningful when matched to displacement and velocity data.
-
-### Step 4: Interpret finite propagation
-
-This is one of the central conceptual outcomes.
-
-### Checkpoints
-
-- Can students explain why traveling profiles naturally solve the wave equation?
-- Do they understand the roles of left- and right-moving pieces?
-- Can they describe finite propagation speed clearly?
-
 ## Worked Examples
 
 ### Example 1: Pure Traveling Wave

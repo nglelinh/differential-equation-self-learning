@@ -83,30 +83,6 @@ $$ T'(0)=0. $$
 - "Điều kiện biên nhiệt học chỉ có dạng cố định nhiệt độ." Sai; điều kiện cách nhiệt (thông lượng) và điều kiện đối lưu (Robin) đều rất phổ biến trong thực tế.
 - "Bài toán này tách biệt với lý thuyết Sturm–Liouville." Sai. Nó chia sẻ cùng cấu trúc toán tử tự liên hợp và điều kiện biên của toàn chương.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Diễn giải cấu hình vật lý
-
-Phân biệt rõ vai trò của hệ số dẫn nhiệt $$ k(x) $$, nguồn nhiệt $$ f(x) $$ và điều kiện trao đổi nhiệt tại hai đầu thanh.
-
-### Bước 2: Thiết lập BVP trạng thái dừng
-
-Viết phương trình cân bằng nhiệt và chuyển các mô tả vật lý ở biên thành điều kiện biên toán học.
-
-### Bước 3: Giải các trường hợp cơ bản
-
-Luyện giải trực tiếp các bài toán không có nguồn hoặc có nguồn hằng để xây dựng trực giác vật lý.
-
-### Bước 4: Kết nối với các công cụ tổng quát của chương
-
-Liên hệ với hàm Green và khai triển theo hàm riêng cho các hàm nguồn hoặc hệ số dẫn nhiệt phức tạp hơn.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt chính xác điều kiện nhiệt độ, điều kiện thông lượng và điều kiện đối lưu hay không.
-- Sinh viên có giải thích được vì sao trạng thái dừng loại bỏ đạo hàm theo thời gian hay không.
-- Sinh viên có diễn giải được ý nghĩa vật lý từ hình dạng đồ thị nhiệt độ thu được hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Thanh có nguồn nhiệt phân bố đều

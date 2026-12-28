@@ -92,32 +92,6 @@ $$
 - "If both eigenvalues are negative then all trajectories look identical." Not true. They all attract to the origin, but at different rates and along different directions.
 - "The mode with larger initial coefficient will always dominate long-term." Wrong. Usually the mode with larger eigenvalue dominates as $$ t\to\infty $$.
 
-## Suggested Learning Path
-
-### Step 1: Find Eigenvalues
-
-Solve the equation
-$$ \det(A-\lambda I)=0. $$
-
-### Step 2: Find Eigenvectors
-
-Solve
-$$ (A-\lambda I)\mathbf{v}=0. $$
-
-### Step 3: Write Exponential Modes
-
-Each eigenvalue generates one mode.
-
-### Step 4: Combine into General Solution and Read Dynamics
-
-This is the most important step for meaning.
-
-### Checkpoints
-
-- Can students correctly solve for eigenvalues and eigenvectors?
-- Can students correctly write solutions in the form $$ \mathbf{v}e^{\lambda t} $$?
-- Can students read attracting and repelling directions from eigenvalue signs?
-
 ## Worked Examples
 
 ### Example 1: Diagonal System

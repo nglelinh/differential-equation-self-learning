@@ -75,27 +75,6 @@ Thế vào phương trình và sử dụng giả thiết $$ y_1 $$ là nghiệm,
 - "Đã biết công thức tổng quát thì không cần hiểu hạ bậc." Sai: hạ bậc là công cụ quan trọng khi phương trình có hệ số biến thiên.
 - "Chỉ cần đặt $$ y_2=vy_1 $$ rồi thay vào là xong." Chưa đủ: cần rút gọn cẩn thận nhờ phương trình của $$ y_1 $$ để thu được phương trình cấp một theo $$ v' $$.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Chuẩn hóa phương trình
-Đưa phương trình về dạng $$ y''+p(t)y'+q(t)y=0 $$.
-
-### Bước 2: Đặt $$ y_2=vy_1 $$
-Đây là giả thiết cấu trúc trung tâm của phương pháp.
-
-### Bước 3: Tính đạo hàm và thay vào phương trình
-Thực hiện cẩn thận, giữ rõ từng nhóm số hạng theo $$ v'' $$, $$ v' $$ và $$ v $$.
-
-### Bước 4: Đưa về phương trình cấp một theo $$ v' $$
-Đặt $$ u=v' $$ để giải phương trình cấp một thuận tiện hơn.
-
-### Bước 5: Kiểm tra tính độc lập tuyến tính
-Đảm bảo nghiệm mới không phải là bội hằng của $$ y_1 $$.
-
-### Các checkpoint
-- Sinh viên có phân biệt rõ $$ v $$ là hàm số chứ không phải hằng số hay không.
-- Sinh viên có biết rút gọn nhóm số hạng chứa $$ v $$ bằng phương trình của $$ y_1 $$ hay không.
-- Sinh viên có kiểm tra rằng nghiệm mới độc lập tuyến tính với nghiệm cũ hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Phương trình hệ số biến thiên cơ bản
 Xét phương trình

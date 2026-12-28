@@ -90,30 +90,6 @@ $$
 - "Quỹ đạo quay nghĩa là hệ ổn định." Không đúng: nếu $$ \alpha>0 $$, quỹ đạo vừa quay vừa xoắn ra xa vô hạn.
 - "Phần thực và phần ảo có vai trò giống nhau." Sai: phần thực quyết định co/giãn biên độ, còn phần ảo quyết định tần số quay.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm cặp trị riêng phức liên hợp
-
-Xác định trường hợp biệt thức âm từ đa thức đặc trưng.
-
-### Bước 2: Tìm một vector riêng phức
-
-Chỉ cần tìm một vector riêng $$ \mathbf{v}=\mathbf{a}+i\mathbf{b} $$ ứng với $$ \lambda=\alpha+i\beta $$.
-
-### Bước 3: Tách phần thực và phần ảo
-
-Sử dụng công thức Euler để viết hai nghiệm thực độc lập tuyến tính.
-
-### Bước 4: Đọc hình học quỹ đạo
-
-Xác định ngay dạng tâm, xoắn ốc hút hay xoắn ốc đẩy từ dấu của $$ \alpha $$.
-
-### Các checkpoint
-
-- Sinh viên có tách chính xác nghiệm phức thành hai nghiệm thực hay không.
-- Sinh viên có giải thích rõ vai trò của $$ \alpha $$ và $$ \beta $$ hay không.
-- Sinh viên có phân biệt được điểm tâm, xoắn ốc hút và xoắn ốc đẩy hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Chuyển động quay thuần

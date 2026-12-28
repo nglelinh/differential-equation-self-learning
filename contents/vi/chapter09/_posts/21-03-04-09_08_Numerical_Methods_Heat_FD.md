@@ -100,30 +100,6 @@ $$ u_j^{n+1}=u_j^n+r(u_{j+1}^n-2u_j^n+u_{j-1}^n). $$
 - "Nếu nghiệm chính xác trơn thì nghiệm số cũng tự động trơn." Không đúng; chọn bước lưới vi phạm điều kiện ổn định sẽ tạo ra dao động phi vật lý tăng nhanh.
 - "Sơ đồ ẩn luôn vượt trội về mọi mặt." Không hòan toàn; sơ đồ ẩn ổn định không điều kiện nhưng đòi hỏi giải hệ phương trình tuyến tính ở mỗi bước thời gian.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Thiết lập lưới rời rạc
-
-Xác định rõ biến liên tục và ẩn hàm được rời rạc hóa tại các nút lưới nào.
-
-### Bước 2: Suy ra công thức xấp xỉ sai phân
-
-Hiểu nguồn gốc của từng sơ đồ từ khai triển Taylor thay vì học thuộc công thức.
-
-### Bước 3: So sánh sơ đồ tường minh và sơ đồ ẩn
-
-Đánh giá sự đánh đổi giữa chi phí tính toán mỗi bước và giới hạn bước thời gian.
-
-### Bước 4: Phân tích tính ổn định cơ bản
-
-Làm rõ mối liên hệ giữa điều kiện ổn định số và tính chất khuếch tán của PDE.
-
-### Các điểm kiểm tra
-
-- Sinh viên có tự thiết lập được sơ đồ tường minh từ công thức xấp xỉ đạo hàm hay không.
-- Sinh viên có hiểu vai trò của tham số không thứ nguyên $$ r $$ hay không.
-- Sinh viên có phân biệt được ưu nhược điểm của sơ đồ tường minh, sơ đồ ẩn và Crank-Nicolson hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Sơ đồ tường minh (explicit)

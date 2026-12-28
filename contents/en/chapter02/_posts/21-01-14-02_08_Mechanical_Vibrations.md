@@ -88,24 +88,6 @@ determines the oscillation regime.
 - "Resonance only occurs when there is no damping." Wrong. Damping reduces resonance amplitude but does not eliminate the essential phenomenon.
 - "The general solution is just a formal sum." Wrong. It clearly separates the transient and steady-state parts of the system.
 
-## Suggested Learning Progression
-### Step 1: Set up model from Newton's law
-Write total force equals $$ mx'' $$.
-
-### Step 2: Analyze homogeneous part
-Read regime from discriminant $$ c^2-4mk $$.
-
-### Step 3: If forcing is present, find particular solution
-Usually periodic or constant forcing.
-
-### Step 4: Interpret physics
-Clearly distinguish transient and long-term forced parts.
-
-### Checkpoints
-- Can the student write the correct signs for elastic and damping forces?
-- Can the student correctly identify three damping regimes from the discriminant?
-- Can the student explain the meaning of resonance?
-
 ## Worked Examples
 ### Example 1: No Damping, No External Force
 Consider

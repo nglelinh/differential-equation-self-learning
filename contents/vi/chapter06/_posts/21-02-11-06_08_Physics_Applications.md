@@ -82,34 +82,6 @@ Quy trình này là liên kết trực tiếp giữa PDE, ODE, hàm đặc biệ
 - "Chỉ cần nhớ công thức nghiệm cuối cùng." Chưa đủ; điều chính là hiểu đường đi từ đối xứng hình học đến họ hàm đặc biệt.
 - "Bessel và Legendre là hai chủ đề hòan toàn tách biệt." Sai. Cả hai đều là biểu hiện của cùng một nguyên lý phổ trên hai hình học khác nhau.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xuất phát từ hình học miền
-
-Xác định bài toán được đặt trên đoạn thẳng, đĩa tròn, hình trụ hay mặt cầu.
-
-### Bước 2: Chọn hệ tọa độ phù hợp
-
-Chọn hệ tọa độ sao cho biên của miền trùng với các mặt tọa độ để có thể tách biến.
-
-### Bước 3: Nhận diện phương trình vi phân thường xuất hiện
-
-Thành phần bán kính trong tọa độ trụ thường dẫn về Bessel; thành phần góc trong tọa độ cầu thường dẫn về Legendre.
-
-### Bước 4: Áp đặt điều kiện biên và điều kiện chính quy
-
-Loại bỏ nghiệm kỳ dị và chọn tập trị riêng thỏa điều kiện biên.
-
-### Bước 5: Diễn giải ý nghĩa vật lý của các chế độ riêng
-
-Gắn kết công thức nghiệm với hình dạng dao động, phân bố nhiệt độ hoặc cấu trúc trường.
-
-### Các điểm kiểm tra
-
-- Sinh viên có bắt đầu phân tích từ hình học miền thay vì công thức có sẵn hay không.
-- Sinh viên có nhận diện được ODE đặc biệt tương ứng sau bước tách biến hay không.
-- Sinh viên có giải thích được vai trò của điều kiện biên đối với phổ trị riêng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Dao động của màng trống tròn

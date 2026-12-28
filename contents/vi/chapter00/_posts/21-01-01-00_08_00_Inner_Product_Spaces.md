@@ -93,30 +93,6 @@ Từ tích vô hướng, ta luôn cảm sinh được một chuẩn: $$ \lVert x
 - "Hai hàm khác hẳn nhau thì không thể trực giao." Sai. $$ \sin x $$ và $$ \cos x $$ trên $$ [0,2\pi] $$ là ví dụ kinh điển của hai hàm khác nhau nhưng trực giao.
 - "Bất đẳng thức Cauchy–Schwarz chỉ là một ước lượng kỹ thuật phụ." Sai. Đây là bất đẳng thức chính bảo đảm định nghĩa góc hợp lệ, đồng thời là nền tảng cho phép chiếu và các ước lượng năng lượng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Bắt đầu từ tích vô hướng Euclid
-
-Ôn lại tích vô hướng thông thường (dot product) trong $$ \mathbb{R}^2 $$ và $$ \mathbb{R}^3 $$ để giữ trực giác hình học rõ ràng.
-
-### Bước 2: Mở rộng sang không gian hàm
-
-Làm quen với tích vô hướng tích phân và cách tính trên các hàm sơ cấp.
-
-### Bước 3: Nắm vững Cauchy–Schwarz và tính trực giao
-
-Sử dụng hai công cụ này làm nền cho hình học trong không gian tích vô hướng.
-
-### Bước 4: Tiếp cận phép chiếu trực giao và không gian Hilbert
-
-Liên hệ phép chiếu trực giao với bài toán xấp xỉ tốt nhất và khai triển thành chuỗi trực giao.
-
-### Các checkpoint
-
-- Bạn có kiểm tra được một ánh xạ cho trước có phải là tích vô hướng hợp lệ không?
-- Bạn có giải thích được ý nghĩa trực giao của hai hàm số không?
-- Bạn có hiểu cách tích vô hướng cảm sinh chuẩn không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tích vô hướng Euclid

@@ -108,30 +108,6 @@ $$ T_n'(t)+\alpha^2\lambda_nT_n(t)=Q_n(t). $$
 - "Phần dừng và phần quá độ là hai bài toán độc lập không liên quan." Sai; điều kiện ban đầu của phần quá độ phụ thuộc trực tiếp vào hàm dừng.
 - "Khi có nguồn nhiệt, mỗi mode vẫn chỉ suy giảm thuần túy theo hàm mũ." Không đúng; nguồn nhiệt có thể liên tục bổ sung năng lượng vào từng mode.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xác định thành phần không thuần nhất
-
-Kiểm tra xem yếu tố không thuần nhất nằm ở điều kiện biên, ở nguồn nhiệt hay ở cả hai.
-
-### Bước 2: Chọn hàm phụ trợ phù hợp
-
-Mục tiêu là khử phần không thuần nhất ở điều kiện biên.
-
-### Bước 3: Thiết lập bài toán cho ẩn hàm mới
-
-Chú ý cập nhật cả phương trình (nếu cần) lẫn điều kiện ban đầu trước khi khai triển mode.
-
-### Bước 4: Giải ODE cho từng mode
-
-Khi có vế phải nguồn nhiệt, giải bằng thừa số tích phân hoặc công thức Duhamel.
-
-### Các điểm kiểm tra
-
-- Sinh viên có xác định đúng cách chọn hàm $$ w $$ để xử lý biên hoặc nguồn trước hay không.
-- Sinh viên có viết đúng điều kiện ban đầu mới cho $$ v $$ hay không.
-- Sinh viên có hiểu rõ ý nghĩa vật lý của phần cân bằng và phần quá độ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Điều kiện biên Dirichlet không thuần nhất

@@ -97,25 +97,6 @@ Trong cơ học, ta áp dụng định luật II Newton (tổng lực bằng kh�
 - "Điện trở trong mạch RC hay RL chỉ ảnh hưởng đến giá trị cuối." Sai. Điện trở còn tham gia trực tiếp vào hằng số thời gian quyết định tốc độ đáp ứng.
 - "Các tham số vật lý chỉ là ký hiệu thay số." Sai. Mỗi tham số chi phối trực tiếp đặc tính động học của hệ.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Thiết lập định luật vật lý
-Liệt kê đầy đủ các lực tác dụng (định luật Newton) hoặc các độ giảm điện áp (định luật Kirchhoff) kèm quy ước chiều dương.
-
-### Bước 2: Xác định biến trạng thái
-Chọn biến phù hợp: vận tốc $$ v(t) $$ trong cơ học, điện tích $$ q(t) $$ trong mạch RC, dòng điện $$ i(t) $$ trong mạch RL.
-
-### Bước 3: Đưa về dạng tuyến tính chuẩn
-Chia hai vế để hệ số của đạo hàm bằng $$ 1 $$.
-
-### Bước 4: Giải và phân tích đáp ứng
-Xác định cả trạng thái ổn định dài hạn lẫn hằng số thời gian của thành phần quá độ.
-
-### Các checkpoint
-- Bạn có đặt đúng dấu của lực cản và các số hạng điện áp không?
-- Bạn có tìm nhanh được trạng thái ổn định bằng cách đặt đạo hàm bằng $$ 0 $$ không?
-- Bạn có giải thích được ý nghĩa vật lý của hằng số thời gian trong từng hệ không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Vật rơi với lực cản tuyến tính

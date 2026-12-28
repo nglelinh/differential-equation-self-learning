@@ -114,30 +114,6 @@ Not at all. Heat diffusion smooths and dissipates contrast, whereas waves preser
 
 Wrong. Steady states are extremely important and lead directly to Laplace and Poisson equations later.
 
-## Suggested Learning Path
-
-### Step 1: Start from a small interval
-
-Students should isolate a tiny rod segment and ask how its thermal energy changes.
-
-### Step 2: Write the flux law
-
-Heat flow is proportional to the negative temperature gradient.
-
-### Step 3: Apply conservation
-
-The time rate of change of heat content equals inflow minus outflow.
-
-### Step 4: Take the limit
-
-Passing from the interval balance to the differential equation yields the PDE.
-
-### Checkpoints
-
-- Can students explain why heat flows down the temperature gradient?
-- Can they identify the meaning of each term in the derivation?
-- Do they understand why the result is diffusion rather than transport or oscillation?
-
 ## Worked Examples
 
 ### Example 1: Constant Temperature

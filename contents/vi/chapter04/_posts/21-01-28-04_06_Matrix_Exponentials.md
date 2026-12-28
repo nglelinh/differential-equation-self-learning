@@ -86,30 +86,6 @@ là $$ \mathbf{x}(t)=e^{At}\mathbf{x}_0 $$.
 - "Biết trị riêng rồi thì không cần ma trận mũ." Sai: ma trận mũ gộp toàn bộ các thành phần nghiệm vào một ma trận nghiệm cơ bản chuẩn hóa tại $$ t=0 $$.
 - "Ma trận mũ luôn dễ tính bằng tay." Không hẳn, nhưng ý nghĩa lý thuyết và ứng dụng tính toán số của nó vẫn rất quan trọng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nắm định nghĩa bằng chuỗi lũy thừa
-
-Hiểu nguồn gốc của tính chất đạo hàm $$ \frac{d}{dt}e^{At}=Ae^{At} $$.
-
-### Bước 2: Kiểm chứng vai trò giải bài toán giá trị đầu
-
-Thấy rõ $$ \mathbf{x}(t)=e^{At}\mathbf{x}_0 $$ thỏa cả phương trình lẫn điều kiện đầu.
-
-### Bước 3: Tính qua phép chéo hóa
-
-Luyện thành thạo công thức $$ e^{At}=Pe^{Dt}P^{-1} $$.
-
-### Bước 4: Tính cho khối Jordan
-
-Thấy trực tiếp nguồn gốc đại số của các số hạng $$ te^{\lambda t} $$.
-
-### Các checkpoint
-
-- Sinh viên có hiểu vì sao $$ e^{At} $$ là ma trận nghiệm cơ bản thỏa $$ \Phi(0)=I $$ hay không.
-- Sinh viên có biết áp dụng phép chéo hóa để tính $$ e^{At} $$ hay không.
-- Sinh viên có liên hệ được $$ e^{At} $$ với các dạng nghiệm đã học ở các bài trước hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Ma trận đường chéo

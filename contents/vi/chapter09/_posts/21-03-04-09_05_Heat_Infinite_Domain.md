@@ -94,30 +94,6 @@ $$
 - "Hàm Gaussian xuất hiện chỉ nhờ sự trùng hợp trong tính toán." Sai; đây là hạt nhân tự nhiên của quá trình khuếch tán tự do.
 - "Tần số thấp và tần số cao suy giảm với tốc độ như nhau." Không đúng; tần số càng cao càng bị triệt tiêu nhanh theo bậc hai của $$ \xi $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại biến đổi Fourier
-
-Củng cố khái niệm phổ liên tục và các tính chất cơ bản của biến đổi Fourier.
-
-### Bước 2: Chuyển PDE thành ODE trong miền tần số
-
-Đây là bước biến đổi kỹ thuật trọng tâm của bài.
-
-### Bước 3: Biến đổi ngược và nhận diện nhân nhiệt
-
-Đưa nghiệm từ miền tần số trở về miền không gian để thấy sự xuất hiện của hàm Gaussian.
-
-### Bước 4: Diễn giải hiệu ứng làm mượt qua phổ
-
-Liên hệ sự suy giảm nhanh ở tần số cao với độ trơn của nghiệm theo thời gian.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao miền vô hạn dẫn đến phổ liên tục hay không.
-- Sinh viên có hiểu vì sao đạo hàm theo không gian chuyển thành phép nhân trong miền tần số hay không.
-- Sinh viên có thấy mối liên hệ giữa thừa số $$ e^{-\alpha^2\xi^2 t} $$ và sự triệt tiêu các thành phần tần số cao hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Công thức nghiệm trong miền phổ

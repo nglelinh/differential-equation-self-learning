@@ -77,30 +77,6 @@ No. The maximum principle says this cannot happen unless the function is constan
 
 No. It appears across electrostatics, gravity, fluid flow, and many other equilibrium theories.
 
-## Suggested Learning Path
-
-### Step 1: Start from equilibrium intuition
-
-Students should first see Laplace's equation as the natural steady-state limit of diffusion.
-
-### Step 2: Write the operator explicitly
-
-The Laplacian should be interpreted as a measure of local imbalance.
-
-### Step 3: Emphasize harmonic behavior
-
-Solutions are not arbitrary smooth functions; they satisfy strong average and extremum properties.
-
-### Step 4: Connect to boundary-value structure
-
-The equation belongs naturally to a boundary-value setting rather than an initial-value setting.
-
-### Checkpoints
-
-- Can students explain why Laplace's equation models equilibrium?
-- Do they understand why boundary values play such a dominant role?
-- Can they distinguish elliptic behavior from parabolic and hyperbolic behavior?
-
 ## Worked Examples
 
 ### Worked example: Verifying Harmonicity, Zero Net Flux, and Dirichlet Energy

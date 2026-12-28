@@ -92,26 +92,6 @@ với điều kiện $$ u $$ điều hòa trong $$ \Omega $$ và liên tục tr�
 - "Nếu có cực đại bên trong miền thì chỉ là do hình dạng đặc biệt của đồ thị." Sai; cấu trúc của phương trình Laplace loại trừ khả năng này đối với hàm điều hòa khác hằng.
 - "Tính duy nhất của bài toán Dirichlet phải chứng minh từ công thức nghiệm." Không cần thiết; nguyên lý cực đại cho phép chứng minh tính duy nhất một cách trực tiếp.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Hiểu tính chất giá trị trung bình
-
-Nắm vững phát biểu nền tảng về giá trị tại tâm hình cầu hoặc mặt cầu.
-
-### Bước 2: Suy ra nguyên lý cực đại
-
-Nhìn nhận nguyên lý cực đại như hệ quả trực tiếp từ tính chất giá trị trung bình thay vì một định lý tách rời.
-
-### Bước 3: Áp dụng chứng minh tính duy nhất
-
-Sử dụng nguyên lý cực đại cho hiệu của hai nghiệm của bài toán Dirichlet.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được bằng lời vì sao giá trị tại tâm bằng trung bình các giá trị xung quanh hay không.
-- Sinh viên có hiểu vì sao cực đại chặt bên trong miền không thể tồn tại đối với hàm điều hòa khác hằng hay không.
-- Sinh viên có vận dụng được nguyên lý cực đại để chứng minh tính duy nhất của nghiệm hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hàm hằng

@@ -98,30 +98,6 @@ No. There can be multiple solution formulas satisfying the same initial conditio
 
 False. It is one of the main reasons a model can be trusted for prediction.
 
-## Learning Progression
-
-### Step 1: Revisit the initial value problem
-
-Students should see clearly that we are asking about a curve through a specified starting point.
-
-### Step 2: Separate existence from uniqueness
-
-These are two different questions and must stay conceptually separate.
-
-### Step 3: Understand Lipschitz continuity
-
-At first, students can think of it as a condition preventing the slope field from changing too wildly in the vertical direction.
-
-### Step 4: Study counterexamples
-
-Examples of nonuniqueness are often more educational than clean positive examples.
-
-### Key Checkpoints
-
-- Can students explain the difference between continuity and Lipschitz continuity?
-- Can they explain why distinct solutions cannot cross when uniqueness holds?
-- Can they recognize that local existence is not the same as global existence?
-
 ## Worked Examples
 
 ### Example 1: A well-behaved problem

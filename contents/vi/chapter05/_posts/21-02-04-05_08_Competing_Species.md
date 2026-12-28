@@ -86,30 +86,6 @@ Trong đó $$ K_1,K_2 $$ là sức chứa môi trường riêng của từng lo�
 - "Hễ có điểm cân bằng nội thì hệ chắc chắn hội tụ về đó." Không đúng; cần kiểm tra tính ổn định của điểm cân bằng đó.
 - "Mô hình cạnh tranh chỉ là phương trình logistic viết dài hơn." Sai. Chính các số hạng tương tác chéo tạo ra những trường hợp động lực học mới.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xác định các đường nullcline
-
-Tìm tập hợp các điểm mà tốc độ tăng trưởng của từng loài bằng 0 để phân vùng tăng, giảm.
-
-### Bước 2: Tìm các điểm cân bằng
-
-Xác định đầy đủ cả các điểm cân bằng biên (một hoặc hai loài bằng 0) lẫn điểm cân bằng nội.
-
-### Bước 3: So sánh vị trí tương đối của hai đường nullcline
-
-Phân loại các cấu hình cắt nhau hoặc không cắt nhau để đọc kết cục dài hạn.
-
-### Bước 4: Diễn giải ý nghĩa sinh học
-
-Chuyển kết quả từ hình học mặt phẳng pha sang trường hợp cùng tồn tại hoặc loại trừ cạnh tranh.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích đúng ý nghĩa của các hệ số cạnh tranh chéo hay không.
-- Sinh viên có xác định được điều kiện để tồn tại điểm cân bằng nội hay không.
-- Sinh viên có phân biệt được giữa sự tồn tại và tính ổn định của điểm cân bằng nội hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Đường nullcline của loài thứ nhất

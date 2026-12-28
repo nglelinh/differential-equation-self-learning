@@ -89,30 +89,6 @@ The first term is the free response, and the integral term is the forced respons
 - "The homogeneous solution becomes irrelevant once forcing is added." Wrong. It still determines transients and stability.
 - "Variation of parameters is a completely new method unrelated to earlier work." Wrong. It is built directly on the homogeneous solution operator $$ e^{At} $$.
 
-## Suggested Learning Path
-
-### Step 1: Separate Free and Forced Parts
-
-Students should clearly identify the role of $$ A\mathbf{x} $$ and the role of $$ \mathbf{g}(t) $$.
-
-### Step 2: Derive Variation of Parameters
-
-Seeing where the integral formula comes from prevents it from feeling like a black-box recipe.
-
-### Step 3: Work Easy Forcing Examples
-
-Constant or exponential inputs help students practice the formula without too much algebra.
-
-### Step 4: Interpret Long-Time Behavior
-
-Students should ask which part decays, which part persists, and how forcing can create steady states or ongoing oscillations.
-
-### Checkpoints
-
-- Can students state the variation-of-parameters formula correctly?
-- Can students distinguish transient behavior from sustained forced behavior?
-- Can students explain why forcing is convolved with the matrix exponential?
-
 ## Worked Examples
 
 ### Example 1: Constant Forcing in a Diagonal System

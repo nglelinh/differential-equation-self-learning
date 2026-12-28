@@ -78,30 +78,6 @@ If both eigenvalues have negative real part, the equilibrium is locally asymptot
 - "A saddle is unstable only because both directions move outward." Wrong. A saddle is unstable because at least one direction moves outward.
 - "Classification is purely algebraic." Wrong. The value lies in the geometry it predicts.
 
-## Suggested Learning Path
-
-### Step 1: Compute the Jacobian at the Equilibrium
-
-This is the local matrix that controls the first-order behavior.
-
-### Step 2: Find Eigenvalues
-
-Their real and imaginary parts determine attraction, repulsion, and rotation.
-
-### Step 3: Translate Algebra into Geometry
-
-Students should explicitly state what the eigenvalues mean in the phase plane.
-
-### Step 4: Interpret Stability
-
-The classification should always be explained in terms of nearby trajectories.
-
-### Checkpoints
-
-- Can students identify a saddle immediately from opposite-sign eigenvalues?
-- Can students explain why negative real parts imply attraction?
-- Do students know that nonhyperbolic cases are exceptional and need more tools?
-
 ## Worked Examples
 
 ### Example 1: Stable Node

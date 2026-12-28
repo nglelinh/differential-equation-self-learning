@@ -80,24 +80,6 @@ Nếu $$ F(s)=\mathcal{L}\{f(t)\} $$, thì $$ f(t)=\mathcal{L}^{-1}\{F(s)\} $$. 
 - "Mẫu số bậc hai luôn cho hàm sin." Sai: tử số quyết định kết quả là sin, cos hay tổ hợp tuyến tính của cả hai.
 - "Tìm được $$ F(s) $$ là đã giải xong bài toán." Sai: ý nghĩa vật lý chỉ đầy đủ sau khi chuyển ngược về miền thời gian.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Quan sát cấu trúc của $$ F(s) $$
-Nhận diện mẫu bậc nhất, mẫu bậc hai bất khả quy hay tích của nhiều nhân tử.
-
-### Bước 2: Phân tích thành phân thức đơn
-Tách biểu thức về tổng các phân thức chuẩn khớp với bảng.
-
-### Bước 3: Áp dụng bảng biến đổi ngược cho từng số hạng
-Thực hiện cẩn thận các hệ số tỷ lệ.
-
-### Bước 4: Kiểm tra lại bằng biến đổi xuôi nếu cần
-Đây là cách tự kiểm chứng nhanh và tin cậy.
-
-### Các checkpoint
-- Sinh viên có chọn dạng khai triển phân thức đơn hay không.
-- Sinh viên có biết đặt tử số dạng $$ As+B $$ cho nhân tử bậc hai hay không.
-- Sinh viên có diễn giải được hành vi nghiệm sau khi quay về miền thời gian hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Mẫu bậc nhất đơn giản
 Tính $$ \mathcal{L}^{-1}\left\{\frac{1}{s-3}\right\} $$. Từ công thức $$ \mathcal{L}\{e^{3t}\}=\frac{1}{s-3} $$, suy ra

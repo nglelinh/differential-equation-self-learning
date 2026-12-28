@@ -81,30 +81,6 @@ Mỗi giá trị $$ \omega^2 $$ cho một tần số góc riêng, và mỗi vect
 - "Hai vật giống hệt nhau thì luôn dao động cùng một kiểu." Sai: sự ghép nối tạo ra chế độ cùng pha và ngược pha có tần số khác nhau.
 - "Phách do một ngoại lực tuần hòan gây ra." Sai: phách là kết quả chồng chất của hai chế độ tự do có tần số gần nhau.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Lập hệ phương trình từ định luật Newton
-
-Viết chính xác lực đàn hồi tác dụng lên từng vật theo độ dãn của các lò xo.
-
-### Bước 2: Viết hệ dưới dạng ma trận
-
-Nhận diện cấu trúc $$ M\mathbf{x}''+K\mathbf{x}=0 $$.
-
-### Bước 3: Giải bài toán trị riêng tìm chế độ chuẩn
-
-Xác định các tần số góc $$ \omega $$ và vector riêng $$ \mathbf{v} $$.
-
-### Bước 4: Tổng hợp nghiệm và diễn giải vật lý
-
-Đọc ý nghĩa cùng pha, ngược pha và hiện tượng phách từ nghiệm tổng quát.
-
-### Các checkpoint
-
-- Sinh viên có viết đúng dấu các lực đàn hồi liên kết hay không.
-- Sinh viên có hiểu chế độ chuẩn là kiểu dao động của toàn hệ chứ không phải của từng vật riêng lẻ hay không.
-- Sinh viên có giải thích được hiện tượng phách bằng sự chồng chất hai tần số gần nhau hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hai vật giống nhau và hai chế độ chuẩn

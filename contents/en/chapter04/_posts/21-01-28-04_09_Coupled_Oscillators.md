@@ -93,30 +93,6 @@ leads to an eigenvalue problem for $$ K $$. The eigenvectors give mode shapes an
 - "Eigenvectors are only algebraic artifacts." Wrong. Here they correspond to observable vibration patterns.
 - "Beats are a mysterious extra phenomenon." They arise naturally from superposing nearby frequencies.
 
-## Suggested Learning Path
-
-### Step 1: Derive the Mechanical Model
-
-Students should first understand where the coupled equations come from physically.
-
-### Step 2: Identify the Normal Modes
-
-This is the key conceptual step: special motions that preserve their shape in time.
-
-### Step 3: Connect Modes to Eigenvectors
-
-Students should make the explicit translation from linear algebra language to mechanical interpretation.
-
-### Step 4: Interpret Superposition
-
-Real motions are combinations of modes, and this explains energy exchange and beats.
-
-### Checkpoints
-
-- Can students explain what a normal mode is in plain language?
-- Can students connect eigenvectors to physical shapes of motion?
-- Can students explain why superposition creates beat phenomena?
-
 ## Worked Examples
 
 ### Example 1: In-Phase Mode

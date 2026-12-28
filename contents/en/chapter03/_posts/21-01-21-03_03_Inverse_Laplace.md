@@ -89,24 +89,6 @@ In early chapter practice, when $$ F(s) $$ is a rational function, we typically:
 - "If the denominator is quadratic, it always gives sine." Wrong. Need to look at the numerator to distinguish sine, cosine, or a combination of both.
 - "Once we get an expression in $$ s $$, the problem is solved." Wrong. Dynamical meaning only appears after returning to the time domain.
 
-## Suggested Learning Sequence
-### Step 1: Look at the structure of $$ F(s) $$
-See if it's a first-order pattern, second-order, or a product of many factors.
-
-### Step 2: Partial fraction decomposition
-Decompose into a sum of terms matching the table.
-
-### Step 3: Match each term with inverse formula
-Do this slowly and accurately.
-
-### Step 4: Check by forward Laplace if needed
-This is a very good self-checking method.
-
-### Checkpoints
-- Do students choose the correct partial fraction form?
-- Do students recognize when a numerator of the form $$ As+B $$ is needed for a quadratic denominator?
-- Can students interpret the solution back in time?
-
 ## Detailed Examples
 ### Example 1: Simple First-Order Denominator
 Compute

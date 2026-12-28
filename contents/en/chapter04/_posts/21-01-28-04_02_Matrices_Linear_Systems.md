@@ -91,30 +91,6 @@ $$ \mathbf{x}(t)=\Phi(t)\mathbf{c}. $$
 - "If we can solve each component equation, we don't need matrices." Often not true, since equations are tightly coupled.
 - "Matrix $$ A $$ only affects speed, not geometry." Wrong. It is $$ A $$ that determines the vector field and phase portrait.
 
-## Suggested Learning Path
-
-### Step 1: Write System in Vector-Matrix Form
-
-Move from list of equations to a single expression.
-
-### Step 2: Read Meaning of Each Row and Column
-
-Make the matrix less abstract.
-
-### Step 3: Understand Superposition Principle for Systems
-
-Linear combinations of solutions are still solutions.
-
-### Step 4: Build Fundamental Matrix Solution
-
-This concept will return many times in the chapter.
-
-### Checkpoints
-
-- Can students correctly write the system as $$ \mathbf{x}'=A\mathbf{x} $$?
-- Do students understand why we need $$ n $$ independent solutions for an $$ n $$-dimensional system?
-- Can students interpret $$ A\mathbf{x} $$ as a state velocity vector?
-
 ## Worked Examples
 
 ### Example 1: Writing System in Matrix Form

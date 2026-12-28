@@ -101,30 +101,6 @@ No. They are determined by orthogonality and encode the true harmonic content of
 
 False. They are foundational in acoustics, signal analysis, heat conduction, vibrations, and spectral theory.
 
-## Suggested Learning Path
-
-### Step 1: Start with periodicity
-
-Students should first be convinced that periodic functions deserve special treatment because repeating structure suggests repeating basis functions.
-
-### Step 2: Introduce the sine and cosine modes
-
-These are the simplest periodic building blocks and already carry the language of frequency.
-
-### Step 3: Build the idea of superposition
-
-A complicated periodic function can be approximated by combining many simple modes.
-
-### Step 4: Prepare for coefficient formulas
-
-Once the representation is believable, the natural next question is how to determine the amplitudes of the modes.
-
-### Checkpoints
-
-- Can students explain why periodic functions suggest trigonometric building blocks?
-- Do they understand the meaning of harmonics and frequency?
-- Can they interpret a Fourier series as a mode decomposition rather than just a formula?
-
 ## Worked Examples
 
 ### Example 1: A Pure Harmonic

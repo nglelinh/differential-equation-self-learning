@@ -95,30 +95,6 @@ From the signs and discriminant $$ \tau^2-4\Delta $$, we classify the origin.
 - "A stable equilibrium means every nearby trajectory reaches it in finite time." Wrong. Stability describes long-term tendency, often asymptotic.
 - "The trace-determinant plane is a separate trick from eigenvalues." Wrong. It is simply a compact way to encode the same eigenvalue information for planar systems.
 
-## Suggested Learning Path
-
-### Step 1: Draw the Vector Field
-
-Students should connect the matrix to directional arrows in the plane before worrying about exact formulas.
-
-### Step 2: Identify Eigenvalue Type
-
-Real distinct, repeated, or complex eigenvalues already suggest the broad geometry.
-
-### Step 3: Use Trace and Determinant
-
-For planar systems, this often gives the fastest route to classification.
-
-### Step 4: Relate Algebra to Geometry
-
-Students should explicitly say what each eigenvalue pattern means in the portrait.
-
-### Checkpoints
-
-- Can students tell the difference between a node, saddle, center, and spiral?
-- Can students explain why the sign of the real part controls attraction or repulsion?
-- Can students use trace and determinant consistently for a $$ 2\times 2 $$ system?
-
 ## Worked Examples
 
 ### Example 1: Stable Node

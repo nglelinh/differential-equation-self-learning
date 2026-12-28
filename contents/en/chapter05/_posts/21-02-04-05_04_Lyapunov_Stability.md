@@ -90,30 +90,6 @@ away from the equilibrium, asymptotic stability often follows.
 - "If $$ \dot{V}=0 $$ then the method fails completely." Not always, but stronger conclusions may require additional tools.
 - "Lyapunov theory belongs only to mechanics." Wrong. It is central in control, circuits, biology, and many other fields.
 
-## Suggested Learning Path
-
-### Step 1: Choose a Candidate
-
-Students should first try energy-like expressions such as quadratic forms.
-
-### Step 2: Check Positive Definiteness
-
-The function must genuinely measure deviation from equilibrium.
-
-### Step 3: Compute $$ \dot{V} $$
-
-This is the decisive step in the method.
-
-### Step 4: State the Correct Conclusion
-
-It is essential to distinguish between stability and asymptotic stability.
-
-### Checkpoints
-
-- Can students tell the difference between $$ V>0 $$ and $$ \dot{V}<0 $$?
-- Can students compute derivatives along trajectories correctly?
-- Do students avoid making stronger conclusions than the hypotheses justify?
-
 ## Worked Examples
 
 ### Example 1: Asymptotic Stability

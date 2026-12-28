@@ -92,30 +92,6 @@ No. Electromagnetic fields also propagate through wave-type systems.
 
 No. Applications often reveal why the mathematics was worth learning in the first place.
 
-## Suggested Learning Path
-
-### Step 1: Recall the abstract wave structure
-
-Students should begin from the common PDE form rather than the application-specific details.
-
-### Step 2: Translate the variables
-
-The meaning of the unknown changes from displacement to pressure or field component.
-
-### Step 3: Compare propagation behavior
-
-Reflection, transmission, resonance, and finite speed should be recognized across fields.
-
-### Step 4: Reflect on universality
-
-Students should appreciate the transferability of the mathematical framework.
-
-### Checkpoints
-
-- Can students identify the shared mathematical structure across these applications?
-- Do they understand what changes physically when moving from acoustics to electromagnetics?
-- Can they explain why a universal PDE model is so useful?
-
 ## Worked Examples
 
 ### Example 1: Sound Wave

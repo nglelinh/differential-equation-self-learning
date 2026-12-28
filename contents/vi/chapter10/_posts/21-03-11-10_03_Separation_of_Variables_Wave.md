@@ -99,30 +99,6 @@ T''+c^2\lambda T=0. $$
 - "Chỉ cần biết vị trí ban đầu là đủ xác định nghiệm." Sai; phương trình sóng đòi hỏi cả độ lệch ban đầu lẫn vận tốc ban đầu.
 - "Các mode bậc cao chỉ là hiệu chỉnh nhỏ không quan trọng." Không đúng; chúng quyết định âm sắc và các chi tiết dao động của dây.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Giả sử nghiệm dạng tích
-
-Áp dụng bước khởi đầu quen thuộc $$ u(x,t)=X(x)T(t) $$.
-
-### Bước 2: Giải bài toán trị riêng không gian
-
-Sử dụng điều kiện biên để xác định họ hàm riêng và các trị riêng tương ứng.
-
-### Bước 3: Giải ODE theo thời gian
-
-Nhận diện nghiệm dao động điều hòa — điểm khác biệt rõ rệt nhất so với phương trình nhiệt.
-
-### Bước 4: Áp đặt hai điều kiện ban đầu
-
-Xác định hệ số khai triển từ độ lệch ban đầu $$ f $$ và vận tốc ban đầu $$ g $$.
-
-### Các điểm kiểm tra
-
-- Sinh viên có tách đúng bài toán không gian và bài toán thời gian hay không.
-- Sinh viên có giải thích được vì sao phần thời gian dao động điều hòa thay vì suy giảm theo hàm mũ hay không.
-- Sinh viên có mô tả được ý nghĩa vật lý của các mode sóng dừng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Điều kiện biên Dirichlet chuẩn

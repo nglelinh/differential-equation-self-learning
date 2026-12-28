@@ -162,31 +162,6 @@ Tuyến tính hóa **không đủ để kết luận** khi:
 - "Vì hệ là phi tuyến nên xấp xỉ tuyến tính luôn kém chính xác." Không hẳn. Gần điểm cân bằng hyperbolic, tuyến tính hóa phản ánh rất chính xác cấu trúc cục bộ.
 - "Điểm cân bằng là nơi hệ đứng yên nên không có gì đáng khảo sát." Sai. Cấu trúc quỹ đạo xung quanh điểm cân bằng chính là yếu tố quyết định tính ổn định hay mất ổn định của hệ.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm điểm cân bằng
-
-Giải đồng thời hệ phương trình
-$$ f=0,\qquad g=0. $$
-
-### Bước 2: Tính ma trận Jacobian
-
-Tính các đạo hàm riêng và thay tọa độ từng điểm cân bằng vào.
-
-### Bước 3: Phân tích trị riêng của Jacobian
-
-Xác định loại điểm cân bằng của hệ tuyến tính hóa.
-
-### Bước 4: Diễn giải cục bộ cho hệ phi tuyến
-
-Rút ra kết luận định tính gần điểm cân bằng và lưu ý phạm vi hiệu lực của kết luận đó.
-
-### Các điểm kiểm tra
-
-- Sinh viên có tìm đầy đủ và chính xác các điểm cân bằng hay không.
-- Sinh viên có tính đúng ma trận Jacobian tại từng điểm cân bằng hay không.
-- Sinh viên có phân biệt được trường hợp tuyến tính hóa đủ mạnh với trường hợp chưa thể kết luận ngay hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Một hệ phi tuyến đơn giản

@@ -97,30 +97,6 @@ $$ T=\frac{2Z_2}{Z_1+Z_2}. $$
 - "Hai môi trường khác nhau rất ít vẫn gây phản xạ mạnh." Không chính xác; cường độ phản xạ phụ thuộc vào mức chênh lệch trở kháng.
 - "Các công thức $$ R,\ T $$ chỉ là biến đổi đại số." Sai; chúng phản ánh trực tiếp cách năng lượng sóng phân bổ giữa hai phía mặt phân cách.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xét phản xạ tại biên đơn giản
-
-Bắt đầu từ hai trường hợp trực quan nhất là biên cố định và biên tự do.
-
-### Bước 2: Mở rộng sang mặt phân cách hai môi trường
-
-Quan sát sự xuất hiện đồng thời của sóng phản xạ và sóng truyền qua.
-
-### Bước 3: Đưa vào đại lượng trở kháng sóng
-
-Dùng $$ Z=\rho c $$ để cô đọng tính chất môi trường thành một tham số duy nhất.
-
-### Bước 4: Kiểm chứng bằng bảo toàn năng lượng
-
-Xác nhận tổng thông lượng năng lượng phản xạ và truyền qua bằng thông lượng sóng tới.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao biên cố định gây phản xạ đổi dấu hay không.
-- Sinh viên có nắm rõ ý nghĩa vật lý của trở kháng sóng hay không.
-- Sinh viên có thấy mối liên hệ giữa định luật bảo toàn năng lượng với $$ R $$ và $$ T $$ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Biên cố định

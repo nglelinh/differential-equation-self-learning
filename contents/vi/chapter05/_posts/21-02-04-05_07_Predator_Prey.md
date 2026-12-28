@@ -86,30 +86,6 @@ $$ \left(\frac{c}{d},\frac{a}{b}\right). $$
 - "Đây là mô hình sinh thái đầy đủ nhất." Sai. Đây là mô hình nền tảng để xây dựng trực giác, còn nhiều giả thiết lý tưởng hóa.
 - "Khi loài săn mồi tăng thì con mồi lập tức giảm trong mọi trường hợp." Cần xét dấu của $$ \dot{x} $$ theo từng miền trên mặt phẳng pha thay vì suy luận rời rạc.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm các đường nullcline
-
-Xác định nơi mỗi quần thể chuyển từ xu hướng tăng sang xu hướng giảm.
-
-### Bước 2: Tìm các điểm cân bằng
-
-Xác định cân bằng tầm thường và đặc biệt là điểm cân bằng nội.
-
-### Bước 3: Phác họa mặt phẳng pha
-
-Xác định chiều quay của trường vector và dạng các quỹ đạo kín quanh điểm cân bằng nội.
-
-### Bước 4: Diễn giải ý nghĩa sinh học
-
-Chuyển kết quả hình học thành diễn biến thực tế của hai quần thể.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được ý nghĩa sinh học của từng số hạng trong mô hình hay không.
-- Sinh viên có tìm đúng điểm cân bằng nội hay không.
-- Sinh viên có giải thích được vì sao hệ dao động mà không cần tác động tuần hòan từ bên ngoài hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Các đường nullcline

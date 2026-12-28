@@ -83,30 +83,6 @@ $$
 - "Tâm và tiêu điểm đều quay quanh gốc nên giống nhau." Sai: quanh tâm các quỹ đạo khép kín với biên độ không đổi, còn quanh tiêu điểm quỹ đạo xoắn vào hoặc xoắn ra.
 - "Chỉ cần biết dấu của định thức là phân loại được hòan toàn." Không đủ: khi $$ \Delta>0 $$, cần xét thêm dấu của $$ \tau $$ và $$ \tau^2-4\Delta $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tính trị riêng hoặc cặp $$ (\tau,\Delta) $$
-
-Đây là bước xác định nhanh kiểu cân bằng.
-
-### Bước 2: Phân loại điểm cân bằng
-
-Xác định gốc là yên ngựa, nút, tâm hay tiêu điểm.
-
-### Bước 3: Xác định phương bất biến và chiều quay
-
-Dùng vector riêng (khi trị riêng thực) hoặc kiểm tra chiều quay tại một điểm mẫu (khi trị riêng phức).
-
-### Bước 4: Kiểm chứng bằng vài vector của trường
-
-Tính $$ A\mathbf{x} $$ tại một vài điểm để chắc chắn chiều mũi tên trên hình vẽ là chính xác.
-
-### Các checkpoint
-
-- Sinh viên có phân biệt rõ nút, yên ngựa, tâm và tiêu điểm hay không.
-- Sinh viên có vận dụng chính xác tiêu chuẩn vết – định thức $$ (\tau,\Delta) $$ hay không.
-- Sinh viên có xác định được các phương bất biến trên chân dung pha hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Điểm yên ngựa

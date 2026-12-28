@@ -86,34 +86,6 @@ Công thức này hòan toàn tương tự phép chiếu một vector lên cơ s
 - "Hệ số khai triển chỉ là kết quả tính tích phân thuần túy." Sai. Mỗi hệ số $$ c_n $$ đo trực tiếp biên độ đóng góp của chế độ thứ $$ n $$ trong dữ liệu.
 - "Chỉ cần lấy vài chế độ đầu là không cần quan tâm điều kiện biên nữa." Sai. Hình dạng và ý nghĩa của các chế độ luôn gắn chặt với toán tử và điều kiện biên gốc.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại chuỗi Fourier
-
-Xem lại công thức tính hệ số Fourier như một trường hợp đặc biệt với $$ w(x)=1 $$.
-
-### Bước 2: Thay thế bằng hệ hàm riêng của bài toán
-
-Chuyển sang cơ sở $$ \{\phi_n\} $$ tương ứng với toán tử Sturm–Liouville đang xét.
-
-### Bước 3: Tính hệ số chiếu có trọng số
-
-Luyện tính đúng tử số và mẫu số có kèm hàm trọng số $$ w(x) $$.
-
-### Bước 4: Diễn giải ý nghĩa chế độ
-
-Hiểu mỗi số hạng $$ c_n\phi_n(x) $$ như một thành phần dao động hoặc đáp ứng cơ bản.
-
-### Bước 5: Vận dụng cho BVP không thuần nhất và PDE
-
-Thay khai triển vào phương trình để đưa toán tử vi phân về phép nhân đại số theo từng trị riêng.
-
-### Các điểm kiểm tra
-
-- Sinh viên có viết đúng công thức hệ số chiếu có kèm trọng số $$ w(x) $$ hay không.
-- Sinh viên có giải thích được vì sao các chế độ riêng tách rời nhau khi giải phương trình hay không.
-- Sinh viên có nhận thấy chuỗi Fourier là trường hợp riêng của khai triển theo hàm riêng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Khai triển Fourier sin cổ điển

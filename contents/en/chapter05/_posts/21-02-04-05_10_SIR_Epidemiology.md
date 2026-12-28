@@ -82,30 +82,6 @@ $$ \dot{I}=I(\beta S-\gamma). $$
 - "The SIR model is too simple to be useful." Wrong. It is extremely useful as a conceptual starting point.
 - "Current case count alone determines the future." Wrong. The susceptible pool matters just as much.
 
-## Suggested Learning Path
-
-### Step 1: Interpret the Compartments
-
-Every term should be understood in words first.
-
-### Step 2: Check Population Conservation
-
-This gives the basic structure of the system.
-
-### Step 3: Analyze the Sign of $$ \dot{I} $$
-
-This is where the outbreak threshold appears naturally.
-
-### Step 4: Connect the Mathematics to Public Health Language
-
-Students should explain what the threshold means operationally.
-
-### Checkpoints
-
-- Can students explain the terms $$ \beta SI $$ and $$ \gamma I $$ in words?
-- Do students understand why total population is conserved in the basic model?
-- Can students distinguish the outbreak threshold from the epidemic peak?
-
 ## Worked Examples
 
 ### Example 1: Conserved Population

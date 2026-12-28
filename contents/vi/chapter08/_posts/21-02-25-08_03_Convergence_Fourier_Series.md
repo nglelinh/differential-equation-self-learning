@@ -91,30 +91,6 @@ Ba kiểu hội tụ này không tương đương nhau.
 - "Hội tụ từng điểm luôn là tiêu chuẩn quan trọng nhất." Không hẳn; trong PDE và cơ học, hội tụ trong $$ L^2 $$ thường phù hợp hơn với đại lượng năng lượng.
 - "Càng lấy nhiều số hạng thì vùng gần điểm nhảy càng hết dao động." Sai; độ vượt quá cực đại không tiến về 0 mà chỉ co hẹp vào một lân cận nhỏ hơn quanh điểm nhảy.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Phân biệt các kiểu hội tụ
-
-Sinh viên cần nhận thức rằng khái niệm "hội tụ" không chỉ có một nghĩa duy nhất.
-
-### Bước 2: Tìm hiểu định lý Dirichlet
-
-Đây là kết quả định hướng cơ bản cho sự hội tụ từng điểm của chuỗi Fourier.
-
-### Bước 3: Quan sát hiện tượng Gibbs
-
-Đây là nội dung mang tính trực quan rõ nét nhất của bài học.
-
-### Bước 4: Liên hệ với hội tụ $$ L^2 $$ và năng lượng
-
-Bước này giúp sinh viên hiểu vì sao chuỗi Fourier vẫn hữu ích trong PDE ngay cả khi xuất hiện dao động cục bộ.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt được hội tụ từng điểm và hội tụ trong $$ L^2 $$ hay không.
-- Sinh viên có biết chuỗi Fourier hội tụ về giá trị nào tại điểm gián đoạn hay không.
-- Sinh viên có giải thích được hiện tượng Gibbs bằng lời hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Định lý Dirichlet cho hàm bước

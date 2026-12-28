@@ -111,30 +111,6 @@ Khi đó, các trị riêng thường được xác định từ một phương 
 - "Điều kiện Robin chỉ là trường hợp trung gian ít gặp." Sai; đây là mô hình rất phổ biến khi vật trao đổi nhiệt đối lưu với môi trường.
 - "Mode hằng trong bài toán Neumann chỉ là chi tiết kỹ thuật nhỏ." Không đúng; nó thể hiện sự bảo toàn nhiệt độ trung bình khi không có dòng nhiệt thóat qua biên.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Đọc đúng điều kiện biên
-
-Rèn phản xạ nhận diện loại bài toán trị riêng ngay từ dạng điều kiện biên.
-
-### Bước 2: Gắn với khai triển Fourier tương ứng
-
-Ghi nhớ cặp tương ứng cơ bản: Dirichlet đi với chuỗi sin, Neumann đi với chuỗi cos.
-
-### Bước 3: Hiểu ý nghĩa vật lý của các mode đặc biệt
-
-Chú ý đặc biệt đến vai trò của mode hằng trong bài toán Neumann.
-
-### Bước 4: Chuẩn bị cho bài toán không thuần nhất
-
-Nhận ra lý do cần dùng hàm phụ trợ (lifting) khi điều kiện biên không thuần nhất.
-
-### Các điểm kiểm tra
-
-- Sinh viên có dự đoán đúng họ hàm riêng ngay khi đọc điều kiện biên hay không.
-- Sinh viên có giải thích được vì sao bài toán Neumann có mode hằng hay không.
-- Sinh viên có phân biệt được ý nghĩa vật lý của ba loại điều kiện biên hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Điều kiện biên Dirichlet thuần nhất

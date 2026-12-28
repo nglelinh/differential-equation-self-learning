@@ -85,34 +85,6 @@ với $$ p(x)>0 $$, $$ w(x)>0 $$ cùng các điều kiện biên thuần nhất 
 - "Tính trực giao chỉ là kết quả tính toán tình cờ." Sai. Nó là hệ quả trực tiếp của tính tự liên hợp và điều kiện biên.
 - "Lý thuyết này quá trừu tượng, ít gắn với vật lý." Sai. Hầu hết các bài toán chế độ riêng trong cơ học, nhiệt học và cơ học lượng tử đều thuộc khung Sturm–Liouville.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhìn lại bài toán trị riêng cơ bản
-
-Xuất phát từ bài toán dây đàn để tìm hiểu cơ chế tạo nên tính thực của trị riêng và tính trực giao của hàm sin.
-
-### Bước 2: Đưa phương trình về dạng tự liên hợp
-
-Luyện cách biến đổi phương trình vi phân cấp hai về dạng chuẩn $$ -(py')'+qy=\lambda wy $$ (nhân thừa số tích phân nếu cần).
-
-### Bước 3: Nắm khái niệm tích vô hướng có trọng số
-
-Liên hệ tích phân có trọng số $$ w(x) $$ với tích vô hướng trong đại số tuyến tính.
-
-### Bước 4: Chứng minh tính trực giao bằng tích phân từng phần
-
-Thực hiện cẩn thận phép tích phân từng phần (đồng nhất thức Lagrange) và thấy vai trò của điều kiện biên trong việc triệt tiêu các số hạng biên.
-
-### Bước 5: Diễn giải các hệ quả phổ
-
-Ghi nhớ bộ tính chất chính: trị riêng thực, hàm riêng trực giao và thứ tự tăng dần của số nút.
-
-### Các điểm kiểm tra
-
-- Sinh viên có xác định đúng hàm trọng số $$ w(x) $$ của bài toán hay không.
-- Sinh viên có giải thích được sự tương đồng giữa toán tử tự liên hợp và ma trận đối xứng thực hay không.
-- Sinh viên có tự trình bày được chứng minh tính trực giao của hai hàm riêng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Bài toán sin cổ điển dưới dạng Sturm–Liouville

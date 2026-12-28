@@ -77,27 +77,6 @@ Giải hệ này theo $$ u_1',u_2' $$ sẽ dẫn trực tiếp tới công thứ
 - "Điều kiện phụ $$ u_1'y_1+u_2'y_2=0 $$ là lựa chọn tùy tiện." Sai: nó được chọn để khử đạo hàm bậc hai của $$ u_1,u_2 $$ và đưa về hệ bậc nhất dễ giải.
 - "Nếu tích phân không tính được bằng hàm sơ cấp thì phương pháp sai." Không đúng: phương pháp vẫn hòan toàn chính xác về mặt lý thuyết dù tích phân có thể phải tính bằng phương pháp số.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Giải phương trình thuần nhất
-Tìm hai nghiệm độc lập $$ y_1,y_2 $$ trước khi làm tiếp.
-
-### Bước 2: Đặt nghiệm riêng dạng biến thiên hằng số
-Viết $$ y_p=u_1y_1+u_2y_2 $$.
-
-### Bước 3: Áp đặt điều kiện phụ
-Điều kiện này giúp tránh xuất hiện đạo hàm cấp hai của $$ u_1,u_2 $$.
-
-### Bước 4: Giải hệ cho $$ u_1',u_2' $$
-Sử dụng công thức chứa định thức Wronskian.
-
-### Bước 5: Tích phân và dựng $$ y_p $$
-Lấy nguyên hàm để tìm $$ u_1,u_2 $$, sau đó cộng với $$ y_h $$ để có nghiệm tổng quát.
-
-### Các checkpoint
-- Sinh viên có nhớ $$ u_1,u_2 $$ là các hàm số chứ không phải hằng số hay không.
-- Sinh viên có lập đúng hệ hai phương trình cho $$ u_1',u_2' $$ hay không.
-- Sinh viên có giải thích được vì sao Wronskian phải khác 0 hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Vế phải không xử lý được bằng hệ số bất định
 Giải phương trình

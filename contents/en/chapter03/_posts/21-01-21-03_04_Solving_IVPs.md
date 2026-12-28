@@ -94,24 +94,6 @@ For a linear IVP, we apply Laplace to both sides, use the derivative formulas to
 - "If it can be solved by classical methods, then Laplace is redundant." Not true. Laplace can give cleaner structure, especially with difficult forcing.
 - "Laplace is always the fastest method." Also not true. For simple homogeneous problems, the characteristic equation is often faster.
 
-## Suggested Learning Sequence
-### Step 1: Write Laplace formulas for derivatives
-This is the backbone of the entire lesson.
-
-### Step 2: Solve the algebraic equation for $$ Y(s) $$
-Do this carefully to not lose signs of initial conditions.
-
-### Step 3: Get $$ Y(s) $$ into invertible form
-Usually by partial fraction decomposition.
-
-### Step 4: Return to time domain
-Check the solution and interpret dynamics.
-
-### Checkpoints
-- Do students set the correct signs for initial conditions in the Laplace of derivatives?
-- Do students solve correctly for $$ Y(s) $$?
-- Do students check the solution after taking inverse?
-
 ## Detailed Examples
 ### Example 1: First-Order Equation
 Solve

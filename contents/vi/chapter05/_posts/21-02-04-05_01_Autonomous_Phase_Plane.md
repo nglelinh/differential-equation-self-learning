@@ -138,30 +138,6 @@ $$ f(x_*,y_*)=0,\qquad g(x_*,y_*)=0. $$
 - "Nullcline là quỹ đạo của hệ." Sai. Nullcline chỉ là đường mà tại đó một thành phần vận tốc bằng 0.
 - "Hệ tự trị là hệ đơn giản." Không đúng. Hệ tự trị vẫn có thể rất phi tuyến và có cấu trúc động lực phức tạp.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xác định trường vector
-
-Quan sát hướng dịch chuyển của hệ tại từng vị trí trên mặt phẳng.
-
-### Bước 2: Tìm điểm cân bằng và nullcline
-
-Xây dựng bộ khung cơ bản cho mặt phẳng pha.
-
-### Bước 3: Chia mặt phẳng thành các miền dấu
-
-Xác định chiều tăng, giảm của từng biến trên mỗi miền.
-
-### Bước 4: Phác họa quỹ đạo
-
-Vẽ các đường cong tiếp tuyến với trường vector và cắt các đường nullcline đúng phương (đứng hoặc ngang).
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt được quỹ đạo với đường nullcline hay không.
-- Sinh viên có xác định đúng dấu của $$ \dot{x},\dot{y} $$ trên các miền hay không.
-- Sinh viên có giải thích được vì sao phép dịch thời gian không làm thay đổi quỹ đạo của hệ tự trị hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hệ tuyến tính đơn giản trên mặt phẳng pha

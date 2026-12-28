@@ -80,24 +80,6 @@ The method of undetermined coefficients finds $$ y_p $$ by guessing a form from 
 - "All forcing functions can use undetermined coefficients." Wrong. The method is only suitable for families closed under differentiation.
 - "Resonance is just a physical concept." Wrong. It appears very concretely when the trial form hits the homogeneous solution.
 
-## Suggested Learning Progression
-### Step 1: Solve the homogeneous equation
-Never skip this step, as it determines whether resonance occurs.
-
-### Step 2: Look at forcing and choose appropriate function family
-List all terms that could be generated after differentiation.
-
-### Step 3: Check for overlap with homogeneous solution
-If overlap occurs, multiply by $$ t $$ or higher power.
-
-### Step 4: Substitute to find coefficients
-This algebraic part needs to be neat and organized.
-
-### Checkpoints
-- Can the student choose a sufficient trial family?
-- Can the student detect resonance?
-- Can the student distinguish between particular and general solutions?
-
 ## Worked Examples
 ### Example 1: Polynomial Forcing
 Solve

@@ -69,30 +69,6 @@ No. The maximum principle forbids this unless the function is constant.
 
 No. They are central for uniqueness, estimates, and qualitative understanding.
 
-## Suggested Learning Path
-
-### Step 1: Start from equilibrium intuition
-
-Students should think of harmonic functions as perfectly balanced states.
-
-### Step 2: Introduce the averaging principle
-
-The mean value property should be presented visually and conceptually.
-
-### Step 3: Derive the maximum principle idea
-
-Students should see why interior spikes are impossible.
-
-### Step 4: Apply to uniqueness
-
-This is where the theory becomes operational.
-
-### Checkpoints
-
-- Can students explain the mean value property in words?
-- Do they understand why an interior maximum is incompatible with harmonic balance?
-- Can they connect these principles to uniqueness of solutions?
-
 ## Worked Examples
 
 ### Worked example: Direct Verification of the Mean Value Property and Boundary Bounds

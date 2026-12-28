@@ -94,30 +94,6 @@ No. It appears everywhere in signal processing, quantum theory, acoustics, and P
 
 Not always. The contribution of higher modes depends on the function and the context.
 
-## Suggested Learning Path
-
-### Step 1: Recall orthogonality
-
-Students should see Parseval's theorem as the infinite-dimensional analogue of adding squares of orthogonal components.
-
-### Step 2: Compare with vectors
-
-The analogy with Euclidean geometry makes the theorem more intuitive.
-
-### Step 3: Apply the identity in examples
-
-Concrete examples help students see the coefficient-energy relationship.
-
-### Step 4: Connect to PDE applications
-
-This is where the theorem begins to feel indispensable.
-
-### Checkpoints
-
-- Can students explain why Parseval resembles the Pythagorean theorem?
-- Do they understand why squared coefficients represent energy contributions?
-- Can they interpret the theorem physically for a signal or oscillating system?
-
 ## Worked Examples
 
 ### Example 1: Single Harmonic

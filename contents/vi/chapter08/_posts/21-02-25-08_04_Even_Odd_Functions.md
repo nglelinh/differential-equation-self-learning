@@ -95,26 +95,6 @@ Vì $$ \cos(nx) $$ là hàm chẵn còn $$ \sin(nx) $$ là hàm lẻ, nên:
 - "Hàm chẵn chỉ chứa cos vì hàm cos đơn giản hơn." Sai; nguyên nhân nằm ở quy tắc tích phân của hàm lẻ trên miền đối xứng.
 - "Tính chẵn lẻ chỉ là kiến thức đại số cơ bản, không liên quan đến PDE." Không đúng; nó gắn trực tiếp với cách mở rộng dữ liệu và điều kiện biên.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận dạng đối xứng từ đồ thị
-
-Sinh viên nên tập quan sát tính đối xứng trên đồ thị trước khi áp dụng công thức đại số.
-
-### Bước 2: Ôn lại quy tắc tích phân trên đoạn đối xứng
-
-Đây là cơ sở kỹ thuật để suy ra việc triệt tiêu các hệ số.
-
-### Bước 3: Kết nối với chuỗi sin và chuỗi cos
-
-Bước này tạo liên kết trực tiếp sang bài khai triển nửa khoảng tiếp theo.
-
-### Các điểm kiểm tra
-
-- Sinh viên có nhận diện nhanh một hàm là chẵn, lẻ hay không chẵn không lẻ hay không.
-- Sinh viên có giải thích được vì sao một họ hệ số bằng 0 hay không.
-- Sinh viên có hiểu việc xuất hiện chuỗi sin hay chuỗi cos phản ánh đối xứng của dữ liệu và điều kiện biên hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hàm lẻ

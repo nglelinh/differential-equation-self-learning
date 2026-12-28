@@ -86,30 +86,6 @@ Các số hạng âm ứng với dòng rời khỏi ngăn, các số hạng dư�
 - "Tổng lượng trong hệ luôn được bảo toàn." Sai: tổng lượng chỉ bảo toàn khi hệ kín, không có dòng thải ra ngoài hoặc nguồn cấp vào.
 - "Mọi mô hình ngăn đều là hệ tuyến tính." Sai: nhiều mô hình quan trọng như mô hình dịch tễ SIR là hệ phi tuyến.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Vẽ sơ đồ ngăn và các mũi tên chuyển dòng
-
-Xác định đầy đủ các khoang, chiều trao đổi và dòng vào/ra môi trường.
-
-### Bước 2: Viết phương trình cân bằng vào – ra cho từng ngăn
-
-Kiểm tra kỹ dấu và đơn vị của mọi số hạng.
-
-### Bước 3: Cộng các phương trình để kiểm tra tổng lượng
-
-Xác định hệ kín (bảo toàn) hay hệ mở (hao hụt hoặc có nguồn bơm thêm).
-
-### Bước 4: Phân tích động học và trạng thái dài hạn
-
-Khảo sát tốc độ trao đổi, tính ổn định và ý nghĩa của các tham số.
-
-### Các checkpoint
-
-- Sinh viên có đặt đúng dấu cho các dòng vào và dòng ra hay không.
-- Sinh viên có biết kiểm tra tính bảo toàn tổng lượng của hệ hay không.
-- Sinh viên có phân biệt rõ dòng trao đổi nội bộ giữa các ngăn với nguồn/thải từ bên ngoài hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Mô hình dược động học hai ngăn

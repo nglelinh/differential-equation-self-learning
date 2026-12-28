@@ -82,30 +82,6 @@ This is the generalized Fourier formula.
 - "The basis always consists of sines and cosines." Wrong. The basis depends on the operator and the boundary conditions.
 - "Formal series expansion automatically means pointwise convergence everywhere." Not necessarily; convergence depends on the function space and regularity.
 
-## Suggested Learning Path
-
-### Step 1: Revisit Fourier Series
-
-Students should see the new theory as a generalization, not a replacement.
-
-### Step 2: Use Orthogonality to Derive the Coefficients
-
-This is the essential computational step.
-
-### Step 3: Work a Simple Expansion
-
-The fixed-string sine basis is the most transparent first example.
-
-### Step 4: Connect to PDE Solutions
-
-Students should understand why expansion is the natural output of separation of variables.
-
-### Checkpoints
-
-- Can students derive the coefficient formula from orthogonality?
-- Can students explain why the basis depends on the boundary conditions?
-- Do students understand that convergence questions are subtle?
-
 ## Worked Examples
 
 ### Example 1: Fourier Sine Expansion

@@ -73,24 +73,6 @@ trong đó $$ q(t) $$ là điện tích trên tụ và $$ i(t)=q'(t) $$ là dòn
 - "Có dao động nghĩa là mạch không có điện trở." Sai: khi điện trở nhỏ ($$ R^2 < 4L/C $$), mạch vẫn dao động nhưng biên độ tắt dần.
 - "Cộng hưởng chỉ xuất hiện trong cơ học." Sai: cộng hưởng điện học là cơ sở của mạch chọn tần, bộ lọc và xử lý tín hiệu.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Áp dụng định luật Kirchhoff
-Tổng điện áp trên cuộn cảm, điện trở và tụ điện bằng sức điện động của nguồn ngoài.
-
-### Bước 2: Chọn biến trạng thái
-Thường chọn điện tích $$ q(t) $$, sau đó suy ra dòng điện qua $$ i(t)=q'(t) $$.
-
-### Bước 3: Phân tích phần thuần nhất
-Xác định chế độ tắt dần từ phương trình đặc trưng.
-
-### Bước 4: Tìm đáp ứng cưỡng bức khi có nguồn
-Phân biệt rõ thành phần quá độ và thành phần trạng thái ổn định.
-
-### Các checkpoint
-- Sinh viên có viết đúng phương trình vi phân cho $$ q(t) $$ hay không.
-- Sinh viên có lập được bảng tương ứng giữa mạch RLC và dao động cơ học hay không.
-- Sinh viên có diễn giải được hành vi dài hạn của tín hiệu trong mạch hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Mạch không nguồn
 Xét phương trình $$ q''+4q'+5q=0 $$. Phương trình đặc trưng $$ r^2+4r+5=0 $$ có nghiệm $$ r=-2\pm i $$, nên

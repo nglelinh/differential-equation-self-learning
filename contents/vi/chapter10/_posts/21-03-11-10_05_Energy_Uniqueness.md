@@ -96,30 +96,6 @@ $$ \frac{dE}{dt}=0. $$
 - "Muốn chứng minh tính duy nhất thì phải tìm được công thức nghiệm tường minh." Không cần thiết; lập luận năng lượng chứng minh tính duy nhất mà không cần viết công thức nghiệm.
 - "Nếu năng lượng bằng 0 thì chỉ suy ra vận tốc bằng 0." Sai; từ $$ E(t)=0 $$ ta suy ra cả $$ u_t\equiv 0 $$ lẫn $$ u_x\equiv 0 $$, kết hợp với điều kiện đầu và biên sẽ suy ra nghiệm bằng 0 đồng nhất.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Viết biểu thức năng lượng
-
-Nhận diện rõ thành phần động năng (gắn với $$ u_t^2 $$) và thế năng (gắn với $$ u_x^2 $$).
-
-### Bước 2: Nhân PDE với $$ u_t $$
-
-Đây là phép biến đổi chính tạo ra đạo hàm toàn phần của năng lượng.
-
-### Bước 3: Tích phân từng phần và phân tích số hạng biên
-
-Kiểm tra tác động của điều kiện biên lên sự bảo toàn năng lượng.
-
-### Bước 4: Chứng minh tính duy nhất bằng phương pháp năng lượng
-
-Áp dụng cho hiệu của hai nghiệm cùng thỏa mãn một bài toán biên–đầu.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được ý nghĩa vật lý của hai số hạng trong biểu thức năng lượng hay không.
-- Sinh viên có tính đúng đạo hàm theo thời gian $$ E'(t) $$ hay không.
-- Sinh viên có xác định được những loại điều kiện biên nào làm số hạng biên triệt tiêu hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Bảo toàn năng lượng với biên cố định

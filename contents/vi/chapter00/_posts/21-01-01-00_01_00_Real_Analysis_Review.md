@@ -74,22 +74,6 @@ Khi vẽ đồ thị của một hàm số liên tục trên đoạn $$ [a,b] $$
 - "Trên tập bị chặn thì hàm liên tục luôn đạt giá trị lớn nhất và nhỏ nhất." Sai. Tính bị chặn thôi chưa đủ; điều kiện đủ trong $$ \mathbb{R}^n $$ là tính compact (vừa đóng vừa bị chặn). Chẳng hạn, tập $$ \{1/n : n \in \mathbb{N}\} $$ bị chặn nhưng không đóng vì không chứa điểm giới hạn $$ 0 $$.
 - "Định lý IVT chỉ dùng khi $$ f(a) $$ và $$ f(b) $$ trái dấu." Sai. Ở dạng tổng quát, với mọi giá trị $$ C $$ nằm giữa $$ f(a) $$ và $$ f(b) $$, đều tồn tại $$ c \in (a,b) $$ sao cho $$ f(c) = C $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại định nghĩa $$ \varepsilon $$–$$ \delta $$
-Trước khi đi vào các định lý, sinh viên cần thành thạo định nghĩa giới hạn và tính liên tục theo ngôn ngữ $$ \varepsilon $$–$$ \delta $$. Đây là cách diễn đạt chặt chẽ ý tưởng "giá trị hàm tiến gần đến $$ L $$ khi $$ x $$ tiến gần đến $$ a $$".
-
-### Bước 2: Phát biểu và hiểu các định lý cơ bản
-Nắm vững phát biểu và ý nghĩa của định lý IVT và định lý Weierstrass, đặc biệt là vai trò của hai giả thiết "liên tục" và "tập compact"—nếu thiếu một trong hai điều kiện này, kết luận của định lý có thể không còn đúng.
-
-### Bước 3: Vận dụng vào ODE
-Liên hệ các định lý giải tích thực với bài toán tồn tại nghiệm của phương trình vi phân. Khi chứng minh một ODE có nghiệm, ta thường dùng các tính chất liên tục, bị chặn và hội tụ dãy để kiểm soát quỹ đạo nghiệm.
-
-### Các checkpoint
-- Bạn có thể phát biểu chính xác định lý IVT và định lý Weierstrass bằng lời không?
-- Bạn có nhận diện được giả thiết quan trọng của từng định lý và đưa ra phản ví dụ khi thiếu giả thiết đó không?
-- Bạn có giải thích được cách vận dụng các định lý này trong bối cảnh ODE không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Kiểm tra điều kiện IVT

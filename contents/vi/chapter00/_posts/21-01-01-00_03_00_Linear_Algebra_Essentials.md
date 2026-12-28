@@ -73,22 +73,6 @@ Xét phép biến đổi ứng với ma trận $$A = \begin{pmatrix}2 & 1 \\ 0 &
 - "Vector riêng ứng với mỗi trị riêng là duy nhất." Sai. Ngay cả với trị riêng đơn, mọi bội khác $$ 0 $$ của một vector riêng đều là vector riêng (chỉ xác định duy nhất một phương). Với trị riêng bội, không gian riêng có thể có số chiều lớn hơn 1.
 - "Mọi ma trận vuông đều chéo hóa được." Sai. Một ma trận chỉ chéo hóa được khi nó có đủ $$ n $$ vector riêng độc lập tuyến tính (chẳng hạn khi có $$ n $$ trị riêng phân biệt, hoặc khi bội hình học bằng bội đại số đối với mọi trị riêng).
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại phương trình đặc trưng
-Nắm rõ $$ \det(A - \lambda I) = 0 $$ là phương trình đại số bậc $$ n $$ có nghiệm là các trị riêng của $$ A $$. Riêng với ma trận $$ 2\times 2 $$, phương trình đặc trưng có dạng gọn: $$\lambda^2 - \operatorname{tr}(A)\lambda + \det(A) = 0$$.
-
-### Bước 2: Tìm vector riêng và hiểu không gian riêng
-Với mỗi trị riêng $$ \lambda $$, giải hệ thuần nhất $$ \left(A - \lambda I\right)v = 0 $$ để tìm không gian riêng $$ E_\lambda $$, nhận biết đây là một không gian vector con có số chiều ít nhất bằng 1.
-
-### Bước 3: Giải hệ $$ x' = Ax $$
-Dùng công thức nghiệm theo trị riêng và vector riêng để phân tích hành vi hệ: mọi trị riêng có phần thực âm $$ \Rightarrow $$ ổn định tiệm cận; tồn tại trị riêng có phần thực dương $$ \Rightarrow $$ không ổn định; các trị riêng thuần ảo (không bội) $$ \Rightarrow $$ dao động tuần hòan (ổn định trung tính).
-
-### Các checkpoint
-- Bạn có tính được trị riêng và vector riêng của một ma trận $$ 2\times 2 $$ không?
-- Bạn có phân tích được tính ổn định của hệ $$ x' = Ax $$ dựa trên phổ của $$ A $$ không?
-- Bạn có xác định được khi nào một ma trận chéo hóa được không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Trị riêng và vector riêng của ma trận $$ 2\times 2 $$

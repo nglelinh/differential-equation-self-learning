@@ -87,30 +87,6 @@ $$
 - "Có thể giải riêng từng phương trình thành phần mà không cần ma trận." Thường không thực hiện được khi các biến ghép nối chặt với nhau.
 - "Ma trận $$ A $$ chỉ quyết định tốc độ, không quyết định hình học." Sai: chính $$ A $$ sinh ra trường vector và quyết định toàn bộ chân dung pha.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Viết hệ dưới dạng ma trận – vector
-
-Gom danh sách các phương trình thành phần thành một đẳng thức duy nhất.
-
-### Bước 2: Đọc ý nghĩa của từng hàng và từng cột
-
-Liên hệ từng phần tử $$ a_{ij} $$ với tác động giữa các biến trạng thái.
-
-### Bước 3: Áp dụng nguyên lý chồng chất cho hệ
-
-Tổ hợp tuyến tính của các nghiệm vector của hệ thuần nhất vẫn là nghiệm.
-
-### Bước 4: Xây dựng ma trận nghiệm cơ bản
-
-Chuẩn bị công cụ chính dùng xuyên suốt các bài sau của chương.
-
-### Các checkpoint
-
-- Sinh viên có chuyển chính xác hệ phương trình sang dạng $$ \mathbf{x}'=A\mathbf{x} $$ hay không.
-- Sinh viên có hiểu vì sao hệ $$ n $$ chiều cần đúng $$ n $$ nghiệm độc lập tuyến tính hay không.
-- Sinh viên có diễn giải được $$ A\mathbf{x} $$ như vector vận tốc trạng thái hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Biểu diễn hệ dưới dạng ma trận

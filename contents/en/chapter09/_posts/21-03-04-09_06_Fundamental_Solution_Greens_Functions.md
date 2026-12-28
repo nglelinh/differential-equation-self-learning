@@ -91,30 +91,6 @@ Wrong. Point sources are idealized, but they generate the superposition principl
 
 No. It preserves total mass while changing the shape.
 
-## Suggested Learning Path
-
-### Step 1: Motivate the point-source problem
-
-Students should understand why a localized source is the most basic response to study.
-
-### Step 2: Present the heat kernel
-
-The Gaussian form should be emphasized visually and conceptually.
-
-### Step 3: Build general solutions by convolution
-
-This is the main structural step of the lesson.
-
-### Step 4: Interpret the properties
-
-Mass preservation, smoothing, and positivity should all be highlighted.
-
-### Checkpoints
-
-- Can students explain why the kernel is Gaussian?
-- Do they understand how convolution builds general solutions?
-- Can they identify the key qualitative features encoded by the kernel?
-
 ## Worked Examples
 
 ### Example 1: Point Source

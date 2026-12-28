@@ -78,30 +78,6 @@ $$ \langle f,g\rangle_w=\int_a^b f(x)g(x)w(x)\,dx. $$
 - "The weight function is a technical nuisance." Wrong. It determines the correct inner product.
 - "Real eigenvalues are obvious." Not without the self-adjoint framework.
 
-## Suggested Learning Path
-
-### Step 1: Learn the Standard Form
-
-Students should recognize when a problem has Sturm-Liouville structure.
-
-### Step 2: Use Integration by Parts
-
-This is the algebraic heart of the self-adjoint property.
-
-### Step 3: Prove Orthogonality
-
-The classical proof is short and highly instructive.
-
-### Step 4: Interpret the Weight
-
-The weight is part of the geometry of function space.
-
-### Checkpoints
-
-- Can students identify the coefficient functions $$ p,q,w $$?
-- Can students explain the meaning of weighted orthogonality?
-- Do students know why the self-adjoint form is the source of the spectral properties?
-
 ## Worked Examples
 
 ### Example 1: The Standard String Problem

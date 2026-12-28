@@ -85,30 +85,6 @@ No. The more complicated the formula, the more valuable a robust qualitative the
 
 It also has corresponding implications for minima, comparisons, and uniqueness.
 
-## Suggested Learning Path
-
-### Step 1: Start with physical intuition
-
-Students should first see why diffusion should reduce sharp extremes.
-
-### Step 2: State the principle qualitatively
-
-The theorem should feel believable before becoming formal.
-
-### Step 3: Apply it to uniqueness
-
-This is one of the cleanest and most useful consequences.
-
-### Step 4: Use it for comparison arguments
-
-This broadens its practical role beyond one theorem.
-
-### Checkpoints
-
-- Can students explain why diffusion should not create new interior maxima?
-- Do they understand how a maximum principle implies uniqueness?
-- Can they describe why comparison theorems are natural in this context?
-
 ## Worked Examples
 
 ### Example 1: Constant Boundary Data

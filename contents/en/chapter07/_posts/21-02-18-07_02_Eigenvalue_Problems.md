@@ -85,30 +85,6 @@ satisfying both the differential equation and the boundary conditions.
 - "Differential eigenvalues are unrelated to matrix eigenvalues." Wrong. It is the same organizing idea in an infinite-dimensional setting.
 - "The parameter is just another constant to plug in." Wrong. In this lesson the parameter is the unknown to be selected.
 
-## Suggested Learning Path
-
-### Step 1: Recall Matrix Eigenvalues
-
-This analogy makes the new setting far less mysterious.
-
-### Step 2: Study a Model BVP with a Parameter
-
-The fixed-string problem is the standard first example.
-
-### Step 3: Separate Cases
-
-Students should examine the cases $$ \lambda<0 $$, $$ \lambda=0 $$, and $$ \lambda>0 $$.
-
-### Step 4: Interpret the Result Physically
-
-The main point is not only the formula for $$ \lambda_n $$, but the meaning of the corresponding modes.
-
-### Checkpoints
-
-- Can students explain why the trivial solution is excluded?
-- Can students derive the sequence of eigenvalues in the model problem?
-- Do students see the connection between eigenfunctions and natural vibration modes?
-
 ## Worked Examples
 
 ### Example 1: Fixed String

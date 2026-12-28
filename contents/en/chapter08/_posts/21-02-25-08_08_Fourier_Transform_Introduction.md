@@ -93,30 +93,6 @@ False. The transform is precisely what extends spectral analysis to nonperiodic 
 
 No. The transform has deep algebraic and analytic structure.
 
-## Suggested Learning Path
-
-### Step 1: Recall the complex Fourier series
-
-Students should see the transform as a generalization rather than a separate invention.
-
-### Step 2: Let the period grow
-
-The idea of discrete frequencies becoming continuous should be emphasized conceptually.
-
-### Step 3: Introduce the transform formula
-
-This should feel like a continuum version of Fourier coefficients.
-
-### Step 4: Connect to PDEs
-
-Whole-line heat and wave equations are the key motivation.
-
-### Checkpoints
-
-- Can students explain why infinite domains lead to continuous frequency variables?
-- Do they understand the transform as a generalization of Fourier coefficients?
-- Can they describe one reason the transform is useful in PDE analysis?
-
 ## Worked Examples
 
 ### Example 1: Gaussian Function

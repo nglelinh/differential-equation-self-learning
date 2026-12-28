@@ -92,30 +92,6 @@ No. One redistributes phase coherence; the other removes energy.
 
 No. The classical undamped wave equation is neither dissipative nor dispersive in the simplest one-dimensional form.
 
-## Suggested Learning Path
-
-### Step 1: Recall ideal wave propagation
-
-Students should start from a shape-preserving traveling-wave baseline.
-
-### Step 2: Introduce wave packets
-
-This provides the natural setting for understanding both phenomena.
-
-### Step 3: Separate the two mechanisms conceptually
-
-Students should explicitly compare phase-speed variation and amplitude decay.
-
-### Step 4: Connect to applications
-
-Physical examples make the distinction memorable.
-
-### Checkpoints
-
-- Can students explain dispersion without talking about energy loss?
-- Can they explain dissipation without confusing it with phase spreading?
-- Do they understand why idealized wave models may omit both effects?
-
 ## Worked Examples
 
 ### Example 1: Dispersive Packet

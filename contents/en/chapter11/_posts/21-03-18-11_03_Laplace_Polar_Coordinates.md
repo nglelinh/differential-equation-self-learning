@@ -73,30 +73,6 @@ No. They also support angularly varying solutions through harmonic angular modes
 
 Not really. In circular domains, it is often the natural and simpler version.
 
-## Suggested Learning Path
-
-### Step 1: Motivate the coordinate change geometrically
-
-Students should see why circular domains suggest polar coordinates.
-
-### Step 2: Write the polar Laplacian
-
-This is the key structural formula of the lesson.
-
-### Step 3: Separate radial and angular dependence
-
-The angular equation reveals harmonic periodicity, while the radial equation reveals growth or decay structure.
-
-### Step 4: Interpret circular-domain solutions
-
-Students should connect the formulas back to disks and annuli.
-
-### Checkpoints
-
-- Can students explain why polar coordinates are natural in circular domains?
-- Do they understand the role of the angular mode number?
-- Can they distinguish radial and angular contributions to the solution?
-
 ## Worked Examples
 
 ### Worked example: Solving the Disk Dirichlet Problem and Verifying Directly

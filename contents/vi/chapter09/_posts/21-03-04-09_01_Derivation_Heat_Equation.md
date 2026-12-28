@@ -100,34 +100,6 @@ $$
 - "Đạo hàm bậc hai chỉ xuất hiện như một bước biến đổi giải tích." Sai; nó đo độ chênh lệch giữa giá trị tại một điểm và giá trị trung bình xung quanh.
 - "Khi có nguồn nhiệt thì chỉ cần cộng thêm một hằng số vào phương trình." Không đúng; nguồn nhiệt tổng quát có thể phụ thuộc cả vào vị trí lẫn thời gian.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xác định đại lượng cần mô hình hóa
-
-Nhiệt độ được biểu diễn như một trường hàm theo không gian và thời gian.
-
-### Bước 2: Biểu diễn dòng nhiệt theo gradient
-
-Đây là bước đưa định luật thực nghiệm Fourier vào mô hình.
-
-### Bước 3: Lập phương trình cân bằng năng lượng trên một đoạn nhỏ
-
-Cần nắm chắc dạng tích phân này trước khi chuyển sang phương trình vi phân.
-
-### Bước 4: Chuyển từ mô tả tích phân sang mô tả vi phân
-
-Lấy giới hạn khi độ dài đoạn tiến về 0 để thu được PDE.
-
-### Bước 5: Diễn giải bản chất khuếch tán
-
-Sinh viên cần giải thích được bằng lời vì sao nghiệm của phương trình nhiệt có xu hướng làm mượt dữ liệu.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được ý nghĩa vật lý của dấu trừ trong định luật Fourier hay không.
-- Sinh viên có hiểu vì sao cân bằng năng lượng dẫn đến đạo hàm theo thời gian hay không.
-- Sinh viên có diễn giải được $$ u_{xx} $$ như độ lệch so với mức trung bình lân cận hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Thanh một chiều không có nguồn nhiệt

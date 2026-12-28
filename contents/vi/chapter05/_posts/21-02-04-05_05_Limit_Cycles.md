@@ -78,30 +78,6 @@ Một **chu trình giới hạn** (limit cycle) là một quỹ đạo tuần h�
 - "Nếu hệ có dao động thì chắc chắn tồn tại chu trình giới hạn." Không đúng. Hệ có thể chỉ có tâm hoặc dao động tắt dần quá độ.
 - "Định lý Poincaré–Bendixson chứng minh hỗn loạn trong mặt phẳng." Ngược lại, định lý này cho thấy hệ tự trị hai chiều không thể xuất hiện hỗn loạn như hệ từ ba chiều trở lên.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Phân biệt quỹ đạo đóng với chu trình giới hạn
-
-Làm rõ vai trò quyết định của tính cô lập.
-
-### Bước 2: Quan sát hành vi của quỹ đạo lân cận
-
-Xác định chu trình giới hạn thuộc loại hút (ổn định), đẩy (không ổn định) hay bán ổn định.
-
-### Bước 3: Hiểu vai trò của định lý Poincaré–Bendixson
-
-Nắm vững giả thiết (tính bị chặn, không chứa điểm cân bằng) và ý nghĩa của kết luận.
-
-### Bước 4: Liên hệ với mô hình thực tế
-
-Nhận diện chu trình giới hạn như cơ chế của các dao động tự duy trì.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt được tâm tuyến tính với chu trình giới hạn hay không.
-- Sinh viên có diễn giải được khái niệm "cô lập" bằng lời hay không.
-- Sinh viên có hiểu vì sao điều kiện "bị chặn" lại thiết yếu trong định lý Poincaré–Bendixson hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tâm không phải chu trình giới hạn

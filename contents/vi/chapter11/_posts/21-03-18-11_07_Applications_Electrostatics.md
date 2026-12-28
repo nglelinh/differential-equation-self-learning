@@ -84,30 +84,6 @@ $$
 - "Điều kiện biên của vật dẫn chỉ là dữ kiện kỹ thuật phụ." Không đúng; chúng phản ánh trực tiếp cấu hình vật lý và quyết định trường điện trong miền.
 - "Năng lượng điện trường chỉ là khái niệm phụ trợ." Sai; biểu thức năng lượng kết nối trực tiếp với các nguyên lý biến phân và giải tích PDE.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xem điện thế là đại lượng trung tâm
-
-Từ phân bố điện thế có thể suy ra ngay điện trường.
-
-### Bước 2: Phân biệt vùng có điện tích và vùng không có điện tích
-
-Đây là ranh giới phân tách giữa phương trình Laplace và phương trình Poisson.
-
-### Bước 3: Hiểu vai trò của vật dẫn và điều kiện biên
-
-Nhận diện cách bề mặt vật dẫn áp đặt điều kiện biên vật lý lên bài toán.
-
-### Bước 4: Liên hệ với năng lượng điện trường và hàm Green
-
-Hòan thiện bức tranh liên kết giữa vật lý và công cụ giải tích.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao vùng không có điện tích dẫn đến phương trình Laplace hay không.
-- Sinh viên có biết cách suy ra điện trường từ điện thế hay không.
-- Sinh viên có hiểu điều kiện biên của vật dẫn chi phối cấu trúc trường như thế nào hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Điện tích điểm

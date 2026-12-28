@@ -89,30 +89,6 @@ và phần phụ thuộc bán kính sau tách biến dẫn đến phương trìn
 - "Hàm Bessel và hàm điều hòa cầu là các công cụ áp đặt từ bên ngoài." Sai; chúng xuất hiện tất yếu từ toán tử Laplace trên miền tròn và miền cầu.
 - "Mode nhiều chiều luôn là tích đơn giản của các mode một chiều." Chỉ đúng với một số miền đặc biệt như hình chữ nhật hoặc hình hộp chữ nhật.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Viết phương trình sóng nhiều chiều
-
-Nhận diện vai trò trung tâm của toán tử Laplace $$ \Delta u $$.
-
-### Bước 2: Lựa chọn hệ tọa độ phù hợp với hình học miền
-
-Hình chữ nhật dùng tọa độ Descartes, đĩa tròn dùng tọa độ cực, hình cầu dùng tọa độ cầu.
-
-### Bước 3: Tách biến và giải bài toán trị riêng
-
-Quan sát cách các hàm đặc biệt (Bessel, hàm điều hòa cầu) xuất hiện tự nhiên.
-
-### Bước 4: Diễn giải mode như các hoa văn dao động
-
-Gắn công thức giải tích với hình ảnh đường nút và bụng sóng trên miền.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao hình học miền tác động trực tiếp đến hệ mode riêng hay không.
-- Sinh viên có nêu được lý do miền tròn dẫn đến hàm Bessel hay không.
-- Sinh viên có hình dung được các mode hai chiều như hoa văn nút–bụng trên bề mặt hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Màng hình chữ nhật hai chiều

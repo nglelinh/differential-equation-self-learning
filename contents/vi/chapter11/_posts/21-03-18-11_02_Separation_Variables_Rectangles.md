@@ -92,34 +92,6 @@ $$
 - "Dữ liệu biên chỉ dùng ở bước cuối để tìm hằng số." Không đúng; toàn bộ cấu trúc nghiệm được xây dựng từ dữ liệu biên.
 - "Mode bậc cao luôn ảnh hưởng ngang bằng mode bậc thấp ở sâu trong miền." Không đúng; các mode bậc cao suy giảm nhanh hơn khi đi vào bên trong miền.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Viết đầy đủ bài toán biên
-
-Xác định rõ cạnh nào có giá trị bằng 0 và cạnh nào mang dữ liệu biên khác 0.
-
-### Bước 2: Giả sử nghiệm dạng tích
-
-Đặt $$ u(x,y)=X(x)Y(y) $$ để tách PDE thành hai phương trình vi phân thường.
-
-### Bước 3: Giải bài toán trị riêng cho $$ X $$
-
-Bước này dẫn đến họ các mode sin.
-
-### Bước 4: Giải phương trình cho $$ Y $$
-
-Chọn tổ hợp hàm hyperbolic phù hợp với điều kiện biên trên các cạnh nằm ngang.
-
-### Bước 5: Khớp dữ liệu biên bằng chuỗi Fourier sin
-
-Vận dụng khai triển chuỗi Fourier để xác định các hệ số nghiệm.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao phần $$ X $$ dẫn đến bài toán trị riêng Dirichlet hay không.
-- Sinh viên có hiểu vì sao các hàm $$ \sinh $$ và $$ \cosh $$ xuất hiện ở phần $$ Y $$ hay không.
-- Sinh viên có thấy cách dữ liệu trên một cạnh biên được chuyển thành các hệ số Fourier hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Ba cạnh bằng 0, cạnh trên bằng $$ f(x) $$

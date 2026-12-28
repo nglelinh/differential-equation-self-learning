@@ -89,30 +89,6 @@ $$
 - "Boundary conditions only adjust constants." Wrong. They determine the allowable mode family.
 - "The time dependence is the hard part." In the separated problem, the spatial boundary-value problem is the decisive structural step.
 
-## Suggested Learning Path
-
-### Step 1: Derive the Spatial BVP
-
-Students should see exactly how the wave equation leads to the eigenvalue problem.
-
-### Step 2: Solve for Standing Modes
-
-The sine family is the central result.
-
-### Step 3: Connect Modes to Frequencies
-
-Students should translate eigenvalues into physical oscillation frequencies.
-
-### Step 4: Expand General Initial Data
-
-This is where the full chapter machinery comes together.
-
-### Checkpoints
-
-- Can students derive the fixed-end eigenfunctions?
-- Do they understand why the frequencies are discrete?
-- Can they explain what mode superposition means physically?
-
 ## Worked Examples
 
 ### Example 1: First Three Modes

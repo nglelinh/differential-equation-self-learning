@@ -82,30 +82,6 @@ for a supercritical pitchfork.
 - "All changes in equilibrium structure are basically the same." Wrong. Saddle-node, transcritical, pitchfork, and Hopf reflect different mechanisms.
 - "Bifurcation theory is only for one-dimensional models." Wrong. Hopf bifurcation and many richer effects occur in higher dimensions.
 
-## Suggested Learning Path
-
-### Step 1: Solve for Equilibria as Functions of the Parameter
-
-Students should track how branches appear and disappear.
-
-### Step 2: Determine Stability of Each Branch
-
-The meaning of the picture lies in the change of stability.
-
-### Step 3: Draw the Bifurcation Diagram
-
-This globalizes the information in one clear picture.
-
-### Step 4: Interpret the Threshold
-
-Every bifurcation should be translated into the language of the application.
-
-### Checkpoints
-
-- Can students distinguish branch creation from exchange of stability?
-- Can students explain why symmetry matters in a pitchfork?
-- Do students understand that Hopf bifurcation differs from the one-dimensional equilibrium bifurcations?
-
 ## Worked Examples
 
 ### Example 1: Saddle-Node

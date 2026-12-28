@@ -74,24 +74,6 @@ Công thức này đặc biệt hữu ích khi cần biến đổi ngược mộ
 - "Có tích chập rồi thì không cần biến đổi Laplace." Không đúng: hai công cụ bổ trợ chặt chẽ cho nhau.
 - "Dùng tích chập luôn tính nhanh hơn phân thức đơn." Không hẳn: đôi khi tích chập mạnh hơn ở khía cạnh biểu diễn tổng quát và diễn giải khái niệm.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Nắm trực giác tích lũy theo quá khứ
-Hiểu ý nghĩa của từng yếu tố trước khi đi vào công thức tích phân.
-
-### Bước 2: Viết đúng công thức tích chập
-Chú ý cận tích phân từ $$ 0 $$ đến $$ t $$ và đối số trễ $$ t-\tau $$.
-
-### Bước 3: Kết nối với biến đổi Laplace
-Phép tích chập trong miền thời gian tương ứng với phép nhân thông thường trong miền $$ s $$.
-
-### Bước 4: Vận dụng giải bài toán cụ thể
-Áp dụng cho cả bài toán biến đổi ngược và bài toán tìm đầu ra từ đáp ứng xung.
-
-### Các checkpoint
-- Sinh viên có giải thích được bằng lời ý nghĩa của thừa số $$ g(t-\tau) $$ hay không.
-- Sinh viên có đặt đúng cận tích phân từ $$ 0 $$ đến $$ t $$ hay không.
-- Sinh viên có hiểu vì sao tích chập mô tả tự nhiên hệ thống có bộ nhớ hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Tính tích chập trực tiếp
 Cho $$ f(t)=1 $$ và $$ g(t)=t $$. Theo định nghĩa:

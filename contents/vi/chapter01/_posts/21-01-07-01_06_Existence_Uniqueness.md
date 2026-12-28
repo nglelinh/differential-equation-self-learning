@@ -97,25 +97,6 @@ Về mặt ứng dụng, tính duy nhất bảo đảm tính quyết định c�
 - "Tìm được một công thức nghiệm nghĩa là nghiệm đó duy nhất." Sai. Có thể tồn tại nhiều nghiệm khác nhau cùng thỏa một điều kiện đầu.
 - "Tính duy nhất chỉ là vấn đề lý thuyết thuần túy." Sai. Nó quyết định trực tiếp tính nhất quán và khả năng dự báo của mô hình.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhắc lại bài toán giá trị đầu
-Nắm rõ mục tiêu là khảo sát các đường cong nghiệm đi qua một điểm cho trước $$ (t_0,y_0) $$.
-
-### Bước 2: Tách bạch câu hỏi tồn tại và câu hỏi duy nhất
-Phân biệt rõ giả thiết nào đảm bảo có nghiệm và giả thiết nào đảm bảo nghiệm là duy nhất.
-
-### Bước 3: Hiểu ý nghĩa của điều kiện Lipschitz
-Xem điều kiện Lipschitz như giới hạn độ nhạy của vế phải $$ f(t,y) $$ theo biến trạng thái $$ y $$ (chẳng hạn $$ \partial f/\partial y $$ liên tục và bị chặn là điều kiện đủ dễ kiểm tra).
-
-### Bước 4: Phân tích các phản ví dụ kinh điển
-Khảo sát các bài toán không tồn tại, không duy nhất hoặc chỉ tồn tại cục bộ để hiểu giới hạn chính xác của định lý.
-
-### Các checkpoint
-- Bạn có phân biệt được tính liên tục với điều kiện Lipschitz không?
-- Bạn có giải thích được vì sao hai đường cong nghiệm không thể cắt nhau khi tính duy nhất được thỏa mãn không?
-- Bạn có phân biệt được nghiệm tồn tại cục bộ với nghiệm tồn tại toàn cục không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Bài toán có nghiệm duy nhất

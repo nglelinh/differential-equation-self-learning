@@ -80,30 +80,6 @@ Boundary equilibria correspond to one species surviving alone, while an interior
 - "Competition always leads to extinction of one species." Not necessarily. Stable coexistence is possible.
 - "The model is only biological." Wrong. It also serves as a useful analogy for competing technologies or firms.
 
-## Suggested Learning Path
-
-### Step 1: Recall Logistic Growth
-
-Students should see the model as logistic growth plus interaction.
-
-### Step 2: Draw the Nullclines
-
-The geometry of the lines is central.
-
-### Step 3: Locate Equilibria
-
-Boundary and interior equilibria should be interpreted carefully.
-
-### Step 4: Read the Long-Term Outcome
-
-Use the phase portrait to predict exclusion or coexistence.
-
-### Checkpoints
-
-- Can students distinguish self-limitation from cross-competition?
-- Can students identify when the interior equilibrium lies in the positive quadrant?
-- Do students see that geometry of nullclines often predicts the long-term outcome?
-
 ## Worked Examples
 
 ### Example 1: Nullclines

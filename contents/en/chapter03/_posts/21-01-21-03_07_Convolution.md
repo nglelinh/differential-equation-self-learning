@@ -76,24 +76,6 @@ This is an very useful tool when taking the inverse Laplace directly is difficul
 - "If we have convolution, we don't need Laplace." Not true. The two tools complement each other very powerfully.
 - "Convolution always makes the problem easier." Not necessarily. Sometimes it's a better conceptual understanding than a shorter calculation.
 
-## Suggested Learning Sequence
-### Step 1: Understand in words the meaning of accumulation over the past
-This is the soul of the lesson.
-
-### Step 2: Write the convolution formula
-Recognize the triangular domain $$ 0\le \tau\le t $$.
-
-### Step 3: Connect with Laplace
-Convolution in time becomes multiplication in the $$ s $$ domain.
-
-### Step 4: Use to solve concrete problems
-Especially when impulse response is known.
-
-### Checkpoints
-- Can students interpret $$ g(t-\tau) $$ in words?
-- Do students remember the integration limits from 0 to $$ t $$?
-- Do students understand why convolution naturally fits systems with memory?
-
 ## Detailed Examples
 ### Example 1: Computing Convolution Directly
 Let

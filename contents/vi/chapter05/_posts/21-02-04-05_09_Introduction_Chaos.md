@@ -84,30 +84,6 @@ $$ \dot{z}=xy-bz. $$
 - "Không dự báo được dài hạn chứng tỏ mô hình bị sai." Không nhất thiết. Mô hình có thể hòan toàn đúng nhưng quá nhạy với sai số đo ở điều kiện đầu.
 - "Mọi hệ phi tuyến đều hỗn loạn." Sai. Hỗn loạn chỉ xuất hiện trong những điều kiện nhất định, không phải tính chất mặc định của mọi hệ phi tuyến.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Phân biệt tính tất định và khả năng dự báo
-
-Làm rõ vì sao hai khái niệm này không thuần nhất với nhau.
-
-### Bước 2: Hiểu sự phụ thuộc nhạy vào điều kiện đầu
-
-Tiếp cận thông qua ví dụ khuếch đại sai số và trực giác về số mũ Lyapunov.
-
-### Bước 3: Khảo sát hệ Lorenz như mô hình tiêu biểu
-
-Tập trung vào cấu trúc động học tổng quát thay vì giải tường minh.
-
-### Bước 4: Liên hệ với giới hạn dự báo trong thực tế
-
-Gắn kết khái niệm với khí tượng học và các hệ kỹ thuật, tự nhiên.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt rõ hỗn loạn tất định với quá trình ngẫu nhiên hay không.
-- Sinh viên có giải thích được vai trò của sai số điều kiện đầu hay không.
-- Sinh viên có hiểu vì sao hệ liên tục cần tối thiểu ba chiều mới có thể xuất hiện hỗn loạn hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Sai số tăng theo hàm mũ

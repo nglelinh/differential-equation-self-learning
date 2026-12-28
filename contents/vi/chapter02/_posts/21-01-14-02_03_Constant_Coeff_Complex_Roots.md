@@ -82,24 +82,6 @@ $$
 - "Có sin và cos thì hệ chắc chắn ổn định." Sai: tính ổn định còn phụ thuộc vào dấu của phần thực $$ \alpha $$.
 - "Mọi dao động đều có biên độ không đổi." Sai: dao động tắt dần và dao động tăng biên xuất hiện khi $$ \alpha\neq 0 $$.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Giải phương trình đặc trưng
-Kiểm tra biệt thức âm để nhận diện trường hợp nghiệm phức.
-
-### Bước 2: Viết nghiệm ở dạng hàm mũ phức
-Đây là bước trung gian trước khi chuyển về hàm thực.
-
-### Bước 3: Áp dụng công thức Euler để chuyển về nghiệm thực
-Bước này nối liền biến đổi đại số với biểu diễn lượng giác.
-
-### Bước 4: Đọc ý nghĩa phần thực và phần ảo
-Phần thực quyết định sự thay đổi biên độ, còn phần ảo quyết định tần số dao động.
-
-### Các checkpoint
-- Sinh viên có chuyển đúng từ $$ e^{(\alpha+i\beta)t} $$ sang dạng sin và cos hay không.
-- Sinh viên có giải thích được vai trò của $$ \alpha $$ và $$ \beta $$ hay không.
-- Sinh viên có phân biệt được dao động điều hòa với dao động tắt dần hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Dao động điều hòa thuần
 Giải phương trình $$ y''+4y=0 $$. Phương trình đặc trưng là $$ r^2+4=0 $$, suy ra $$ r=\pm 2i $$. Do đó

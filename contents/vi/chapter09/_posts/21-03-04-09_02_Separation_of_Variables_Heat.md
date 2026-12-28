@@ -93,34 +93,6 @@ $$ T'+\alpha^2\lambda T=0. $$
 - "Tách biến chỉ là một mẹo đại số." Không đúng; nó bộc lộ trực tiếp cấu trúc phổ của toán tử vi phân theo không gian.
 - "Phần thời gian và phần không gian hòan toàn độc lập." Không chính xác; hai phần liên kết chặt chẽ với nhau thông qua cùng một trị riêng $$ \lambda $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Viết đầy đủ bài toán biên–đầu
-
-Nhìn nhận PDE, điều kiện biên và điều kiện đầu như một hệ thống thống nhất.
-
-### Bước 2: Giả sử nghiệm có dạng tích
-
-Đây là bước khởi đầu của phương pháp tách biến.
-
-### Bước 3: Tách thành hai ODE theo không gian và thời gian
-
-Sinh viên cần giải thích rõ vì sao xuất hiện hằng số tách biến.
-
-### Bước 4: Giải bài toán trị riêng không gian
-
-Đây là nơi kiến thức về chuỗi Fourier và lý thuyết Sturm-Liouville được vận dụng trực tiếp.
-
-### Bước 5: Chồng chất các mode và áp đặt điều kiện đầu
-
-Điều kiện ban đầu xác định hệ số khai triển của từng mode.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao hai vế sau khi chia phải bằng một hằng số hay không.
-- Sinh viên có thiết lập và giải đúng bài toán trị riêng không gian hay không.
-- Sinh viên có hiểu vì sao nghiệm tổng quát là chuỗi tổng các mode chứ không phải một mode đơn lẻ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Bài toán Dirichlet chuẩn

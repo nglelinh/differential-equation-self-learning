@@ -98,28 +98,6 @@ Thay vì ghi nhớ phương pháp thế như một danh sách mẹo rời rạc,
 - "Chỉ cần thay biến $$ y $$ bằng biến mới là xong." Sai. Phải biến đổi cả đạo hàm $$ \frac{dy}{dt} $$ theo đúng quy tắc dây chuyền.
 - "Phương trình Bernoulli là phương trình tuyến tính." Sai. Phương trình Bernoulli phi tuyến (khi $$ n\neq 0,1 $$); nó chỉ trở thành tuyến tính sau khi đổi biến $$ v=y^{1-n} $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm dấu hiệu cấu trúc
-Quan sát xem phương trình có dạng thuần nhất, dạng Bernoulli hay chứa một tổ hợp biểu thức lặp lại.
-
-### Bước 2: Chọn biến phụ có cơ sở
-Xác định biến mới giúp loại bỏ thành phần gây khó (tỷ số, lũy thừa hoặc tổ hợp lồng nhau).
-
-### Bước 3: Biến đổi đạo hàm cẩn thận
-Áp dụng chính xác quy tắc dây chuyền khi thay $$ \frac{dy}{dt} $$ theo biến mới—đây là bước dễ sai nhất.
-
-### Bước 4: Giải phương trình mới
-Sử dụng kỹ thuật tách biến hoặc nhân tử tích phân cho phương trình đã rút gọn.
-
-### Bước 5: Trả về biến gốc
-Thay ngược lại để biểu diễn nghiệm theo $$ y $$ và $$ t $$, đồng thời kiểm tra các nghiệm bị mất khi chia (như $$ y=0 $$ trong phương trình Bernoulli với $$ n>0 $$) và miền xác định.
-
-### Các checkpoint
-- Bạn có nhận diện nhanh được dạng thuần nhất $$ F(y/t) $$ và dạng Bernoulli không?
-- Bạn có biến đổi chính xác đạo hàm $$ y'=v+tv' $$ và $$ v'=(1-n)y^{-n}y' $$ không?
-- Bạn có nhớ quay lại biến gốc và kiểm tra các nghiệm đặc biệt sau khi giải không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phương trình thuần nhất cấp một

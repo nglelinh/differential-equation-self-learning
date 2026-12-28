@@ -104,28 +104,6 @@ Về bản chất, ta đang kiểm tra xem trường vector $$ \left(M,N\right) 
 - "Tích phân $$ M $$ theo $$ t $$ xong là tìm được $$ F(t,y) $$." Sai. Khi tích phân theo $$ t $$ (coi $$ y $$ như hằng số), phần hằng số tích phân thực chất có thể là một hàm $$ \phi(y) $$, cần xác định tiếp bằng điều kiện $$ F_y=N $$.
 - "Nghiệm ở dạng ẩn $$ F(t,y)=C $$ là chưa giải xong." Sai. Với phương trình toàn phần, nghiệm ẩn theo đường đồng mức chính là dạng chuẩn và tự nhiên nhất.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Đưa về dạng vi phân
-Viết phương trình đúng dạng chuẩn $$ M(t,y)dt+N(t,y)dy=0 $$ (chú ý dấu của $$ M $$ và $$ N $$).
-
-### Bước 2: Kiểm tra điều kiện toàn phần
-Tính $$ M_y $$ và $$ N_t $$ rồi so sánh hai biểu thức.
-
-### Bước 3: Dựng hàm thế $$ F $$
-Tích phân $$ M $$ theo $$ t $$ (thêm hàm phụ $$ \phi(y) $$), hoặc tích phân $$ N $$ theo $$ y $$ (thêm hàm phụ $$ \psi(t) $$).
-
-### Bước 4: Khớp đạo hàm riêng còn lại
-Lấy đạo hàm theo biến còn lại rồi đối chiếu với hệ số tương ứng để xác định hàm phụ.
-
-### Bước 5: Viết họ nghiệm đường đồng mức
-Kết luận nghiệm tổng quát $$ F(t,y)=C $$ và áp dụng điều kiện đầu (nếu có) để tìm $$ C $$.
-
-### Các checkpoint
-- Bạn có giải thích được vì sao "hằng số tích phân" theo $$ t $$ lại có thể là một hàm theo $$ y $$ không?
-- Bạn có phân biệt được "dạng vi phân" với "tính toàn phần" không?
-- Bạn có nhận thức đúng rằng nghiệm ẩn $$ F(t,y)=C $$ là lời giải hòan chỉnh của bài toán không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phương trình toàn phần cơ bản

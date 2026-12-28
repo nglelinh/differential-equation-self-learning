@@ -103,30 +103,6 @@ $$
 - "State is just the value of the main variable." Wrong. State comprises all information needed to predict the future, often multiple variables simultaneously.
 - "Only nonlinear systems are interesting." Wrong. Even linear systems give us very rich geometry and dynamics.
 
-## Suggested Learning Path
-
-### Step 1: Identify State Variables
-
-Ask what quantities need to be known to predict the system's future.
-
-### Step 2: Write State in Vector Form
-
-Help students become comfortable with this concise yet meaningful notation.
-
-### Step 3: From Higher-Order Equations to First-Order Systems
-
-This is the most important technical bridge at the start of the chapter.
-
-### Step 4: Shift from Time Graphs to State Trajectories
-
-This is the most important conceptual shift.
-
-### Checkpoints
-
-- Can students explain why a system needs multiple state variables?
-- Can students correctly convert a higher-order ODE to a first-order system?
-- Do students understand how a trajectory in state space differs from a graph over time?
-
 ## Worked Examples
 
 ### Example 1: From Second-Order Oscillation to System

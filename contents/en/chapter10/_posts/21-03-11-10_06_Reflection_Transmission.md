@@ -89,30 +89,6 @@ Not necessarily. Both can happen simultaneously.
 
 It can also affect phase, speed, and qualitative propagation behavior.
 
-## Suggested Learning Path
-
-### Step 1: Start from a traveling-wave picture
-
-Students should first imagine a pulse meeting a boundary.
-
-### Step 2: Introduce interface conditions
-
-These determine how the incoming wave splits.
-
-### Step 3: Compare reflected and transmitted components
-
-Students should interpret them physically rather than only symbolically.
-
-### Step 4: Connect to real applications
-
-Echoes, acoustics, and optics make the mathematics vivid.
-
-### Checkpoints
-
-- Can students explain why an interface produces both reflection and transmission?
-- Do they understand the role of matching conditions?
-- Can they connect the mathematics to a physical example like echo or partial transmission?
-
 ## Worked Examples
 
 ### Example 1: Fixed Boundary Reflection

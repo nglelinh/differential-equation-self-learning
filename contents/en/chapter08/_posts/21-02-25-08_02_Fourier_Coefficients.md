@@ -110,30 +110,6 @@ Not usually. Often the first few harmonics dominate the behavior, while higher m
 
 No. The method remains valid even when coefficient computation becomes technically challenging.
 
-## Suggested Learning Path
-
-### Step 1: Review orthogonality
-
-Students should verify the basic integral identities for sine and cosine modes.
-
-### Step 2: Derive the coefficient formulas
-
-The derivation should feel like a projection argument, not a mysterious trick.
-
-### Step 3: Compute coefficients in simple examples
-
-Constant, linear, and piecewise functions are ideal first cases.
-
-### Step 4: Interpret the results
-
-Students should connect the size and pattern of coefficients to the visible shape of the function.
-
-### Checkpoints
-
-- Can students explain why multiplying by one mode and integrating isolates that coefficient?
-- Do they understand the role of the average term $$ a_0/2 $$?
-- Can they connect symmetry with vanishing coefficients when appropriate?
-
 ## Worked Examples
 
 ### Example 1: Constant Function

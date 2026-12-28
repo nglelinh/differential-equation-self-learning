@@ -97,30 +97,6 @@ No. It is the same harmonic information, just encoded differently.
 
 Not exactly. They are part of the symmetric algebraic structure and often essential in analysis.
 
-## Suggested Learning Path
-
-### Step 1: Review Euler's identity
-
-Students should see how sine and cosine arise from complex exponentials.
-
-### Step 2: Rewrite the real series
-
-This makes the transition feel natural rather than abrupt.
-
-### Step 3: Introduce the coefficient formula
-
-The formula should be seen as the same orthogonality story in a new basis.
-
-### Step 4: Compare advantages
-
-Students should explicitly identify why the complex form is cleaner.
-
-### Checkpoints
-
-- Can students explain how the complex series contains the real sine-cosine series?
-- Do they understand why positive and negative indices appear?
-- Can they describe one algebraic advantage of the complex form?
-
 ## Worked Examples
 
 ### Example 1: Single Cosine Mode

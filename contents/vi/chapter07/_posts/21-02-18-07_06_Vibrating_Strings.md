@@ -95,30 +95,6 @@ $$
 - "Điều kiện biên chỉ dùng để tìm hằng số tích phân." Sai. Chính điều kiện biên quyết định tập trị riêng rời rạc.
 - "Thành phần thời gian mới quyết định cấu trúc phổ." Trong phép tách biến, chính bài toán biên theo không gian mới xác định phổ trị riêng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Thiết lập phương trình sóng và điều kiện biên
-
-Xây dựng mô hình vật lý đầy đủ cho dây cố định hai đầu.
-
-### Bước 2: Tách biến
-
-Chuyển PDE thành hai ODE theo không gian và thời gian, làm rõ sự xuất hiện của bài toán trị riêng không gian.
-
-### Bước 3: Xác định chế độ sóng đứng và tần số riêng
-
-Tìm hệ hàm riêng $$ X_n(x) $$ và dãy tần số góc $$ \omega_n $$.
-
-### Bước 4: Tổng hợp nghiệm tổng quát
-
-Vận dụng khai triển theo hàm riêng để xác định các hệ số từ hình dạng và vận tốc ban đầu của dây.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải đúng bài toán trị riêng không gian của dây cố định hai đầu hay không.
-- Sinh viên có diễn giải được ý nghĩa vật lý của các chế độ sóng đứng hay không.
-- Sinh viên có giải thích được vì sao cần khai triển dữ kiện ban đầu theo hệ hàm riêng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Ba chế độ sóng đứng đầu tiên

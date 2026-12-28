@@ -88,30 +88,6 @@ No. Energy methods often prove uniqueness without solving the equation explicitl
 
 Wrong. The form of the solution can change greatly while total energy remains constant.
 
-## Suggested Learning Path
-
-### Step 1: Identify the kinetic and potential parts
-
-Students should connect these terms to physical intuition.
-
-### Step 2: Differentiate the total energy
-
-This is the algebraic heart of the method.
-
-### Step 3: Use boundary conditions carefully
-
-Boundary terms determine whether the energy is conserved.
-
-### Step 4: Apply the result to uniqueness
-
-This shows why the method is analytically powerful.
-
-### Checkpoints
-
-- Can students explain why wave energy has two components?
-- Do they understand how the PDE leads to conservation?
-- Can they see why uniqueness follows from the energy identity?
-
 ## Worked Examples
 
 ### Example 1: Conserved Energy on a Fixed String

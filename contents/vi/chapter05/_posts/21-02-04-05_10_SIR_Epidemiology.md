@@ -87,30 +87,6 @@ Nếu $$ \mathcal{R}_0>1 $$, số ca nhiễm tăng lên ngay từ đầu; nếu 
 - "Mô hình SIR quá đơn giản nên không hữu ích." Sai. Nó cung cấp trực giác nền tảng và rõ ràng về ngưỡng dịch cũng như dòng chuyển trạng thái.
 - "Chỉ cần nhìn số ca mắc hiện tại là dự đoán được xu hướng dịch." Không đúng. Cần xét đồng thời số người dễ nhiễm còn lại và tốc độ hồi phục.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Hiểu từng ngăn và dòng chuyển
-
-Diễn giải ý nghĩa thực tế của từng biến trạng thái và từng số hạng trong hệ phương trình.
-
-### Bước 2: Kiểm tra định luật bảo toàn tổng dân số
-
-Cộng ba phương trình để kiểm chứng tính bảo toàn cấu trúc của mô hình.
-
-### Bước 3: Phân tích điều kiện tăng ban đầu của $$ I $$
-
-Xét dấu của $$ \frac{dI}{dt} $$ tại $$ t=0 $$ để suy ra ngưỡng $$ \mathcal{R}_0 $$.
-
-### Bước 4: Diễn giải ngưỡng miễn dịch cộng đồng
-
-Liên hệ kết quả toán học với các biện pháp y tế công cộng như tiêm chủng.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được ý nghĩa của các số hạng $$ \beta SI $$ và $$ \gamma I $$ hay không.
-- Sinh viên có chứng minh được tổng $$ S+I+R $$ là hằng số hay không.
-- Sinh viên có phân biệt được ngưỡng bùng phát với thời điểm đạt đỉnh dịch hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Bảo toàn tổng dân số

@@ -85,26 +85,6 @@ If there are complex conjugate roots, we pair them into sine-cosine form as in s
 - "Repeated roots are just a technical detail." Wrong. They determine the number of independent solutions to construct from one characteristic root.
 - "The dominant long-term mode is the one with the largest leading coefficient." Wrong. The dominant mode is typically determined by the exponential, not the initial constant.
 
-## Suggested Learning Progression
-### Step 1: Write the characteristic equation
-Generalize directly from second order.
-
-### Step 2: Classify roots by multiplicity and type
-Real, complex, repeated.
-
-### Step 3: Construct solution basis
-Need enough independent solutions equal to the equation's order.
-
-### Step 4: Use initial conditions
-Solve a linear system to find constants.
-
-### Checkpoints
-- Can the student tell how many independent solutions an order-$$ n $$ equation needs?
-- Can the student correctly construct the sequence
-$$ e^{rt}, te^{rt}, \ldots $$
-for repeated roots?
-- Can the student identify the long-term dominant mode from characteristic roots?
-
 ## Worked Examples
 ### Example 1: Third-Order with Distinct Roots
 Solve

@@ -84,30 +84,6 @@ với $$ Q $$ là nguồn nhiệt thể tích. Trên toàn không gian, khi có 
 - "Khi đã có nguồn thì dữ liệu biên không còn quan trọng." Không đúng; PDE elliptic vẫn chịu sự chi phối mạnh của điều kiện biên.
 - "Chỉ cần biết $$ f $$ là có thể bỏ qua hình học miền và điều kiện biên." Sai; cả nguồn bên trong lẫn điều kiện biên cùng xác định nghiệm.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: So sánh Laplace và Poisson
-
-Làm rõ mối liên hệ cơ bản giữa trường hợp không nguồn và có nguồn.
-
-### Bước 2: Hiểu ý nghĩa của số hạng nguồn
-
-Diễn giải tác động của dấu và độ lớn của $$ f $$ lên hình dạng nghiệm.
-
-### Bước 3: Liên hệ với ứng dụng vật lý
-
-Phân tích hai mô hình điển hình là mật độ điện tích và nguồn nhiệt.
-
-### Bước 4: Giới thiệu biểu diễn nghiệm
-
-Đặt nền cho khái niệm nghiệm cơ bản và hàm Green ở bài tiếp theo.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao phương trình Poisson là dạng có nguồn của phương trình Laplace hay không.
-- Sinh viên có diễn giải được ý nghĩa hình học của dấu của $$ f $$ hay không.
-- Sinh viên có hiểu vì sao sự có mặt của nguồn không thay thế vai trò của điều kiện biên hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Trường hợp một chiều

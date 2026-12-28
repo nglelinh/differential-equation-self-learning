@@ -80,24 +80,6 @@ $$ y(t)=\left(c_1+c_2t\right)e^{rt}. $$
 - "Giải xong phương trình đặc trưng là kết thúc bài toán." Chưa đủ: cần áp dụng điều kiện đầu và diễn giải hành vi nghiệm.
 - "Dấu của nghiệm đặc trưng không quan trọng." Sai: dấu của nghiệm quyết định hệ tăng trưởng, suy giảm hay tiến về cân bằng.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Viết phương trình đặc trưng
-Chuyển ODE sang phương trình đa thức theo biến $$ r $$.
-
-### Bước 2: Phân loại nghiệm đặc trưng
-Xác định trường hợp hai nghiệm thực phân biệt hay nghiệm kép.
-
-### Bước 3: Viết đúng dạng nghiệm tổng quát
-Đây là bước thường dễ nhầm khi gặp nghiệm kép.
-
-### Bước 4: Áp dụng điều kiện đầu
-Tìm các hằng số và xác định thành phần nghiệm chi phối về dài hạn.
-
-### Các checkpoint
-- Sinh viên có viết đúng đa thức đặc trưng hay không.
-- Sinh viên có phân biệt được trường hợp nghiệm phân biệt và nghiệm kép hay không.
-- Sinh viên có suy ra được hành vi dài hạn từ dấu của các nghiệm hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Hai nghiệm thực phân biệt
 Giải phương trình

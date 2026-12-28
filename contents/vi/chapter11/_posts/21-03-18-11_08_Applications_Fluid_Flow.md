@@ -87,30 +87,6 @@ thì $$ \Delta\phi=0 $$. Trong hai chiều, ta còn có hàm dòng $$ \psi $$ m�
 - "Chỉ cần điều kiện không nén được là đủ để tồn tại thế vận tốc." Chưa đủ; dòng chảy còn phải không xoáy.
 - "Mô hình Laplace nắm bắt được mọi chi tiết của dòng chảy thực." Không hẳn; mô hình dòng chảy thế hữu ích về mặt trực giác và tính toán sơ bộ nhưng có giới hạn vật lý rõ ràng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nêu rõ giả thiết vật lý
-
-Xác định hai điều kiện trung tâm là không nén được và không xoáy.
-
-### Bước 2: Suy ra phương trình cho thế vận tốc
-
-Kết hợp $$ \mathbf v=\nabla\phi $$ với $$ \nabla\cdot\mathbf v=0 $$ để thu được phương trình Laplace.
-
-### Bước 3: Phân tích hình học của đường dòng
-
-Liên hệ trực tiếp với hàm dòng trong trường hợp hai chiều.
-
-### Bước 4: Đánh giá giới hạn của mô hình
-
-Phân biệt phạm vi áp dụng của dòng chảy lý tưởng với dòng chảy thực có độ nhớt.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao phương trình $$ \Delta\phi=0 $$ xuất hiện hay không.
-- Sinh viên có phân biệt được thế vận tốc và hàm dòng hay không.
-- Sinh viên có nêu được giới hạn của mô hình dòng chảy thế hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Dòng chảy đều

@@ -85,34 +85,6 @@ $$ u_{tt}=c^2u_{xx}. $$
 - "Số hạng $$ u_{xx} $$ mang cùng ý nghĩa như trong phương trình nhiệt." Không hòan toàn; trong phương trình nhiệt nó xác định tốc độ làm mượt, còn trong phương trình sóng nó tạo ra gia tốc phục hồi.
 - "Dây càng nặng thì sóng truyền càng nhanh nhờ quán tính lớn hơn." Sai; khối lượng riêng $$ \rho $$ tăng làm tốc độ sóng $$ c=\sqrt{T/\rho} $$ giảm xuống.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xác định đại lượng và các giả thiết mô hình
-
-Nêu rõ các giả thiết: độ lệch nhỏ, lực căng gần như không đổi, dao động theo phương vuông góc với trục dây.
-
-### Bước 2: Phân tích cân bằng lực trên một đoạn dây nhỏ
-
-Đây là bước trọng tâm nối vật lý với toán học.
-
-### Bước 3: Áp dụng định luật II Newton
-
-Liên kết gia tốc $$ u_{tt} $$ với hiệu thành phần thẳng đứng của lực căng ở hai đầu đoạn dây.
-
-### Bước 4: Lấy giới hạn khi $$ \Delta x\to 0 $$
-
-Chuyển từ phương trình trên phần tử rời rạc sang phương trình đạo hàm riêng liên tục.
-
-### Bước 5: Diễn giải ý nghĩa của hằng số $$ c $$
-
-Phân tích sự phụ thuộc của tốc độ sóng vào lực căng và mật độ tuyến tính.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao đạo hàm theo thời gian có bậc hai hay không.
-- Sinh viên có nêu được vai trò của giả thiết góc lệch nhỏ trong phép xấp xỉ hay không.
-- Sinh viên có diễn giải được ý nghĩa vật lý của công thức $$ c=\sqrt{T/\rho} $$ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Ảnh hưởng của lực căng

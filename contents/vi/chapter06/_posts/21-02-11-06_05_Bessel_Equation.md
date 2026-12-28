@@ -84,30 +84,6 @@ Khi $$ \nu $$ không phải số nguyên, hai nghiệm độc lập tuyến tín
 - "Chỉ cần biết khai triển chuỗi định nghĩa là đủ." Chưa đủ; cần nắm vai trò của điều kiện hữu hạn tại gốc và ý nghĩa trị riêng của các không điểm.
 - "Không điểm của hàm Bessel chỉ là chi tiết phụ về mặt tính toán." Sai. Các không điểm này xác định trực tiếp tần số riêng và các đường nút vật lý của bài toán biên.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận dạng phương trình Bessel
-
-Nhận biết dạng chuẩn của phương trình Bessel hoặc các phương trình có thể đổi biến về dạng chuẩn.
-
-### Bước 2: Liên hệ với phương pháp Frobenius
-
-Xác nhận $$ x=0 $$ là điểm kỳ dị chính quy và rút ra phương trình chỉ số $$ r^2-\nu^2=0 $$.
-
-### Bước 3: Chọn nghiệm phù hợp điều kiện vật lý
-
-Trong các miền chứa gốc tọa độ, điều kiện hữu hạn tại gốc loại bỏ nghiệm kỳ dị và giữ lại hàm Bessel loại một $$ J_\nu $$.
-
-### Bước 4: Khai thác các không điểm
-
-Liên hệ các không điểm của $$ J_\nu $$ với điều kiện biên và phổ trị riêng của bài toán.
-
-### Các điểm kiểm tra
-
-- Sinh viên có nhận diện được phương trình Bessel xuất hiện sau phép tách biến hay không.
-- Sinh viên có giải thích được vì sao điều kiện hữu hạn tại gốc chọn ra $$ J_\nu $$ hay không.
-- Sinh viên có nêu được ý nghĩa vật lý của các không điểm hàm Bessel hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phương trình Bessel bậc 0

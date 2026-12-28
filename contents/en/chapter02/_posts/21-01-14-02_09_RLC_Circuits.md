@@ -79,24 +79,6 @@ we have free response. If $$ E(t)\neq 0 $$, we have forced response.
 - "If there is oscillation then the circuit definitely has no resistance." Wrong. Damped oscillation appears when resistance is present but not too large.
 - "Resonance is only a mechanical concept." Wrong. It is very important in electronics and signal processing.
 
-## Suggested Learning Progression
-### Step 1: Write Kirchhoff's law
-Sum of voltages across inductor, resistor, and capacitor equals external source.
-
-### Step 2: Choose state variable
-Usually charge $$ q(t) $$, then current follows from $$ q'(t) $$.
-
-### Step 3: Analyze homogeneous part
-Read regime from characteristic equation.
-
-### Step 4: If source present, find forced solution
-Distinguish transient and steady-state parts.
-
-### Checkpoints
-- Can the student correctly write the equation for $$ q(t) $$?
-- Can the student see the analogy between RLC and mechanical oscillation?
-- Can the student interpret the long-term signal in the circuit?
-
 ## Worked Examples
 ### Example 1: Circuit Without Source
 Consider

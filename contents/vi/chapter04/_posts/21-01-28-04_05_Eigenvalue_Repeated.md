@@ -84,30 +84,6 @@ $$
 - "Vector riêng suy rộng chỉ là mẹo biến đổi hình thức." Sai: nó bổ sung đúng chiều còn thiếu của không gian nghiệm.
 - "Hai ma trận có cùng trị riêng lặp sẽ có cùng chân dung pha." Sai: số lượng vector riêng độc lập tạo ra sự khác biệt rõ rệt về hình học quỹ đạo.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm trị riêng lặp
-
-Nhận diện nghiệm bội của đa thức đặc trưng.
-
-### Bước 2: Kiểm tra số lượng vector riêng độc lập
-
-Đây là bước phân nhánh quyết định cách viết nghiệm.
-
-### Bước 3: Tìm vector riêng suy rộng nếu thiếu vector riêng
-
-Giải hệ $$ (A-\lambda I)\mathbf{w}=\mathbf{v} $$.
-
-### Bước 4: Viết nghiệm tổng quát
-
-Kết hợp hai nghiệm độc lập với đầy đủ thành phần $$ t\mathbf{v}+\mathbf{w} $$.
-
-### Các checkpoint
-
-- Sinh viên có phân biệt đúng trường hợp chéo hóa được và không chéo hóa được hay không.
-- Sinh viên có giải đúng vector riêng suy rộng $$ \mathbf{w} $$ hay không.
-- Sinh viên có hiểu lý do xuất hiện thừa số $$ t $$ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Trị riêng lặp nhưng đủ vector riêng

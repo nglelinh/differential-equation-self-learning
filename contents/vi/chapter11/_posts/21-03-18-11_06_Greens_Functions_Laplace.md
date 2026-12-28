@@ -84,30 +84,6 @@ Khi $$ \Delta u=f $$ với dữ liệu biên thích hợp, nghiệm được bi�
 - "Biên chỉ đóng góp vài số hạng hiệu chỉnh nhỏ." Sai; hình học biên có thể làm thay đổi hòan toàn biểu thức của hàm Green.
 - "Phương pháp ảnh chỉ là một mẹo giải toán." Không chỉ vậy; nó còn mang lại trực giác hình học rõ ràng về cách biên tác động lên trường thế.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại nghiệm cơ bản trong toàn không gian
-
-Đây là thành phần cơ sở để xây dựng hàm Green.
-
-### Bước 2: Hiểu vai trò của phần hiệu chỉnh điều hòa
-
-Bổ sung một hàm điều hòa trong miền để triệt tiêu giá trị trên biên.
-
-### Bước 3: Tìm hiểu phương pháp ảnh
-
-Áp dụng cho các miền có tính đối xứng cao như nửa không gian hoặc hình cầu.
-
-### Bước 4: Đọc hiểu công thức biểu diễn nghiệm
-
-Hiểu ý nghĩa của từng thành phần nguồn và biên thay vì chỉ ghi nhớ công thức máy móc.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao hàm Green là đáp ứng với một nguồn điểm hay không.
-- Sinh viên có hiểu vai trò của phần hiệu chỉnh điều hòa để thỏa mãn điều kiện biên hay không.
-- Sinh viên có thấy phương pháp ảnh là một cách biểu diễn trực quan điều kiện biên hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Nghiệm cơ bản trong $$ \mathbb R^3 $$

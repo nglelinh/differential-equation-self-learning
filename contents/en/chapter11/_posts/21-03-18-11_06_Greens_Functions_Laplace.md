@@ -69,30 +69,6 @@ Not usually. Boundary correction is often required.
 
 No. They are conceptually natural and practically useful even in introductory elliptic problems.
 
-## Suggested Learning Path
-
-### Step 1: Recall the point-source idea
-
-Students should connect Green's functions to the notion of response to a localized input.
-
-### Step 2: Distinguish fundamental solution from boundary-adjusted Green's function
-
-This is the central conceptual distinction.
-
-### Step 3: Use integral representation
-
-Students should see how the kernel reconstructs the solution.
-
-### Step 4: Introduce the method of images
-
-This gives a concrete and memorable example of boundary correction.
-
-### Checkpoints
-
-- Can students explain what a Green's function means physically?
-- Do they understand why the boundary usually forces correction beyond the raw fundamental solution?
-- Can they describe how a source term is reconstructed from point-source responses?
-
 ## Worked Examples
 
 ### Worked example: Method of Images and the 3D Half-Space Poisson Kernel

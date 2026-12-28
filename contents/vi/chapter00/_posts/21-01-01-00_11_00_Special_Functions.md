@@ -83,26 +83,6 @@ Khi vẽ đồ thị các hàm Bessel $$ J_0(x) $$ và $$ J_1(x) $$ trên $$ [0,
 - "Đa thức Legendre chỉ dùng cho bài toán hình cầu." Chưa đầy đủ. Bên cạnh đối xứng cầu, đa thức Legendre còn được dùng rộng rãi trong xấp xỉ bình phương tối thiểu và phương pháp cầu phương Gauss trong giải tích số.
 - "Các hàm đặc biệt chỉ là những công thức rời rạc, khó nhớ." Sai. Chúng chia sẻ nhiều tính chất chung như tính trực giao, hệ thức truy hồi, công thức sinh và mối liên hệ qua hàm Gamma.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Hiểu hàm Gamma như sự mở rộng của giai thừa
-
-Nắm vững hệ thức truy hồi $$ \Gamma(z+1) = z\Gamma(z) $$, giá trị đặc biệt $$ \Gamma(1/2) = \sqrt{\pi} $$ và cách tính giá trị hàm Gamma, hàm Beta.
-
-### Bước 2: Nhận diện các phương trình vi phân sinh ra hàm đặc biệt
-
-Ghi nhớ dạng phương trình Bessel, Legendre và Hermite cùng loại hình học hoặc bài toán vật lý gắn với từng phương trình.
-
-### Bước 3: Nắm các tính chất cấu trúc cơ bản
-
-Tập trung vào tính trực giao, hệ thức truy hồi và công thức Rodrigues để phục vụ tính toán và khai triển nghiệm.
-
-### Các checkpoint
-
-- Bạn có nhận diện đúng các phương trình Bessel, Legendre và Hermite không?
-- Bạn có vận dụng được hệ thức truy hồi để tính giá trị hoặc rút gọn biểu thức không?
-- Bạn có nêu được ứng dụng vật lý tiêu biểu của từng họ hàm không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tính các giá trị của hàm Gamma

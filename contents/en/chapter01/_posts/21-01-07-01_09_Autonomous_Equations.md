@@ -106,32 +106,6 @@ Not necessarily. The sign may change on different intervals, and equilibria may 
 
 False. It is a rigorous and useful tool for qualitative analysis in one-dimensional autonomous systems.
 
-## Learning Progression
-
-### Step 1: Find the equilibria
-
-Solve
-
-$$ f(y)=0. $$
-
-### Step 2: Split the phase line into intervals
-
-The equilibria divide the state line into separate regions.
-
-### Step 3: Test the sign of $$ f(y) $$ on each interval
-
-Use a test point or factor analysis to determine arrow direction.
-
-### Step 4: Interpret stability and long-term motion
-
-Ask where nearby solutions move and what happens as time increases.
-
-### Key Checkpoints
-
-- Can students find all equilibria?
-- Can they test the sign on each interval correctly?
-- Can they explain stability in words, not just with arrows?
-
 ## Worked Examples
 
 ### Example 1: Logistic growth

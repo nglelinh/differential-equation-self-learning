@@ -96,30 +96,6 @@ No. In PDE applications they are often the natural and necessary form.
 
 No. They correspond to distinct symmetry and boundary interpretations.
 
-## Suggested Learning Path
-
-### Step 1: Start with a function on $$ [0,L] $$
-
-Students should recognize why the ordinary full-range formulas do not apply immediately.
-
-### Step 2: Construct the even and odd extensions
-
-This step should be visual and geometric before it becomes algebraic.
-
-### Step 3: Write the resulting cosine or sine series
-
-Students should see how the extension choice determines the basis.
-
-### Step 4: Connect to PDEs
-
-This is where the lesson becomes truly useful.
-
-### Checkpoints
-
-- Can students explain the difference between even and odd extension?
-- Do they know why one leads to cosine and the other to sine?
-- Can they connect the choice to a boundary condition?
-
 ## Worked Examples
 
 ### Example 1: Even Extension

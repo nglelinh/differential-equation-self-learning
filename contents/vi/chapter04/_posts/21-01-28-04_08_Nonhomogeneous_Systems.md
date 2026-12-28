@@ -85,30 +85,6 @@ $$
 - "Nếu $$ \mathbf{g}(t) $$ có biên độ nhỏ thì luôn bỏ qua được." Sai: một tác động nhỏ nhưng kéo dài (hoặc gần cộng hưởng) có thể tích lũy thành ảnh hưởng lớn.
 - "Nghiệm riêng không liên quan đến hệ thuần nhất." Sai: ma trận nghiệm cơ bản $$ \Phi(t) $$ trực tiếp chi phối cấu trúc của nghiệm riêng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Giải hệ thuần nhất tương ứng
-
-Tìm ma trận nghiệm cơ bản $$ \Phi(t) $$ hoặc ma trận mũ $$ e^{At} $$.
-
-### Bước 2: Áp dụng biến thiên hằng số hoặc công thức Duhamel
-
-Chọn biểu diễn thuận tiện nhất với dạng của $$ \mathbf{g}(t) $$ và điều kiện đầu.
-
-### Bước 3: Tách phần quá độ và phần cưỡng bức
-
-Phân biệt rõ đóng góp từ trạng thái ban đầu với đóng góp từ nguồn ngoài.
-
-### Bước 4: Đánh giá hành vi dài hạn
-
-Xem xét phần tự do có tắt dần hay không và phần cưỡng bức dẫn hệ về đâu.
-
-### Các checkpoint
-
-- Sinh viên có viết đúng công thức nghiệm tích phân với ma trận mũ hay không.
-- Sinh viên có phân biệt rõ phần do điều kiện đầu và phần do ngoại lực hay không.
-- Sinh viên có đọc được trạng thái dài hạn từ hai thành phần này hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Nguồn ngoài không đổi

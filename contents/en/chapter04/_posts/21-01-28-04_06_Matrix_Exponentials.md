@@ -96,30 +96,6 @@ $$ \mathbf{x}(t)=e^{At}\mathbf{x}_0. $$
 - "If we already know eigenvalues, we do not need matrix exponentials." Wrong. Eigenvalue methods are often best understood as ways of constructing $$ e^{At} $$.
 - "Matrix exponentials are always easy to compute." Not necessarily. The concept remains fundamental even when explicit formulas are difficult.
 
-## Suggested Learning Path
-
-### Step 1: Learn the Series Definition
-
-This is the source of the main identities and gives the most honest meaning of the notation.
-
-### Step 2: Verify the Initial Value Problem Formula
-
-Students should explicitly see why $$ e^{At}\mathbf{x}_0 $$ solves the system and satisfies the initial condition.
-
-### Step 3: Compute $$ e^{At} $$ in Easy Cases
-
-Diagonal matrices and diagonalizable matrices build the core computational intuition.
-
-### Step 4: Connect to Jordan Blocks
-
-This explains why factors such as $$ te^{\lambda t} $$ appear in repeated-eigenvalue cases.
-
-### Checkpoints
-
-- Can students explain why $$ e^{At} $$ plays the same role as $$ e^{at} $$ in the scalar case?
-- Can students compute $$ e^{At} $$ for diagonal matrices and diagonalizable matrices?
-- Can students connect a Jordan block to polynomial factors multiplying exponentials?
-
 ## Worked Examples
 
 ### Example 1: A Diagonal Matrix

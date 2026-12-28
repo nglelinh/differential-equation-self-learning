@@ -85,30 +85,6 @@ $$
 - "Hai trị riêng cùng âm thì mọi quỹ đạo đi vào gốc giống hệt nhau." Không đúng: tốc độ hút dọc theo hai phương riêng khác nhau, nên quỹ đạo cong và tiệm cận phương suy giảm chậm hơn.
 - "Thành phần có hệ số ban đầu lớn hơn sẽ luôn chi phối lâu dài." Sai: khi $$ t\to\infty $$, thành phần ứng với trị riêng lớn hơn mới chi phối hành vi dài hạn.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm các trị riêng
-
-Giải phương trình đặc trưng $$ \det(A-\lambda I)=0 $$.
-
-### Bước 2: Tìm các vector riêng tương ứng
-
-Giải hệ thuần nhất $$ (A-\lambda I)\mathbf{v}=0 $$ cho từng trị riêng.
-
-### Bước 3: Lập các nghiệm riêng dạng hàm mũ
-
-Mỗi cặp $$ (\lambda_i, \mathbf{v}_i) $$ sinh ra một thành phần nghiệm $$ \mathbf{v}_ie^{\lambda_i t} $$.
-
-### Bước 4: Viết nghiệm tổng quát và diễn giải động học
-
-Đọc hướng hút, hướng đẩy và thành phần chi phối dài hạn từ dấu và độ lớn của các trị riêng.
-
-### Các checkpoint
-
-- Sinh viên có tính đúng trị riêng và vector riêng hay không.
-- Sinh viên có viết chính xác dạng nghiệm $$ \mathbf{v}e^{\lambda t} $$ hay không.
-- Sinh viên có xác định được phương hút và phương đẩy từ dấu của trị riêng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hệ chéo

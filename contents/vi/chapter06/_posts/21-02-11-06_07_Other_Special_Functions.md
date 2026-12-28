@@ -87,30 +87,6 @@ Mỗi họ đa thức là nghiệm riêng của một toán tử vi phân cấp 
 - "Chỉ cần biết Bessel và Legendre là đủ." Chưa đủ nếu muốn hiểu toàn diện các mô hình cổ điển trong cơ học lượng tử và giải tích số.
 - "Tính trực giao chỉ là một tính chất phụ." Sai. Chính tính trực giao giúp các họ hàm này trở thành cơ sở hiệu quả để khai triển nghiệm.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nắm cấu trúc chung
-
-Ghi nhớ bộ bốn đặc trưng của mỗi họ hàm: phương trình vi phân, miền xác định, hàm trọng số trực giao và bối cảnh ứng dụng.
-
-### Bước 2: Khảo sát ba họ tiêu biểu
-
-Tìm hiểu Hermite, Laguerre và Chebyshev để thấy sự đa dạng của các họ đa thức trực giao.
-
-### Bước 3: Đối chiếu theo cấu trúc
-
-So sánh song song miền xác định, trọng số và bài toán gốc của từng họ.
-
-### Bước 4: Liên hệ với bài toán thực tế
-
-Đặt câu hỏi: hình học, điều kiện biên hay toán tử nào đã dẫn tới từng họ hàm cụ thể?
-
-### Các điểm kiểm tra
-
-- Sinh viên có nêu được mỗi họ hàm gắn với lớp bài toán nào hay không.
-- Sinh viên có hiểu vì sao hàm trọng số trực giao thay đổi theo từng họ hay không.
-- Sinh viên có nhận thấy cấu trúc thống nhất đằng sau các tên gọi khác nhau hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Đa thức Hermite và dao động tử điều hòa

@@ -84,30 +84,6 @@ The most common types are Dirichlet, Neumann, and Robin conditions.
 - "Boundary conditions are only technical details." Wrong. They often carry the core physical meaning of the model.
 - "Dirichlet conditions are always easier than Neumann conditions." Not necessarily; each reflects a different physical interaction.
 
-## Suggested Learning Path
-
-### Step 1: Contrast IVPs and BVPs
-
-Students should first see clearly that the logic of the problem has changed.
-
-### Step 2: Identify the Boundary Condition Type
-
-Each condition should be interpreted physically, not only symbolically.
-
-### Step 3: Understand the Global Nature of the Solution
-
-This is the conceptual heart of the topic.
-
-### Step 4: Study Examples with None, One, or Many Solutions
-
-These examples prepare students for the spectral viewpoint later in the chapter.
-
-### Checkpoints
-
-- Can students explain the difference between an IVP and a BVP in plain language?
-- Can students recognize Dirichlet, Neumann, and Robin conditions?
-- Do students understand why BVPs can fail to have unique solutions?
-
 ## Worked Examples
 
 ### Example 1: A Simple Dirichlet Problem

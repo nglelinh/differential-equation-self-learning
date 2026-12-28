@@ -77,30 +77,6 @@ A limit cycle is an isolated periodic orbit of a planar autonomous system. If ne
 - "A limit cycle always comes from a linear system." Wrong. It is fundamentally nonlinear.
 - "Periodic behavior always means conserved energy." Wrong. Many stable limit cycles involve gain and dissipation balancing each other.
 
-## Suggested Learning Path
-
-### Step 1: Distinguish Closed Orbits from Limit Cycles
-
-Students should first understand why isolation matters.
-
-### Step 2: Look at Nearby Trajectories
-
-This determines whether the cycle is attracting or repelling.
-
-### Step 3: Study a Standard Example
-
-The van der Pol oscillator is the most common first model.
-
-### Step 4: Connect to Applications
-
-Students should learn to interpret limit cycles as self-sustained rhythms.
-
-### Checkpoints
-
-- Can students explain why a linear center does not give a limit cycle?
-- Can students determine whether a periodic orbit is attracting?
-- Do students understand why numerical simulation is often essential here?
-
 ## Worked Examples
 
 ### Example 1: Center Versus Limit Cycle

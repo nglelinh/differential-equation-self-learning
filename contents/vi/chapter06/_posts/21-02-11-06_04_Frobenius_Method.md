@@ -81,37 +81,6 @@ Thay vào phương trình và cho hệ số của lũy thừa thấp nhất bằ
 - "Phương trình luôn có hai nghiệm dạng Frobenius thuần túy." Sai. Khi hai nghiệm chỉ số trùng nhau hoặc chênh nhau một số nguyên, nghiệm độc lập thứ hai có thể chứa số hạng logarit.
 - "Nếu $$ r $$ không phải số nguyên thì nghiệm không có giá trị sử dụng." Sai. Nghiệm với số mũ không nguyên xuất hiện thường xuyên trong các bài toán vật lý và hình học.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Phân loại điểm khai triển
-
-Xác định rõ điểm đang xét là điểm thường, điểm kỳ dị chính quy hay điểm kỳ dị không chính quy.
-
-### Bước 2: Đặt dạng nghiệm Frobenius
-
-Viết nghiệm dưới dạng
-
-$$ y=x^r\sum_{n=0}^{\infty}a_nx^n. $$
-
-### Bước 3: Tính đạo hàm cẩn thận
-
-Đạo hàm từng số hạng theo số mũ $$ n+r $$; đây là bước dễ phát sinh sai sót đại số nhất.
-
-### Bước 4: Tách hệ số bậc thấp nhất
-
-Lập phương trình chỉ số từ hệ số của lũy thừa thấp nhất của $$ x $$.
-
-### Bước 5: Phân tích các trường hợp của nghiệm chỉ số
-
-Dựa vào hiệu $$ r_1 - r_2 $$ giữa hai nghiệm chỉ số để xác định cấu trúc của hai nghiệm độc lập tuyến tính.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt đúng điểm kỳ dị chính quy với điểm thường hay không.
-- Sinh viên có lập chính xác phương trình chỉ số hay không.
-- Sinh viên có nhận diện được các trường hợp nghiệm thứ hai có thể chứa $$ \ln x $$ hay không.
-- Sinh viên có thấy phương pháp Frobenius là sự mở rộng trực tiếp của chuỗi lũy thừa hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Trường hợp suy biến về phương trình Euler

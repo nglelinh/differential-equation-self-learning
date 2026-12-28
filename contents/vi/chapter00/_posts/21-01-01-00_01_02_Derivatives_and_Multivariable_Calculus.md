@@ -89,22 +89,6 @@ $$
 - "Nếu $$ \partial f/\partial x = 0 $$ và $$ \partial f/\partial y = 0 $$ thì điểm đó chắc chắn là cực trị." Sai. Điều kiện đó chỉ cho biết điểm dừng; nó có thể là điểm yên ngựa (chẳng hạn $$ f(x,y) = x^2 - y^2 $$ tại $$ (0,0) $$), tương tự như điểm uốn nằm ngang của $$ y = x^3 $$ tại $$ x = 0 $$ trong trường hợp một biến.
 - "Quy tắc dây chuyền chỉ dùng cho hàm hợp một biến." Sai. Quy tắc này mở rộng tự nhiên cho nhiều biến dưới dạng tích vô hướng: $$ dz/dt = \nabla f \cdot r'(t) $$, với $$ r'(t) $$ là vector vận tốc của đường cong $$ r(t) $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Từ đạo hàm một biến đến đạo hàm riêng
-Xem đạo hàm riêng như đạo hàm một biến thông thường khi ta chỉ cho một tọa độ thay đổi và giữ cố định các tọa độ còn lại. Quan sát đồ thị mặt cong để thấy ý nghĩa hình học của từng lát cắt.
-
-### Bước 2: Hiểu gradient như một vector
-Nhìn nhận gradient không chỉ là danh sách các đạo hàm riêng mà là một đối tượng hình học: nó chỉ hướng tăng nhanh nhất, vuông góc với đường đồng mức, và điều kiện $$ \nabla f = 0 $$ xác định các điểm dừng (có thể là cực trị hoặc điểm yên ngựa).
-
-### Bước 3: Quy tắc dây chuyền và định lý hàm ẩn
-Nắm vững hai công cụ trung tâm này: quy tắc dây chuyền cho phép tính đạo hàm dọc theo đường cong (hoặc quỹ đạo nghiệm ODE), còn định lý hàm ẩn cho phép tính đạo hàm của hàm xác định bởi phương trình ẩn mà không cần giải tường minh $$ y $$ theo $$ x $$.
-
-### Các checkpoint
-- Bạn có tính được gradient và giải thích ý nghĩa hình học của nó không?
-- Bạn có vận dụng đúng quy tắc dây chuyền trong các trường hợp nhiều biến không?
-- Bạn có xác định được khi nào định lý hàm ẩn áp dụng được không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tính gradient và phương trình tiếp tuyến đường đồng mức

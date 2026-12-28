@@ -88,30 +88,6 @@ Not necessarily. It is simpler geometrically, but it requires transform methods 
 
 No. The infinite line supports continuous-frequency components rather than discrete standing eigenmodes.
 
-## Suggested Learning Path
-
-### Step 1: Contrast finite and infinite domains
-
-Students should see why boundaries create discrete modes.
-
-### Step 2: Introduce the Fourier transform viewpoint
-
-This provides the continuous-frequency replacement for Fourier series.
-
-### Step 3: Solve the transformed ODE
-
-Each frequency component decays separately.
-
-### Step 4: Interpret the spreading behavior
-
-The solution should be understood physically as diffusion on an unbounded domain.
-
-### Checkpoints
-
-- Can students explain why the spectrum becomes continuous?
-- Do they understand why the Fourier transform is natural on $$ \mathbb{R} $$?
-- Can they describe the qualitative spreading of a localized pulse?
-
 ## Worked Examples
 
 ### Example 1: Localized Initial Pulse

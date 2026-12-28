@@ -96,35 +96,6 @@ Thay vào phương trình và đổi chỉ số tổng để mọi tổng đều
 - "Chỉ cần thay chuỗi vào phương trình là xong." Chưa đủ; bước quyết định nằm ở việc đổi chỉ số tổng chính xác để đồng nhất hệ số từng bậc.
 - "Mọi phương trình đều giải được bằng chuỗi lũy thừa thông thường." Sai. Tại điểm kỳ dị, ta thường phải chuyển sang phương pháp Frobenius.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Kiểm tra điểm thường
-
-Kiểm tra tính giải tích của $$ p(x) $$ và $$ q(x) $$ tại điểm khai triển $$ x_0 $$.
-
-### Bước 2: Đặt dạng nghiệm chuỗi
-
-Viết nghiệm dưới dạng chuỗi lũy thừa quanh $$ x_0 $$.
-
-### Bước 3: Tính đạo hàm và đổi chỉ số tổng
-
-Đạo hàm từng số hạng và dịch chỉ số sao cho mọi tổng có chung số mũ $$ (x-x_0)^n $$.
-
-### Bước 4: Đồng nhất hệ số
-
-Cho tổng hệ số ứng với mỗi bậc bằng 0 để lập hệ thức truy hồi.
-
-### Bước 5: Diễn giải kết quả
-
-Tách nghiệm tổng quát thành tổ hợp tuyến tính của hai nghiệm độc lập ứng với $$ a_0, a_1 $$, đồng thời ước lượng bán kính hội tụ dựa trên vị trí điểm kỳ dị gần nhất.
-
-### Các điểm kiểm tra
-
-- Sinh viên có kiểm tra chính xác một điểm có phải điểm thường hay không.
-- Sinh viên có đổi chỉ số tổng đúng để đưa mọi chuỗi về cùng bậc hay không.
-- Sinh viên có lập chính xác hệ thức truy hồi hay không.
-- Sinh viên có phân biệt được nghiệm tổng quát với một nghiệm riêng ứng với giá trị cụ thể của $$ a_0, a_1 $$ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Khôi phục hàm sin và cos bằng phương pháp chuỗi

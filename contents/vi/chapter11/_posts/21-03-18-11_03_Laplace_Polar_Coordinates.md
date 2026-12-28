@@ -97,30 +97,6 @@ $$ r^2R''+rR'-n^2R=0. $$
 - "Phần góc là chuỗi Fourier quen thuộc nên phần bán kính cũng có dạng lượng giác tương tự." Không đúng; phần bán kính là nghiệm của phương trình Euler và phản ánh trực tiếp hình học hướng tâm của miền.
 - "Mode góc bậc cao có ảnh hưởng đồng đều khắp miền." Không đúng; chúng suy giảm nhanh hơn khi tiến về gần tâm.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Viết phương trình Laplace trong tọa độ cực
-
-Nhận diện đây là hệ tọa độ phù hợp nhất cho bài toán trên đĩa tròn.
-
-### Bước 2: Tách phần góc
-
-Áp dụng tính tuần hòan theo góc để thu được chuỗi Fourier.
-
-### Bước 3: Giải phần bán kính
-
-Giải phương trình Euler tương ứng với từng giá trị $$ n $$.
-
-### Bước 4: Áp đặt điều kiện hữu hạn tại tâm
-
-Loại bỏ các nghiệm kỳ dị tại $$ r=0 $$ — đây là bước mang ý nghĩa hình học bản chất chứ không chỉ là thao tác kỹ thuật.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao phải chọn các mode góc tuần hòan hay không.
-- Sinh viên có hiểu vì sao các nghiệm kỳ dị bị loại trong đĩa tròn chứa tâm hay không.
-- Sinh viên có thấy cách dữ liệu trên đường tròn biên được chuyển thành các hệ số Fourier theo góc hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Nghiệm tổng quát trong đĩa tròn

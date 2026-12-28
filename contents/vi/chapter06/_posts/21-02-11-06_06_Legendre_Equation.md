@@ -84,30 +84,6 @@ $$
 - "Tính trực giao chỉ là một đẳng thức tích phân đẹp." Sai. Trực giao chính là cơ sở cho phép khai triển các hàm tùy ý theo đa thức Legendre.
 - "Chỉ cần học thuộc vài đa thức bậc thấp là đủ." Chưa đủ; cần hiểu nguồn gốc hình học và cách vận dụng chúng trong khai triển nghiệm.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận dạng phương trình Legendre
-
-Nhận biết hệ số đặc trưng $$ 1-x^2 $$ và tham số trị riêng $$ n(n+1) $$.
-
-### Bước 2: Xây dựng các đa thức bậc thấp
-
-Làm quen với các đa thức đầu tiên $$ P_0,\ P_1,\ P_2,\ P_3 $$ từ công thức Rodrigues hoặc hệ thức truy hồi.
-
-### Bước 3: Nắm vững tính trực giao
-
-Hiểu trực giao không chỉ qua tính tích phân mà còn như tính độc lập của các chế độ riêng.
-
-### Bước 4: Liên hệ với đối xứng cầu
-
-Kết nối phương trình Legendre với phép tách biến phương trình Laplace trong tọa độ cầu.
-
-### Các điểm kiểm tra
-
-- Sinh viên có viết chính xác vài đa thức Legendre đầu tiên hay không.
-- Sinh viên có diễn giải được tính trực giao bằng ngôn ngữ hình học hoặc giải tích hay không.
-- Sinh viên có hiểu vai trò của đa thức Legendre như họ chế độ góc trong đối xứng cầu hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Ba đa thức đầu tiên

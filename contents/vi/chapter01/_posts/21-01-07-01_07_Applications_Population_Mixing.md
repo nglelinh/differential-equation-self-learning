@@ -89,25 +89,6 @@ Bước đầu tiên và quan trọng nhất là chọn biến trạng thái: v�
 - "Giải ra công thức đẹp nghĩa là mô hình chính xác." Sai. Độ tin cậy của dự báo phụ thuộc trực tiếp vào mức độ hợp lý của các giả thiết đặt ra.
 - "Điểm cân bằng chỉ là nghiệm đặc biệt về mặt đại số." Sai. Trong ứng dụng, điểm cân bằng ổn định thường chính là trạng thái dài hạn mà hệ tiến tới.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Chọn biến trạng thái
-Xác định rõ đại lượng cần theo dõi theo thời gian cùng đơn vị đo của nó.
-
-### Bước 2: Thiết lập cân bằng tốc độ
-Viết tốc độ tăng thuần (sinh trừ chết) cho quần thể hoặc hiệu tốc độ vào trừ tốc độ ra cho bể trộn.
-
-### Bước 3: Kiểm tra đơn vị
-Đảm bảo mọi số hạng trong phương trình có cùng đơn vị (như kg/phút hoặc cá thể/năm).
-
-### Bước 4: Giải và diễn giải kết quả
-Đọc giới hạn dài hạn, mức bão hòa và độ nhạy của nghiệm theo các tham số.
-
-### Các checkpoint
-- Bạn có chọn biến trạng thái cho từng bài toán không?
-- Bạn có viết đúng tốc độ ra của bể trộn bằng tích của lưu lượng ra và nồng độ tức thời không?
-- Bạn có phân biệt được ý nghĩa thực tế của mô hình mũ và mô hình logistic không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tăng trưởng dân số theo hàm mũ

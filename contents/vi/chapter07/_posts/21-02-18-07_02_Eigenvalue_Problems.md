@@ -75,30 +75,6 @@ Một bài toán trị riêng vi phân điển hình có dạng $$ Ly=\lambda w(
 - "Mọi giá trị tham số trong phương trình đều có vai trò như nhau." Sai. Điều kiện biên chọn lọc ra một tập rời rạc các giá trị đặc biệt.
 - "Trị riêng của ODE không liên quan đến trị riêng ma trận." Sai. Đây là sự mở rộng trực tiếp của cùng một khái niệm từ hữu hạn chiều sang không gian hàm vô hạn chiều.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Liên hệ với trị riêng ma trận
-
-Nhắc lại khái niệm $$ A\mathbf{v}=\lambda\mathbf{v} $$ với $$ \mathbf{v}\neq \mathbf{0} $$ làm điểm tựa trực giác.
-
-### Bước 2: Phân tích BVP thuần nhất có tham số
-
-Nhận diện vai trò của tham số $$ \lambda $$ cần xác định thay vì một hằng số đã biết.
-
-### Bước 3: Xét đầy đủ các trường hợp dấu của tham số
-
-Khảo sát lần lượt ba trường hợp $$ \lambda<0 $$, $$ \lambda=0 $$ và $$ \lambda>0 $$ để không bỏ sót trị riêng nào.
-
-### Bước 4: Diễn giải hàm riêng dưới góc độ chế độ dao động
-
-Gắn kết kết quả giải tích với hình dạng sóng và chuẩn bị chuyển sang lý thuyết Sturm–Liouville.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao định nghĩa trị riêng yêu cầu $$ y\not\equiv 0 $$ hay không.
-- Sinh viên có giải đầy đủ ba trường hợp dấu của $$ \lambda $$ cho bài toán mẫu hay không.
-- Sinh viên có liên hệ được hàm riêng với chế độ dao động vật lý hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Dây đàn cố định hai đầu

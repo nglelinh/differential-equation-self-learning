@@ -71,24 +71,6 @@ These formulas are sufficient to build most early chapter examples.
 - "Sine and cosine are completely different so their formulas aren't related." Wrong. They both connect to the same pattern $$ s^2+b^2 $$.
 - "Laplace of polynomials is just notation substitution." Wrong. It comes from repeated integration by parts.
 
-## Suggested Learning Sequence
-### Step 1: Rebuild the first few formulas from the definition
-Especially $$ 1 $$, $$ e^{at} $$, $$ t $$.
-
-### Step 2: See the pattern for powers
-From $$ t $$ to $$ t^n $$ via integration by parts.
-
-### Step 3: Build sine and cosine
-Use integration by parts or Euler's formula.
-
-### Step 4: Use linearity and shifting
-To create more new formulas from basic ones.
-
-### Checkpoints
-- Can students distinguish the effect of parameter $$ a $$ in $$ e^{at} $$ from parameter $$ b $$ in $$ \sin bt $$?
-- Do students recognize the pattern $$ n! / s^{n+1} $$?
-- Can students derive a simple combination formula without immediately consulting a table?
-
 ## Detailed Examples
 ### Example 1: Laplace of $$ t $$
 We compute

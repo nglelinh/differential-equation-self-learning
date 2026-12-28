@@ -95,35 +95,6 @@ Từ đây thu được **phương trình chỉ số** $$ r(r-1)+ar+b=0 $$. Tùy
 - "Khi có nghiệm kép thì hai nghiệm độc lập đều có dạng $$ x^r $$." Sai. Nghiệm độc lập thứ hai phải có thêm nhân tử $$ \ln x $$.
 - "Nghiệm chỉ số phức nghĩa là phương trình không có nghiệm thực." Sai. Từ cặp nghiệm phức liên hợp, ta luôn lập được hai nghiệm thực độc lập chứa $$ \cos(\beta\ln x) $$ và $$ \sin(\beta\ln x) $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận dạng cấu trúc Euler
-
-Kiểm tra xem phương trình có đúng dạng $$ x^2y''+a x y'+b y=0 $$ hoặc có thể biến đổi về dạng này hay không.
-
-### Bước 2: Thử nghiệm dạng lũy thừa
-
-Đặt $$ y=x^r $$ để rút ra phương trình chỉ số.
-
-### Bước 3: Phân loại nghiệm của phương trình chỉ số
-
-Xử lý ba trường hợp: hai nghiệm thực phân biệt, nghiệm kép và hai nghiệm phức liên hợp.
-
-### Bước 4: Lưu ý miền xác định
-
-Kiểm tra điều kiện $$ x>0 $$ (hoặc dùng $$ \lvert x\rvert $$ khi xét $$ x<0 $$) cho các biểu thức chứa lũy thừa thực và logarit.
-
-### Bước 5: Liên hệ với phép đổi biến logarit
-
-Thực hiện phép đặt $$ x=e^t $$ để thấy phương trình Euler quy về phương trình tuyến tính hệ số hằng theo biến $$ t $$.
-
-### Các điểm kiểm tra
-
-- Sinh viên có nhận diện nhanh phương trình dạng Euler hay không.
-- Sinh viên có lập chính xác phương trình chỉ số hay không.
-- Sinh viên có viết đúng nghiệm tổng quát trong cả ba trường hợp nghiệm hay không.
-- Sinh viên có giải thích được nguồn gốc của nhân tử $$ \ln x $$ trong trường hợp nghiệm kép hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Kiểm tra biệt thức — trường hợp nghiệm kép

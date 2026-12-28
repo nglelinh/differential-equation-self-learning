@@ -81,24 +81,6 @@ $$
 - "Knowing the transfer function is enough to know everything immediately." Not enough; still need to understand input and how to return to time domain.
 - "Poles are just algebraic information." Wrong. They relate directly to dynamical modes and stability.
 
-## Suggested Learning Sequence
-### Step 1: Start from an input-output ODE
-Write clearly the input and output signals.
-
-### Step 2: Apply Laplace with zero initial conditions
-This is the step that separates the system from initial state.
-
-### Step 3: Solve the ratio $$ Y/X $$
-We obtain the transfer function.
-
-### Step 4: Connect with impulse response and poles
-Understand the systems meaning of the formula.
-
-### Checkpoints
-- Can students distinguish between transfer function and time solution?
-- Do students understand why zero initial conditions are needed in the definition?
-- Can students read how poles of the transfer function relate to system modes?
-
 ## Detailed Examples
 ### Example 1: Simple RC Circuit
 Consider an RC circuit with input voltage $$ x(t) $$ and output voltage across the capacitor $$ y(t) $$:

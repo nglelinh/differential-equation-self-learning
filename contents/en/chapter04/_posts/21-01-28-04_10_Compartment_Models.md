@@ -84,30 +84,6 @@ Negative terms represent flow leaving a compartment, while positive terms repres
 - "The total amount is always conserved." Wrong. Conservation depends on whether there is leakage out of the system or external forcing.
 - "All compartment models are linear." Wrong. Many important ones, including SIR epidemic models, are nonlinear even though the compartment viewpoint remains the same.
 
-## Suggested Learning Path
-
-### Step 1: Draw the Compartment Diagram
-
-This is the most important modeling step.
-
-### Step 2: Write Inflow Minus Outflow for Each Compartment
-
-Every term should have a clear physical meaning.
-
-### Step 3: Check Total Balance
-
-Students should immediately ask whether total amount is conserved, lost, or externally supplied.
-
-### Step 4: Analyze Dynamics
-
-Interpret long-term states, transfer rates, and the role of parameters.
-
-### Checkpoints
-
-- Can students place signs correctly on inflow and outflow terms?
-- Can students compute the balance law for the total amount?
-- Can students distinguish internal transfer from external source or loss?
-
 ## Worked Examples
 
 ### Example 1: A Two-Compartment Drug Model

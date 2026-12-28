@@ -134,22 +134,6 @@ $$\iiint_V (\nabla \cdot F)\,dV = \iint_{\partial V} F\cdot n\,dS$$
 - "Định lý Green chỉ áp dụng cho hình tròn." Sai. Định lý áp dụng cho mọi miền phẳng bị chặn $$ D $$ có biên $$ C $$ trơn từng khúc.
 - "Nếu $$ \nabla \times F = 0 $$ thì $$ F $$ chắc chắn là trường thế." Chưa đủ nếu miền không đơn liên. Ví dụ trường $$ F = \left(-y/(x^2+y^2), x/(x^2+y^2)\right) $$ có curl bằng $$ 0 $$ nhưng không có hàm thế trên toàn bộ $$ \mathbb{R}^2 \setminus \{(0,0)\} $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nắm ý nghĩa vật lý của ba phép toán
-Gắn từng phép toán với trực giác: gradient là hướng tăng nhanh nhất, divergence là nguồn/bể, curl là độ xoáy. Vẽ một số trường vector đơn giản để quan sát trực tiếp.
-
-### Bước 2: Thành thạo công thức và kỹ năng tính
-Ghi nhớ công thức tọa độ và luyện tính trên các trường đa thức đơn giản, chú ý đúng thứ tự lấy đạo hàm và dấu trong công thức curl.
-
-### Bước 3: Kết nối ba định lý tích phân
-Nhận thấy cả ba định lý đều nối tích phân trên biên với tích phân trên miền bên trong: Green nối biên một chiều với miền phẳng hai chiều; Stokes nối biên một chiều với mặt cong hai chiều; Gauss nối mặt biên hai chiều với khối ba chiều.
-
-### Các checkpoint
-- Bạn có tính đúng gradient, divergence và curl của các trường cơ bản không?
-- Bạn có phát biểu chính xác và vận dụng được ba định lý Green, Stokes, Gauss không?
-- Bạn có giải thích được ý nghĩa vật lý của từng phép toán không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tính gradient

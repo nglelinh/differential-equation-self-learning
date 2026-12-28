@@ -98,25 +98,6 @@ Trong thực hành, cần luôn kiểm tra ba câu hỏi: phương trình có th
 - "Giải xong bắt buộc phải cô lập được $$ y(t) $$." Sai. Trong nhiều bài toán, nghiệm ở dạng ẩn là hòan toàn hợp lệ và đầy đủ.
 - "Điều kiện đầu chỉ dùng ở bước cuối để tìm hằng số $$ C $$." Chưa đủ. Điều kiện đầu còn quyết định đúng nhánh nghiệm (khi bỏ dấu giá trị tuyệt đối hoặc khai căn) và xác định khoảng tồn tại của nghiệm.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận diện dạng nhân tử
-Kiểm tra xem vế phải có phân tích được thành dạng $$ g(t)h(y) $$ hay không.
-
-### Bước 2: Xét nghiệm cân bằng và tách biến có điều kiện
-Tìm các giá trị $$ y_* $$ sao cho $$ h(y_*)=0 $$ trước, sau đó đặt điều kiện $$ h(y)\neq 0 $$ rồi mới chia và lấy tích phân.
-
-### Bước 3: Tích phân hai vế
-Tính nguyên hàm ở mỗi vế và giữ một hằng số tích phân tùy ý $$ C $$.
-
-### Bước 4: Áp dụng điều kiện đầu và kiểm tra miền
-Thay điều kiện đầu để xác định hằng số, chọn nhánh phù hợp và chỉ rõ khoảng tồn tại của nghiệm.
-
-### Các checkpoint
-- Bạn có phát hiện được các nghiệm cân bằng có thể bị mất sau phép chia không?
-- Bạn có biết cách viết và sử dụng nghiệm dạng ẩn khi không cô lập được $$ y $$ không?
-- Bạn có thói quen thử lại nghiệm bằng cách lấy đạo hàm và thay vào phương trình ban đầu không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tăng trưởng theo hàm mũ

@@ -100,30 +100,6 @@ False. It also affects how quickly the system approaches that value.
 
 False. Each one carries structural information about the dynamics.
 
-## Learning Progression
-
-### Step 1: Write the physical law
-
-Identify the force balance or voltage balance first.
-
-### Step 2: Choose the state variable
-
-Velocity $$ v(t) $$, charge $$ q(t) $$, or current $$ i(t) $$ should be chosen deliberately.
-
-### Step 3: Put the equation in standard linear form
-
-Divide through so that the derivative has coefficient 1.
-
-### Step 4: Solve and interpret steady state
-
-Do not stop at the formula. Ask where the solution tends and how fast it gets there.
-
-### Key Checkpoints
-
-- Can students choose the correct sign for drag or resistance terms?
-- Can they find the steady state by setting the derivative equal to zero?
-- Can they explain the time constant in words?
-
 ## Worked Examples
 
 ### Example 1: Falling body with linear drag

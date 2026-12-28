@@ -78,22 +78,6 @@ $$
 - "Lúc nào cũng có thể tùy ý đổi thứ tự tích phân." Sai. Chỉ được đổi thứ tự tích phân khi hàm khả tích tuyệt đối trên miền (định lý Fubini) hoặc không âm và đo được (định lý Tonelli).
 - "Mọi hàm bị chặn trên đoạn đóng đều khả tích Riemann." Sai. Hàm Dirichlet (nhận giá trị $$ 1 $$ trên $$ \mathbb{Q} $$ và $$ 0 $$ ngoài $$ \mathbb{Q} $$) bị chặn nhưng không khả tích Riemann vì gián đoạn tại mọi điểm.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại định lý cơ bản của giải tích
-Nắm rõ đạo hàm và tích phân là hai phép toán ngược nhau: $$ F'(x) = f(x) $$ mô tả tốc độ biến thiên tức thời, còn $$ \int_a^b f(x)\,dx = F(b) - F(a) $$ cho tổng biến thiên tích lũy trên đoạn $$ [a,b] $$.
-
-### Bước 2: Phân loại và xét hội tụ tích phân suy rộng
-Phân biệt rõ tích phân suy rộng loại 1 (cận vô hạn) và loại 2 (hàm có điểm kỳ dị), đồng thời thành thạo tiêu chuẩn so sánh để kết luận hội tụ hay phân kỳ.
-
-### Bước 3: Mở rộng sang tích phân bội
-Áp dụng định lý Fubini để chuyển tích phân kép thành tích phân lặp và biết khi nào được phép đổi thứ tự lấy tích phân.
-
-### Các checkpoint
-- Bạn có nhận diện đúng loại tích phân suy rộng và chọn tiêu chuẩn kiểm tra hội tụ phù hợp không?
-- Bạn có tính được các tích phân suy rộng cơ bản không?
-- Bạn có vận dụng được định lý Fubini để tính tích phân kép và đổi thứ tự tích phân không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Tích phân suy rộng loại 1 — hội tụ

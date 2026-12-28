@@ -75,30 +75,6 @@ No. The potential describes motion, but under special idealized assumptions.
 
 Not always. In potential flow it describes a kinematic structure rather than thermal or electrostatic equilibrium.
 
-## Suggested Learning Path
-
-### Step 1: Introduce incompressible irrotational flow
-
-Students should understand the assumptions behind the model.
-
-### Step 2: Define the velocity potential
-
-This links the physical field to a scalar function.
-
-### Step 3: Derive Laplace's equation
-
-The elliptic structure emerges from the flow assumptions.
-
-### Step 4: Interpret domain effects
-
-Obstacles and channel walls should be understood as boundary conditions on the potential.
-
-### Checkpoints
-
-- Can students explain why irrotational incompressible flow leads to Laplace's equation?
-- Do they understand how the potential relates to the velocity field?
-- Can they describe why boundaries matter for potential flow?
-
 ## Worked Examples
 
 ### Worked example: Uniform Potential Flow Past a Circular Cylinder

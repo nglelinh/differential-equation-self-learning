@@ -100,30 +100,6 @@ Các công thức này xuất hiện vì họ hàm lượng giác là trực gia
 - "Hệ số lớn nhất luôn là mode quan trọng nhất về mọi phương diện." Cần thận trọng; điều này còn tùy thuộc vào chuẩn đo và hiện tượng vật lý đang xét.
 - "Nếu vài hệ số đầu nhỏ thì phần còn lại không đáng kể." Sai; năng lượng phổ có thể tập trung vào nhiều mode tần số cao.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại tính trực giao
-
-Nếu sinh viên chưa vững về tính trực giao của các hàm sin và cos, cần củng cố lại trước khi đi tiếp.
-
-### Bước 2: Suy ra công thức hệ số
-
-Thay vì đưa công thức để học thuộc ngay, hãy dẫn dắt từ ý tưởng phép chiếu trực giao.
-
-### Bước 3: Tính hệ số trên các ví dụ cơ bản
-
-Hàm hằng, hàm lượng giác đơn, hàm lẻ và hàm chẵn là những ví dụ khởi đầu hiệu quả.
-
-### Bước 4: Diễn giải hệ số theo cách nhìn phổ
-
-Đây là bước chuyển từ tính toán thuần túy sang ý nghĩa vật lý và phân tích tín hiệu.
-
-### Các điểm kiểm tra
-
-- Sinh viên có tự giải thích được vì sao nhân hàm với một mode rồi lấy tích phân lại tách ra đúng hệ số tương ứng hay không.
-- Sinh viên có tính đúng $$ a_n,\ b_n $$ trong các ví dụ cơ bản hay không.
-- Sinh viên có hiểu hệ số Fourier như tọa độ trong một cơ sở trực giao hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Hàm hằng

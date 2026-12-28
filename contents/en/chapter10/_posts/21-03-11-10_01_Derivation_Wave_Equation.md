@@ -97,30 +97,6 @@ No. It is determined by material and geometric parameters through $$ c^2=T/\rho 
 
 Quite the opposite. The classical derivation depends on the small-slope approximation.
 
-## Suggested Learning Path
-
-### Step 1: Isolate a small string segment
-
-Students should identify the forces acting on a tiny piece of string.
-
-### Step 2: Resolve the vertical force balance
-
-The vertical component of the tension is what drives the motion.
-
-### Step 3: Use the small-slope approximation
-
-This simplifies the geometry and turns the force difference into curvature.
-
-### Step 4: Apply Newton's law
-
-Mass times acceleration equals net force, yielding the PDE.
-
-### Checkpoints
-
-- Can students explain why curvature creates restoring force?
-- Do they understand why the second derivative in time appears?
-- Can they interpret the wave speed physically?
-
 ## Worked Examples
 
 ### Example 1: Flat String

@@ -94,30 +94,6 @@ No. Many functions contain both parts, and each part has its own harmonic expans
 
 Not only. It also reflects the natural compatibility between a function and the basis functions used to represent it.
 
-## Suggested Learning Path
-
-### Step 1: Review parity definitions
-
-Students should quickly recall what it means for a function to be even or odd.
-
-### Step 2: Compare parity of sine and cosine
-
-This makes the Fourier simplification almost inevitable.
-
-### Step 3: Use symmetric integrals
-
-Integrals of odd functions over symmetric intervals vanish.
-
-### Step 4: Interpret the reduced expansion
-
-Students should see why an even function gives a cosine series and an odd function gives a sine series.
-
-### Checkpoints
-
-- Can students classify a given function as even, odd, or neither?
-- Do they understand why parity kills half the coefficients?
-- Can they connect symmetry to the eventual PDE application?
-
 ## Worked Examples
 
 ### Example 1: Even Function

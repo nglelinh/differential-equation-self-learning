@@ -72,26 +72,6 @@ This is an extremely beautiful formula because it shows delta is the "differenti
 - "The Laplace of delta is complicated because delta itself is strange." Actually the Laplace formula for delta is very simple.
 - "Impulses just make the solution jump." Need to be careful: usually the position solution is continuous, but the derivative may jump.
 
-## Suggested Learning Sequence
-### Step 1: Understand delta as the limit of narrow pulses
-This is the best intuitive starting point.
-
-### Step 2: Master the sifting property
-This is the central working formula.
-
-### Step 3: Learn the Laplace of delta
-Connect with Heaviside and time delay.
-
-### Step 4: Interpret the jump of the system
-Connect directly with mechanics and linear systems.
-
-### Checkpoints
-- Can students distinguish between "point value" and "integral impact" of delta?
-- Do students remember
-$$ \mathcal{L}\{\delta(t-a)\}=e^{-as} $$
-and understand the reason?
-- Can students interpret which quantity the impulse changes in the system?
-
 ## Detailed Examples
 ### Example 1: Laplace of Delta
 Compute

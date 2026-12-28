@@ -92,30 +92,6 @@ Vế trái biểu thị năng lượng của hàm trong miền gốc, còn vế 
 - "Chuỗi Fourier chỉ mô tả hình dạng, không liên quan đến năng lượng." Không đúng; định lý Parseval cho thấy cơ sở Fourier tương thích tự nhiên với chuẩn năng lượng.
 - "Định lý này chỉ dùng để tính các tổng số học." Sai; ứng dụng trong PDE và đánh giá sai số xấp xỉ còn quan trọng hơn nhiều.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại tính trực giao
-
-Tính trực giao của hệ hàm lượng giác là cơ sở trực tiếp dẫn đến đẳng thức Parseval.
-
-### Bước 2: Hiểu năng lượng theo chuẩn $$ L^2 $$
-
-Bước này giải thích lý do xuất hiện bình phương hàm ở vế trái.
-
-### Bước 3: Diễn giải vế phải như năng lượng phổ
-
-Mỗi mode đóng góp vào tổng năng lượng thông qua bình phương hệ số của nó.
-
-### Bước 4: Ứng dụng vào ước lượng sai số và tính tổng
-
-Các ví dụ cụ thể giúp làm rõ giá trị thực hành của định lý.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phát biểu đúng định lý Parseval hay không.
-- Sinh viên có giải thích được vì sao phải lấy bình phương các hệ số hay không.
-- Sinh viên có nắm được mối liên hệ giữa định lý Parseval và sai số cắt chuỗi hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Dạng năng lượng của tổng riêng

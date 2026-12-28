@@ -101,30 +101,6 @@ $$
 - "Trạng thái chỉ là giá trị của biến chính." Sai: trạng thái phải bao gồm toàn bộ các biến cần thiết để xác định diễn biến tương lai.
 - "Chỉ hệ phi tuyến mới có hành vi đa dạng." Sai: ngay cả hệ tuyến tính cũng mang lại nhiều cấu trúc hình học và động lực học quan trọng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Xác định các biến trạng thái
-
-Liệt kê những đại lượng cần biết tại một thời điểm để dự đoán tương lai của hệ.
-
-### Bước 2: Biểu diễn trạng thái dưới dạng vector
-
-Làm quen với ký hiệu vector gọn gàng và nhất quán.
-
-### Bước 3: Chuyển ODE bậc cao thành hệ bậc nhất
-
-Thực hành thuần thục phép đặt biến trạng thái.
-
-### Bước 4: Đọc quỹ đạo trong không gian trạng thái
-
-Phân biệt đồ thị theo thời gian với quỹ đạo trên mặt phẳng pha.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao hệ cần nhiều biến trạng thái hay không.
-- Sinh viên có chuyển chính xác một ODE bậc cao về hệ bậc nhất hay không.
-- Sinh viên có phân biệt được quỹ đạo trạng thái với đồ thị hàm theo thời gian hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Chuyển dao động bậc hai sang hệ bậc nhất

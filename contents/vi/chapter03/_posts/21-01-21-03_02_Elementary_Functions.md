@@ -74,24 +74,6 @@ Năm công thức này là cơ sở cho phần lớn các bài toán đầu chư
 - "Sin và cos có công thức hòan toàn tách biệt." Sai: cả hai đều có chung mẫu số $$ s^2+b^2 $$.
 - "Biến đổi của đa thức chỉ là quy tắc thay ký hiệu." Sai: nó thu được từ phép tích phân từng phần lặp lại.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Tự suy ra các công thức gốc từ định nghĩa
-Bắt đầu với $$ 1 $$, $$ e^{at} $$ và $$ t $$.
-
-### Bước 2: Nhận diện quy luật cho lũy thừa $$ t^n $$
-Mở rộng từ $$ t $$ lên $$ t^n $$ bằng tích phân từng phần.
-
-### Bước 3: Xây dựng công thức cho sin và cos
-Dùng tích phân từng phần hai lần hoặc công thức Euler.
-
-### Bước 4: Kết hợp tính tuyến tính và dịch chuyển
-Suy ra thêm nhiều công thức mới mà không cần tính lại tích phân.
-
-### Các checkpoint
-- Sinh viên có phân biệt được vai trò của $$ a $$ trong $$ e^{at} $$ và $$ b $$ trong $$ \sin bt $$ hay không.
-- Sinh viên có nhận diện đúng quy luật $$ n!/s^{n+1} $$ hay không.
-- Sinh viên có tự suy ra được biến đổi của các tổ hợp đơn giản mà không cần tra bảng hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Biến đổi Laplace của $$ t $$
 Ta tính $$ \mathcal{L}\{t\}=\int_0^\infty te^{-st}dt $$. Tích phân từng phần với $$ u=t $$, $$ dv=e^{-st}dt $$, suy ra $$ du=dt $$ và $$ v=-\frac{1}{s}e^{-st} $$. Do đó

@@ -95,25 +95,6 @@ Phân tích đường pha cho thấy hành vi dài hạn của hệ tự trị m
 - "Nếu $$ f(y)>0 $$ tại một điểm thì nghiệm tăng ra vô cực." Sai. Nghiệm chỉ tăng trong khoảng mà $$ f(y)>0 $$ và sẽ bị chặn lại bởi điểm cân bằng nằm phía trên khoảng đó (nếu có).
 - "Đường pha chỉ là hình minh họa phụ." Sai. Đây là công cụ phân tích định tính chặt chẽ cho mọi phương trình tự trị một chiều.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm điểm cân bằng
-Giải phương trình đại số $$ f(y)=0 $$.
-
-### Bước 2: Chia trục trạng thái thành các khoảng
-Các điểm cân bằng chia trục $$ y $$ thành các khoảng rời nhau trên đó $$ f(y) $$ giữ nguyên dấu (khi $$ f $$ liên tục).
-
-### Bước 3: Xét dấu trên từng khoảng
-Chọn điểm thử trong mỗi khoảng để xác định dấu của $$ f(y) $$ và chiều mũi tên tương ứng.
-
-### Bước 4: Kết luận tính ổn định và hành vi dài hạn
-Phân loại từng điểm cân bằng (ổn định, không ổn định, bán ổn định) và đọc giới hạn khi $$ t\to\infty $$ cho từng miền điều kiện đầu.
-
-### Các checkpoint
-- Bạn có tìm đủ tất cả các điểm cân bằng của $$ f(y)=0 $$ không?
-- Bạn có kiểm tra dấu của $$ f(y) $$ trên từng khoảng thay vì chỉ đoán theo hệ số bậc cao nhất không?
-- Bạn có phân biệt chính xác ba loại cân bằng: ổn định, không ổn định và bán ổn định không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phương trình logistic cổ điển

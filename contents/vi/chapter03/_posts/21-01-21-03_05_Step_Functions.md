@@ -79,24 +79,6 @@ với $$ F(s)=\mathcal{L}\{f(t)\} $$ (và $$ a\ge 0 $$). Đây là công thức 
 - "Nhân tử $$ e^{-as} $$ chỉ là quy tắc nhớ máy móc." Sai: nó phản ánh trực tiếp độ trễ thời gian $$ a $$ của tín hiệu.
 - "Phương trình có vế phải gián đoạn luôn phải chia từng khoảng để giải." Không cần thiết khi sử dụng biến đổi Laplace.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Biểu diễn hàm từng khúc bằng hàm Heaviside
-Đây là bước mô hình hóa quan trọng nhất của bài.
-
-### Bước 2: Đưa về dạng chuẩn $$ u(t-a)f(t-a) $$
-Chuẩn bị đúng biến dịch trước khi áp dụng định lý dịch thời gian.
-
-### Bước 3: Lấy biến đổi Laplace và giải đại số
-Thực hiện theo đúng quy trình giải IVP thông thường.
-
-### Bước 4: Biến đổi ngược về miền thời gian
-Đọc lại ý nghĩa bật/tắt và độ trễ của đáp ứng trên nghiệm thu được.
-
-### Các checkpoint
-- Sinh viên có chuyển đổi chính xác giữa hàm từng khúc và biểu thức Heaviside hay không.
-- Sinh viên có hiểu vì sao cần dịch đối số thành $$ t-a $$ hay không.
-- Sinh viên có diễn giải được ý nghĩa của nhân tử $$ e^{-as} $$ hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Viết hàm từng khúc bằng Heaviside
 Xét hàm

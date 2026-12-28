@@ -97,30 +97,6 @@ Not necessarily. Some processes have transport, reaction, or nonlinear effects a
 
 Often the mathematics remains structurally similar even when the interpretation changes.
 
-## Suggested Learning Path
-
-### Step 1: Recall the qualitative behavior of heat diffusion
-
-Students should begin from the familiar example.
-
-### Step 2: Translate the variables
-
-Replace temperature by density, concentration, probability, or another spreading quantity.
-
-### Step 3: Identify the common structure
-
-The same diffusion mechanism reappears across fields.
-
-### Step 4: Note the limitations
-
-Real models often add transport, reaction, or source terms.
-
-### Checkpoints
-
-- Can students identify a nonthermal diffusion process?
-- Do they understand what remains mathematically the same across applications?
-- Can they distinguish pure diffusion from more complicated models?
-
 ## Worked Examples
 
 ### Example 1: Chemical Diffusion

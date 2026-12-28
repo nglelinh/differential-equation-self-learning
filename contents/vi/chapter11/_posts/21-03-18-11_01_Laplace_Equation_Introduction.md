@@ -77,30 +77,6 @@ Nghiệm của phương trình này được gọi là hàm điều hòa. Trong 
 - "Dữ liệu bên trong miền quyết định nghiệm." Đối với bài toán Laplace, chính dữ liệu trên biên mới giữ vai trò trung tâm.
 - "Hàm điều hòa có thể đạt cực đại bên trong miền như các hàm thông thường." Sai, trừ trường hợp hàm hằng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: So sánh với phương trình nhiệt và phương trình sóng
-
-Sinh viên cần phân biệt rõ đây là bài toán cân bằng, không phải bài toán tiến hóa.
-
-### Bước 2: Hiểu hàm điều hòa là trạng thái không nguồn
-
-Đây là nhận xét ngắn gọn cần ghi nhớ đầu tiên trong chương.
-
-### Bước 3: Liên hệ với bài toán biên
-
-Điểm chính là nghiệm bên trong miền bị điều khiển bởi điều kiện biên.
-
-### Bước 4: Dự đoán các tính chất định tính
-
-Từ trực giác cân bằng, dự đoán nguyên lý cực đại và tính chất giá trị trung bình.
-
-### Các checkpoint
-
-- Sinh viên có giải thích được vì sao phương trình Laplace mô tả trạng thái cân bằng hay không.
-- Sinh viên có nêu được ít nhất hai bối cảnh vật lý trong đó $$ \Delta u=0 $$ xuất hiện hay không.
-- Sinh viên có hiểu vì sao điều kiện biên giữ vai trò trung tâm trong bài toán elliptic hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Trường hợp một chiều

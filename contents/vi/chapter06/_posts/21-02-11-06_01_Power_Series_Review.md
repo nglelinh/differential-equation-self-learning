@@ -93,37 +93,6 @@ Nếu một hàm bằng đúng tổng chuỗi Taylor của chính nó trong mộ
 - "Nếu chuỗi hội tụ tại một điểm thì luôn hội tụ quanh mọi điểm lân cận tùy ý." Không đúng. Bán kính hội tụ bị giới hạn bởi khoảng cách từ tâm khai triển đến điểm kỳ dị gần nhất trong mặt phẳng phức, chứ không chỉ nhìn trên trục thực.
 - "Lúc nào cũng có thể đạo hàm từng số hạng của chuỗi." Sai nếu đứng ngoài khoảng hội tụ; quy tắc đạo hàm từng số hạng chỉ đảm bảo hợp lệ bên trong bán kính hội tụ.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn tập chuỗi hình học
-
-Nắm chắc khai triển
-
-$$
-\frac{1}{1-x}=\sum_{n=0}^{\infty} x^n, \qquad \lvert x\rvert<1.
-$$
-
-Đây là khai triển nền tảng để suy ra nhiều chuỗi lũy thừa khác.
-
-### Bước 2: Xác định bán kính hội tụ
-
-Thành thạo tiêu chuẩn tỷ số hoặc tiêu chuẩn căn để tìm khoảng hội tụ của chuỗi.
-
-### Bước 3: Luyện tập thao tác đại số trên chuỗi
-
-Thực hành đạo hàm, tích phân, đổi chỉ số tổng, nhân với $$ x $$ và cộng trừ các chuỗi — những bước lặp lại thường xuyên khi giải ODE.
-
-### Bước 4: Liên hệ với khai triển Taylor
-
-Hiểu rằng các hệ số chuỗi không tùy ý mà phản ánh trực tiếp các đạo hàm của hàm tại tâm khai triển.
-
-### Các điểm kiểm tra
-
-- Sinh viên có viết đúng dạng chuỗi lũy thừa quanh một điểm $$ x_0 $$ bất kỳ (không chỉ $$ x_0=0 $$) hay không.
-- Sinh viên có xác định được bán kính hội tụ bằng tiêu chuẩn tỷ số hay không.
-- Sinh viên có đổi chỉ số tổng chính xác khi đạo hàm và đồng nhất bậc lũy thừa hay không.
-- Sinh viên có giải thích được vì sao chuỗi lũy thừa là công cụ tự nhiên để tìm nghiệm ODE hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Chuỗi hình học cơ bản

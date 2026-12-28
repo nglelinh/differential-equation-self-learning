@@ -73,30 +73,6 @@ Not when a source term is present. The interior forcing also matters decisively.
 
 No. The real issue is the presence of the source term, not which sign convention is chosen.
 
-## Suggested Learning Path
-
-### Step 1: Recall the source-free case
-
-Students should first remember the meaning of Laplace's equation.
-
-### Step 2: Introduce the source term
-
-This should be interpreted physically rather than merely symbolically.
-
-### Step 3: Compare harmonic and Poisson solutions
-
-The effect of forcing should be visible in example profiles.
-
-### Step 4: Prepare for Green's-function methods
-
-This shows where the lesson is heading next.
-
-### Checkpoints
-
-- Can students explain the physical role of the source term?
-- Do they understand how Poisson's equation differs conceptually from Laplace's equation?
-- Can they identify application areas where sources naturally appear?
-
 ## Worked Examples
 
 ### Worked example: Viscous Pipe Flow / Uniformly Loaded Membrane on the Unit Disk

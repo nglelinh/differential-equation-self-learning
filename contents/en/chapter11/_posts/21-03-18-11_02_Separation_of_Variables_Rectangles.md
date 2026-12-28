@@ -73,30 +73,6 @@ No. It is a foundational example that teaches the main elliptic ideas in a solva
 
 No. They determine the mode structure and the expansion itself.
 
-## Suggested Learning Path
-
-### Step 1: Write the product ansatz
-
-Students should recall the familiar separation strategy.
-
-### Step 2: Derive the two ODEs
-
-This reveals the spectral structure hidden inside the elliptic equation.
-
-### Step 3: Match the boundary conditions
-
-This is where the rectangular geometry becomes decisive.
-
-### Step 4: Interpret the harmonic expansion
-
-Students should connect the separated modes to the final equilibrium profile.
-
-### Checkpoints
-
-- Can students explain why separation of variables is natural in a rectangle?
-- Do they understand how the boundary data determine the admissible modes?
-- Can they distinguish the elliptic setting from time-dependent PDE separation problems?
-
 ## Worked Examples
 
 ### Worked example: Exact Two-Mode Equilibrium on $$[0,\pi]\times[0,1]$$

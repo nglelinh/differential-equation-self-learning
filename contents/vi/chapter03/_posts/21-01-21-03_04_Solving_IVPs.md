@@ -83,24 +83,6 @@ Quy trình chuẩn để giải một IVP tuyến tính bằng biến đổi Lap
 - "Nếu giải được bằng phương pháp cổ điển thì Laplace là thừa." Không đúng: với ngoại lực gián đoạn hoặc dạng phức tạp, Laplace cho cách trình bày gọn hơn nhiều.
 - "Laplace luôn nhanh hơn mọi phương pháp khác." Cũng không đúng: với phương trình thuần nhất đơn giản, phương trình đặc trưng thường nhanh hơn.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Viết chính xác công thức Laplace của đạo hàm
-Đây là bước nền tảng của toàn bộ bài học.
-
-### Bước 2: Giải phương trình đại số cho $$ Y(s) $$
-Kiểm tra kỹ dấu của các số hạng chứa điều kiện đầu.
-
-### Bước 3: Biến đổi $$ Y(s) $$ về dạng tra bảng được
-Thường dùng phân tích phân thức đơn hoặc hòan thành bình phương.
-
-### Bước 4: Biến đổi ngược về miền thời gian
-Kiểm tra lại điều kiện đầu và diễn giải hành vi nghiệm.
-
-### Các checkpoint
-- Sinh viên có viết đúng dấu các điều kiện đầu trong công thức Laplace của đạo hàm hay không.
-- Sinh viên có giải đúng biểu thức đại số cho $$ Y(s) $$ hay không.
-- Sinh viên có kiểm tra lại nghiệm $$ y(t) $$ sau khi biến đổi ngược hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Phương trình cấp một
 Giải bài toán $$ y'+y=1 $$ với $$ y(0)=2 $$. Đặt $$ Y(s)=\mathcal{L}\{y(t)\} $$ và lấy biến đổi Laplace hai vế:

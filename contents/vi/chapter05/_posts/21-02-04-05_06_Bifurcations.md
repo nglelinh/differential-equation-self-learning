@@ -82,32 +82,6 @@ cho phân nhánh pitchfork (chạc ba) siêu tới hạn.
 - "Mọi sự thay đổi về số lượng điểm cân bằng đều giống nhau." Sai. Mỗi dạng phân nhánh có cơ chế hình học và ý nghĩa mô hình hóa riêng.
 - "Phân nhánh chỉ xảy ra ở hệ một chiều." Sai. Ở hệ từ hai chiều trở lên còn có phân nhánh Hopf, nơi dao động tuần hòan xuất hiện từ điểm cân bằng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Tìm điểm cân bằng theo tham số
-
-Giải phương trình
-$$ f(x,\mu)=0 $$
-để biểu diễn các nhánh cân bằng theo $$ \mu $$.
-
-### Bước 2: Xét tính ổn định của từng nhánh
-
-Sử dụng dấu của đạo hàm theo $$ x $$ (hệ một chiều) hoặc trị riêng của ma trận Jacobian (hệ nhiều chiều).
-
-### Bước 3: Vẽ biểu đồ phân nhánh
-
-Tổng hợp thông tin về vị trí và tính ổn định của các nhánh trên cùng một đồ thị.
-
-### Bước 4: Diễn giải ý nghĩa mô hình hóa
-
-Liên hệ giá trị ngưỡng tới hạn với hiện tượng thực tế trong bài toán đang xét.
-
-### Các điểm kiểm tra
-
-- Sinh viên có phân biệt được cơ chế sinh–hủy nhánh với cơ chế trao đổi tính ổn định hay không.
-- Sinh viên có nhận ra vai trò của tính đối xứng trong phân nhánh pitchfork hay không.
-- Sinh viên có giải thích được điểm khác biệt bản chất giữa phân nhánh Hopf và các phân nhánh cân bằng một chiều hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phân nhánh saddle-node

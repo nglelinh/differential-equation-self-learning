@@ -72,22 +72,6 @@ So sánh đồ thị của $$ f(x) = x^2 $$ trên $$ \mathbb{R} $$ (minh họa t
 - "Chỉ cần chọn $$ \delta $$ đủ nhỏ tại từng điểm là đủ." Sai. Trong định nghĩa liên tục đều, một giá trị $$ \delta $$ duy nhất phải đúng đồng thời cho mọi cặp điểm $$ x, y $$ trong miền xác định.
 - "Hàm liên tục đều thì đạo hàm phải bị chặn." Sai. Hàm $$ f(x) = \sqrt{x} $$ liên tục đều trên $$ [0,1] $$, nhưng đạo hàm $$ f'(x) = \frac{1}{2\sqrt{x}} $$ không bị chặn khi $$ x \to 0^+ $$.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Phân biệt hai định nghĩa
-Đặt định nghĩa liên tục và liên tục đều cạnh nhau để so sánh thứ tự lượng từ. Trong định nghĩa liên tục đều, mệnh đề "tồn tại $$ \delta $$" đứng trước "với mọi $$ x, y \in A $$", nghĩa là cùng một $$ \delta $$ phải đáp ứng trên toàn bộ tập $$ A $$.
-
-### Bước 2: Chứng minh không liên tục đều
-Rèn luyện kỹ thuật phản chứng: giả sử hàm liên tục đều rồi chọn hai dãy $$ \left(x_n\right) $$ và $$ \left(y_n\right) $$ sao cho $$ \lvert x_n - y_n \rvert \to 0 $$ nhưng $$ \lvert f(x_n) - f(y_n) \rvert \not\to 0 $$. Đây là phương pháp tiêu chuẩn để bác bỏ tính liên tục đều.
-
-### Bước 3: Áp dụng định lý Heine–Cantor
-Hiểu vai trò của tính compact trong việc chuyển tính liên tục điểm thành tính liên tục đều. Trên tập compact, hàm không thể "chạy ra vô cực" hay có hành vi biến thiên đột ngột không kiểm soát như trên khoảng mở hoặc trên toàn $$ \mathbb{R} $$.
-
-### Các checkpoint
-- Bạn có phân biệt được tính liên tục và tính liên tục đều thông qua định nghĩa không?
-- Bạn có chứng minh được $$ f(x) = x^2 $$ không liên tục đều trên $$ \mathbb{R} $$ không?
-- Bạn có vận dụng được định lý Heine–Cantor vào các bài toán cụ thể không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Chứng minh $$ f(x) = x^2 $$ không liên tục đều trên $$ \mathbb{R} $$

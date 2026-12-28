@@ -84,26 +84,6 @@ Trong đó $$ D $$ là hệ số khuếch tán. Dù $$ u $$ đại diện cho nh
 - "Các hiện tượng ở lĩnh vực khác nhau luôn cần những phương trình hòan toàn khác nhau." Không nhất thiết; nhiều mô hình chỉ khác nhau về tên biến và ý nghĩa vật lý của tham số.
 - "Mọi quá trình lan tỏa đều là khuếch tán thuần túy." Sai; nhiều hệ thực tế còn có thêm các thành phần phản ứng, đối lưu, nguồn hoặc tính phi tuyến.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Nhận diện cấu trúc bảo toàn kết hợp với dòng chảy
-
-Đây là dấu hiệu cơ bản để xác định một mô hình khuếch tán.
-
-### Bước 2: Đối chiếu ví dụ giữa các lĩnh vực khác nhau
-
-Tìm ra cấu trúc toán học chung ẩn sau các thuật ngữ chuyên ngành khác nhau.
-
-### Bước 3: Nhận diện các số hạng mở rộng
-
-Làm quen với vai trò của nguồn, phản ứng và đối lưu khi mô hình hóa các hệ phức tạp hơn.
-
-### Các điểm kiểm tra
-
-- Sinh viên có nêu được ít nhất ba hiện tượng thuộc các lĩnh vực khác nhau cùng tuân theo phương trình dạng nhiệt hay không.
-- Sinh viên có diễn đạt được nguyên lý "truyền từ nơi đậm sang nơi loãng" bằng ngôn ngữ PDE hay không.
-- Sinh viên có phân biệt rõ quá trình khuếch tán với hiện tượng truyền sóng hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Sinh học và y sinh

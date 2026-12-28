@@ -107,30 +107,6 @@ False. A clean formula can still come from unrealistic assumptions.
 
 False. In applications, it often represents the long-term state that the system approaches.
 
-## Learning Progression
-
-### Step 1: Choose the state variable
-
-Ask clearly which quantity is changing in time.
-
-### Step 2: Write a rate balance
-
-For population, use net growth. For mixing, use rate in minus rate out.
-
-### Step 3: Check units
-
-Both sides of the equation must carry consistent units such as kg/minute or individuals/day.
-
-### Step 4: Solve and interpret
-
-Do not stop at the formula. Ask what happens in the long run and what the parameters mean.
-
-### Key Checkpoints
-
-- Can students choose the correct state variable?
-- Can they write the correct outflow term using the current concentration?
-- Can they explain the difference between exponential and logistic growth in words?
-
 ## Worked Examples
 
 ### Example 1: Exponential population growth

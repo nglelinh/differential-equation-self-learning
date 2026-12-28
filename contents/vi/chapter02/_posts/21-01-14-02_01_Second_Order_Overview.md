@@ -81,24 +81,6 @@ Hai điều kiện này phản ánh trực tiếp việc hệ cấp hai cần bi
 - "Vế phải khác 0 chỉ làm lời giải dài hơn." Sai: vế phải khác 0 làm thay đổi bản chất bài toán vì phải tách phần chuyển động tự nhiên khỏi phần đáp ứng cưỡng bức.
 - "Có hai điều kiện đầu thì bài toán luôn có nghiệm toàn cục." Không đúng: sự tồn tại và miền xác định của nghiệm còn phụ thuộc vào tính chất của các hệ số.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Nhận diện dạng tuyến tính cấp hai
-Xác định đúng hệ số của $$ y'' $$, $$ y' $$ và $$ y $$.
-
-### Bước 2: Phân biệt thuần nhất và không thuần nhất
-Ranh giới này quyết định phương pháp giải ở các bài tiếp theo.
-
-### Bước 3: Nắm vững nguyên lý chồng chất
-Không gian nghiệm thuần nhất là một không gian vector hai chiều.
-
-### Bước 4: Kết nối với điều kiện đầu
-Hai điều kiện đầu chọn ra đúng một quỹ đạo trong họ nghiệm tổng quát.
-
-### Các checkpoint
-- Sinh viên có giải thích được vì sao phương trình cấp hai cần hai điều kiện đầu hay không.
-- Sinh viên có phân biệt được nghiệm tổng quát, nghiệm riêng và nghiệm thuần nhất hay không.
-- Sinh viên có diễn giải được ý nghĩa vật lý của gia tốc trong mô hình hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Dao động điều hòa đơn giản
 Xét phương trình

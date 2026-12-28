@@ -110,30 +110,6 @@ Not yet. Students still need to solve the transformed equation and then translat
 
 No. Substitution is powerful, but not universal.
 
-## Learning Progression
-
-### Step 1: Look for structure
-
-Students should search for repeated combinations, quotient patterns, or nonlinear powers that suggest a substitution.
-
-### Step 2: Perform the substitution carefully
-
-Use the chain rule correctly and rewrite the entire equation in the new variable.
-
-### Step 3: Solve the transformed equation
-
-At this point the equation should reduce to a form students already know.
-
-### Step 4: Translate back
-
-The final answer must be written in terms of the original variable.
-
-### Key Checkpoints
-
-- Can students explain why a particular substitution was chosen?
-- Can they correctly compute the derivative after substitution?
-- Can they return to the original variables without losing constants or domains?
-
 ## Worked Examples
 
 ### Example 1: A Bernoulli equation

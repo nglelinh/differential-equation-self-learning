@@ -95,30 +95,6 @@ $$ c_{-n}=\overline{c_n}. $$
 - "Nếu hàm là hàm thực thì mọi hệ số phức đều phải là số thực." Sai; điều kiện đúng là chúng đối xứng liên hợp ($$ c_{-n}=\overline{c_n} $$).
 - "Dạng phức chỉ có tác dụng viết ngắn gọn hơn." Không chỉ vậy; dạng phức giúp các phép toán như đạo hàm, dịch pha và tích chập trở nên đơn giản hơn nhiều.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại công thức Euler
-
-Sinh viên cần chuyển đổi thành thạo giữa hàm mũ phức và các hàm sin, cos.
-
-### Bước 2: Viết lại chuỗi Fourier theo $$ e^{inx} $$
-
-Đây là bước chuyển đổi hình thức từ dạng thực sang dạng phức.
-
-### Bước 3: Diễn giải ý nghĩa hệ số phức
-
-Các hệ số $$ c_n $$ mã hóa đồng thời biên độ và pha của mỗi mode tần số.
-
-### Bước 4: Khai thác lợi thế tính toán
-
-Quan sát cách đạo hàm, tích chập và dịch pha trở nên gọn hơn rõ rệt trong dạng phức.
-
-### Các điểm kiểm tra
-
-- Sinh viên có chuyển đổi qua lại giữa dạng thực và dạng phức hay không.
-- Sinh viên có giải thích được vì sao hàm thực dẫn đến điều kiện $$ c_{-n}=\overline{c_n} $$ hay không.
-- Sinh viên có nhận ra ưu thế thao tác của dạng phức hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Một mode đơn

@@ -87,30 +87,6 @@ Not true. Geometry strongly shapes what the solutions look like.
 
 No. They often reveal the natural symmetry of the physical problem.
 
-## Suggested Learning Path
-
-### Step 1: Recall one-dimensional propagation
-
-Students should begin by contrasting the line with the plane or space.
-
-### Step 2: Interpret the Laplacian geometrically
-
-The multidimensional spatial operator should be understood as the core generalization.
-
-### Step 3: Match coordinates to symmetry
-
-This shows why circles and spheres naturally suggest polar or spherical coordinates.
-
-### Step 4: Interpret propagation fronts
-
-Students should see how the disturbance shape depends on dimension and geometry.
-
-### Checkpoints
-
-- Can students explain why geometry matters more in higher dimensions?
-- Do they understand why radial symmetry suggests adapted coordinates?
-- Can they compare propagation on the line with propagation in the plane or space?
-
 ## Worked Examples
 
 ### Example 1: Radial Disturbance

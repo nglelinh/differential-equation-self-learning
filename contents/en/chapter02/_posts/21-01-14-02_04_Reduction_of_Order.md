@@ -86,30 +86,6 @@ Substituting into the equation and using that $$ y_1 $$ is already a solution, w
 - "If we already know the general formula then we don't need to understand reduction of order." Wrong. Reduction of order is a very important conceptual bridge, especially when coefficients are variable.
 - "Just substitute $$ y_2=vy_1 $$ directly and you're done." Not sufficient. We need to simplify carefully to obtain the equation for $$ v' $$.
 
-## Suggested Learning Progression
-### Step 1: Normalize the equation
-Write in the form
-$$ y''+p(t)y'+q(t)y=0. $$
-
-### Step 2: Set $$ y_2=vy_1 $$
-This is the central structural assumption.
-
-### Step 3: Compute derivatives and substitute
-Must be done slowly, clearly, and systematically.
-
-### Step 4: Reduce to an equation for $$ v' $$
-Often set
-$$ u=v' $$
-to make solving easier.
-
-### Step 5: Check linear independence
-The new solution must not be a constant multiple of $$ y_1 $$.
-
-### Checkpoints
-- Can the student distinguish that $$ v $$ is a function, not a constant?
-- Can the student correctly simplify terms using the equation for $$ y_1 $$?
-- Can the student verify that the new solution is truly independent of the old one?
-
 ## Worked Examples
 ### Example 1: A Classic Problem
 Consider

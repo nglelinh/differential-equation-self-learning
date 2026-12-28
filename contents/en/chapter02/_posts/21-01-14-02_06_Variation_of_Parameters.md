@@ -88,28 +88,6 @@ $$ u_1'y_1+u_2'y_2=0 $$
 is a trick with no reason." Wrong. It is chosen to reduce order and make computation feasible.
 - "If the integral is ugly then the method is wrong." Not true. The method is still correct even if the result is not elegant.
 
-## Suggested Learning Progression
-### Step 1: Solve the homogeneous problem
-Find $$ y_1,y_2 $$ first. Without this step we cannot proceed.
-
-### Step 2: Set particular solution in variation of parameters form
-Write
-$$ y_p=u_1y_1+u_2y_2. $$
-
-### Step 3: Apply the auxiliary condition
-This is the strategic step to avoid second derivatives of $$ u_1,u_2 $$.
-
-### Step 4: Solve the system for $$ u_1',u_2' $$
-Usually use the Wronskian.
-
-### Step 5: Integrate and construct $$ y_p $$
-Then combine with $$ y_h $$ for general solution.
-
-### Checkpoints
-- Can the student remember that $$ u_1,u_2 $$ are functions not constants?
-- Can the student correctly set up the two-equation system for $$ u_1',u_2' $$?
-- Can the student understand why the Wronskian must be nonzero?
-
 ## Worked Examples
 ### Example 1: Forcing Inconvenient for Undetermined Coefficients
 Solve

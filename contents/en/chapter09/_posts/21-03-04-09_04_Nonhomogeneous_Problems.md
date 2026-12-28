@@ -94,30 +94,6 @@ No. It may dominate the long-term behavior of the system.
 
 Not necessarily. They affect the problem differently and may require different correction strategies.
 
-## Suggested Learning Path
-
-### Step 1: Identify the source of nonhomogeneity
-
-Students should distinguish nonzero forcing from nonzero boundary data.
-
-### Step 2: Solve for a steady or correcting profile
-
-This isolates the persistent nonhomogeneous structure.
-
-### Step 3: Reduce to a homogeneous transient problem
-
-The remaining part can then be handled with standard separation methods.
-
-### Step 4: Interpret the result physically
-
-The total solution combines equilibrium and decay.
-
-### Checkpoints
-
-- Can students identify what must be subtracted to homogenize the problem?
-- Do they understand the physical difference between steady and transient parts?
-- Can they explain why the transient part often decays away?
-
 ## Worked Examples
 
 ### Example 1: Nonzero Boundary Temperatures

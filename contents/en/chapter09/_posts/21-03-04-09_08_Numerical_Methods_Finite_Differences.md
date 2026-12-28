@@ -91,30 +91,6 @@ Not always. A scheme may introduce extra artificial smoothing.
 
 Not necessarily. They have stability advantages, but they also require solving systems at each time step.
 
-## Suggested Learning Path
-
-### Step 1: Build the grid
-
-Students should understand how space and time are discretized.
-
-### Step 2: Approximate the derivatives
-
-This converts the PDE into an algebraic update rule.
-
-### Step 3: Compare explicit and implicit schemes
-
-The tradeoff between simplicity and stability should be emphasized.
-
-### Step 4: Discuss stability restrictions
-
-The CFL-type condition is one of the key lessons of the topic.
-
-### Checkpoints
-
-- Can students explain the local averaging idea behind diffusion discretization?
-- Do they understand why the time step cannot be chosen arbitrarily in explicit schemes?
-- Can they compare explicit and implicit methods qualitatively?
-
 ## Worked Examples
 
 ### Example 1: Explicit Scheme

@@ -93,30 +93,6 @@ $$ u_{tt}+\gamma u_t=c^2u_{xx},
 - "Hấp thụ và tán sắc là cùng một hiện tượng." Sai; tán sắc làm lệch pha giữa các thành phần tần số, còn hấp thụ làm tiêu hao năng lượng của hệ.
 - "Hễ gói sóng bị biến dạng thì chắc chắn là do hấp thụ." Không hẳn; chỉ riêng tán sắc cũng đủ làm gói sóng trải rộng và biến dạng.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Thiết lập quan hệ tán sắc
-
-Thay nghiệm sóng phẳng $$ e^{i(kx-\omega t)} $$ vào PDE để tìm $$ \omega(k) $$.
-
-### Bước 2: Phân biệt vận tốc pha và vận tốc nhóm
-
-Nắm rõ ý nghĩa của $$ v_p=\omega/k $$ và $$ v_g=d\omega/dk $$.
-
-### Bước 3: Khảo sát một ví dụ tán sắc điển hình
-
-Sử dụng phương trình Klein-Gordon làm ví dụ mẫu dễ tính toán.
-
-### Bước 4: Bổ sung số hạng tắt dần
-
-So sánh cơ chế lệch pha (tán sắc) với cơ chế mất năng lượng (tiêu tán).
-
-### Các điểm kiểm tra
-
-- Sinh viên có diễn đạt được khái niệm tán sắc bằng lời hay không.
-- Sinh viên có phân biệt rõ vận tốc pha và vận tốc nhóm hay không.
-- Sinh viên có giải thích được vì sao số hạng $$ \gamma u_t $$ làm sóng suy giảm năng lượng theo thời gian hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Sóng không tán sắc

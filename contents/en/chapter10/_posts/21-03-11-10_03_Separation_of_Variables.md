@@ -90,30 +90,6 @@ No. The boundary conditions allow only discrete normal frequencies.
 
 No. It reveals the true spectral structure of the system.
 
-## Suggested Learning Path
-
-### Step 1: Apply the product ansatz
-
-Students should see the same structural method used in the heat equation.
-
-### Step 2: Solve the spatial eigenvalue problem
-
-The boundary conditions select sine-like modes.
-
-### Step 3: Solve the temporal equation
-
-Each spatial mode oscillates in time with its own frequency.
-
-### Step 4: Interpret the resulting standing waves
-
-The mathematics should be connected directly to the physical picture of a vibrating string.
-
-### Checkpoints
-
-- Can students explain why the frequencies become discrete?
-- Do they understand the difference between standing and traveling waves?
-- Can they connect eigenvalues to natural frequencies?
-
 ## Worked Examples
 
 ### Example 1: First Mode

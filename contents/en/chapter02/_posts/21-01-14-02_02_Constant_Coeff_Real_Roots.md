@@ -83,24 +83,6 @@ $$ y(t)=\left(c_1+c_2t\right)e^{rt}. $$
 - "Just solve the characteristic equation and you're done." Not sufficient. We must also apply initial conditions and interpret solution behavior.
 - "The sign of the characteristic root does not matter." Wrong. It determines whether the system grows, decays, or approaches equilibrium.
 
-## Suggested Learning Progression
-### Step 1: Write the characteristic equation
-Transform the ODE into a polynomial in $$ r $$.
-
-### Step 2: Classify characteristic roots
-Determine whether there are two distinct real roots or a repeated root.
-
-### Step 3: Write the general solution in correct form
-This is the step where students most often make mistakes with repeated roots.
-
-### Step 4: Use initial conditions
-Find the constants and identify the long-term dominant mode.
-
-### Checkpoints
-- Can the student write the characteristic polynomial correctly?
-- Can the student distinguish between distinct and repeated roots?
-- Can the student interpret long-term behavior from the signs of the roots?
-
 ## Worked Examples
 ### Example 1: Two Distinct Real Roots
 Solve

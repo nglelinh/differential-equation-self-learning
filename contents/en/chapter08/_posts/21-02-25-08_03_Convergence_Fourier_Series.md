@@ -93,30 +93,6 @@ No. Pointwise and mean-square convergence are also important, especially in anal
 
 Wrong. It determines whether the representation is mathematically meaningful.
 
-## Suggested Learning Path
-
-### Step 1: Compare smooth and discontinuous examples
-
-Students should first observe the different visual behavior of the partial sums.
-
-### Step 2: Introduce the midpoint rule at jumps
-
-This is one of the most memorable facts of Fourier theory.
-
-### Step 3: Discuss different notions of convergence
-
-Pointwise, uniform, and mean-square convergence should be clearly separated.
-
-### Step 4: Connect convergence to applications
-
-Students should see why these issues matter in PDE solution theory.
-
-### Checkpoints
-
-- Can students explain why jumps lead to averaged convergence values?
-- Do they understand what Gibbs phenomenon looks like?
-- Can they distinguish pointwise and uniform convergence?
-
 ## Worked Examples
 
 ### Example 1: Smooth Periodic Function

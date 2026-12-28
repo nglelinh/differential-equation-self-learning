@@ -98,30 +98,6 @@ $$
 - "Phương trình đặc trưng có nghiệm phức thì nghiệm vật lý của ODE phải là số phức." Sai. Nghiệm phức chỉ đóng vai trò công cụ trung gian; từ phần thực và phần ảo của nó ta thu được các nghiệm thực độc lập tuyến tính.
 - "Dạng cực chỉ là cách viết khác, không có lợi ích tính toán." Sai. Dạng cực (và dạng mũ) giúp phép nhân, chia, lũy thừa và khai căn trở nên gọn hơn nhiều so với dạng đại số.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Thành thạo dạng đại số
-
-Nắm chắc các phép cộng, nhân, lấy liên hợp, tính mô-đun và phép chia số phức bằng cách nhân tử và mẫu với số phức liên hợp.
-
-### Bước 2: Chuyển sang dạng cực
-
-Luyện đọc một số phức theo độ dài (mô-đun) và góc (argument) trên mặt phẳng phức để gắn đại số với hình học.
-
-### Bước 3: Nắm vững công thức Euler
-
-Hiểu công thức Euler như liên kết giữa hàm mũ và hàm lượng giác, từ đó suy ra nhanh các quy tắc nhân, lũy thừa và khai căn.
-
-### Bước 4: Kết nối với ODE
-
-Thực hành chuyển từ cặp nghiệm phức liên hợp của phương trình đặc trưng sang cặp nghiệm thực dạng $$ e^{\alpha t}\cos(\beta t) $$ và $$ e^{\alpha t}\sin(\beta t) $$.
-
-### Các checkpoint
-
-- Bạn có chuyển đổi qua lại thành thạo giữa dạng $$ x+iy $$ và $$ re^{i\theta} $$ không?
-- Bạn có giải thích được ý nghĩa hình học của phép nhân hai số phức không?
-- Bạn có biết cách trích nghiệm thực cho ODE tuyến tính bậc hai từ nghiệm phức của phương trình đặc trưng không?
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Phép toán đại số với số phức

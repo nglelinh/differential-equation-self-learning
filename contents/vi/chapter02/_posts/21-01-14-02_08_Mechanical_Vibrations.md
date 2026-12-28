@@ -74,24 +74,6 @@ Khi $$ F(t)=0 $$, hệ thực hiện dao động tự do; khi $$ F(t)\neq 0 $$, 
 - "Cộng hưởng chỉ xảy ra khi không có lực cản." Sai: lực cản làm hữu hạn hóa biên độ cộng hưởng nhưng hệ vẫn có cực đại đáp ứng gần tần số riêng.
 - "Nghiệm tổng chỉ là phép cộng hình thức." Sai: nó tách rõ phần đáp ứng quá độ và phần đáp ứng ổn định dài hạn.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Thiết lập phương trình từ định luật Newton
-Viết phương trình cân bằng lực với tổng lực bằng $$ mx'' $$.
-
-### Bước 2: Phân tích phần thuần nhất
-Xác định chế độ tắt dần dựa vào dấu của biệt thức $$ c^2-4mk $$.
-
-### Bước 3: Tìm nghiệm riêng khi có ngoại lực
-Thường xét trường hợp ngoại lực tuần hòan hoặc không đổi.
-
-### Bước 4: Diễn giải vật lý
-Phân biệt phần quá độ và phần đáp ứng cưỡng bức dài hạn.
-
-### Các checkpoint
-- Sinh viên có đặt đúng dấu cho lực đàn hồi và lực cản hay không.
-- Sinh viên có xác định đúng ba chế độ tắt dần từ biệt thức hay không.
-- Sinh viên có giải thích được điều kiện và ý nghĩa của cộng hưởng hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Dao động tự do không cản
 Xét phương trình $$ x''+9x=0 $$. Nghiệm tổng quát là

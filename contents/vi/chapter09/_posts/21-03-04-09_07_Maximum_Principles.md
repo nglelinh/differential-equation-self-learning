@@ -81,30 +81,6 @@ Nguyên lý cực đại yếu phát biểu rằng nếu $$ u $$ liên tục tr�
 - "Nhiệt độ cực đại bên trong miền có thể tự tăng lên." Với phương trình nhiệt thuần nhất không có nguồn, điều này không thể xảy ra.
 - "Nguyên lý cực đại chỉ có ý nghĩa lý thuyết." Sai; tính duy nhất nghiệm và nhiều ước lượng ổn định đều dựa trực tiếp vào nguyên lý này.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Hiểu khái niệm biên parabolic
-
-Phân biệt rõ biên parabolic trong không gian–thời gian với biên hình học thông thường (chú ý nắp trên $$ t=T $$ không nằm trong biên parabolic).
-
-### Bước 2: Giả sử tồn tại cực đại bên trong miền
-
-Đây là bước khởi đầu của lập luận chứng minh.
-
-### Bước 3: Sử dụng dấu của các đạo hàm tại điểm cực trị
-
-Chuyển trực giác hình học thành đánh giá dấu trong phương trình nhiệt.
-
-### Bước 4: Suy ra tính duy nhất và tính ổn định
-
-Vận dụng nguyên lý cực đại cho hiệu của hai nghiệm.
-
-### Các điểm kiểm tra
-
-- Sinh viên có mô tả chính xác biên parabolic bằng lời hay không.
-- Sinh viên có giải thích được vì sao cực trị bên trong miền dẫn đến mâu thuẫn dấu trong PDE hay không.
-- Sinh viên có vận dụng được nguyên lý cực đại để chứng minh tính duy nhất của nghiệm hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Kiểm tra dấu tại cực đại bên trong miền

@@ -72,24 +72,6 @@ Về mặt trực giác và đạo hàm suy rộng, delta là đạo hàm của 
 - "Biến đổi Laplace của delta rất phức tạp." Thực tế công thức Laplace của delta lại đơn giản bậc nhất trong bảng.
 - "Xung lực luôn làm nghiệm vị trí nhảy bậc." Cần chú ý: trong phương trình cấp hai, nghiệm vị trí thường vẫn liên tục, còn đạo hàm bậc nhất (vận tốc) mới xuất hiện bước nhảy.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Hình dung delta như giới hạn của dãy xung hẹp
-Tạo trực giác về diện tích không đổi bằng 1.
-
-### Bước 2: Nắm tính chất sàng
-Sử dụng trực tiếp trong tích phân và biến đổi Laplace.
-
-### Bước 3: Áp dụng công thức Laplace của delta
-Liên hệ với nhân tử trễ $$ e^{-as} $$ của hàm bước Heaviside.
-
-### Bước 4: Diễn giải bước nhảy của đạo hàm
-Kết nối trực tiếp với xung lượng và biến thiên vận tốc trong cơ học.
-
-### Các checkpoint
-- Sinh viên có phân biệt được "giá trị tại một điểm" với "tác động tích phân" của delta hay không.
-- Sinh viên có nhớ công thức $$ \mathcal{L}\{\delta(t-a)\}=e^{-as} $$ và giải thích được nguồn gốc của nó hay không.
-- Sinh viên có xác định đúng đại lượng nào của hệ bị nhảy bậc khi chịu tác động xung hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Biến đổi Laplace của delta
 Tính $$ \mathcal{L}\{\delta(t-a)\} $$ với $$ a\ge 0 $$. Theo định nghĩa và tính chất sàng:

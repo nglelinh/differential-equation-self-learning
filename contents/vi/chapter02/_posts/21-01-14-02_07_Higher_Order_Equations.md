@@ -78,24 +78,6 @@ Với các cặp nghiệm phức liên hợp, ta chuyển về dạng sin và co
 - "Bội nghiệm chỉ là chi tiết phụ." Sai: bội của nghiệm đặc trưng quyết định số nghiệm độc lập tuyến tính cần xây dựng từ nghiệm đó.
 - "Thành phần chi phối dài hạn là thành phần có hệ số đứng trước lớn nhất." Sai: thành phần chi phối khi $$ t $$ lớn phụ thuộc vào phần thực của số mũ chứ không phải hằng số đầu.
 
-## Tiến trình học tập đề xuất
-### Bước 1: Viết phương trình đặc trưng
-Mở rộng trực tiếp từ trường hợp cấp hai.
-
-### Bước 2: Phân loại các nghiệm đặc trưng
-Xác định nghiệm thực phân biệt, nghiệm bội và cặp nghiệm phức liên hợp.
-
-### Bước 3: Dựng cơ sở nghiệm
-Đảm bảo thu được đủ $$ n $$ nghiệm độc lập tuyến tính bằng đúng bậc phương trình.
-
-### Bước 4: Áp dụng điều kiện đầu
-Giải hệ phương trình tuyến tính để tìm các hằng số.
-
-### Các checkpoint
-- Sinh viên có xác định đúng số nghiệm độc lập cần có của phương trình bậc $$ n $$ hay không.
-- Sinh viên có xây dựng đúng dãy $$ e^{rt}, te^{rt}, \ldots $$ khi gặp nghiệm bội hay không.
-- Sinh viên có xác định được thành phần chi phối dài hạn từ các nghiệm đặc trưng hay không.
-
 ## Ví dụ được giải chi tiết
 ### Ví dụ 1: Phương trình bậc ba có nghiệm thực phân biệt
 Giải phương trình $$ y'''-6y''+11y'-6y=0 $$. Phương trình đặc trưng là $$ r^3-6r^2+11r-6=0 $$, phân tích thành

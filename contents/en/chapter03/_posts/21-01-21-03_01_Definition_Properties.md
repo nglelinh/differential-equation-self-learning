@@ -80,24 +80,6 @@ Another important idea is the region of convergence. Not every value of $$ s $$ 
 - "The Laplace transform completely loses the meaning of time." Wrong. It only temporarily encodes time differently, and we always return to the time domain via the inverse transform.
 - "The Laplace transform is exclusively for ODEs." Wrong. It is also the language of systems, control, and signal processing.
 
-## Suggested Learning Sequence
-### Step 1: Understand the definition as a weighted integral
-Don't start with the table, but with the meaning of the factor $$ e^{-st} $$.
-
-### Step 2: Check convergence on a few basic examples
-This helps students see the role of $$ s $$.
-
-### Step 3: Derive simple properties
-Linearity and exponential shifting are two properties worth memorizing because they are understood.
-
-### Step 4: Connect to the promise of the chapter
-Explain in advance that derivatives will become algebraic expressions containing initial conditions.
-
-### Checkpoints
-- Can students explain why the factor $$ e^{-st} $$ is needed?
-- Can students distinguish between functions that have a Laplace transform and those that may not converge?
-- Do students understand that $$ F(s) $$ is still a function, not just a number?
-
 ## Detailed Examples
 ### Example 1: Transform of a Constant
 Compute

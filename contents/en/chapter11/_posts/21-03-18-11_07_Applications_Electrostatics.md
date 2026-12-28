@@ -69,30 +69,6 @@ No. Boundary conditions and geometric constraints are also important.
 
 No. They arise naturally from the structure of the field and source relations.
 
-## Suggested Learning Path
-
-### Step 1: Recall the meaning of potential
-
-Students should connect scalar potential to electric influence.
-
-### Step 2: Distinguish charge-free and charged regions
-
-This separates the Laplace and Poisson cases clearly.
-
-### Step 3: Interpret boundaries physically
-
-Conductors, grounded surfaces, and prescribed potentials should be discussed.
-
-### Step 4: Connect to Green's-function methods
-
-This shows how the theory becomes computationally useful.
-
-### Checkpoints
-
-- Can students explain why charge-free regions lead to Laplace's equation?
-- Do they understand why sources lead to Poisson's equation?
-- Can they connect boundary conditions to physical conductor behavior?
-
 ## Worked Examples
 
 ### Worked example: Coaxial Cable Potential, Capacitance, and Field Energy

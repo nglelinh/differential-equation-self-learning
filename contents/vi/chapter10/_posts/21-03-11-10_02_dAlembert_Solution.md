@@ -86,30 +86,6 @@ $$
 - "Nếu vận tốc ban đầu $$ g=0 $$ thì dây đứng yên." Sai; độ lệch ban đầu vẫn tách thành hai sóng truyền theo hai hướng ngược nhau.
 - "Công thức d'Alembert áp dụng nguyên vẹn cho đoạn hữu hạn." Không chính xác; trên đoạn hữu hạn cần xử lý thêm phản xạ tại biên bằng phương pháp mở rộng hoặc tách biến.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Đổi sang biến đặc trưng
-
-Thực hiện phép đổi biến $$ \xi=x-ct,\ \eta=x+ct $$ để rút gọn phương trình về $$ u_{\xi\eta}=0 $$.
-
-### Bước 2: Hiểu cấu trúc nghiệm $$ F(x-ct)+G(x+ct) $$
-
-Nhận diện thành phần sóng truyền sang phải và sóng truyền sang trái.
-
-### Bước 3: Áp đặt điều kiện ban đầu
-
-Xác định rõ đóng góp riêng biệt của độ lệch ban đầu $$ f $$ và vận tốc ban đầu $$ g $$.
-
-### Bước 4: Diễn giải miền ảnh hưởng và miền phụ thuộc
-
-Liên hệ đoạn $$ [x-ct,x+ct] $$ với tốc độ lan truyền hữu hạn của thông tin.
-
-### Các điểm kiểm tra
-
-- Sinh viên có giải thích được vì sao các đường đặc trưng có dạng $$ x\pm ct=\text{hằng số} $$ hay không.
-- Sinh viên có phân biệt được phần nghiệm do vị trí ban đầu và phần nghiệm do vận tốc ban đầu tạo ra hay không.
-- Sinh viên có diễn đạt được ý nghĩa của tốc độ lan truyền hữu hạn bằng lời hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Có độ lệch ban đầu, vận tốc ban đầu bằng 0

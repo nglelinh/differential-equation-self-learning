@@ -86,30 +86,6 @@ $$ f(x_*,y_*)=0,\qquad g(x_*,y_*)=0. $$
 - "Nullclines are trajectories of the system." Wrong. They are only curves where one component of velocity is zero.
 - "Autonomous means simple." Not at all. Autonomous systems can display highly nonlinear and complicated behavior.
 
-## Suggested Learning Path
-
-### Step 1: Draw the Direction Field
-
-Students should begin by asking what direction the system points in each region of the plane.
-
-### Step 2: Find Nullclines and Equilibria
-
-These are the structural skeleton of the phase plane.
-
-### Step 3: Use Sign Information
-
-Reading signs of $$ \dot{x} $$ and $$ \dot{y} $$ on different regions is often enough to sketch the flow.
-
-### Step 4: Trace Sample Trajectories
-
-Trajectories must remain tangent to the vector field and respect uniqueness of solutions.
-
-### Checkpoints
-
-- Can students distinguish a trajectory from a nullcline?
-- Can students read the signs of $$ \dot{x} $$ and $$ \dot{y} $$ correctly in each region?
-- Do students understand why autonomous systems are naturally studied in state space?
-
 ## Worked Examples
 
 ### Example 1: A Linear Saddle Read from Signs

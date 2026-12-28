@@ -81,30 +81,6 @@ $$ \left(\frac{c}{d},\frac{a}{b}\right). $$
 - "The model predicts exact field data." Wrong. It is an idealized first model.
 - "Each equation can be interpreted alone." Wrong. The essential meaning lies in the interaction terms.
 
-## Suggested Learning Path
-
-### Step 1: Interpret the Parameters
-
-Students should say in words what each coefficient means biologically.
-
-### Step 2: Find Nullclines and Equilibria
-
-This gives the main structure of the phase portrait.
-
-### Step 3: Use Linearization at the Positive Equilibrium
-
-This explains local oscillatory behavior.
-
-### Step 4: Compare Model and Reality
-
-Students should identify what the model captures well and what it ignores.
-
-### Checkpoints
-
-- Can students explain why the interaction terms are nonlinear?
-- Can students compute the positive equilibrium correctly?
-- Do students know that the classical model is not automatically an attracting cycle?
-
 ## Worked Examples
 
 ### Example 1: Nullclines

@@ -113,30 +113,6 @@ $$
 - "Nếu dữ liệu trên $$ [0,L] $$ giống nhau thì chuỗi thu được phải giống nhau." Không đúng; phần mở rộng ngoài miền gốc quyết định toàn bộ phổ tần số.
 - "Khai triển nửa khoảng chỉ là kỹ thuật phụ cho bài tập." Sai; đây là công cụ trung tâm để giải PDE trên đoạn hữu hạn.
 
-## Tiến trình học tập đề xuất
-
-### Bước 1: Ôn lại tính chẵn lẻ
-
-Sinh viên cần nắm chắc quy tắc mở rộng đối xứng của hàm số.
-
-### Bước 2: Xây dựng hai kiểu mở rộng
-
-Đây là bước mang tính bản chất nhất của bài học.
-
-### Bước 3: Viết công thức chuỗi sin và chuỗi cos trên $$ [0,L] $$
-
-Nên hiểu rõ cách suy ra từ phép mở rộng trước khi ghi nhớ công thức.
-
-### Bước 4: Kết nối với điều kiện biên
-
-Điều kiện biên Dirichlet thường đi cùng chuỗi sin, còn điều kiện biên Neumann thường đi cùng chuỗi cos.
-
-### Các điểm kiểm tra
-
-- Sinh viên có dựng đúng mở rộng chẵn và mở rộng lẻ từ một hàm cho trên $$ [0,L] $$ hay không.
-- Sinh viên có biết chọn chuỗi sin hay chuỗi cos tương ứng với điều kiện biên hay không.
-- Sinh viên có giải thích được vì sao hai khai triển khác nhau vẫn cùng biểu diễn đúng hàm gốc trên $$ [0,L] $$ hay không.
-
 ## Ví dụ được giải chi tiết
 
 ### Ví dụ 1: Khai triển sin của $$ f(x)=x $$ trên $$ [0,1] $$

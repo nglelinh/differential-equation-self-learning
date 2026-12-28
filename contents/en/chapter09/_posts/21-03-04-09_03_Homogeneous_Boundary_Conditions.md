@@ -91,30 +91,6 @@ No. They correspond to different physical meanings and different eigenfunction b
 
 Wrong. In boundary-value PDE theory, the boundary data are part of the problem itself, not an afterthought.
 
-## Suggested Learning Path
-
-### Step 1: Interpret the physical boundary
-
-Students should first understand what it means physically to fix temperature or fix heat flux.
-
-### Step 2: Solve the spatial eigenvalue problem
-
-The role of the boundary conditions in selecting eigenfunctions should be explicit.
-
-### Step 3: Compare Dirichlet and Neumann modes
-
-This reveals how the same PDE can lead to different spectral structures.
-
-### Step 4: Connect to later PDE applications
-
-Boundary conditions are one of the main reasons Fourier sine and cosine expansions appear so naturally.
-
-### Checkpoints
-
-- Can students explain the physical meaning of Dirichlet and Neumann conditions?
-- Do they know which boundary conditions lead to sine modes and which to cosine modes?
-- Can they see why changing the boundary changes the full solution structure?
-
 ## Worked Examples
 
 ### Example 1: Fixed Endpoint Temperatures

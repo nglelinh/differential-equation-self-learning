@@ -103,30 +103,6 @@ $$
 - "If trajectories rotate then the system is definitely stable." Not true. It can rotate and simultaneously move away.
 - "Real and imaginary parts of eigenvalues have the same role." Wrong. They encode two completely different behaviors.
 
-## Suggested Learning Path
-
-### Step 1: Find Complex Eigenvalues
-
-Recognize the case of negative discriminant.
-
-### Step 2: Find Complex Eigenvector
-
-Work slowly and carefully with complex numbers.
-
-### Step 3: Separate Real and Imaginary Parts
-
-This is the step to return to the world of real solutions.
-
-### Step 4: Interpret Geometrically
-
-Ask immediately whether trajectories rotate, attract or repel.
-
-### Checkpoints
-
-- Can students correctly separate complex solutions into two real solutions?
-- Can students explain the roles of $$ \alpha $$ and $$ \beta $$?
-- Can students distinguish between centers, inward spirals, and outward spirals?
-
 ## Worked Examples
 
 ### Example 1: Pure Rotation
