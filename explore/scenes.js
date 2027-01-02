@@ -17,7 +17,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "ode-phase-plane", 66, 212, 104, 92, { label: "Slope Field", targetId: "ode-1-2", go: go });
     K.block(svg, "fourier-wave", 188, 212, 104, 92, { label: "Harmonic", targetId: "ode-1-2", go: go });
     K.block(svg, "derivative-tangent", 94, 344, 170, 108, { label: "Tangent", targetId: "ode-1-2", go: go });
-    K.mathPill(svg, 179, 498, 224, "\u03b6 < 1 underdamped oscillation", { accent: "#10b981" });
+    K.mathPill(svg, 67, 498, 224, "\u03b6 < 1 underdamped oscillation", { accent: "#10b981" });
     const c2 = K.card(svg, 343, 102, 274, 466, {
       accent: "#2563eb",
       badge: L === "en" ? "PILLAR 2 \u00b7 SYSTEMS" : "TR\u1ee4 C\u1ed8T 2 \u00b7 H\u1ec6 ODE",
@@ -29,7 +29,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "eigen-transform", 367, 212, 104, 92, { label: "Eigen Axes", targetId: "phase-plane", go: go });
     K.block(svg, "vector-field", 489, 212, 104, 92, { label: "Vector Field", targetId: "phase-plane", go: go });
     K.block(svg, "ode-phase-plane", 395, 344, 170, 108, { label: "Portraits", targetId: "phase-plane", go: go });
-    K.mathPill(svg, 480, 498, 224, "Re(\u03bb\u1d62) < 0 \u21d2 asymptotically stable", { accent: "#2563eb" });
+    K.mathPill(svg, 368, 498, 224, "Re(\u03bb\u1d62) < 0 \u21d2 asymptotically stable", { accent: "#2563eb" });
     const c3 = K.card(svg, 644, 102, 274, 466, {
       accent: "#7c3aed",
       badge: L === "en" ? "PILLAR 3 \u00b7 TRANSFORMS" : "TR\u1ee4 C\u1ed8T 3 \u00b7 BI\u1ebeN \u0110\u1ed4I",
@@ -41,7 +41,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "pde-heat-wave", 668, 212, 104, 92, { label: "Heat / Wave", targetId: "laplace-pde", go: go });
     K.block(svg, "fourier-wave", 790, 212, 104, 92, { label: "Fourier Modes", targetId: "laplace-pde", go: go });
     K.block(svg, "complex-plane", 696, 344, 170, 108, { label: "s-Plane", targetId: "laplace-pde", go: go });
-    K.mathPill(svg, 781, 498, 224, "L{y'} = sY(s) - y(0)", { accent: "#7c3aed" });
+    K.mathPill(svg, 669, 498, 224, "L{y'} = sY(s) - y(0)", { accent: "#7c3aed" });
     K.connector(svg, [[316, 330], [343, 330]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[617, 330], [644, 330]], { arrow: true, flow: true, color: "#2563eb" });
     const steps = [
@@ -95,7 +95,7 @@ window.EXPLORE_SCENES = {};
       formula: "y' = f(x, y)"
     });
     K.block(svg, "ode-phase-plane", 102, 256, 140, 118, { label: "Slopes" });
-    K.mathPill(svg, 172, 428, 208, "IVP uniqueness", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "IVP uniqueness", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -104,7 +104,7 @@ window.EXPLORE_SCENES = {};
       formula: "ar\u00b2 + br + c = 0"
     });
     K.block(svg, "derivative-tangent", 410, 256, 140, 118, { label: "Roots" });
-    K.mathPill(svg, 480, 428, 208, "e^{rt} basis", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "e^{rt} basis", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -113,10 +113,10 @@ window.EXPLORE_SCENES = {};
       formula: "\u03c9 \u2248 \u03c9\u2080"
     });
     K.block(svg, "fourier-wave", 718, 256, 140, 118, { label: "Oscillation" });
-    K.mathPill(svg, 788, 428, 208, "RLC / Spring", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "RLC / Spring", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Characteristic eq: r\u00b2 + br + c = 0", { accent: "#10b981" });
+    K.mathPill(svg, 200, 540, 560, "Characteristic eq: r\u00b2 + br + c = 0", { accent: "#10b981" });
     const steps = [
       {
             "ch": "01",
@@ -168,7 +168,7 @@ window.EXPLORE_SCENES = {};
       formula: "(x', y') = F(x,y)"
     });
     K.block(svg, "vector-field", 102, 256, 140, 118, { label: "Flow" });
-    K.mathPill(svg, 172, 428, 208, "No crossings", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "No crossings", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -177,7 +177,7 @@ window.EXPLORE_SCENES = {};
       formula: "Av = \u03bbv"
     });
     K.block(svg, "eigen-transform", 410, 256, 140, 118, { label: "Eigen" });
-    K.mathPill(svg, 480, 428, 208, "Trace\u2013Det plane", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Trace\u2013Det plane", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -186,10 +186,10 @@ window.EXPLORE_SCENES = {};
       formula: "Re(\u03bb) < 0"
     });
     K.block(svg, "ode-phase-plane", 718, 256, 140, 118, { label: "Portrait" });
-    K.mathPill(svg, 788, 428, 208, "Jacobian linearize", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Jacobian linearize", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "det(A) < 0 \u21d2 saddle point (unstable)", { accent: "#2563eb" });
+    K.mathPill(svg, 200, 540, 560, "det(A) < 0 \u21d2 saddle point (unstable)", { accent: "#2563eb" });
     const steps = [
       {
             "ch": "02",
@@ -241,7 +241,7 @@ window.EXPLORE_SCENES = {};
       formula: "Y(s) = H(s)F(s)"
     });
     K.block(svg, "complex-plane", 102, 256, 140, 118, { label: "s-Plane" });
-    K.mathPill(svg, 172, 428, 208, "Transfer func H(s)", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Transfer func H(s)", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -250,7 +250,7 @@ window.EXPLORE_SCENES = {};
       formula: "\u2211 b\u2099 sin(n\u03c0x/L)"
     });
     K.block(svg, "fourier-wave", 410, 256, 140, 118, { label: "Modes" });
-    K.mathPill(svg, 480, 428, 208, "Eigenfunctions", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Eigenfunctions", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -259,10 +259,10 @@ window.EXPLORE_SCENES = {};
       formula: "u_t = \u03b1 u_{xx}"
     });
     K.block(svg, "pde-heat-wave", 718, 256, 140, 118, { label: "PDE" });
-    K.mathPill(svg, 788, 428, 208, "Boundary values", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Boundary values", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Wave: u_tt = c\u00b2 u_xx  (eigenmodes sin(n\u03c0x/L))", { accent: "#7c3aed" });
+    K.mathPill(svg, 200, 540, 560, "Wave: u_tt = c\u00b2 u_xx  (eigenmodes sin(n\u03c0x/L))", { accent: "#7c3aed" });
     const steps = [
       {
             "ch": "03",
